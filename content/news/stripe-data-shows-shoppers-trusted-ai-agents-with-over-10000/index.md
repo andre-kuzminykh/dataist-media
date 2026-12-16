@@ -1,0 +1,31 @@
+---
+lang: en
+title: Stripe data shows shoppers trusted AI agents with over $10,000
+teaser: 'Stripe data: On Black Friday, some shoppers trusted AI agents with more than $10,000'
+published_at: '2026-11-29T12:07:38.693959+00:00'
+listed_at: '2026-11-29T12:07:51.419749+00:00'
+category: ai
+score: 0.8
+source: https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/
+translation: /news/dannye-stripe-v-chernuiu-piatnitsu-nekotorye-pokupateli-doverili-ii-agentam-bole/
+---
+
+Black Friday was the busiest day yet for AI agents making purchases: transaction volume rose 36% above the previous record. Stripe and Link data was shared by Stripe employee Ernie Tedeschi. Compared with the previous Friday, spending nearly doubled, up 95%; the number of purchases rose 71%, and the number of users increased 49%. One in three shoppers used an AI agent for the first time. Retail accounted for the largest share of spending, at twice its average share for October. Purchases ranged from $1 to more than $10,000.
+
+## On Black Friday, shoppers trusted AI agents with purchases over $10,000
+
+```figure
+src: fig_0.jpg
+caption: "Agentic commerce by spending category (left) and breakdown of retail spending (right), from Stripe data."
+source: "Source: [the-decoder.com](https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/)"
+```
+
+Stripe does not disclose the total revenue from these purchases or their share of all e-commerce. So despite the growth in these metrics, the actual volume of commerce through AI agents is likely still small.
+
+## How platforms are responding to AI agents
+
+Major platforms are deciding how to deal with agents that can complete purchases on their own. Amazon blocked Meta’s Muse shopping agent and sued Perplexity after its Comet agent made purchases on the platform without permission. Meta and Amazon are now negotiating Muse’s return.
+
+Google is betting on open standards and has introduced the Universal Commerce Protocol, a protocol for AI agents in e-commerce.
+
+Dataist’s take: The rise in spending and user numbers shows that shoppers are already handing real purchases to AI agents, sometimes for substantial sums. But Stripe’s data is not enough to establish the scale of this commerce relative to e-commerce as a whole, and the disputes over Muse and Comet show that the rules for agents on major platforms are still being worked out.

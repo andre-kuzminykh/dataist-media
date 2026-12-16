@@ -1,0 +1,38 @@
+---
+lang: en
+title: OpenAI brings ChatGPT Voice into email, calendars and Slack
+teaser: 'OpenAI has expanded ChatGPT Voice beyond conversation: it can now access email, calendars and Slack, and the feature is available in ChatGPT Work on desktop and mobile. Users can also create documents, presentations and spreadsheets by voice. The update is in the latest version of the app. This matters because OpenAI is positioning voice as a way to operate across the tools where work happens, not merely as a way to talk to an AI.'
+published_at: '2026-09-23T18:16:20.519478+00:00'
+listed_at: '2026-09-23T18:16:34.495092+00:00'
+category: ai
+score: 0.85
+source: https://the-decoder.com/chatgpt-voice-gets-closer-to-her-with-email-calendar-and-slack-access/
+author: neuronium
+translation: /news/chatgpt-voice-vse-blizhe-k-ona-dostup-k-pochte-kalendariu-i-slack/
+---
+
+```video
+embed: "https://www.youtube-nocookie.com/embed/96ogPwN9ykM"
+title: video
+source: "Source: [the-decoder.com](https://the-decoder.com/chatgpt-voice-gets-closer-to-her-with-email-calendar-and-slack-access/)"
+```
+
+## What shipped
+
+The feature is available in ChatGPT Work on computers and mobile devices. By voice, users can create:
+
+```cards
+- Documents
+- Presentations
+- Spreadsheets
+```
+
+The update has already appeared in the latest app version. Access to email, calendars and Slack gives ChatGPT Voice a broader role than a standalone conversational interface: it can now sit closer to the flow of everyday work.
+
+## The Her comparison
+
+For OpenAI and CEO Sam Altman, this is another step toward an everyday AI assistant resembling the one in the science-fiction film Her. Altman referred to the film in 2024, when the first version of ChatGPT Voice was released.
+
+OpenAI sees this approach as a way to change how people interact with computers, while acknowledging the risks that come with it. I think that tension is more important than the cinematic comparison. Voice becomes more useful as it reaches more of a person's working environment, but the same expansion makes the boundaries harder to ignore.
+
+The announcement is quiet about the details that would define those boundaries: what the assistant can do inside email, calendars and Slack, and how much control a user retains once voice moves from conversation into work. That silence leaves ChatGPT Voice looking less like a finished assistant than a bet on a new interface.

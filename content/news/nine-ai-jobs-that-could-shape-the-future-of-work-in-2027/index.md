@@ -1,0 +1,39 @@
+---
+lang: en
+title: Nine AI jobs that could shape the future of work in 2027
+teaser: AI may not only reduce the number of jobs but also create new ones, including for people without computer science degrees. Forbes contributor Bernard Marr identifies nine fields that could become sought-after as AI spreads, from training models and managing AI agents to auditing systems, remotely operating robots and licensing content. In the author’s view, as AI becomes more accessible, communication, strategic thinking, creativity, sound judgment and deep industry expertise will become especially valuable.
+published_at: '2026-12-14T07:10:33.182736+00:00'
+listed_at: '2026-12-14T07:10:50.360255+00:00'
+category: ai
+score: 0.8
+source: https://www.forbes.com/sites/bernardmarr/2026/12/14/9-ai-jobs-that-could-define-the-future-of-work-in-2027/?ss=ai
+translation: /news/deviat-professii-v-sfere-ii-kotorye-mogut-opredelit-budushchee-raboty-v-2027-god/
+---
+
+## Model training and working with AI agents
+
+AI training platforms, including Mercor and Scale AI, hire specialists to prepare training examples, evaluate model responses and help models learn complex tasks. In some cases, rates reportedly reach $400 an hour. Mercor listings for some projects specify pay of up to $350 an hour. These are contract rates, not guaranteed earnings.
+
+As AI agents move from answering questions to making decisions and carrying out tasks, they will need managers. Those managers will provide agents with the right information, distribute workloads, evaluate results and decide when a person should step in. Marr stresses that people must remain accountable for the consequences of agents’ work.
+
+## Business, creativity and auditing
+
+AI solutions specialists will combine technical knowledge with an understanding of practical business needs. According to Lightcast data cited by Fortune, from January to August 2026, the number of job postings for engineers who work directly with customers rose more than tenfold compared with the same period in 2025.
+
+Marketing creatives will guide AI as it produces images, video, music and campaigns, making sure the material feels authentic, fits the brand’s voice and conveys the intended message.
+
+AI auditors will check systems for harm, bias and errors, and assess compliance with governance and regulatory requirements. For example, the EU AI Act provides for safeguards and conformity assessments for some high-risk systems.
+
+## Research and new product development
+
+Autonomous labs can already run experiments in sequence around the clock. But people—scientists working with AI—still need to choose meaningful questions, interpret results and assess what they mean.
+
+Innovation engineers will be able to build and test prototypes faster with “vibe coding,” or developing through interaction with AI. Marr’s point is that what matters is not the number of experiments conducted, but the ability to recognize which ones are worth pursuing.
+
+## Remote operation and data licensing
+
+Remote operation specialists will help autonomous machines handle difficult situations. These workers already guide robotaxis, operate humanoids and create data for training robots. Waymo says its remote assistance staff provide instructions to cars but do not drive them.
+
+Marr also expects more licensing deals for model-training data between content creators, media companies and AI firms. The News Corp–Meta deal is one such agreement. This market could create opportunities for lawyers, media specialists and licensing managers.
+
+According to Dataist’s take, all nine fields involve tasks in which people need to guide AI, evaluate its work or take responsibility for its consequences. The specific rates and job growth figures, however, apply to particular platforms and occupations; they do not guarantee the same conditions across all the fields listed.

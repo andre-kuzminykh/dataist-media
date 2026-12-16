@@ -1,0 +1,33 @@
+---
+lang: en
+title: This AI video is splitting audiences
+teaser: This AI video is splitting audiences
+published_at: '2026-12-05T20:07:33.555996+00:00'
+listed_at: '2026-12-05T20:07:47.967306+00:00'
+category: ai
+score: 0.7
+source: https://futurism.com/artificial-intelligence/ai-video-society-apart
+translation: /news/eto-ii-video-raskalyvaet-obshchestvo/
+---
+
+A short AI film by YouTube creator GLUMLOT, posted on X, has sparked a lively debate about whether AI can create art. The video resembles a psychedelic fantasy in a pastel palette and recalls surrealist films from the mid-20th century, especially Alejandro Jodorowsky’s 1973 film The Holy Mountain. Viewers have praised its technical complexity but disagree over whether the striking images have any intent or substance.
+
+## A surrealist-style AI video sparks a debate about art
+
+## Striking form, disputed substance
+
+The video has no coherent plot: its random images form a sequence that is hard to explain. Still, its technical execution impressed viewers and prompted discussion about AI’s role in art. On social media, some posted joking reactions, while others offered extended reflections on the video’s philosophical and aesthetic significance.
+
+AI supporters saw the video’s popularity as an argument in favor of the technology. One user mocked the claim that AI will never be able to create art. Others called the video a good example of AI’s creative potential. One commenter said that making a similar film today would be difficult without AI unless you had a large budget; they also thought the video must have required substantial work and produces unusual sensations.
+
+But criticism also came from people who generally support AI art. One user wrote that they liked the video and wanted to defend AI art, but found the film an overstimulating imitation with no substance — “visual candy.” In their view, the video creates an impression of significance that disappears under critical scrutiny.
+
+Critics argue that the striking aesthetic is not grounded in a purpose or the creator’s intent. One commenter linked this to the problem of kitsch: an impressive form can easily be mistaken for art. Another explained that unusual art is appealing because it feels as though there is something more to discover in it: the artist’s intent, interesting influences or an idea. In their view, the GLUMLOT video offers nothing behind its visual effects — only imitation.
+
+## The question of where the images come from
+
+The debate around the video has added to a broader discussion of AI in art, particularly in film. Even director David Fincher faced serious criticism after using AI in his new film The Further Adventures of Cliff Booth and speaking publicly about how extensively he now uses the technology.
+
+One criticism directed at both Fincher and the GLUMLOT video concerns the origins of generative tools. Responding to the video, one user asked which film the AI had borrowed its aesthetic from.
+
+Dataist’s take: technical flair alone does not convince viewers that a work has artistic value. The debate also turns on the work’s intent and on the examples used to train generative tools.

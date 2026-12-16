@@ -1,0 +1,60 @@
+---
+lang: en
+title: ScrollEd turns textbooks into an AI-powered short-video feed
+teaser: 'ScrollEd wants to make studying feel less like opening a textbook and more like opening a short-video feed. The startup turns text files, including dry PDFs and textbooks, into an endless stream of AI-generated videos, audio clips, text cards and interactive tests. Its consumer product will launch at TechCrunch Disrupt, putting a specific bet behind a familiar idea: if people will not change their scrolling habits, education should adapt to them.'
+published_at: '2026-09-20T18:08:54.111595+00:00'
+listed_at: '2026-09-20T18:09:13.305392+00:00'
+category: ai
+score: 0.8
+source: https://techcrunch.com/2026/09/20/scrolled-wants-to-turn-textbooks-into-tiktok/
+author: neuronium
+translation: /news/scrolled-khochet-prevratit-uchebniki-v-tiktok/
+---
+
+## What shipped
+
+ScrollEd is designed around the mechanics of a social feed:
+
+```cards
+- Swipe up to move to a new topic.
+- Swipe sideways to go deeper into the current one.
+- Take a test at the end.
+```
+
+The company says the goal is not to maximize time spent inside the app. A short video should create curiosity, then make it easy to reach a fuller explanation or leave ScrollEd and continue searching elsewhere. In that sense, the product is trying to borrow the entry point of short-form video without copying its entire incentive system.
+
+Co-founder Utsav Gupta says younger users increasingly choose short vertical feeds, especially the 18-year-olds the team spoke with while developing the product. That habit is poorly matched to material that requires sustained attention. ScrollEd’s answer is not to fight the habit directly, but to change what appears inside it.
+
+Gupta launched the company this year with his co-founder and wife, Rebecca Neff. Gupta studies AI and the purpose of humanity at Stanford University; Neff studies computer science at the University of Pennsylvania. Both say they noticed a sense of dissatisfaction after spending evenings scrolling through endless feeds.
+
+## The business behind the feed
+
+ScrollEd plans to sell to three groups:
+
+```cards
+- Individual users looking for a more useful way to scroll.
+- Educational institutions.
+- Corporate learning programs.
+```
+
+Its model has three layers:
+
+```cards
+- A free feed for individual users.
+- A paid ScrollEd Pro subscription.
+- Annual licenses for institutions.
+```
+
+Institutions will be able to publish learning materials through the platform and receive reports on engagement, lesson progress and other data. The company is also building infrastructure that could eventually let teachers evaluate individual students and adapt materials to their needs.
+
+The near-term roadmap is more practical than the social-network ambition suggests. ScrollEd plans to focus on launching the consumer version, expanding its lesson library and creating a process for checking sources. At the same time, it will prepare pilot projects for institutions.
+
+That source-checking process is the important detail. Generating a video or a quiz from a document is a product feature; deciding whether the resulting lesson is trustworthy is the foundation of an education business. The announcement does not say how ScrollEd will verify the material, how much human review will be involved or how errors will be handled.
+
+## A social feed with a different promise
+
+Gupta joked that the company hopes to “change social media and short video.” That is a large ambition for a product whose first task is to turn existing educational text into a more familiar format.
+
+My read is that ScrollEd is making a defensive product bet before it is making an educational one. It accepts that the feed has won users’ spare attention and tries to redirect that attention toward structured material. The tension is clear: the more ScrollEd resembles the products it wants to improve on, the harder it may be to preserve the patience that serious learning requires.
+
+The long-term goal is a social network that provides users with more benefit. The immediate test is narrower and more consequential: whether a feed can make deeper study as easy to enter as the next swipe.

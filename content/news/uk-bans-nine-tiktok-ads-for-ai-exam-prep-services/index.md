@@ -1,0 +1,39 @@
+---
+lang: en
+title: UK bans nine TikTok ads for AI exam-prep services
+teaser: The UK Advertising Standards Authority (ASA) has banned nine TikTok videos by influencers promoting AI services for preparing students for GCSE and A-level exams. The videos promised sharp improvements in grades, such as going from a 4 to a 9 overnight or scoring 91% on a GCSE physics exam. The ASA said the ads were not properly identified, and their claims were misleading and unsupported by evidence.
+published_at: '2026-12-09T07:07:39.288899+00:00'
+listed_at: '2026-12-09T07:07:58.433509+00:00'
+category: ai
+score: 0.8
+source: https://www.theguardian.com/technology/2026/dec/09/nine-influencer-ads-on-tiktok-promoting-ai-study-tools-banned-over-exam-claims
+translation: /news/v-tiktok-zapretili-deviat-reklamnykh-rolikov-blogerov-ob-ii-servisakh-dlia-ucheb/
+---
+
+## What the ads promised
+
+The nine videos were part of “study tok,” a popular social media trend in which influencers share advice on studying, exam preparation and revision. They promoted three services.
+
+```cards
+- **Gradewise** — Three videos claimed the service could significantly improve grades in a short time. One promise was a jump from a 4 to a 9 overnight.
+- **Turbolearn AI** — In one of the three banned videos, an influencer said that after just one night using the service, she was “guaranteed a 9.” She also reported scoring 91% on a GCSE physics exam.
+- **A\* AI** — Three videos, without an advertising label, promised “80%+ on the third economics paper.” No evidence was provided to support the claim.
+```
+
+The ASA said it had received no evidence that these services help students achieve high exam scores or significantly improve their grades.
+
+## What the rules require
+
+Under UK marketing rules, companies must clearly identify promotional posts as advertising. This applies even when an influencer recommends a product in their own name in exchange for payment or another benefit. Claims about a product’s effectiveness must also be backed by robust evidence.
+
+Katherine Drewett, head of investigations at the ASA, said influencers who talk about studying can help students find advice, motivation and inspiration. But if they are paid or otherwise incentivised to promote a product, audiences must understand that they are seeing an ad.
+
+## Companies’ responses
+
+A\* AI said the promised result described an influencer’s personal experience while preparing for an A-level exam. The company accepted the ASA’s finding that one person’s experience does not prove what results a product can achieve for users generally.
+
+The company also said it had approved all three videos before publication. It acknowledged, however, that it had not checked whether they were labelled as ads.
+
+Turbolearn AI said it would remind content creators that future posts must disclose their promotional nature and comply with the UK advertising code. Gradewise did not respond to the ASA’s investigation or ruling.
+
+Dataist’s take: The ASA ruling concerns not the use of AI in exam preparation itself, but advertising claims that were not supported by evidence. For services like these, an influencer’s personal result is no substitute for data on what users can achieve overall.

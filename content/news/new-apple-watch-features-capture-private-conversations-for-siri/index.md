@@ -1,0 +1,33 @@
+---
+lang: en
+title: New Apple Watch features capture private conversations for Siri
+teaser: 'New Apple Watch features pick up private conversations and send them to AI. Live Rewind transcribes the last 15 seconds, while Siri Recap collects conversations throughout the day on a schedule. According to the source, the watch can capture conversations without the consent—or even the awareness—of people nearby. Journalists who tested the features found that the summaries can be useless: the watch records other people talking but does not always understand who is speaking or what they are discussing.'
+published_at: '2026-12-05T17:07:35.339592+00:00'
+listed_at: '2026-12-05T17:07:49.364814+00:00'
+category: ai
+score: 0.8
+source: https://futurism.com/future-society/new-apple-watch-listens-every-conversation-ai
+translation: /news/novye-apple-watch-podslushivaiut-lichnye-razgovory-i-peredaiut-ikh-ii/
+---
+
+## What the watch records
+
+Live Rewind creates a transcript of the last 15 seconds, while Siri Recap covers conversations the watch records on a schedule throughout the day. The text is then sent to Siri AI for analysis and summarization.
+
+The source notes that the ability to record and transcribe conversations without people noticing raises questions about surveillance. This is especially striking given Apple’s reputation as a company that places a strong emphasis on privacy. The author also considers the timing of the launch poor: public attitudes toward AI and Meta’s “peeping glasses,” which can be used to secretly film strangers, have worsened.
+
+## Summaries pick up other people’s conversations
+
+Joseph Cox, a journalist at 404 Media, tested the new features and found that the watch had recorded several conversations he was not part of. While he drank coffee and worked on an article, Siri recapped a discussion about holiday plans, friends describing what had happened to them while intoxicated, and the city where the family of one speaker’s girlfriend lives. Cox said he was not listening to these conversations and did not realize he had heard some of the personal details until he read the summary.
+
+Victoria Song, a journalist at The Verge, pointed to a contradiction in Apple’s approach: the company tries to protect privacy and does not use a user’s voice to train Siri Recap, but this makes the system worse at detecting when someone is actually speaking. As a result, the summaries can be funny but not useful.
+
+There are other limitations. For reasons the source links to possible legal risks, Apple removed information that could identify speakers from the transcripts. This makes the summaries less useful. For example, Song’s watch recapped a TikTok video she was watching on her phone as though its content were part of her own life.
+
+## The price of privacy
+
+According to the source, trying to combine continuous listening with Apple’s approach to privacy gets in the way of the feature itself. But the author argues that poor performance may be preferable to the consequences: an unobtrusive device on someone’s wrist records strangers and then sends the transcripts to AI.
+
+The source also interprets the launch of Live Rewind and Siri Recap as a sign that Apple is trying to add AI to its products, even when the new features do not work well.
+
+Dataist’s take: two goals are in conflict here—making summaries useful and avoiding turning a watch into a discreet way to record people nearby. The examples described show that Siri Recap can capture personal details from other people’s conversations while misidentifying the context and content of the recording.

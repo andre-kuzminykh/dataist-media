@@ -1,0 +1,37 @@
+---
+lang: en
+title: Satellites detect pollution plume from Musk’s Tennessee data center
+teaser: Satellites have detected an air pollution plume from gas turbines supplying electricity to SpaceXSI’s Colossus 2 data center in Memphis. Researchers from the Massachusetts Institute of Technology and the nonprofit Carbon Mapper analyzed NASA data and tracked how nitrogen dioxide emissions spread from Southaven, Mississippi, toward residential areas, schools and Memphis after the turbines began operating in 2025. The findings were published Tuesday in the Proceedings of the National Academy of Sciences.
+published_at: '2026-12-11T17:11:59.818079+00:00'
+listed_at: '2026-12-11T17:12:21.481284+00:00'
+category: ai
+score: 0.9
+source: https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution
+translation: /news/data-tsentr-ilona-maska-v-tennessi-vybrasyvaet-shleif-zagriazneniia-vozdukha-zam/
+---
+
+## A plume across state lines
+
+Colossus 2 is considered the largest operating data center in the United States by power capacity. The turbines identified by the researchers are in Southaven, across the state line from the complex in Tennessee. NASA satellite data show that nitrogen dioxide concentrations nearby were relatively low before the turbines began operating. After they came online, a pollution plume formed over the site, reaching residential areas and spreading toward neighborhoods in Memphis and nearby schools. Researchers tracked its expansion over eight months.
+
+Nitrogen dioxide is a harmful air pollutant that contributes to smog and acid rain. The study was published amid the rapid growth of AI infrastructure in the United States: new data centers can consume gigawatts of electricity, adding to pressure on power grids already strained by rising demand. Many such facilities operate privately and are not equipped with meters, making their overall environmental impact difficult to assess.
+
+## Dispute over rules for turbines
+
+In January, the US Environmental Protection Agency (EPA) ruled that SpaceXSI had acted illegally by using dozens of methane turbines to power large data centers in Tennessee. The company classified the turbines as “mobile sources” of pollution, which allowed it to bypass Clean Air Act requirements as long as the equipment did not remain in one place for more than 364 days. The loophole drew widespread criticism.
+
+Local regulators said they did not consider SpaceXSI to be in violation: in their interpretation, pollution rules apply only to stationary turbines. Meanwhile, the EPA is reportedly planning to exempt portable turbines from the Clean Air Act, effectively enshrining the existing loophole.
+
+By July 2026, selective catalytic reduction (SCR) systems had been installed on 14 of the site’s 69 turbines. This technology, widely used at power plants, can remove more than 90% of emitted nitrogen oxides. Study author Daniel Varon, an associate professor of aeronautics and astronautics, said in a statement to MIT News that he expected emissions to fall as the turbine fleet was upgraded. He said the study also showed that satellites can be used to monitor air pollution from large AI data centers.
+
+## Legal claims
+
+Earlier this year, drone-based thermal imaging obtained by Floodlight showed that the company continued burning gas at the Southaven site. This continued after an EPA ruling confirmed that the operation required a prior state permit.
+
+That same year, the NAACP sued the company, alleging that it was illegally releasing toxic pollutants into residential areas near the Tennessee–Mississippi border. In court filings, SpaceXSI disputed the claim that its facilities were worsening air quality.
+
+The Trump administration sided with Musk: the Department of Justice asked a federal court to dismiss the lawsuit. The department said the facility was being used to develop and train AI models that are “critically important to the economy and the Department of War” — the Trump administration’s name for the Department of Defense. The department’s position was that gas turbines were necessary to operate the data center.
+
+Musk, who became known as the head of electric vehicle maker Tesla, has supported the idea of a carbon tax for many years. The tax was intended to reduce pollution that contributes to global warming. He called carbon an “unaccounted externality.”
+
+Dataist’s take: Satellite monitoring makes it possible to track emissions from data centers even where information about their operations is difficult to collect by other means. But the measurements alone do not resolve the dispute over which rules should apply to the turbines: federal and local authorities interpret them differently, and the EPA may change how portable equipment is classified.

@@ -1,0 +1,54 @@
+---
+lang: en
+title: Jensen Huang says AI extinction odds by 2030 are 0%
+teaser: Jensen Huang, Nvidia’s co-founder and CEO, says the chance that AI will destroy humanity by 2030 is 0%. The claim matters because it comes from the head of a company valued at $5 trillion whose business depends on AI deployment continuing safely, as warnings from Anthropic researchers push the industry toward a wider argument over extinction, misuse and regulation.
+published_at: '2026-09-21T08:07:53.277018+00:00'
+listed_at: '2026-09-21T08:08:06.724182+00:00'
+category: ai
+score: 0.8
+source: https://www.theguardian.com/technology/2026/sep/21/nvidia-boss-jensen-huang-dismisses-warnings-ai-destroys-world-anthropic
+author: neuronium
+translation: /news/glava-nvidia-shans-chto-ii-unichtozhit-mir-k-2030-godu-0/
+---
+
+## The argument over extinction
+
+Huang was responding to former Anthropic researcher Jacob Coxon, who suggested that AI could become “superhuman” and destroy humanity within the next decade. Two other Anthropic researchers supported Coxon’s view, intensifying international debate over AI risks and the limited oversight of systems companies are trying to develop faster.
+
+Anthropic’s threat intelligence report described attempts to use its models for dangerous work:
+
+```cards
+- criminals tried to design rockets and bombs;
+- state-backed groups looked for ways to create deadly pathogens;
+- spyware providers used models to track dissidents;
+- scientists applied models to dangerous research;
+- propagandists used AI in their campaigns.
+```
+
+Those examples are not extinction forecasts, but they explain why the argument has widened beyond speculative scenarios. They show how existing systems can already be applied to violence, surveillance and influence operations.
+
+## Nvidia’s position
+
+In an interview with CBS News, Huang rejected predictions of a catastrophe leading to human extinction. He said 2030 would not be the end of the world and put the probability of that scenario at **0%**. He called such forecasts irresponsible and said they were not based on scientific data.
+
+Huang also argued that Nvidia’s success depends directly on the safe deployment of its products and services. If the company stops ensuring that safety, he said, its value will fall.
+
+His proposed response is to apply existing accountability rules first, including cybersecurity requirements and laws governing compensation for harm. Huang said apocalyptic scenarios should not become a reason to exempt anyone from following laws already in force.
+
+The debate is also political:
+
+```cards
+- Anthropic CEO Dario Amodei, OpenAI CEO Sam Altman and Elon Musk have called for AI development to slow down;
+- US President Donald Trump described concern over AI development as a “scam” and a “conspiracy theory,” adding that a slowdown could give China an advantage;
+- on Sunday, US Treasury Secretary Scott Bessent said the US and China had agreed to create a dialogue mechanism on AI.
+```
+
+That mechanism is intended to warn both sides about risks and help contain potentially dangerous consequences of technological development.
+
+## What the certainty leaves out
+
+Huang’s position is clear, but the number itself comes without a method. The announcement does not explain how a probability of 0% was calculated, what evidence would change it, or how the company distinguishes a remote extinction risk from the concrete harms already documented by Anthropic.
+
+I think Huang is making a commercial and regulatory argument as much as a scientific one. Nvidia’s value depends on AI spreading, so he has reason to reject predictions that could trigger public fear or restrictions. His appeal to existing law is more practical than a promise of perfect control, but it also shifts attention away from whether current rules are sufficient for systems becoming more capable.
+
+The tension is now visible: companies want faster development, while the same industry is documenting increasingly serious misuse. A zero-percent extinction forecast does not settle that conflict; it makes the less dramatic question of who is accountable for present-day damage more important.

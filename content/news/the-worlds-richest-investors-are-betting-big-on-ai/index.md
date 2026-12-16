@@ -1,0 +1,37 @@
+---
+lang: en
+title: The world’s richest investors are betting big on AI
+teaser: The world’s richest investors are making AI a key focus of their riskiest bets on the future
+published_at: '2026-12-04T20:11:03.460046+00:00'
+listed_at: '2026-12-04T20:11:20.058803+00:00'
+category: ai
+score: 0.8
+source: https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/
+translation: /news/bogateishie-investory-mira-delaiut-ii-kliuchevym-napravleniem-samykh-riskovannyk/
+---
+
+The wealth of the world’s billionaires grew by nearly 25% in a year, reaching a record $19.7 trillion, according to the UBS Billionaire Ambitions Report 2026. The number of billionaires rose 13%, to 3,302 — surpassing 3,000 for the first time. The report is based on PwC analysis across 47 markets and a survey of 111 UBS clients. Nearly 40% of the capital that investors put into risky, long-term projects is going to AI.
+
+## Billionaire wealth reaches $19.7 trillion as nearly 40% of capital for risky projects goes to AI
+
+## Who invests in risky projects
+
+UBS uses the term “moonshot” projects for initiatives with ambitious goals and high uncertainty, which investors are prepared to devote significant money and time to. This group includes 440 billionaires with a combined net worth of $5.6 trillion — 28.4% of all billionaire wealth.
+
+Since 2020, their wealth has grown by an average of 19.3% a year — more than twice as fast as billionaire wealth overall. Nearly 40% of their capital is allocated to AI; climate and energy technologies rank next by investment volume. The United States accounts for nearly two-thirds of this group’s wealth.
+
+Nearly three-quarters of those surveyed plan to increase their investments in such projects over the next 15 years. They see AI as the leading source of wealth growth and positive social change. Intelligent automation and robotics come next, followed by longevity and biotechnology. Investors’ biggest concern is that new technologies could become obsolete quickly.
+
+## Where investments will go over the next year
+
+Over the next 12 months, survey respondents plan to increase their investments primarily in developed-market equities. Emerging-market equities and infrastructure come next. North America offers the best return opportunities over this period, according to 78% of respondents.
+
+Preferences vary by region:
+
+```cards
+- Respondents from Asia show the greatest interest in gold.
+- Investors from Europe, the Middle East and Africa prefer hedge funds.
+- Respondents from the Americas lean toward direct investments in company shares and infrastructure.
+```
+
+Dataist’s take: For these investors, AI is both a bet on wealth creation and on social change, but their interest in it does not eliminate the risk that technologies will quickly become obsolete. The data reflect the views of 111 UBS clients, not all billionaires worldwide.

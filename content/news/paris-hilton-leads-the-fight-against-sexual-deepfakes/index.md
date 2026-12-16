@@ -1,0 +1,35 @@
+---
+lang: en
+title: Paris Hilton leads the fight against sexual deepfakes
+teaser: 'Paris Hilton is urging the US Congress to pass the Defiance Act, which would let victims of sexual deepfakes seek damages from the people who create and distribute them. In recent months, Hilton has appeared on Capitol Hill alongside lawmakers; in November, she joined the bill’s co-sponsors at a press conference: Democrat Alexandria Ocasio-Cortez and Republican Laurel Lee. The Senate-passed bill was proposed after explicit deepfakes of Taylor Swift spread in 2024.'
+published_at: '2026-12-14T12:07:57.541000+00:00'
+listed_at: '2026-12-14T12:08:33.497123+00:00'
+category: ai
+score: 0.8
+source: https://www.theguardian.com/lifeandstyle/2026/dec/14/paris-hilton-sexually-explicit-deepfakes
+translation: /news/eto-bylo-nasilie-peris-khilton-vozglavila-borbu-s-pornograficheskimi-dipfeikami/
+---
+
+## Why Hilton is backing the bill
+
+For Hilton, the fight against deepfakes is tied to personal experience. More than twenty years ago, a former partner posted an intimate video of her online without her consent. Hilton later won $400,000 in compensation through a court case and donated the money to charity. Earlier this year on Capitol Hill, she said the incident had been called a scandal, when, in her words, it was violence.
+
+Hilton told The Guardian that she had long felt ashamed because of another person’s actions and had not immediately been ready to speak about it publicly. Her own experience of image-based sexual abuse prompted her to share her story to help protect others from similar harm.
+
+Hilton said she had spoken with girls who felt ashamed to return to school and helpless in the face of what was happening. She wants them to know they are not alone and that many people are standing up for them.
+
+Hilton also said that strangers had created tens of thousands of explicit deepfakes of her online. She believes that removing such material does not undo the trauma, while holding image creators accountable and making it possible to seek justice could help victims. In her view, punishment should also show that technology-enabled sexual exploitation has real consequences.
+
+## What is known about teens and deepfakes
+
+Last year, researchers found that about one in eight teenagers knew a peer who had been affected by deepfake-enabled sexual abuse. They also noted that teenagers’ views on whether such images are legal remain unsettled: 41% understand that nude deepfakes harm the person depicted, but one in five believe it is legal to create such images without that person’s consent, including when the person is a minor.
+
+Hilton, who has two young children, said motherhood had made digital safety a more personal issue for her. She sees potential in AI but is concerned about how quickly the technology is changing and how slowly laws are being updated to keep pace. Hilton also wants more women among those shaping the direction of technology: in her view, that could help prevent harm that disproportionately affects women and girls.
+
+## Platform accountability and a culture of consent
+
+Hilton believes legislative changes should be accompanied by a shift in public attitudes toward AI-enabled sexual abuse. Instead of making victims justify themselves, people should hold accountable those who create, distribute and normalize such material, as well as the companies that profit from it.
+
+Hilton also supports teaching children about consent from an early age. She said everyone is responsible for building a culture in which kindness and respect matter both online and in everyday life.
+
+Dataist’s take: The Defiance Act gives victims a concrete way to seek compensation from the people who create and distribute deepfakes, but the law alone will not undo trauma or change public attitudes toward this material. Hilton links protecting people to broader accountability: from passing legislation to teaching children about consent and changing the practices of companies that profit from exploitation.

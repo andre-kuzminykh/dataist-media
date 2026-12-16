@@ -1,0 +1,36 @@
+---
+lang: en
+title: Vibe coding turned an app into a hand warmer
+teaser: Vibe coding turned an app into a hand warmer — with a stark warning about irreversible damage
+published_at: '2026-12-16T14:07:41.747122+00:00'
+listed_at: '2026-12-16T14:07:54.691624+00:00'
+category: ai
+score: 0.7
+source: https://futurism.com/artificial-intelligence/vibe-coded-app-iphone-hand-warmer
+translation: /news/vibe-koding-prevratil-prilozhenie-v-grelku-dlia-ruk-s-vnushitelnym-preduprezhden/
+---
+
+## How Warmly works
+
+According to Toki, the idea was to keep the processor and graphics accelerator busy with pointless calculations, heat up the phone and get a little warmth in a pocket — if the battery has enough charge. The app runs directly in Safari, without a separate browser, and does not need to be installed from an app store.
+
+Toki warned that Warmly could drain and damage the battery, as well as overheat the phone. He accepts no responsibility for damage to the device and described the app as entertainment. Jokingly, he added that an “Explosive” mode might appear in the settings.
+
+But Toki did not come up with the idea himself: he pointed to a post by another user in Reddit’s r/vibecoding community. The author of the original story saw projects like these as an example of the limited imagination of AI enthusiasts and developers building apps through “vibe coding.”
+
+## What else people are making with GPT-6.3 Astra
+
+Warmly appeared amid a wave of projects developers are building with GPT-6.3 Astra. The model combines coding capabilities with image and audio processing. After its release last week, users began sharing a wide range of apps and games:
+
+```cards
+- Titanic fans can explore a recreated model of the ship that depicts it as it originally looked.
+- One user claims to have built an app that identifies the make, model and Kelley Blue Book value of cars a driver passes.
+- Another made an unusually accurate copy of a baseball game.
+- Yet another said they had “solved game development”: using the model, they created an open-world game in which the player, judging by the description, simply rides a bicycle around aimlessly.
+```
+
+The story’s author notes that many similar games have appeared amid GPT-6.3’s popularity. In his assessment, these projects reveal a gap between claims about AI’s nearly limitless capabilities and what users actually create with it.
+
+AI is also being used for more troubling projects. One example is a tool that reportedly can determine what someone is writing from the movements of their pen and hand.
+
+Dataist’s take: Warmly makes clear how an AI-built app can use a device in a way its own creator considers potentially dangerous. The warning about battery drain, wear and overheating is not a formality: the creator explicitly lists these risks.
