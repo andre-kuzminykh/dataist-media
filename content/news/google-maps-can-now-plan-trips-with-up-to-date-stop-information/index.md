@@ -1,0 +1,39 @@
+---
+lang: en
+title: Google Maps can now plan trips with up-to-date stop information
+teaser: Google Maps can now plan trips with up-to-date information about every stop
+published_at: '2026-11-16T23:08:30.453675+00:00'
+listed_at: '2026-11-16T23:08:41.653167+00:00'
+category: ai
+score: 0.8
+source: https://techcrunch.com/2026/11/16/google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-stop/
+author: dataist_x_photo
+translation: /news/google-maps-teper-sostavliaet-marshruty-poezdok-s-aktualnoi-informatsiei-o-kazhd/
+---
+
+Google has announced new AI-powered features for Google Maps. With Ask Maps, users will be able to plan trips with stops, get up-to-date information about the route and find available appointment times at local businesses. The update begins rolling out on Monday for Android and iOS. At the same time, Ask Maps is expanding to 30 European countries, including Spain, Germany and the United Kingdom.
+
+## Google Maps can now plan trips and find appointment openings
+
+## A day-by-day trip plan
+
+Ask Maps can create a step-by-step trip plan and show up-to-date route information while providing navigation. That could mean a short day of holiday shopping or a three-day road trip with coastal walks and dinners by the ocean. Google promises a day-by-day plan, tips from locals and numbered map markers for each stop. Users can share the finished itinerary with friends and family or export it to Google Docs on a computer.
+
+```html
+<figure class="my-10 md:my-14 fade-in max-w-4xl mx-auto w-full"><div class="arxiv-chart flex flex-col items-center"><img src="https://dataist.ai/news/google-maps-can-now-plan-trips-with-up-to-date-stop-information/fig_0.jpg" alt="Image Credits: Google" class="w-full object-contain rounded-lg">
+<p class="text-sm md:text-base text-gray-800 dark:text-gray-300 mt-5 text-center font-mono max-w-3xl leading-relaxed">Image Credits: Google</p>
+<p class="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-2 text-center font-mono">Source: <a href="https://techcrunch.com/2026/11/16/google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-stop/" target="_blank" rel="noopener nofollow" class="underline hover:no-underline">techcrunch.com</a></p><figure class="my-10 md:my-14 fade-in max-w-4xl mx-auto w-full"><div class="arxiv-chart flex flex-col items-center"><img src="https://dataist.ai/news/google-maps-can-now-plan-trips-with-up-to-date-stop-information/fig_1.jpg" alt="Image Credits: Google" class="w-full object-contain rounded-lg"><p class="text-sm md:text-base text-gray-800 dark:text-gray-300 mt-5 text-center font-mono max-w-3xl leading-relaxed">Image Credits: Google</p><p class="text-xs md:text-sm text-gray-500 dark:text-gray-400 mt-2 text-center font-mono">Source: <a href="https://techcrunch.com/2026/11/16/google-maps-can-now-build-trip-itineraries-with-real-time-details-about-each-stop/" target="_blank" rel="noopener nofollow" class="underline hover:no-underline">techcrunch.com</a></p></div></figure>
+</div></figure>
+```
+
+Before setting out, users can reopen the plan through Ask Maps or find the route icon in their chat history. The service will show traffic conditions, business hours and the atmosphere at the next place. Users can change the schedule with a request—for example, by adding a scenic viewpoint or a lunch stop along the way. Directions and navigation are available for every point on the route.
+
+## Finding available appointments and places
+
+Ask Maps will also be able to find available appointments online at beauty salons, pet-care services, auto repair shops and home repair businesses, and call local businesses on the user's behalf. For example, users can ask it to find a manicure appointment nearby at 4:00 p.m.; the tool will show available times at nearby businesses.
+
+The calling feature comes as technology companies show interest in AI agents that take on tasks such as booking appointments at the DMV and reserving tables. Meta's Muse AI agent previously gained the ability to call businesses on users' behalf.
+
+Another use for Ask Maps is finding places from saved lists. For example, users can ask which of those places can seat a group of five within the next 30 minutes.
+
+Dataist's take: Google is bringing AI assistant features into Google Maps, a service people already use to navigate and find places. The company has announced the start of the rollout and Ask Maps' expansion in Europe, but has not said how long it will take for the new features to reach all users.

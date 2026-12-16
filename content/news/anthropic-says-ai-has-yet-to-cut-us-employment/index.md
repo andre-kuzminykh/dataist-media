@@ -1,0 +1,75 @@
+---
+lang: en
+title: Anthropic says AI has yet to cut US employment
+teaser: Anthropic estimates AI’s impact on the US economy by comparing public statistics, surveys and anonymized data on Claude usage. In industries where AI is used more often, output per hour worked has risen by more than 20% since late 2022, compared with 3% in less affected industries. So far, unemployment and real wages show no marked difference between the groups. The company estimates that since 2025, AI has added between 0.3 and 1 percentage point to annual US productivity growth.
+published_at: '2026-12-16T18:07:51.169166+00:00'
+listed_at: '2026-12-16T18:08:06.307336+00:00'
+category: ai
+score: 0.9
+source: https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/
+translation: /news/anthropic-ii-poka-ne-lishaet-amerikantsev-raboty/
+---
+
+## How Anthropic assessed AI’s impact
+
+The researchers combined data on the US economy with Anthropic’s own surveys and anonymized statistics on Claude usage. To isolate AI’s impact, they grouped 63 industries and different occupations according to how often people already use Claude for typical work tasks.
+
+```figure
+src: fig_0.jpg
+source: "Source: [the-decoder.com](https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/)"
+```
+
+In industries with a high share of tasks using AI — such as data processing, software development and banking — output per hour worked rose by more than 20% compared with late 2022. In less affected industries, including freight transport and retail, growth was 3%. Workers and companies report notable changes in day-to-day work, but Anthropic cautions that AI is unlikely to be the only reason for the gap.
+
+The technology and financial sectors were growing faster even before ChatGPT emerged, but the report says the gap has widened since 2025. In the quarter of industries most affected by AI, annual productivity growth accelerated 6 percentage points more than in the rest of the economy. The advantage persisted even after researchers accounted for the effects of interest rates and trade. Anthropic says remote work does not explain the gap: the share of people working from home has not increased since 2021, and has instead remained stable or declined.
+
+If the differences between industries are attributed directly to AI, it would add 4.4 percentage points to annual productivity growth. That is far more than estimates based on workers’ time savings and company surveys suggest. After weighing all the evidence, Anthropic arrived at a more cautious estimate: AI has added between 0.3 and 1 percentage point to annual US productivity growth since 2025.
+
+```facts cols=2
+0.3–1 percentage point | estimated AI contribution to productivity growth
+4.4 percentage points | estimate from directly attributing industry differences
+```
+
+## Work is changing faster than employment
+
+So far, neither unemployment nor wages show a marked impact from AI. Official data put US unemployment at 4.0%. Since the end of the pandemic, the gap between occupations with high and low exposure to AI has not changed for either unemployment or real wages. Since 2025, wages in both groups have stagnated. Some studies point to a worsening labor market only among recent college graduates who studied fields with high AI exposure.
+
+Anthropic attributes this to AI’s focus on individual tasks rather than replacing entire occupations. But workers increasingly see its impact as significant. Among roughly 650 people who took part in surveys in both April and October 2026, the share of workers in the most affected occupations who reported a large or very large productivity boost from AI rose from 73% to 84%. In less affected occupations, the figure rose from 61% to 67%. In October, respondents estimated that AI could perform 44% of their tasks entirely on its own, up from 36% in April.
+
+```figure
+src: fig_1.jpg
+caption: "Among Claude users surveyed more than once, 84 percent of those in occupations with high AI exposure reported large productivity gains in October 2026, up from 73 percent in April. In other occupations, the share rose from 61 to 67 percent. | Image: Anthropic"
+source: "Source: [the-decoder.com](https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/)"
+```
+
+In interviews with 58 enterprise customers, Anthropic found that AI more often replaces individual tasks that companies could easily outsource than complex, multi-part roles. Some companies have already cut contracts with overseas service providers, for example in customer service. The report’s authors say AI tools could also soon make custom animation for advertising and training materials less expensive. The interviews suggest employees remain most needed for communicating with people and strategic work.
+
+```figure
+src: fig_2.jpg
+caption: "In October 2026, about 10 percent of respondents thought they were likely to lose their own jobs within 12 months. In occupations with higher AI exposure, the figure was 11 percent. About 21 percent thought senior colleagues were likely to lose their jobs, and 34 percent thought the same of junior colleagues. | Image: Anthropic"
+source: "Source: [the-decoder.com](https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/)"
+```
+
+## Claude users are taking on more technical tasks
+
+Outside information technology, law and education, users turn to Claude for help with software and programming more often than with the core tasks of their occupations. In sales, for example, 34% of work-related conversations with Claude concerned technical tasks, such as creating small tools, while only 6% dealt directly with sales.
+
+Anthropic notes that it analyzed personal accounts only. Professionals such as lawyers often cannot use personal subscriptions for confidential work in their field.
+
+```figure
+src: fig_3.jpg
+caption: "Outside IT, law, and education, workers use Claude more often for computing tasks than for the core tasks of their professions. In sales, 34 percent of work-related conversations involve computing tasks and just 6 percent involve sales activities. | Image: Anthropic"
+source: "Source: [the-decoder.com](https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/)"
+```
+
+A similar shift is reflected in students’ choice of majors. According to the National Student Clearinghouse, enrollment in computer science and other computing fields at four-year colleges in the US has fallen by nearly 20% from its 2024 peak. Before that, enrollment grew 54% from 2017 to 2024. At the same time, student numbers have increased in fields such as healthcare and engineering, where automation through digital technology faces practical limits. This may mean students are already changing their plans based on their expectations of the future labor market.
+
+```figure
+src: fig_4.jpg
+caption: "Enrollment in computing fields at four-year US colleges has fallen nearly 20 percent from its 2024 peak. Fields with greater AI exposure saw larger declines on average from spring 2025 to spring 2026. | Image: Anthropic"
+source: "Source: [the-decoder.com](https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/)"
+```
+
+Anthropic publishes data from its Economic Index monthly and makes it available for download on Hugging Face. Recently, OpenAI and Anthropic disclosed information about their more capable internal models. But OpenAI says most people are still far from using the full capabilities of today’s models.
+
+Dataist’s take: So far, the data show a more pronounced increase in productivity than a reduction in employment: AI more often takes on individual tasks and changes how work is distributed within companies. Its estimated contribution to productivity growth nevertheless remains a wide range, from 0.3 to 1 percentage point.

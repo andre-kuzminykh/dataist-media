@@ -1,0 +1,46 @@
+---
+lang: en
+title: Former X product lead launches Foil to protect digital infrastructure
+teaser: Former X product lead launches Foil to protect digital infrastructure
+published_at: '2026-12-09T23:17:32.174284+00:00'
+listed_at: '2026-12-09T23:17:44.079710+00:00'
+category: ai
+score: 0.8
+source: https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/
+translation: /news/byvshii-rukovoditel-produkta-x-zapustil-startap-foil-dlia-zashchity-tsifrovoi-in/
+---
+
+Former X product lead Nikita Bier has launched Foil with his co-founders, a startup that helps distinguish malicious online activity from automation performing tasks for people. The company introduced two products: Foil Detection, for identifying fraud, and Foil Agent Browser, which helps AI agents work online by routing their traffic through specialized network connections. Foil aims to make it easier for companies to adopt automation while keeping malicious bots out.
+
+## Former X product lead launches Foil to fight fraud and bots
+
+## Two products for different tasks
+
+Automated activity online is growing: some bots help users, while others are used for fraud. It is becoming harder for companies to tell them apart. Foil plans to build infrastructure that lets businesses adopt new ways to automate buying and selling without overlooking threats.
+
+The startup announced two main products:
+
+```cards
+- **Foil Detection** — software for businesses designed to detect fraud.
+- **Foil Agent Browser** — a tool that helps AI agents navigate the internet reliably and without interruption. It does this by routing their traffic through specialized network connections.
+```
+
+## A team with experience fighting fraud
+
+Foil was founded by Nikita Bier, a former product lead at Elon Musk’s X, and Alan Meyer, who became the company’s CEO. At X, Bier worked, among other things, on combating large volumes of misleading content.
+
+Meyer spent more than four years at fintech company Plaid, where he led fraud prevention and identity verification. He also co-founded Cognito, a startup developing identity verification technology. Plaid later acquired Cognito, after which Meyer continued working at Plaid.
+
+Foil’s other co-founders include former X employee Christopher Park, former stealth browser engineer Nick Gara, and former Plaid executive Anton Samwell. The company announced the team’s composition on Tuesday.
+
+Bier wrote on X that he had considered himself to be on the front line of the fight against bots. In his view, the development of AI has undermined the assumptions behind earlier defenses: they were designed for a world where intelligent systems were rare. Bier explained that Foil is being built for a new phase of the internet, and that its products should help both attack threats and defend against them.
+
+Meyer said AI agents should become full participants in the internet. At the same time, he said, today’s infrastructure often relies on an oversimplified division: people are considered good, bots bad, and agents fall somewhere between those categories.
+
+## Foil and other companies
+
+Foil already has competitors. One prominent solution in this area is World, formerly known as Worldcoin. It is a cryptocurrency-related project founded by OpenAI CEO Sam Altman. In recent years, World has sought to become a layer of trust for an internet with a growing number of bots. Like Foil, the company offers a tool designed for the spread of commerce involving AI agents.
+
+Like its competitors, Foil aims to expand automation online and reduce the barriers to it. Bier described the desired outcome as an internet where people can be distinguished from machines, good AI agents are allowed through, and malicious bots are not.
+
+**Dataist's take**: Foil is trying to address a problem that grows as AI agents become more widespread: internet infrastructure must allow useful automation while limiting fraudulent activity. But the information published so far describes the company’s goals and two products, not their results.

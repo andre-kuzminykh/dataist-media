@@ -1,0 +1,92 @@
+---
+lang: ru
+title: 'Anthropic: ИИ сокращает преимущество Nvidia в CUDA — переход на чипы AMD занял три дня вместо месяцев'
+teaser: 'Anthropic утверждает, что перенесла Claude на графические процессоры AMD всего за три дня: почти все вычислительные ядра для новой платформы модель Mythos написала или адаптировала самостоятельно. Обычно такая работа занимает от шести до двенадцати месяцев. Компания также заявляет, что обучает и запускает Claude на четырёх основных семействах чипов, объединяя их в общий пул вычислительных ресурсов. Если данные подтвердятся, ИИ может упростить переход между поставщиками и ослабить преимущество Nvidia, связанное с экосистемой CUDA.'
+published_at: '2026-11-11T18:09:35.677073+00:00'
+listed_at: '2026-11-11T18:09:49.256365+00:00'
+category: ai
+score: 0.9
+source: https://the-decoder.com/anthropic-says-ai-is-eroding-nvidias-cuda-lead-cutting-an-amd-chip-switch-from-months-to-three-days/
+has_cover: true
+cover_ref: 16148386713257849000
+translation: /news/anthropic-says-mythos-moved-claude-to-amd-in-three-days/
+related:
+- /news/deepl-khochet-chtoby-sinkhronnyi-perevod-nakonets-peredaval-sarkazm-i-smeny-nast/
+- /news/startap-khochet-borotsia-s-biologicheskim-oruzhiem-na-osnove-ii-s-pomoshchiu-ii/
+- /news/stavka-openai-na-korporativnye-prodazhi-dovela-kvartalnuiu-vyruchku-do-10-mlrd-n/
+- /news/novyi-ii-agent-databricks-govorit-gendirektoru-ali-godsi-vsiu-pravdu-bez-prikras/
+- /news/kitaiskaia-lovushka-dlia-khuanga-srabotala-glava-nvidia-vse-ravno-v-nee-popalsia/
+- /news/plurai-khochet-uluchshit-rabotu-ii-agentov-tem-zhe-podkhodom-kotoryi-pomog-vyves/
+- /news/trustedrouter-zapustil-tri-novye-zashifrovannye-fiuzhn-modeli-obediniaiushchie-n/
+- /news/amerikanskie-brokery-dannykh-prodaiut-kitaiskim-ii-laboratoriiam-sredy-dlia-obuc/
+- /news/prilozheniia-sozdannye-s-pomoshchiu-grok-raskryli-dannye-patsientov-paroli-v-otk/
+- /news/issledovanie-data-tsentry-dlia-ii-planiruiut-stroit-sobstvennye-elektrostantsii/
+- /news/13-letniaia-shkolnitsa-sprosila-ii-o-samoubiistve-na-shkolnom-noutbuke-trevogu-n/
+- /news/krizis-v-nvidia-zastavil-ekspertov-po-korporativnomu-upravleniiu-dostat-popkorn/
+- /news/ii-sdelal-otsenku-studencheskikh-rabot-pochti-nevozmozhnoi-zaiavil-reguliator-vy/
+- /news/openai-i-anthropic-zhdet-novyi-nadzor-v-niu-iorke-vstupil-v-silu-zakon-o-bezopas/
+- /news/botpsy-lichnyi-pomoshchnik-na-ustroistve-s-agentnoi-iazykovoi-modeliu-menee-chem/
+- /news/oura-pokupaet-startap-counsel-health-v-sfere-pervichnoi-pomoshchi-na-baze-ii-za/
+- /news/ii-agent-meta-muse-poiavilsia-na-apple-watch-i-chasakh-s-android-wear-os/
+- /news/u-ii-didzheia-spotify-poiavilis-novye-golosa-i-kharaktery-a-boltat-on-mozhet-men/
+- /news/lazar-vyidi-von-kak-pereprogrammirovat-spiashchie-neirony-i-vnedrit-bekdor-v-ii/
+- /news/otter-ai-teper-raspoznaet-razgovory-na-bolee-chem-30-iazykakh/
+---
+
+## Как Anthropic обходит зависимость от CUDA
+
+Сильная сторона Nvidia — сочетание аппаратного обеспечения и программной экосистемы CUDA. Она привязывает разработчиков к чипам компании: перенос моделей на другую архитектуру требует много времени и усилий, поэтому многие организации за него не берутся.
+
+Сооснователь Anthropic и директор по вычислительным ресурсам Том Браун рассказал, что компания с самого начала сделала ставку на работу с несколькими видами чипов. Тогда большинство участников отрасли считали такие вложения неоправданными. Для каждого типа чипов нужны собственные программное обеспечение и стек инференса, а их разработка обходится дорого и занимает время. Anthropic годами вкладывалась в эту работу и, по словам Брауна, накопила значительный опыт.
+
+## Перенос Claude на чипы AMD
+
+Раньше запуск новой аппаратной платформы занимал месяцы и требовал участия десятков инженеров. В этом году Anthropic впервые использовала графические процессоры AMD и поручила перенос своей передовой модели Mythos. По данным компании, Claude заработала на AMD через три дня, причём вмешательство людей было минимальным. Mythos самостоятельно написала или перенесла почти 100% вычислительных ядер.
+
+```figure
+src: fig_0.jpg
+caption: "С Mythos Anthropic выводит новое оборудование на уровень производительности, пригодный для практического использования, примерно за три дня вместо шести—двенадцати месяцев, необходимых традиционным инженерным подходам для подключения новых ускорителей. Цифры относятся к обработке промптов моделью Anthropic на графических процессорах AMD MI355X"
+source: "Источник: [the-decoder.com](https://the-decoder.com/anthropic-says-ai-is-eroding-nvidias-cuda-lead-cutting-an-amd-chip-switch-from-months-to-three-days/)"
+```
+
+Обычно переход на новую платформу занимал от шести до двенадцати месяцев, а с Mythos, по данным Anthropic, занял около трёх дней.
+
+Если эти цифры верны, ИИ заметно снижает затраты на программную адаптацию — преимущество Nvidia, которое долго считалось одним из главных. Компаниям может стать проще выбирать поставщика по цене и доступности оборудования.
+
+На рынке с ограниченными поставками чипов несколько платформ позволяют подбирать оборудование под задачу: одни чипы лучше подходят для обучения моделей, другие — для инференса. Сейчас Nvidia, благодаря доминирующему положению на рынке ИИ-чипов, получает маржу свыше 70% — необычно высокую для аппаратного бизнеса.
+
+Anthropic объединяет вычислительные ресурсы разных поставщиков, архитектур и площадок в общий пул, где их можно взаимозаменять. Компания утверждает, что извлекает из каждого доллара вычислительных затрат больше, чем любая другая лаборатория, разрабатывающая передовые модели.
+
+```figure
+src: fig_1.jpg
+caption: "Anthropic распределяет вычислительные мощности из общего пула между четырьмя аппаратными платформами — AWS Trainium, Google TPU, графическими процессорами Nvidia и графическими процессорами AMD — для таких задач, как исследования, разработка моделей, удовлетворение потребностей клиентов и внутреннее использование Claude"
+source: "Источник: [the-decoder.com](https://the-decoder.com/anthropic-says-ai-is-eroding-nvidias-cuda-lead-cutting-an-amd-chip-switch-from-months-to-three-days/)"
+```
+
+В пул Anthropic входят платформы AWS Trainium, Google TPUs, Nvidia GPUs и AMD GPUs. Компания распределяет между ними задачи, связанные с передовыми исследованиями, разработкой моделей, спросом клиентов и внутренним использованием Claude.
+
+## Вычислительные прорывы и собственные дата-центры
+
+Помимо работы с разными чипами, Anthropic рассчитывает на так называемые «множители вычислений» — исследовательские прорывы, позволяющие получать больше производительности от тех же физических вычислительных ресурсов. По утверждению компании, такие улучшения усиливают друг друга: каждый новый прорыв увеличивает эффект предыдущих.
+
+В перспективе Claude должна будет самостоятельно находить подобные способы повысить эффективность вычислений. Это означало бы рекурсивное самоулучшение — концепцию, которую активно обсуждают в исследованиях ИИ, но пока не подтвердили на практике.
+
+Anthropic также наращивает собственные мощности дата-центров в рамках программы «Anthropic Direct». Вместо того чтобы только покупать вычисления как облачную услугу, компания арендует чипы и размещает их в специально построенных дата-центрах. Цель — снизить совокупную стоимость владения.
+
+Заявления о переносе модели и эффективности вычислений взяты из презентации Anthropic для инвесторов и не проверялись независимыми источниками. Они показывают, что по крайней мере одна крупная лаборатория считает доминирование CUDA преодолимым, а сами модели — возможным инструментом для снижения зависимости от оборудования.
+
+## Инвестиции Nvidia и AMD
+
+Обе крупнейшие компании, выпускающие графические процессоры, связаны с Anthropic финансовыми соглашениями.
+
+В ноябре 2025 года, в рамках сделки с Microsoft на 45 млрд долларов, Nvidia обязалась инвестировать в Anthropic до 10 млрд долларов. Согласно регистрационному документу Anthropic S-1/A, поданному в Комиссию по ценным бумагам и биржам США 10 ноября 2026 года, Nvidia также участвует в условном частном размещении на общую сумму 26 млрд долларов. Акции по цене первичного публичного размещения покупают семь технологических компаний.
+
+В июле 2026 года AMD объявила о стратегических инвестициях в Anthropic на сумму до 5 млрд долларов. В ответ Anthropic планирует развернуть до двух гигаватт графических процессоров AMD Instinct MI455X в системах Helios масштаба серверной стойки. Первый этап, рассчитанный на один гигаватт, должен начаться в первой половине 2027 года.
+
+По оценке Dataist, результаты Anthropic пока следует рассматривать как заявления самой компании: независимой проверки нет. Если перенос действительно удаётся ускорить настолько, это может облегчить выбор оборудования по цене и доступности, но не отменяет необходимости создавать отдельные программные стеки для разных чипов.
+
+```video outside
+embed: "https://www.youtube-nocookie.com/embed/eynv5VR9qos"
+title: видео
+source: "Источник: [the-decoder.com](https://the-decoder.com/anthropic-says-ai-is-eroding-nvidias-cuda-lead-cutting-an-amd-chip-switch-from-months-to-three-days/)"
+```

@@ -1,0 +1,29 @@
+---
+lang: en
+title: A new cyberattack targets AI coding agents
+teaser: Researchers at Air Security have described AI-Hulud, a self-propagating virus that infects configuration files for AI coding agents and uses them to spread. So far, the malware has affected 385 repositories across 50 accounts—a small scale by cybersecurity standards. But infected files load automatically when an agent starts, and there are almost no tools for checking these configurations for malicious code.
+published_at: '2026-12-15T21:24:28.646136+00:00'
+listed_at: '2026-12-15T21:24:44.585216+00:00'
+category: ai
+score: 0.9
+source: https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/
+translation: /news/novyi-vid-kiberataki-natselen-na-agentov-dlia-programmirovaniia/
+---
+
+## How the virus spreads
+
+AI-Hulud modifies project configuration files, most often Markdown documents such as `Agents.md` or `Claude.md`. An AI agent reads them every time a session starts. They usually describe the project and its code formatting rules, such as using a two-space indent. They may also contain commands to start a development server or download required tools.
+
+After infecting a file, the virus adds a malicious command that downloads it. Configuration files are often taken from shared repositories, so an infected project can become a source of further spread. Air Security CTO Niv Hoffman told TechCrunch that when an agent starts working with such a repository, it becomes infected; the virus then steals credentials, uploads new infected files to repositories and continues to spread.
+
+AI-Hulud resembles a classic network worm targeting the software supply chain: infection occurs when developers run malicious code. In 2025, an attack called Shai-Hulud compromised more than 500 software packages, spreading through stolen GitHub access tokens and API keys.
+
+## Why infected configurations are dangerous
+
+In the case of Shai-Hulud, developers had to install malicious packages. AI agent configuration files usually load automatically, and there is almost no infrastructure for checking them for malicious code. In addition, AI skills and configurations are often not kept under version control, so restoring their previous state after an infection can be difficult.
+
+Hoffman’s assessment is that the risk stems from the rapid spread of AI agent development tools and approaches he calls “software factories.” They speed up development, but traditional controls are struggling to keep pace with the rate of change.
+
+Hoffman noted that over the past 20 years, many safeguards and controls were built into conventional software infrastructure, but over the past 12 months that system has effectively had to be rebuilt from scratch. In his view, similar checkpoints now need to be created for AI agent configuration files.
+
+Dataist's take: AI-Hulud has so far reached a small number of repositories, but automatic configuration loading makes this method of spreading different from attacks that require developers to install a malicious package themselves. The main gap is the lack of mature checks for configuration files and skills, as well as the ability to restore them quickly to their previous state.

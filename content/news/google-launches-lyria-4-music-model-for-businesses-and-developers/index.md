@@ -1,0 +1,15 @@
+---
+lang: en
+title: Google launches Lyria 4 music model for businesses and developers
+teaser: 'Google DeepMind has introduced Lyria 4, a music-generation and editing model available through the Gemini API and Google AI Studio, as well as in a Gemini for Business preview. It lets users change individual parts of a composition with text prompts: replace instruments, rewrite lyrics and translate vocals while leaving the rest of the music intact. Generating one song through the API costs $0.10 per request; each subsequent edit is billed separately. The model is also integrated into the updated Flow Music studio and available to Ultra subscribers in the Gemini app.'
+published_at: '2026-12-15T20:14:52.316734+00:00'
+listed_at: '2026-12-15T20:15:06.767698+00:00'
+category: ai
+score: 0.9
+source: https://venturebeat.com/technology/google-unveils-lyria-4-the-nano-banana-of-music-and-its-available-for-enterprise-use
+translation: /news/google-predstavila-lyria-4-muzykalnyi-analog-nano-banana-dostupnyi-biznesu/
+---
+
+=== HEADLINE ===
+
+Google brings its Nano Banana approach to music with Lyria 4

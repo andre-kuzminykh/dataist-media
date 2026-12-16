@@ -1,0 +1,60 @@
+---
+lang: ru
+title: Canva запускает нового ИИ-ассистента Cora на фоне увольнений и замедления роста
+teaser: Canva запустила Cora — ИИ-ассистента, который работает с разными функциями платформы и помогает создавать плакаты, сайты, таблицы, презентации и диаграммы. Компания рассчитывает, что собственные модели, на которых работает ассистент, снизят расходы на ИИ на 90%. Запуск состоялся после того, как Canva уволила 22% сотрудников и понизила прогноз роста на год на фоне перемен в индустрии программного обеспечения.
+published_at: '2026-12-09T03:08:43.625929+00:00'
+listed_at: '2026-12-09T03:08:58.418356+00:00'
+category: ai
+score: 0.9
+source: https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/
+has_cover: true
+cover_ref: 6565431720361023835
+translation: /news/canva-launches-cora-amid-layoffs-and-slowing-growth/
+related:
+- /news/roblox-zapuskaet-v-ssha-svoi-ii-instrument-dlia-sozdaniia-igr-build/
+- /news/globalnye-modeli-mestnye-reki-google-research-i-vmo-proverili-prognoz-pavodkov-v/
+- /news/concept-privlek-18-mln-chtoby-nauchit-ii-agentov-rabotat-v-komande/
+- /news/anthropic-zapretila-kriptoanaliz-s-pomoshchiu-claude-ee-matematik-zaiavil-o-pror/
+- /news/nik-klegg-prizval-ministrov-zashchitit-detei-ot-ii-chatbotov-kotorye-ikh-obmanyv/
+- /news/nori-zapustila-ii-agenta-kotoryi-pomogaet-semiam-spravliatsia-s-povsednevnymi-de/
+- /news/meta-vypustila-kompaktnuiu-zakrytuiu-model-muse-ember-1-1-i-vdvoe-snizila-stoimo/
+- /news/quiver-predstavila-prilozhenie-dlia-chteniia-novostei-kotoroe-gruppiruet-stati-p/
+- /news/v-ssha-troikh-muzhchin-obvinili-v-perenapravlenii-gpu-nvidia-dlia-prodazhi-megas/
+- /news/google-khochet-povzrosleniia-ii-arta-i-poruchila-etu-zadachu-byvshemu-dizaineru/
+- /news/naushniki-nothing-za-199-dlia-zametok-pervaia-stavka-kompanii-na-ii-dlia-produkt/
+- /news/profsoiuzy-vsego-mira-prizvali-regulirovat-ii-iz-za-sereznykh-riskov-dlia-rabotn/
+- /news/microsoft-prizyvaet-srochno-priniat-zakony-o-bezopasnosti-ii-ii-vykhodit-iz-pod/
+- /news/startap-bites-dlia-zakaza-edy-na-baze-ii-osnovannyi-souchreditelem-grubhub-privl/
+- /news/sdelai-rebenka-kak-nevinnye-detskie-foto-prevrashchaiut-v-otkrovennye-materialy/
+- /news/anthropic-sovetuet-kompaniiam-proverit-nelzia-li-oboitis-prostym-kodom-prezhde-c/
+- /news/inco-ai-khochet-uskorit-inferens-ii-s-pomoshchiu-kak-vy-uzhe-dogadalis-ii-agento/
+- /news/ii-pomogaet-rasstavatsia-no-i-razrushaet-pary-chat-skazal-ne-izmeniai-devushke/
+- /news/kitaiskii-politicheskii-golos-prizyvaet-evropu-schitat-realnoi-ugrozoi-dominirov/
+- /news/openai-zaiavila-o-proryve-v-reshenii-matematicheskoi-zadachi-kotoroi-bolshe-sta/
+---
+
+## Как Cora создаёт дизайн
+
+В апреле Canva обновила своего ИИ-ассистента: он научился использовать инструменты и получать данные из подключённых сервисов, включая Slack, Gmail, Google Calendar и Drive. По словам компании, после обновления пользователи стали чаще обращаться к ИИ-функциям, а расходы выросли настолько, что Canva пришлось приостановить запуск некоторых из них.
+
+В последние месяцы компания выпустила собственные модели для генерации изображений и редактирования дизайна. Cora использует их вместе с моделью, представленной в прошлом году: она умеет распознавать и создавать редактируемые дизайны. Canva утверждает, что такой подход сократит расходы на 90% и сделает генерацию дизайна дешевле, чем при использовании передовых моделей других компаний.
+
+Раньше за разные части платформы отвечали отдельные ИИ-агенты. По словам Canva, Cora лучше координирует работу инструментов и точнее следует правилам дизайна. Чтобы созданные по промтам макеты не выглядели одинаково, компания вывела шаблоны на более заметные места, а ассистента оставила сбоку. Пользователи также могут описывать идеи вслух — в свободной форме.
+
+## Зачем Canva понадобилась новая архитектура
+
+Дэнни Ву, руководитель направления ИИ-продуктов Canva, рассказал TechCrunch, что компания начала разрабатывать Cora восемь месяцев назад. Сначала команда хотела добиться высокого уровня понимания дизайна, а затем — сделать ассистента доступным для массового использования. Раньше Canva стремилась к среднему уровню возможностей при средних расходах, но этот подход оказался затратным.
+
+Для Cora компании также пришлось создать внутренние инструменты и API, чтобы ассистент мог выбирать подходящую функцию для каждого запроса. Ву отметил, что новый ассистент объединяет ИИ-функции Canva, которые прежде работали раздельно.
+
+## Пользователи и конкуренты
+
+Canva сообщает, что её ИИ-функциями воспользовались более 80 млн человек, включая двух из трёх платных пользователей. Компания также заявила, что пользователи стали публиковать большую долю созданных дизайнов. Однако эта цифра сама по себе не показывает, повлиял ли на публикации именно ИИ.
+
+Конкуренцию Canva составляют универсальные чат-боты Gemini, ChatGPT и Claude: они тоже умеют создавать плакаты и презентации. В ту же область вышли Adobe, Figma и Gamma.
+
+Ву добавил, что ИИ изменил подход к росту продуктов. Canva может создавать доски для совместной работы, презентации и код, но многие пользователи не знают об этих возможностях. По словам Ву, компания пока не добилась того, чтобы Canva AI работал настолько хорошо, насколько может, и надеется, что Cora поможет пользователям увидеть, что в Canva можно создавать самые разные вещи.
+
+С этой недели Canva постепенно открывает доступ к Cora пользователям бесплатных и платных тарифов. Для выбора моделей доступны уровни Standard, Premium и Ultra.
+
+По оценке Dataist, Cora должна одновременно расширить использование ИИ-функций и уменьшить расходы Canva на их работу. Но заявленное снижение затрат на 90% — оценка самой компании; данных о том, как Cora повлияет на расходы и активность пользователей после запуска, пока нет.

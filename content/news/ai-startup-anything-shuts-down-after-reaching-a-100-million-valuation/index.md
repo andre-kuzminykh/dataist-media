@@ -1,0 +1,37 @@
+---
+lang: en
+title: AI startup Anything shuts down after reaching a $100 million valuation
+teaser: An AI startup valued at $100 million has collapsed and shut down completely
+published_at: '2026-12-10T14:07:39.075219+00:00'
+listed_at: '2026-12-10T14:07:52.862346+00:00'
+category: ai
+score: 0.8
+source: https://futurism.com/artificial-intelligence/ai-startup-valuation-anything-vibe-coding
+translation: /news/ii-startap-s-otsenkoi-v-100-mln-rassypalsia-v-prakh-i-polnostiu-zakrylsia/
+---
+
+AI startup Anything, which built a service for developing apps with prompts, is shutting down. Its app editor will be disabled on December 11, hosting will end no later than January 4, 2027, and users will be able to export their code until March 4. After that, the data will be deleted. At the time of the shutdown, the company was valued at $100 million, and about 1.5 million people used its service.
+
+## AI startup Anything to shut down after reaching a $100 million valuation
+
+## Shutdown timeline
+
+According to TechCrunch, Anything will disable its app editor on December 11 and end its hosting services no later than January 4, 2027. Users will have until March 4 to export existing code. After that date, the company will permanently delete the data.
+
+Anything offered software for so-called vibe coding, allowing users to build apps from descriptions. After it shuts down, the startup will join the list of AI companies that attracted major investment and earned high valuations but failed to sustain their businesses.
+
+## From rapid growth to shutdown
+
+Anything reached a $100 million valuation after a $11 million funding round. Reports said that just two weeks after launching, the company’s annualized revenue run rate had reached $2 million.
+
+At the time, co-founder Dhruv Amin criticized other AI companies for failing to build viable businesses around vibe-coding tools. He told TechCrunch that Anything wanted to become the Shopify of the field: a platform where users create apps and make money from them.
+
+Despite an audience of about 1.5 million people, the startup did not find a sustainable business model.
+
+## Other high-priced projects that closed after the boom
+
+Anything had predecessors with similar stories. Builder AI offered to make creating apps as easy as ordering a pizza. By the time it collapsed, the company was valued at $1 billion; poor management and rapidly growing debt led to its shutdown.
+
+Character AI was not a vibe-coding platform, but it also drew strong investor interest. Before its bankruptcy, its valuation had likewise reached $1 billion.
+
+Dataist's take: A high valuation and rapid revenue growth do not, by themselves, show that an AI startup can become a sustainable business. Anything’s story shows that even an audience of 1.5 million users does not guarantee a company can keep operating.

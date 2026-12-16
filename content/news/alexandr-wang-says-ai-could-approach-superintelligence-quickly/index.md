@@ -1,0 +1,24 @@
+---
+lang: en
+title: Alexandr Wang says AI could approach superintelligence quickly
+teaser: 'Meta’s AI chief Alexandr Wang says an AI-assisted outline of a proof of the Riemann hypothesis suggests that superintelligence could be close. The Riemann hypothesis is one of mathematics’ hardest unsolved problems; the brightest minds have been unable to solve it for 150 years. Wang argues that a model’s role in the breakthrough shows computing power is no longer the main constraint: today’s systems primarily lack specialized knowledge and practical infrastructure.'
+published_at: '2026-11-23T14:07:45.195989+00:00'
+listed_at: '2026-11-23T14:07:57.325732+00:00'
+category: ai
+score: 0.8
+source: https://the-decoder.com/metas-alexandr-wang-warns-the-ai-industry-isnt-ready-for-whats-coming-after-riemann-breakthrough/
+author: dataist_x_photo
+translation: /news/aleksander-van-iz-meta-preduprezhdaet-industriia-ii-ne-gotova-k-tomu-chto-posled/
+---
+
+## Alexandr Wang: A mathematical breakthrough suggests AI could approach superintelligence quickly
+
+Wang believes that with the necessary knowledge and tools, models could surpass humans in almost every field. That includes AI research itself, which requires less intellectual effort than solving the Riemann hypothesis. Wang therefore thinks models could soon automate AI development and improve themselves.
+
+This acceleration could affect other fields of research, too. Wang expects AI to significantly speed up work in biology, weapons research and economics—so much so that people will barely be able to keep up with what is happening.
+
+At the same time, Wang warns that the AI industry is not thinking enough about the consequences of superintelligence. In his view, many consider it inevitable and focus only on safety. But the task is broader: AI should expand people’s capabilities, not take control of society. Achieving that will require the industry to change its current course sharply.
+
+Meta has created a superintelligence team, but Wang says the company is not currently among the leading developers of advanced models.
+
+Dataist's take: Wang links progress on difficult problems to the prospect of automating research, but his prediction depends on whether models can acquire the necessary knowledge and infrastructure. Wang is also calling for discussion not only of system safety, but of how control over society will be distributed.

@@ -1,0 +1,35 @@
+---
+lang: en
+title: Aries Global raises $500 million without diluting investors
+teaser: Aries Global, a British AI startup, has raised $500 million from General Catalyst without diluting investors’ stakes.
+published_at: '2026-12-01T08:08:40.924975+00:00'
+listed_at: '2026-12-01T08:08:56.822697+00:00'
+category: ai
+score: 0.8
+source: https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/
+translation: /news/britanskii-ii-startap-aries-global-privlek-500-mln-ot-general-catalyst-bez-razmy/
+---
+
+Aries Global, based in the UK, has received $500 million from General Catalyst’s Customer Value Fund. The startup buys established software companies and adds AI to their products, aiming to increase revenue and profitability. In two years, Aries has acquired more than 10 companies. The new funding will let it pursue larger deals: the startup is currently negotiating to buy a company with $250 million in annual recurring revenue.
+
+## Aries Global raises $500 million to buy AI companies
+
+## Acquisitions and financing
+
+Aries Global was founded two years ago by Michael Mitterleiner, a former partner at investment firm L Catterton, and Thibaut Serua, who previously worked at Snowflake and venture capital firm Atomico.
+
+The startup acquires technology companies that work with public-sector organizations, financial firms and healthcare organizations. Among its acquisitions is French company IS Decisions, a provider of security and access management software that has been in business for 26 years.
+
+Until now, Aries has targeted companies with annual recurring revenue of $15 million to $20 million. Mitterleiner said the company is now aiming for significantly larger acquisitions.
+
+The Customer Value Fund typically finances companies’ sales and marketing expenses in exchange for a share of revenue from new customers. In Aries’ case, the fund provides money for acquisitions in exchange for a share of the acquired companies’ revenue. Other recipients of this type of financing have included skincare brand Musely and Grammarly, which was later renamed Superhuman.
+
+## Growth through AI
+
+Aries’ approach is similar to that of Italian technology company Bending Spoons, which went public in July and acquired AOL, Airtable, Eventbrite and Miro. Investors using a “buy, improve and hold” model often increase companies’ profitability by cutting expenses.
+
+Aries is betting on revenue growth. The startup places engineers directly within the companies it acquires to add AI to their products. Mitterleiner said the company expects to improve cash flow by accelerating growth rather than cutting costs.
+
+The approach is known as an AI roll-up. Other startups are pursuing it too: in June, Beacon Software raised a $225 million Series C round from General Catalyst and HarbourVest.
+
+**Dataist's take:** Aries’ model links acquisitions with adding AI to the acquired companies’ products, while General Catalyst’s financing gives the startup room to consider larger deals than before. The company intends to hold its acquisitions indefinitely, and AI-driven revenue growth remains its stated strategy.

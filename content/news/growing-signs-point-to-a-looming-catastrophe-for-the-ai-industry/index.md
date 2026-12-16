@@ -1,0 +1,29 @@
+---
+lang: en
+title: Growing signs point to a looming catastrophe for the AI industry
+teaser: There are growing signs that the AI industry is hurtling toward a catastrophe
+published_at: '2026-12-12T12:07:29.084807+00:00'
+listed_at: '2026-12-12T12:07:43.178303+00:00'
+category: ai
+score: 0.8
+source: https://futurism.com/future-society/ai-industry-signs-grow-toward-disaster
+translation: /news/vse-bolshe-priznakov-togo-chto-ii-industriia-nesetsia-k-katastrofe/
+---
+
+Rising costs, delays and waning investor confidence are slowing AI data-center construction in the US. According to The Wall Street Journal, financing problems are already affecting project timelines. One example is Anthropic’s campus in West Virginia, linked to a $45 billion Nvidia chip order: the company and its developer have been negotiating for several months, but have yet to agree on financing terms.
+
+## Data-center delays and debt threaten the AI boom
+
+## From financing to timelines
+
+In early 2026, access to capital became a major obstacle for data-center developers. Local opposition and construction constraints have since added to the problem, potentially turning large computing complexes into costly projects with drawn-out timelines.
+
+Analysts at Wells Fargo, cited by The Wall Street Journal, say credit risks have begun to cause delays. In their assessment, the problem is shifting from the cost of financing to project timelines.
+
+## Risks for the entire industry
+
+If data-center construction in the US comes to a widespread halt, the consequences could affect the entire technology industry. Investors and AI labs have poured hundreds of billions of dollars into a closed-loop financing model for large computing complexes. According to the source, this model has become the only support for the US economy, which is contending with persistent inflation and weak employment.
+
+At the same time, AI companies and their financiers have an incentive to delay a market correction that some experts consider inevitable. The industry may therefore find a way out of its current impasse.
+
+Dataist's take: data-center construction plans depend not only on whether investors are willing to provide funding; delays are already emerging as terms are negotiated and projects are carried out. The available information does not make clear how far the slowdown will go, but a widespread halt in construction would pose risks well beyond the AI market.
