@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="max-image-preview:large">
+    <title>AI-First и AI-Native — да что это такое на самом деле?</title>
+    <link rel="icon" type="image/png" href="https://dataist.ai/favicon.png">
+    <link rel="apple-touch-icon" href="https://dataist.ai/favicon.png">
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Датаист / Мысли" />
+    <meta property="og:title" content="AI-First и AI-Native — да что это такое на самом деле?" />
+    <meta property="og:description" content="Четыре уровня ИИ-компаний: AI-Enabled, AI-Driven, AI-First и AI-Native. Разбираем, кто на каждом уровне выполняет работу, чем AI-First отличается от AI-Native, как измерить глубину и ширину интеграции ИИ и почему единицей масштабирования бизнеса становится ИИ-процесс, а не сотрудник." />
+    <meta name="description" content="Четыре уровня ИИ-компаний: AI-Enabled, AI-Driven, AI-First и AI-Native. Разбираем, кто на каждом уровне выполняет работу, чем AI-First отличается от AI-Native, как измерить глубину и ширину интеграции ИИ и почему единицей масштабирования бизнеса становится ИИ-процесс, а не сотрудник.">
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/" />
+    <link rel="canonical" href="https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/">
+    <meta property="og:image" content="https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/cover.jpg" />
+    <meta property="og:image:width" content="1672" />
+    <meta property="og:image:height" content="941" />
+    <meta property="article:published_time" content="2026-10-10" />
+
+    <!-- Дополнительно для Twitter (X) и Telegram -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/cover.jpg" />
+
+    
+    <!-- Telegram Web App Script -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <!-- Инициализация темы -->
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var dark = stored ? stored === 'dark' : prefersDark;
+                if (dark) document.documentElement.classList.add('dark');
+            } catch (e) { document.documentElement.classList.add('dark'); }
+        })();
+    </script>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/static/css/tailwind.css">
+    
+    <!-- Шрифты: Inter и Space Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Иконки Lucide -->
+    <script src="https://unpkg.com/lucide@1.31.0"></script>
+    
+    
+    <style>.glass-header{border-bottom-width:1px;border-color:rgba(0,0,0,.05);background-color:hsla(0,0%,100%,.7);--tw-backdrop-blur:blur(40px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.glass-header:is(.dark *){border-color:hsla(0,0%,100%,.1);background-color:rgba(0,0,0,.7)}.glass-panel{border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.glass-panel:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}.list-card{display:flex;align-items:flex-start;gap:1rem;border-radius:1rem;border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));padding:1.25rem;--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.list-card:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}@media (min-width:768px){.list-card{padding:1.5rem}}body{--tw-bg-opacity:1;background-color:rgb(245 245 247/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1));transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.3s}body:is(.dark *){--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}::-moz-selection{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}::selection{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}:is(.dark *)::-moz-selection{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}:is(.dark *)::selection{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-p{margin-bottom:1.5rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.125rem;line-height:1.75rem;line-height:1.625;color:rgba(0,0,0,.85)}.article-p:is(.dark *){color:hsla(0,0%,100%,.85)}@media (min-width:768px){.article-p{margin-bottom:2rem;font-size:21px}}.article-h2{margin-top:4rem;margin-bottom:2rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.5rem;line-height:2rem;font-weight:700;letter-spacing:-.025em;--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-h2:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:768px){.article-h2{font-size:1.875rem;line-height:2.25rem}}@media (min-width:1024px){.article-h2{font-size:2.25rem;line-height:2.5rem}}.article-h3{margin-top:3rem;margin-bottom:1.5rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.25rem;line-height:1.75rem;font-weight:700;letter-spacing:-.025em;--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-h3:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:768px){.article-h3{font-size:1.5rem;line-height:2rem}}.article-link{text-decoration-line:underline;text-decoration-color:rgba(0,0,0,.3);text-underline-offset:4px;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.article-link:hover{text-decoration-color:#000}.article-link:is(.dark *){text-decoration-color:hsla(0,0%,100%,.3)}.article-link:hover:is(.dark *){text-decoration-color:#fff}.apple-img{margin-top:3rem;margin-bottom:3rem;width:100%;overflow:hidden;border-radius:1rem;border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.apple-img:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}@media (min-width:768px){.apple-img{border-radius:1.5rem}}.rel-wrap{position:relative}.rel-rail{display:flex;gap:16px;overflow-x:auto;scroll-behavior:smooth;scroll-snap-type:x proximity;padding:4px 2px 12px;overscroll-behavior-x:contain;scrollbar-width:none;-ms-overflow-style:none}.rel-rail::-webkit-scrollbar{display:none}.rel-rail>a{flex:0 0 auto;width:208px;scroll-snap-align:start;text-decoration:none;display:block;transition:transform .25s cubic-bezier(.2,.8,.2,1)}@media (min-width:640px){.rel-rail>a{width:244px}}.rel-rail>a:hover{transform:translateY(-4px)}.rel-thumb{display:block;position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;border-radius:18px;background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.1);box-shadow:0 4px 24px rgba(0,0,0,.05)}.dark .rel-thumb{background:hsla(0,0%,100%,.045);border-color:hsla(0,0%,100%,.14);box-shadow:0 4px 24px hsla(0,0%,100%,.04)}.rel-thumb img{width:100%;height:100%;-o-object-fit:cover;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.rel-rail>a:hover .rel-thumb img{transform:scale(1.05)}.rel-rail time{display:block;margin:12px 0 5px;font-family:Space Mono,monospace;font-size:.625rem;letter-spacing:.08em;color:#86868b}.dark .rel-rail time{color:#8e8e93}.rel-title{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.875rem;font-weight:600;line-height:1.4;letter-spacing:-.01em;color:#000}.dark .rel-title{color:#fff}.rel-fade{position:absolute;top:0;bottom:12px;width:96px;pointer-events:none;opacity:0;z-index:2;transition:opacity .35s ease}.rel-fade-l{left:0;background:linear-gradient(90deg,#f5f5f7 12%,rgba(245,245,247,.55) 58%,rgba(245,245,247,0))}.rel-fade-r{right:0;background:linear-gradient(270deg,#f5f5f7 12%,rgba(245,245,247,.55) 58%,rgba(245,245,247,0))}.dark .rel-fade-l{background:linear-gradient(90deg,#000 12%,rgba(0,0,0,.55) 58%,transparent)}.dark .rel-fade-r{background:linear-gradient(270deg,#000 12%,rgba(0,0,0,.55) 58%,transparent)}.rel-arrow{position:absolute;top:calc(50% - 34px);translate:0 -50%;z-index:3;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer;border:1px solid rgba(0,0,0,.1);background:#fff;color:#000;box-shadow:0 8px 26px rgba(0,0,0,.14);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease,transform .25s ease}.dark .rel-arrow{border-color:hsla(0,0%,100%,.14);background:#1c1c1e;color:#fff}.rel-arrow:hover{transform:scale(1.08)}.rel-arrow-l{left:6px}.rel-arrow-r{right:6px}.rel-wrap[data-left="1"] .rel-fade-l,.rel-wrap[data-right="1"] .rel-fade-r{opacity:1}.rel-wrap[data-left="1"] .rel-arrow-l,.rel-wrap[data-right="1"] .rel-arrow-r{opacity:1;visibility:visible;pointer-events:auto}@media (hover:none){.rel-arrow{display:none}}@media (prefers-reduced-motion:reduce){.rel-arrow,.rel-fade,.rel-rail>a,.rel-thumb img{transition:none}}</style>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "AI-First и AI-Native — да что это такое на самом деле?",
+    "url": "https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/"
+    },
+    "inLanguage": "ru",
+    "author": {
+      "@type": "Person",
+      "name": "@andre_dataist"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Dataist AI",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dataist.ai/AIT_logo.png"
+      }
+    },
+    "description": "Четыре уровня ИИ-компаний: AI-Enabled, AI-Driven, AI-First и AI-Native. Разбираем, кто на каждом уровне выполняет работу, чем AI-First отличается от AI-Native, как измерить глубину и ширину интеграции ИИ и почему единицей масштабирования бизнеса становится ИИ-процесс, а не сотрудник.",
+    "image": "https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/cover.jpg",
+    "datePublished": "2026-10-10"
+  }
+</script>
+    <style>
+        /* --- блоки этой статьи ------------------------------------------
+           Цвета — из той же палитры, что и остальная страница:
+           #86868B / #8E8E93 — приглушённый текст светлой и тёмной темы. */
+
+        /* Иллюстрации с подписью. Вертикальные мемы не растягиваем на всю
+           колонку — иначе один кадр занимает полтора экрана. */
+        .article-figure { margin: 3rem auto; }
+        .article-figure .apple-img { margin: 0; }
+        .article-figure.narrow { max-width: 28rem; }
+        .article-figure.medium { max-width: 34rem; }
+        .article-caption {
+            margin: 1rem auto 0; max-width: 40rem; text-align: center;
+            font-size: 0.9375rem; line-height: 1.55; color: #86868B;
+        }
+        .dark .article-caption { color: #8E8E93; }
+        p.article-caption { margin-bottom: 2.5rem; }
+
+        /* Надпись над блоком: моноширинная, капсом, как тег рубрики. */
+        .overline {
+            display: block; margin-bottom: 0.75rem;
+            font-family: "Space Mono", monospace; font-size: 11px; font-weight: 700;
+            letter-spacing: 0.08em; text-transform: uppercase; color: #86868B;
+        }
+        .dark .overline { color: #8E8E93; }
+
+        /* Сравнение уровней: «вопрос — ответ» внутри карточки. */
+        .kv { margin: 0.5rem 0 0; }
+        .kv > div { padding: 0.625rem 0; border-top: 1px solid rgba(0, 0, 0, 0.06); }
+        .dark .kv > div { border-color: rgba(255, 255, 255, 0.08); }
+        .kv dt { font-size: 0.75rem; line-height: 1.4; color: #86868B; }
+        .dark .kv dt { color: #8E8E93; }
+        .kv dd { margin: 0.125rem 0 0; font-size: 0.9375rem; line-height: 1.45; font-weight: 600; color: #000; }
+        .dark .kv dd { color: #fff; }
+
+        /* Цепочки шагов: Клиент → система → результат. */
+        .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+        .flow-step {
+            display: inline-flex; flex-direction: column; align-items: flex-start;
+            padding: 0.5rem 0.75rem; border-radius: 0.75rem;
+            border: 1px solid rgba(0, 0, 0, 0.1); background: rgba(0, 0, 0, 0.03);
+            font-size: 0.875rem; font-weight: 600; line-height: 1.3; color: #000;
+        }
+        .dark .flow-step { border-color: rgba(255, 255, 255, 0.14); background: rgba(255, 255, 255, 0.05); color: #fff; }
+        .flow-step.accent { border-color: #000; }
+        .dark .flow-step.accent { border-color: #fff; }
+        .flow-step small { font-size: 0.75rem; font-weight: 400; color: #86868B; }
+        .dark .flow-step small { color: #8E8E93; }
+        .flow-arrow { font-family: "Space Mono", monospace; color: #86868B; }
+        /* Пайплайн из четырёх шагов на телефоне не помещается в строку,
+           а перенос оставлял стрелки висеть в конце строк — ставим шаги
+           столбиком, стрелки смотрят вниз. */
+        @media (max-width: 767px) {
+            .flow.pipeline { flex-direction: column; align-items: stretch; gap: 0.25rem; }
+            .flow.pipeline .flow-step { flex-direction: row; align-items: baseline; justify-content: space-between; gap: 0.75rem; }
+            .flow.pipeline .flow-arrow { align-self: center; transform: rotate(90deg); line-height: 1; }
+        }
+        /* На широком экране шаги — одинаковые прямоугольники: четыре равные
+           колонки со стрелками между ними, у обеих цепочек одна сетка, и
+           верхний ряд стоит ровно над нижним. */
+        @media (min-width: 768px) {
+            .flow.pipeline {
+                display: grid; align-items: stretch; column-gap: 0.5rem;
+                grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+            }
+            .flow.pipeline .flow-step { align-items: center; justify-content: center; text-align: center; padding: 0.625rem 0.5rem; }
+            .flow.pipeline .flow-arrow { align-self: center; }
+        }
+        /* Короткая цепочка внутри карточки — одной строкой текста. */
+        .flow-line {
+            margin: auto 0 0; padding-top: 0.75rem; border-top: 1px solid rgba(0, 0, 0, 0.06);
+            font-family: "Space Mono", monospace; font-size: 0.8125rem; font-weight: 700;
+            line-height: 1.5; color: #000;
+        }
+        .dark .flow-line { border-color: rgba(255, 255, 255, 0.08); color: #fff; }
+        .flow-emoji { font-size: 1.75rem; line-height: 1.2; white-space: nowrap; }
+
+        /* Цифры из исследований. */
+        .stat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+        @media (min-width: 768px) { .stat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; } }
+        .stat-grid > .glass-panel { padding: 1.25rem 0.75rem; border-radius: 1rem; text-align: center; }
+        .stat-value {
+            display: block; margin-bottom: 0.5rem;
+            font-family: "Space Mono", monospace; font-size: 1.5rem; font-weight: 700;
+            line-height: 1.2; letter-spacing: -0.04em; color: #000;
+        }
+        .dark .stat-value { color: #fff; }
+        @media (min-width: 768px) { .stat-value { font-size: 1.875rem; } }
+        .stat-label { display: block; font-size: 0.8125rem; line-height: 1.45; color: #86868B; }
+        .dark .stat-label { color: #8E8E93; }
+
+        /* Лесенка уровней глубины и ширины. */
+        .steps { display: grid; gap: 0.375rem; }
+        .steps li {
+            display: flex; align-items: center; gap: 0.625rem;
+            padding: 0.5rem 0.625rem; border-radius: 0.625rem;
+            border: 1px solid rgba(0, 0, 0, 0.06); font-size: 0.9375rem; color: #000;
+        }
+        .dark .steps li { border-color: rgba(255, 255, 255, 0.1); color: #fff; }
+        .steps b {
+            display: grid; place-items: center; flex: none; width: 1.5rem; height: 1.5rem;
+            border-radius: 0.4375rem; background: rgba(0, 0, 0, 0.05);
+            font-family: "Space Mono", monospace; font-size: 0.75rem;
+        }
+        .dark .steps b { background: rgba(255, 255, 255, 0.1); }
+        .steps li.accent { border-color: #000; font-weight: 600; }
+        .dark .steps li.accent { border-color: #fff; }
+
+        /* Маркеры в карточках списка: эмодзи и номера вопросов. */
+        .list-emoji { flex: none; width: 1.75rem; font-size: 1.375rem; line-height: 1.6rem; text-align: center; }
+        .list-num {
+            flex: none; margin-top: 0.25rem;
+            font-family: "Space Mono", monospace; font-size: 0.875rem; font-weight: 700; color: #86868B;
+        }
+        .dark .list-num { color: #8E8E93; }
+
+        /* В центрированной схеме подписи шагов тоже по центру. */
+        .text-center .flow-step { align-items: center; }
+
+        /* Направления индекса зрелости: по центру; стратегия — уровень над всеми. */
+        .list-card.center { justify-content: center; align-items: center; text-align: center; }
+        .list-card.center .list-emoji { width: auto; }
+        .list-card.top-level { border-color: #000; }
+        .dark .list-card.top-level { border-color: #fff; }
+        .list-card.top-level > span:last-child { font-weight: 600; }
+
+        /* Выделенные мысли: строки делятся поровну, без одиноких слов. */
+        .quote { text-wrap: balance; }
+
+        /* Элементы ИИ-системы: на широком экране одной строкой, на телефоне
+           переносятся как обычный текст, каждый — по своей ширине. */
+        .os-chips { justify-content: center; }
+        .os-chips .flow-step { white-space: nowrap; }
+        @media (min-width: 768px) {
+            .os-chips { gap: 0.375rem; }
+            .os-chips .flow-step { padding: 0.4375rem 0.5625rem; font-size: 0.8125rem; }
+        }
+        @media (min-width: 1024px) { .os-chips { flex-wrap: nowrap; } }
+
+        /* «7 направлений, 35 критериев.» — одной строкой там, где карточка
+           ставит текст и кнопку в ряд и места хватает. */
+        @media (min-width: 1024px) { .cta-nowrap { white-space: nowrap; } }
+
+        /* Строка с кнопкой: текст и кнопка встают в ряд только там, где
+           фраза «Диагностика ИИ-зрелости: / 7 направлений, 35 критериев.»
+           помещается в две строки; на планшете кнопка уходит под текст. */
+        .cta-row { display: flex; flex-direction: column; align-items: flex-start; gap: 2rem; }
+        @media (min-width: 1024px) { .cta-row { flex-direction: row; align-items: center; justify-content: space-between; } }
+    </style>
+    <style>
+        /* --- ряд рубрик в шапке -----------------------------------------
+           Палитра витрин. На странице статьи её не было вовсе: переменные
+           живут в styles.css приложения, которого страница не подключает.
+           Из-за этого и переключатель языка рисовал неактивный язык тем же
+           цветом, что активный — значение var(--text-muted) не определено,
+           объявление отбрасывается, цвет наследуется. */
+        :root {
+            --bg-color: #F5F5F7;
+            --text-main: #1d1d1f;
+            --text-muted: #86868B;
+            --chip-border: rgba(0, 0, 0, 0.08);
+        }
+        .dark {
+            --bg-color: #000000;
+            --text-main: #f5f5f7;
+            --text-muted: #8E8E93;
+            /* 0.19, а не 0.10: на чистом чёрном десятая доля даёт
+               rgb(25,25,25) — ряд читается не кнопками, а россыпью слов. */
+            --chip-border: rgba(255, 255, 255, 0.19);
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Края растворяет МАСКА самого ряда, а не градиент поверх него:
+           накладной прямоугольник пришлось бы красить фоном страницы, и на
+           границе тем он выглядел бы грязным мазком.
+
+           Правый край растворён сразу, ещё до пересчёта скриптом: рубрики
+           в шапку обычно не помещаются, и до первого замера честнее
+           показать растворение, чем сухой обрез. Не понадобится — скрипт
+           обнулит. */
+        #category-scroll {
+            --fade-l: 0px;
+            --fade-r: 56px;
+            -webkit-mask-image: linear-gradient(to right,
+                transparent 0, #000 var(--fade-l),
+                #000 calc(100% - var(--fade-r)), transparent 100%);
+            mask-image: linear-gradient(to right,
+                transparent 0, #000 var(--fade-l),
+                #000 calc(100% - var(--fade-r)), transparent 100%);
+        }
+
+        /* Заливки у рубрики нет, всю форму держит рамка — значит и рамка
+           задаётся здесь, а не только утилитой Tailwind. */
+        .category-btn {
+            transition: all 0.25s ease;
+            background: transparent;
+            border: 1px solid var(--chip-border);
+        }
+        .category-btn.active,
+        .category-btn.active:hover {
+            background: var(--text-main);
+            color: var(--bg-color);
+            border-color: var(--text-main);
+        }
+
+        /* Выбор рубрики на телефоне — на <details>, то есть без единой
+           строки JavaScript: раскрытие списка не должно зависеть от того,
+           доехала ли чужая библиотека. */
+        #cat-menu > summary { list-style: none; cursor: pointer; }
+        #cat-menu > summary::-webkit-details-marker { display: none; }
+        #cat-menu > summary::marker { content: ""; }
+        #cat-menu[open] > summary .cat-caret { transform: rotate(180deg); }
+        .cat-caret { transition: transform 0.2s ease; }
+        /* Подпись на кнопке телефона не должна раздувать шапку, и её ширина не
+           должна зависеть от длины названия рубрики. У «Исследований» кнопка
+           выходила на 135 пикселей против 106 у «Новостей», и правый край
+           «Telegram» уезжал за экран на 390. Замер поймал; на широком экране
+           этого не видно вовсе.
+
+           3.5rem, а не 4.5: с четырьмя с половиной не хватало ровно четырёх
+           пикселей. Теперь длина названия на ширину шапки не влияет никак. */
+        #cat-menu > summary > span {
+            max-width: 3.5rem; overflow: hidden;
+            text-overflow: ellipsis; white-space: nowrap;
+        }
+        #cat-menu .cat-item {
+            display: flex; align-items: center; gap: 0.625rem;
+            padding: 0.625rem 0.75rem; border-radius: 0.75rem;
+            font-family: "Space Mono", monospace; font-size: 11px;
+            font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase;
+            color: var(--text-muted); text-decoration: none;
+        }
+        #cat-menu .cat-item.active {
+            background: var(--text-main); color: var(--bg-color);
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased min-h-[100dvh] w-full flex flex-col relative">
+
+    <!-- Хедер -->
+    <header class="fixed top-0 w-full h-16 md:h-20 z-50 flex justify-between items-center px-4 md:px-8 glass-header transition-colors shrink-0 gap-4">
+        
+        <div class="flex items-center gap-4 shrink-0">
+            <!-- Кнопка Назад (вместо поиска в статье) -->
+            <a href="/" class="p-2 -ml-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-black dark:text-white">
+                <i data-lucide="arrow-left" class="w-5 h-5 md:w-6 md:h-6"></i>
+            </a>
+            
+            <!-- Логотип -->
+            <a href="/" class="flex items-center gap-3 shrink-0 no-underline group">
+                <div class="w-6 h-6 md:w-8 md:h-8 rounded-full bg-black dark:bg-white text-white dark:text-black flex items-center justify-center text-xs md:text-sm font-bold font-mono leading-none transition-transform group-hover:scale-105">
+                    i
+                </div>
+                <div class="font-sans font-semibold text-lg md:text-xl tracking-tight text-black dark:text-white leading-none mt-[2px] hidden sm:block">
+                    ДАТАИСТ
+                </div>
+            </a>
+        </div>
+        
+        <!-- Кнопки управления -->
+                    <div id="category-scroll" class="hidden sm:block flex-1 min-w-0 overflow-x-auto no-scrollbar">
+                <nav aria-label="Рубрики" class="flex flex-nowrap items-center gap-2 w-max mx-auto">
+                    <a href="/ru/?cat=all" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="all" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i><span>Все</span></a>
+                    <a href="/ru/?cat=learning" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="learning" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="graduation-cap" class="w-3.5 h-3.5 shrink-0"></i><span>Обучение</span></a>
+                    <a href="/ru/?cat=research" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="research" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="microscope" class="w-3.5 h-3.5 shrink-0"></i><span>Исследования</span></a>
+                    <a href="/ru/?cat=tech" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="tech" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="cpu" class="w-3.5 h-3.5 shrink-0"></i><span>Технологии</span></a>
+                    <a href="/ru/?cat=cases" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="cases" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="briefcase" class="w-3.5 h-3.5 shrink-0"></i><span>Кейсы</span></a>
+                    <a href="/ru/?cat=thoughts" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="thoughts" aria-current="page" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white active"><i data-lucide="brain" class="w-3.5 h-3.5 shrink-0"></i><span>Мысли</span></a>
+                    <a href="/ru/?cat=news" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="news" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="newspaper" class="w-3.5 h-3.5 shrink-0"></i><span>Новости</span></a>
+                </nav>
+            </div>
+<div class="flex items-center gap-2 md:gap-4 shrink-0">
+            <details id="cat-menu" class="sm:hidden relative">
+                <summary class="category-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-full font-mono text-[10px] font-bold tracking-tight uppercase text-black dark:text-white" aria-label="Выбрать рубрику">
+                    <i data-lucide="brain" class="w-3.5 h-3.5 shrink-0"></i>
+                    <span>Мысли</span>
+                    <i data-lucide="chevron-down" class="cat-caret w-3.5 h-3.5 shrink-0"></i>
+                </summary>
+                <div class="absolute right-0 top-full mt-2 w-56 p-2 rounded-2xl glass-panel flex flex-col gap-0.5 z-50">
+                    <a href="/ru/?cat=all" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="sparkles" class="w-4 h-4 shrink-0"></i><span>Все</span></a>
+                    <a href="/ru/?cat=learning" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="graduation-cap" class="w-4 h-4 shrink-0"></i><span>Обучение</span></a>
+                    <a href="/ru/?cat=research" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="microscope" class="w-4 h-4 shrink-0"></i><span>Исследования</span></a>
+                    <a href="/ru/?cat=tech" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="cpu" class="w-4 h-4 shrink-0"></i><span>Технологии</span></a>
+                    <a href="/ru/?cat=cases" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="briefcase" class="w-4 h-4 shrink-0"></i><span>Кейсы</span></a>
+                    <a href="/ru/?cat=thoughts" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" aria-current="page" class="cat-item active"><i data-lucide="brain" class="w-4 h-4 shrink-0"></i><span>Мысли</span></a>
+                    <a href="/ru/?cat=news" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="newspaper" class="w-4 h-4 shrink-0"></i><span>Новости</span></a>
+                </div>
+            </details>
+            <nav id="lang-switch" aria-label="Язык" class="flex items-center gap-1.5 md:gap-2 font-mono text-[11px] md:text-sm font-bold uppercase tracking-widest select-none"><span aria-current="true" class="text-black dark:text-white">RU</span><span aria-hidden="true" class="text-[var(--text-muted)] opacity-40">|</span><a href="/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dataist_lang','en')}catch(e){}" class="text-[var(--text-muted)] hover:text-black dark:hover:text-white transition-colors no-underline">EN</a></nav>
+                    <button id="theme-toggle" class="p-2 md:p-2.5 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-all text-black dark:text-white cursor-pointer" title="Сменить тему">
+                <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+            </button>
+            
+            <a href="https://t.me/+AXsoJ7OiMG4zMzFi" target="_blank" rel="noopener"
+               class="flex items-center gap-2 px-4 py-2 md:px-6 md:py-2.5 bg-black dark:bg-white text-white dark:text-black rounded-full transition-all text-[12px] md:text-sm font-sans font-medium hover:scale-105 active:scale-95">
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                <span class="hidden sm:inline">Telegram</span>
+            </a>
+        </div>
+    </header>
+    <script>
+        /* Растворение краёв ряда рубрик.
+
+           Отдельным блоком намеренно: в общем блоке внизу страницы первой
+           строкой идёт обращение к библиотеке иконок с unpkg.com, и если
+           она не ответила, весь тот блок не исполняется. Ряду рубрик до
+           этого дела быть не должно. */
+        (function () {
+            var el = document.getElementById('category-scroll');
+            if (!el) return;
+            var row = el.firstElementChild;
+            var RAMP = 48, MAX = 56;          // те же числа, что на витрине
+            var placed = false;
+
+            function update() {
+                var max = el.scrollWidth - el.clientWidth;
+                var w = function (v) {
+                    return max <= 8 ? 0
+                        : Math.round(Math.min(1, Math.max(0, v) / RAMP) * MAX);
+                };
+                el.style.setProperty('--fade-l', w(el.scrollLeft) + 'px');
+                el.style.setProperty('--fade-r', w(max - el.scrollLeft) + 'px');
+
+                if (!placed && max > 8) {
+                    placed = true;
+                    var active = el.querySelector('.category-btn.active');
+                    if (active) {
+                        /* Ровно настолько, чтобы текущая рубрика влезла, и
+                           ни пикселем больше: центрирование утаскивало ряд
+                           до упора и прятало «Все» за краем насовсем.
+                           Запас 64 шире растворения (56), иначе рубрика
+                           встаёт под маску и читается наполовину. */
+                        var pad = 64;
+                        var l = active.offsetLeft - pad;
+                        var r = active.offsetLeft + active.offsetWidth + pad;
+                        if (r > el.scrollLeft + el.clientWidth) el.scrollLeft = r - el.clientWidth;
+                        else if (l < el.scrollLeft) el.scrollLeft = Math.max(0, l);
+                        max = el.scrollWidth - el.clientWidth;
+                        el.style.setProperty('--fade-l', w(el.scrollLeft) + 'px');
+                        el.style.setProperty('--fade-r', w(max - el.scrollLeft) + 'px');
+                    }
+                }
+            }
+
+            el.addEventListener('scroll', update, { passive: true });
+            window.addEventListener('resize', update);
+
+            /* Главное. Ряд меняет ширину ПОСЛЕ первого замера: `<i
+               data-lucide>` превращается в svg, когда догрузится библиотека
+               иконок, и рубрики раздаются. Разовый замер этого не ловит —
+               край резался насухо. Наблюдатель ловит любое изменение
+               размера, чем бы оно ни было вызвано. */
+            if (window.ResizeObserver && row) new ResizeObserver(update).observe(row);
+            window.addEventListener('load', update);
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
+
+            update();
+        })();
+
+        /* Меню рубрик на телефоне закрывается нажатием мимо него.
+           Раскрытие держится на <details> и работает без скрипта; это лишь
+           удобство — не сработает, меню закроется повторным нажатием. */
+        (function () {
+            var menu = document.getElementById('cat-menu');
+            if (!menu) return;
+            document.addEventListener('click', function (e) {
+                if (menu.open && !menu.contains(e.target)) menu.open = false;
+            });
+        })();
+    </script>
+
+
+    <!-- Основной контейнер статьи -->
+    <main class="pt-28 md:pt-36 pb-10 px-4 md:px-8 w-full max-w-4xl mx-auto relative z-30">
+        <article class="w-full flex flex-col relative">
+
+            <!-- ОБЛОЖКА СТАТЬИ -->
+            <header class="text-center mb-6 md:mb-10 fade-in">
+
+                <!-- Тег категории -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 rounded-full border border-black/10 dark:border-white/20 text-black dark:text-white text-xs font-mono font-bold tracking-widest uppercase bg-black/5 dark:bg-white/5">
+                    <i data-lucide="lightbulb" class="w-3.5 h-3.5"></i>
+                    <span>Мысли</span>
+                </div>
+
+                <!-- Заголовок -->
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-[4.5rem] font-sans font-bold tracking-tighter mb-6 leading-[1.05] text-black dark:text-white">
+                    AI-First и AI-Native<br>
+                    <span class="text-xl sm:text-2xl md:text-3xl lg:text-4xl text-apple-textMutedLight dark:text-apple-textMutedDark font-medium tracking-tight block mt-6">— да что это такое на самом деле?</span>
+                </h1>
+
+                <!-- Главная обложка -->
+                <div class="w-full rounded-2xl md:rounded-3xl border border-black/5 dark:border-white/10 shadow-apple dark:shadow-apple-dark overflow-hidden mt-10 md:mt-14 mb-4 md:mb-8">
+                    <img src="https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/cover.jpg"
+                         alt="AI-First: человек контролирует работу оранжевого робота. AI-Native: большой оранжевый робот как основа предложения."
+                         width="1672" height="941"
+                         class="w-full h-auto object-cover">
+                </div>
+            </header>
+
+            <!-- КОНТЕНТ СТАТЬИ -->
+            <div class="max-w-3xl mx-auto w-full">
+
+                <!-- Лид / Вступление -->
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-2 mb-12 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    Можно внедрить сто ИИ-агентов, ускорить каждого сотрудника и при этом не сделать компанию быстрее. Потому что компания — не сумма индивидуальных задач, а цепочка процессов, решений и ответственности.
+                </p>
+
+                <p class="article-p fade-in">
+                    Я много лет занимаюсь внедрением ИИ в бизнес и регулярно сталкиваюсь с одной проблемой. Компании покупают новые инструменты, запускают прототипы, обучают сотрудников, но продолжают работать по-старому. Меняются технологии, а не организация работы.
+                </p>
+                <p class="article-p fade-in">
+                    В одном из проектов я занимался <a href="https://dataist.ai/cases/ai-native-dev-250/" class="article-link">ИИ-трансформацией разработки</a> международной финтех-компании, где работали около 500 инженеров. Устаревшие системы, миграция банковского ядра, сложные интеграции, регуляторные требования и огромное количество зависимостей между командами. Просто раздать разработчикам ИИ-агентов для написания кода означало бы ускорить написание кода, но оставить нетронутыми проблемы с требованиями, тестированием, согласованиями и выпусками.
+                </p>
+
+                <div class="glass-panel p-6 md:p-8 rounded-2xl text-center my-10 fade-in">
+                    <p class="font-sans font-bold text-lg md:text-xl m-0 leading-relaxed text-black dark:text-white quote">
+                        💡 Если автоматизировать хаос, получится автоматизированный хаос.
+                    </p>
+                </div>
+
+                <p class="article-p fade-in">
+                    Поэтому предлагаю смотреть на ИИ не через количество внедрённых инструментов, а через четыре уровня: <strong>AI-Enabled, AI-Driven, AI-First и AI-Native</strong>. Они помогают понять, кто выполняет работу, насколько самостоятельна система и где именно создаётся ценность.
+                </p>
+
+                <!-- Четыре уровня -->
+                <h2 class="article-h2 fade-in">От помощника до основы бизнеса</h2>
+                <p class="article-p fade-in">
+                    Возьмём один пример — маркетинговое агентство. Клиент хочет исследовать рынок, разработать стратегию, запустить рекламу и привлечь покупателей. Посмотрим, что меняется на каждом уровне.
+                </p>
+
+                <h3 class="article-h3 fade-in">AI-Enabled: человек работает с ИИ</h3>
+                <p class="article-p fade-in">
+                    Маркетолог использует ChatGPT, дизайнер — генератор изображений, аналитик — ИИ для работы с таблицами. Каждый делает свою работу быстрее. Но контекст собирается вручную, а результаты по-прежнему передаются между сотрудниками. Если исследование готово за десять минут, а дизайнер приступит к работе завтра, общий процесс почти не ускорится.
+                </p>
+                <p class="article-p fade-in font-medium border-l-2 border-black dark:border-white pl-5 md:pl-8 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    <strong class="text-black dark:text-white">AI-Enabled</strong> — ИИ помогает выполнять отдельные задачи, не меняя саму организацию бизнеса.
+                </p>
+
+                <h3 class="article-h3 fade-in">AI-Driven: ИИ анализирует и рекомендует</h3>
+                <p class="article-p fade-in">
+                    Агентство подключает модели к системе учёта клиентов, рекламным кабинетам и аналитике. Система прогнозирует конверсии, рекомендует бюджеты, выявляет неэффективные кампании и автоматизирует отдельные действия. ИИ становится частью процессов, но человек по-прежнему координирует основные решения и исполнение.
+                </p>
+                <p class="article-p fade-in font-medium border-l-2 border-black dark:border-white pl-5 md:pl-8 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    <strong class="text-black dark:text-white">AI-Driven</strong> — ИИ помогает компании принимать решения и частично автоматизировать процессы.
+                </p>
+
+                <h3 class="article-h3 fade-in">AI-First: ИИ выполняет работу по умолчанию</h3>
+                <p class="article-p fade-in">
+                    Теперь агенты получают запрос клиента, собирают данные, изучают конкурентов, разрабатывают кампании, готовят материалы и выполняют разрешённые действия через интеграции. Люди устанавливают цели, ограничения, управляют качеством и подключаются к сложным ситуациям.
+                </p>
+                <p class="article-p fade-in">
+                    Это уже не ускорение отдельных сотрудников, а перестройка операционной модели.
+                </p>
+                <p class="article-p fade-in">
+                    И это <strong>изменение способа мышления</strong>. В AI-First компании сотрудник первым делом думает не о том, как сделать работу, а о том, как делегировать её ИИ.
+                </p>
+                <p class="article-p fade-in font-medium border-l-2 border-black dark:border-white pl-5 md:pl-8 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    <strong class="text-black dark:text-white">AI-First</strong> — компания, где ИИ становится основным исполнителем стандартной операционной работы, а человек управляет интеллектуальной системой.
+                </p>
+
+                <h3 class="article-h3 fade-in">AI-Native: ИИ — основа самой ценности</h3>
+                <p class="article-p fade-in">
+                    Следующий шаг: агентство превращает свою экспертизу в платформу. Клиент самостоятельно подключает данные, задаёт цели и получает результат через ИИ-систему. ИИ не просто помогает специалистам агентства: именно его способности определяют, что компания предлагает рынку.
+                </p>
+                <p class="article-p fade-in font-medium border-l-2 border-black dark:border-white pl-5 md:pl-8 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    <strong class="text-black dark:text-white">AI-Native</strong> — бизнес, у которого ИИ составляет фундамент ценностного предложения. Без него основная функция продукта или услуги становится невозможной либо принципиально другой.
+                </p>
+
+                <!-- Сравнение четырёх уровней -->
+                <h3 class="article-h3 fade-in">Сравнение четырёх типов ИИ-компаний</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 my-8 fade-in">
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <span class="overline">01 · ИИ помогает</span>
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">🔧 AI-Enabled</h4>
+                        <dl class="kv">
+                            <div><dt>Кто делает работу</dt><dd>Сотрудники с ИИ-инструментами</dd></div>
+                            <div><dt>Роль человека</dt><dd>Непосредственный исполнитель</dd></div>
+                            <div><dt>Что меняется</dt><dd>Скорость отдельных задач</dd></div>
+                        </dl>
+                    </div>
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <span class="overline">02 · ИИ рекомендует</span>
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">📊 AI-Driven</h4>
+                        <dl class="kv">
+                            <div><dt>Кто делает работу</dt><dd>Сотрудники + модели в процессах</dd></div>
+                            <div><dt>Роль человека</dt><dd>Принимает ключевые решения</dd></div>
+                            <div><dt>Что меняется</dt><dd>Качество анализа и решений</dd></div>
+                        </dl>
+                    </div>
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <span class="overline">03 · ИИ исполняет</span>
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">🤖 AI-First</h4>
+                        <dl class="kv">
+                            <div><dt>Кто делает работу</dt><dd>Агенты выполняют стандартные операции</dd></div>
+                            <div><dt>Роль человека</dt><dd>Оператор, архитектор, контролёр</dd></div>
+                            <div><dt>Что меняется</dt><dd>Операционная модель компании</dd></div>
+                        </dl>
+                    </div>
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <span class="overline">04 · ИИ создаёт ценность</span>
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">🚀 AI-Native</h4>
+                        <dl class="kv">
+                            <div><dt>Кто делает работу</dt><dd>ИИ определяет ключевую клиентскую функцию</dd></div>
+                            <div><dt>Роль человека</dt><dd>Создатель системы и ответственный за результат</dd></div>
+                            <div><dt>Что меняется</dt><dd>Само ценностное предложение</dd></div>
+                        </dl>
+                    </div>
+                </div>
+
+                <!-- Главное различие -->
+                <h3 class="article-h3 fade-in">Главное различие: работа компании или ценность для клиента?</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 my-8 fade-in">
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <span class="overline">AI-First · выполнение работы</span>
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">Кто выполняет работу?</h4>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm md:text-base leading-relaxed mb-4">ИИ становится основным исполнителем стандартных процессов, человек задаёт цели, ограничения и контроль.</p>
+                        <p class="flow-line">Клиент&nbsp;→ Компания&nbsp;+&nbsp;ИИ&nbsp;→ Результат</p>
+                    </div>
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <span class="overline">AI-Native · ценность для клиента</span>
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">Без чего ценность невозможна?</h4>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm md:text-base leading-relaxed mb-4">Возможности ИИ составляют саму основу предложения: продукт или услуга принципиально зависят от интеллекта.</p>
+                        <p class="flow-line">Клиент&nbsp;→ ИИ-продукт&nbsp;→ Результат</p>
+                    </div>
+                </div>
+
+                <figure class="article-figure fade-in">
+                    <div class="apple-img">
+                        <img src="https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/fig_4.jpeg" alt="Мем с тремя Человеками-пауками, которые указывают друг на друга. Подписи: AI-First, AI-Driven и AI-Native." width="3050" height="1376" loading="lazy" decoding="async" class="w-full h-auto">
+                    </div>
+                    <figcaption class="article-caption">Со стороны всё это иногда выглядит одинаково. Поэтому без критериев роли ИИ и создаваемой ценности термины легко спутать.</figcaption>
+                </figure>
+
+                <div class="glass-panel p-6 md:p-8 rounded-2xl text-center my-10 fade-in">
+                    <p class="font-sans font-bold text-lg md:text-xl m-0 leading-relaxed text-black dark:text-white quote">
+                        💡 AI-First меняет способ выполнения работы.<br><span class="text-apple-textMutedLight dark:text-apple-textMutedDark">AI-Native меняет сам способ создания ценности.</span>
+                    </p>
+                </div>
+
+                <!-- Услуга или продукт -->
+                <h2 class="article-h2 fade-in">Услуга или продукт? Вопрос не в наличии человека</h2>
+                <p class="article-p fade-in">
+                    В примере агентства AI-First выглядит как автоматизированная услуга, а AI-Native — как самостоятельный продукт. Но это не универсальное правило.
+                </p>
+                <p class="article-p fade-in">
+                    Согласно <a href="https://www.christenseninstitute.org/theory/jobs-to-be-done/" target="_blank" rel="noopener" class="article-link">методологии Jobs-To-Be-Done</a>, люди покупают продукты и заказывают услуги, чтобы решить конкретную задачу. Бизнес-стратегию можно получить у консультанта или через ИИ-систему. В обоих случаях клиенту нужен результат, хотя способ выполнения работы различается.
+                </p>
+                <p class="article-p fade-in">
+                    Услуга может предоставляться автоматически, а программный продукт — требовать участия человека. Программы также можно продавать по подписке. Поэтому правило «услуга — это человек, продукт — это автономность» не подходит для определения уровня ИИ-зрелости.
+                </p>
+                <p class="article-p fade-in">
+                    Появляется и модель <a href="https://www.gartner.com/en/documents/6294015" target="_blank" rel="noopener" class="article-link">«услуга как программная система», которую описывает Гартнер</a>: компания коммерциализирует выполнение бизнес-задачи ИИ-системой, продавая результат, а не только лицензию на инструмент.
+                </p>
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-6 mb-6 text-apple-textMutedLight dark:text-apple-textMutedDark quote">
+                    💡 Клиенту не нужен ИИ-агент. Клиенту нужна выполненная работа.
+                </p>
+                <p class="article-p fade-in">
+                    AI-Native не означает компанию без людей. ИИ может быть фундаментом медицинского продукта, но врач сохраняет ответственность за решение. Главное — что ценность такого продукта принципиально опирается на возможности ИИ.
+                </p>
+
+                <figure class="article-figure narrow fade-in">
+                    <div class="apple-img">
+                        <img src="https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/fig_3.jpg" alt="Комикс: директора требуют ИИ немедленно, но не знают, для чего именно он им нужен." width="736" height="1116" loading="lazy" decoding="async" class="w-full h-auto">
+                    </div>
+                    <figcaption class="article-caption">— Нам срочно нужен ИИ! — Для чего?<br>— Пока не знаем. Но нужен прямо сейчас.</figcaption>
+                </figure>
+
+                <!-- Эмпирические данные -->
+                <h2 class="article-h2 fade-in">Одинаковые инструменты. Разный результат.</h2>
+                <p class="article-p fade-in">
+                    В марте 2026 года исследователи из Гарварда представили работу <a href="https://www.insead.edu/faculty-research/publications/working-papers/mapping-ai-production-a-field-experiment-firm" target="_blank" rel="noopener" class="article-link"><em>«Как встроить ИИ в работу компаний: полевой эксперимент»</em></a>.
+                </p>
+                <p class="article-p fade-in">
+                    В эксперименте участвовали 515 новых компаний. Все получали техническое обучение, доступ к моделям и оплаченным средствам для их использования. Но одной группе дополнительно показывали реальные примеры того, как компании перестраивают продукты и процессы вокруг ИИ.
+                </p>
+                <p class="article-p fade-in">
+                    Эта группа находила больше вариантов применения ИИ, выполняла больше задач и чаще приобретала платящих клиентов. При этом потребность во внешнем капитале снижалась, а заявленный спрос на сотрудников существенно не менялся.
+                </p>
+
+                <div class="my-10 fade-in">
+                    <div class="stat-grid">
+                        <div class="glass-panel"><span class="stat-value">44%</span><span class="stat-label">больше обнаруженных применений ИИ</span></div>
+                        <div class="glass-panel"><span class="stat-value">12%</span><span class="stat-label">больше завершённых задач</span></div>
+                        <div class="glass-panel"><span class="stat-value">+11 п.п.</span><span class="stat-label">вероятность привлечь платящих клиентов</span></div>
+                        <div class="glass-panel"><span class="stat-value">1,9×</span><span class="stat-label">средняя выручка в эксперименте</span></div>
+                    </div>
+                    <p class="article-caption">
+                        Результаты рандомизированного краткосрочного эксперимента в молодых компаниях. Оценка эффекта для выручки имеет более слабую статистическую значимость.
+                    </p>
+                </div>
+
+                <p class="article-p fade-in">
+                    Авторы назвали ключевое ограничение <strong>проблемой поиска применений ИИ</strong>: компаниям трудно обнаружить, <em>где именно</em> ИИ создаёт ценность и <em>как</em> перестроить под него взаимосвязанные процессы. Доступ к моделям ещё не означает умения использовать их в нужном месте.
+                </p>
+                <p class="article-p fade-in">
+                    Например, разработчик стал писать код вдвое быстрее. Но требования согласуются неделями, тестирование выполняется вручную, а выпуск зависит от нескольких команд. Ускорился один этап, но ограничение просто переместилось в другое место.
+                </p>
+
+                <div class="glass-panel p-6 md:p-8 rounded-2xl text-center my-10 fade-in">
+                    <p class="font-sans font-bold text-lg md:text-xl m-0 leading-relaxed text-black dark:text-white quote">
+                        💡 Можно увеличить производительность каждого сотрудника и не увеличить производительность компании.
+                    </p>
+                </div>
+
+                <!-- От задачи к процессу -->
+                <div class="glass-panel p-6 md:p-8 rounded-2xl text-center my-10 fade-in">
+                    <h4 class="font-bold text-lg mb-6 text-black dark:text-white">От автоматизации задачи к сквозному процессу</h4>
+                    <span class="overline">Локальное улучшение</span>
+                    <div class="flow pipeline justify-center mb-8">
+                        <span class="flow-step accent">💻 Написать код<small>ИИ быстрее</small></span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-step">📝 Согласовать<small>ручная очередь</small></span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-step">🧪 Тестировать<small>ручная работа</small></span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-step">🚀 Выпустить<small>ожидание</small></span>
+                    </div>
+                    <span class="overline">AI-First — редизайн всего процесса</span>
+                    <div class="flow pipeline justify-center">
+                        <span class="flow-step accent">🎯 Цель + контекст<small>спецификация</small></span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-step accent">🤖 Агенты<small>код + тесты</small></span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-step accent">✅ Проверки<small>качество + риск</small></span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-step accent">📦 Результат<small>и обратная связь</small></span>
+                    </div>
+                </div>
+
+                <!-- Перестройка процессов -->
+                <h2 class="article-h2 fade-in">Главное — не больше агентов, а другая работа</h2>
+                <p class="article-p fade-in">
+                    В июне 2026 года BCG опубликовала материал <a href="https://www.bcg.com/publications/2026/reinventing-the-operating-system-of-work-with-ai" target="_blank" rel="noopener" class="article-link"><em>«Как перестроить операционную систему работы вокруг ИИ»</em></a>. Основной вывод: компании получают наибольший эффект, когда перестраивают сквозные процессы, а не просто добавляют ИИ поверх прежней организации.
+                </p>
+                <p class="article-p fade-in">
+                    BCG приводит пример европейского банка, который внедрил OpsAI Agent в розничное кредитование. Система распознаёт документы, извлекает и сверяет данные, проводит проверки и проверяет договоры. Изменился не отдельный инструмент специалиста, а способ прохождения заявки через всю операционную цепочку.
+                </p>
+
+                <div class="my-10 fade-in">
+                    <div class="stat-grid">
+                        <div class="glass-panel"><span class="stat-value">&gt;90%</span><span class="stat-label">сквозная автоматизация потребительских кредитов</span></div>
+                        <div class="glass-panel"><span class="stat-value">&gt;70%</span><span class="stat-label">сквозная автоматизация ипотечных заявок</span></div>
+                        <div class="glass-panel"><span class="stat-value">&gt;50%</span><span class="stat-label">прирост производительности процессов кредитования</span></div>
+                        <div class="glass-panel"><span class="stat-value">Сквозное</span><span class="stat-label">изменение всей цепочки, а не только отдельных задач</span></div>
+                    </div>
+                    <p class="article-caption">
+                        Данные о конкретном внедрении, приведённые BCG.
+                    </p>
+                </div>
+
+                <p class="article-p fade-in">
+                    Банк продолжает предоставлять традиционные финансовые услуги. Он не обязан становиться AI-Native, чтобы радикально изменить исполнение. Это хороший пример <strong>AI-First трансформации</strong>.
+                </p>
+                <p class="article-p fade-in">
+                    Человек здесь не исчезает. Он определяет цели, ограничения, контролирует качество и принимает критические решения. Но ему больше не нужно вручную соединять все этапы процесса.
+                </p>
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-6 mb-6 text-apple-textMutedLight dark:text-apple-textMutedDark quote">
+                    💡 AI-First начинается там, где мы перестаём автоматизировать действия сотрудников и начинаем перепроектировать работу всей компании.
+                </p>
+
+                <!-- Работа и ценность -->
+                <h2 class="article-h2 fade-in">Почему AI-Native — не просто следующий процент автоматизации</h2>
+                <p class="article-p fade-in">
+                    В исследовании <a href="https://www.insead.edu/faculty-research/publications/working-papers/ai-native-firms" target="_blank" rel="noopener" class="article-link"><em>«Компании, построенные вокруг ИИ»</em></a> исследователи описывают два канала влияния ИИ на компанию.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 my-8 fade-in">
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <div class="flow-emoji mb-4" aria-hidden="true">👤 → 🤖 → 📦</div>
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">Изменение внутренних процессов</h4>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm md:text-base leading-relaxed">ИИ меняет внутреннюю работу сотрудников: анализ, разработку, продажи, поддержку, управление. Компания иначе производит результат.</p>
+                    </div>
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <div class="flow-emoji mb-4" aria-hidden="true">👤 → 🧠 → ✨</div>
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">Изменение клиентского предложения</h4>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm md:text-base leading-relaxed">ИИ встраивается в то, что компания продаёт клиенту. Например, Gamma позволяет создавать презентации непосредственно через ИИ-систему, а не заказывать каждую презентацию у команды специалистов. Клиент получает саму интеллектуальную возможность.</p>
+                    </div>
+                </div>
+
+                <p class="article-p fade-in">
+                    В выборке исследователей AI-native новые компании Y Combinator имели примерно на <a href="https://www.insead.edu/faculty-research/publications/working-papers/ai-native-firms" target="_blank" rel="noopener" class="article-link">25% меньше сотрудников</a>, чем сопоставимые молодые компании, при сопоставимых оценках стоимости бизнеса. Это статистическая связь, а не обещание, что внедрение ИИ сократит штат на четверть.
+                </p>
+                <p class="article-p fade-in">
+                    Но главное наблюдение сильнее цифр: организационные различия объясняются не только применением ИИ-инструментов сотрудниками, но и тем, что интеллектуальная работа переносится в сам продукт.
+                </p>
+                <p class="article-p fade-in">
+                    Но AI-Native не обязан устранять человека из каждого решения. Важнее то, что <a href="https://online.hbs.edu/blog/post/ai-native" target="_blank" rel="noopener" class="article-link">в определении Гарвардской школы бизнеса</a> сам бизнес и его ценностное предложение проектируются вокруг ИИ. Поэтому AI-Native компания может одновременно быть AI-First по своей внутренней организации.
+                </p>
+
+                <!-- Глубина и ширина -->
+                <h2 class="article-h2 fade-in">Два измерения: глубина и ширина</h2>
+                <p class="article-p fade-in">
+                    Чтобы не спорить бесконечно о названиях, я предлагаю смотреть на два измерения интеграции ИИ в бизнес.
+                </p>
+
+                <h3 class="article-h3 fade-in">Глубина интеграции</h3>
+                <p class="article-p fade-in">
+                    Глубина показывает, какую роль ИИ играет в работе: помогает человеку, анализирует и рекомендует, самостоятельно выполняет задачи, управляет сквозными процессами или становится фундаментом самого ценностного предложения. <strong>Автономность входит в глубину</strong>, а не образует третью независимую ось.
+                </p>
+                <p class="article-p fade-in">
+                    При этом автоматизация и автономность не равны. Программа может автоматически отправить тысячу писем и не принимать никаких самостоятельных решений. Агент способен исследовать ситуацию, выбрать инструмент, скорректировать план и завершить задачу.
+                </p>
+
+                <h3 class="article-h3 fade-in">Ширина интеграции</h3>
+                <p class="article-p fade-in">
+                    Ширина показывает, какую долю значимых процессов охватывает ИИ: отдельные задачи, бизнес-функции или всю клиентскую цепочку. При этом автоматизация бухгалтерии не должна иметь тот же вес, что автоматизация функции, ради которой клиент покупает продукт.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому для AI-Native особенно важен охват <em>основной задачи клиента</em>. Молодая компания может решить одну ключевую задачу клиента с помощью ИИ и быть AI-Native, даже если её кадровый учёт остаётся ручным.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 my-8 fade-in">
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <span class="overline">01 · Глубина</span>
+                        <h4 class="font-bold text-lg mb-4 text-black dark:text-white">Что ИИ делает и насколько самостоятельно?</h4>
+                        <ol class="steps mb-4">
+                            <li><b>1</b>Помогает человеку</li>
+                            <li><b>2</b>Выполняет задачи и рекомендует</li>
+                            <li><b>3</b>Автономно ведёт процессы</li>
+                            <li class="accent"><b>4</b>Основа клиентской ценности</li>
+                        </ol>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm leading-relaxed">Автономность входит в глубину. На уровне 4 важно не просто исполнение, но и фундаментальная роль ИИ в продукте или услуге.</p>
+                    </div>
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <span class="overline">02 · Ширина</span>
+                        <h4 class="font-bold text-lg mb-4 text-black dark:text-white">Какую часть значимой работы охватывает ИИ?</h4>
+                        <ol class="steps mb-4">
+                            <li><b>1</b>Отдельные задачи</li>
+                            <li><b>2</b>Бизнес-функции</li>
+                            <li><b>3</b>Бизнес-процессы</li>
+                            <li class="accent"><b>4</b>Ключевая цепочка ценности</li>
+                        </ol>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm leading-relaxed">Ширину считаем с учётом значимости процессов для клиента, а не числа автоматизированных отделов.</p>
+                    </div>
+                </div>
+
+                <p class="article-p fade-in font-bold text-lg mb-4">Как четыре уровня выглядят в этих двух измерениях:</p>
+                <div class="space-y-3 my-6 fade-in">
+                    <div class="list-card">
+                        <span class="list-emoji" aria-hidden="true">🔧</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">AI-Enabled</strong> — ИИ помогает отдельным сотрудникам. Роль человека в основной работе не меняется.</span>
+                    </div>
+                    <div class="list-card">
+                        <span class="list-emoji" aria-hidden="true">📊</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">AI-Driven</strong> — ИИ уже встроен в процессы, выполняет отдельные задачи, анализирует и предлагает решения.</span>
+                    </div>
+                    <div class="list-card">
+                        <span class="list-emoji" aria-hidden="true">🤖</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">AI-First</strong> — ИИ выполняет значительную часть ключевой операционной работы. Важно качество сквозного исполнения, а не просто число агентов.</span>
+                    </div>
+                    <div class="list-card">
+                        <span class="list-emoji" aria-hidden="true">🚀</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">AI-Native</strong> — ИИ является фундаментом предложения клиенту — качественное условие, а не просто автоматизация всех отделов.</span>
+                    </div>
+                </div>
+
+                <p class="article-p fade-in">
+                    Глубина и ширина описывают фактическую интеграцию. Но важно не выдавать их за обязательную историю развития каждого бизнеса. Компания AI-Native может возникнуть сразу. А крупная AI-First компания может быть операционно более зрелой, чем молодая компания, хотя её продукт не основан на ИИ.
+                </p>
+
+                <!-- Метрики зрелости -->
+                <h2 class="article-h2 fade-in">Как понять, насколько автономен бизнес</h2>
+                <p class="article-p fade-in">
+                    Представим, что система автоматически обработала девяносто клиентских запросов из ста. Но двадцать результатов оказались ошибочными и потребовали переделки. Можно ли заявить о 90% автономности? Только если считать попытки, а не успешное завершение работы.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому я предлагаю измерять не количество автоматических действий, а результат всей цепочки.
+                </p>
+
+                <h3 class="article-h3 fade-in">Пять показателей реальной автономности</h3>
+                <div class="space-y-3 my-6 fade-in">
+                    <div class="list-card">
+                        <i data-lucide="circle-check" class="w-5 h-5 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Доля успешно завершённых запросов.</strong> Доля стандартных запросов, успешно завершённых без обязательного участия сотрудника поставщика.</span>
+                    </div>
+                    <div class="list-card">
+                        <i data-lucide="timer" class="w-5 h-5 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Трудозатраты на один результат.</strong> Сколько минут человеческого труда необходимо на один качественный результат.</span>
+                    </div>
+                    <div class="list-card">
+                        <i data-lucide="clock" class="w-5 h-5 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Полное время процесса.</strong> Время от запроса до результата, включая ожидания, согласования и исправления.</span>
+                    </div>
+                    <div class="list-card">
+                        <i data-lucide="shield-check" class="w-5 h-5 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Качество результата.</strong> Доля результатов, соответствующих критериям качества, надёжности и безопасности.</span>
+                    </div>
+                    <div class="list-card">
+                        <i data-lucide="wallet" class="w-5 h-5 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Стоимость и бизнес-результат.</strong> Полная стоимость исполнения, а также влияние на выручку, маржу, конверсию и удержание клиентов.</span>
+                    </div>
+                </div>
+
+                <p class="article-p fade-in mt-8">
+                    Для финансовых, медицинских и других высокорисковых решений участие человека может быть обязательным. Это элемент правильно построенного управления рисками.
+                </p>
+
+                <!-- Практика трансформации -->
+                <h2 class="article-h2 fade-in">Как перейти к AI-First на практике</h2>
+                <p class="article-p fade-in">
+                    В моей методологии трансформация начинается с диагностики. Нельзя просто купить агентную платформу и ожидать, что она исправит разрозненные данные, неправильные роли и непрозрачные процессы.
+                </p>
+                <p class="article-p fade-in">
+                    <strong>Первый шаг — Индекс ИИ-зрелости.</strong> Я оцениваю семь направлений организации по пяти критериям каждое — всего 35 критериев: стратегия и управление, люди и культура, инфраструктура, данные, модели, внедрение ИИ, исследования и разработки.
+                </p>
+                <p class="article-p fade-in">
+                    Это показывает, где находится ограничение. Иногда компания имеет отличные модели, но не может предоставить агентам нужный контекст. Иногда технически всё работает, но руководство не определило, кто отвечает за решения и риски.
+                </p>
+
+                <figure class="article-figure narrow fade-in">
+                    <div class="apple-img">
+                        <img src="https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/fig_1.jpeg" alt="Иллюстрация: большой замок AI First на разваливающемся фундаменте и маленький дом Data First на прочном основании." width="447" height="447" loading="lazy" decoding="async" class="w-full h-auto">
+                    </div>
+                    <figcaption class="article-caption">Можно построить целый замок из ИИ-агентов.<br>Но если фундамент из данных держится на честном слове, долго он не простоит.</figcaption>
+                </figure>
+
+                <h3 class="article-h3 fade-in">Семь направлений индекса ИИ-зрелости</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 my-6 fade-in">
+                    <div class="list-card center top-level md:col-span-2"><span class="list-emoji" aria-hidden="true">🎯</span><span class="text-base md:text-lg text-black/85 dark:text-white/85">Стратегия и управление</span></div>
+                    <div class="list-card center"><span class="list-emoji" aria-hidden="true">👥</span><span class="text-base md:text-lg text-black/85 dark:text-white/85">Люди и культура</span></div>
+                    <div class="list-card center"><span class="list-emoji" aria-hidden="true">🏗️</span><span class="text-base md:text-lg text-black/85 dark:text-white/85">Инфраструктура</span></div>
+                    <div class="list-card center"><span class="list-emoji" aria-hidden="true">🗂️</span><span class="text-base md:text-lg text-black/85 dark:text-white/85">Данные</span></div>
+                    <div class="list-card center"><span class="list-emoji" aria-hidden="true">🧠</span><span class="text-base md:text-lg text-black/85 dark:text-white/85">Модели</span></div>
+                    <div class="list-card center"><span class="list-emoji" aria-hidden="true">🤖</span><span class="text-base md:text-lg text-black/85 dark:text-white/85">Внедрение ИИ</span></div>
+                    <div class="list-card center"><span class="list-emoji" aria-hidden="true">🔬</span><span class="text-base md:text-lg text-black/85 dark:text-white/85">Исследования и разработки</span></div>
+                </div>
+
+                <p class="article-p fade-in mt-8">
+                    <strong>Второй шаг — аудит процессов.</strong> Сотрудники рассказывают, как выполняют работу, а анализ журналов событий показывает, как задачи действительно движутся между системами. Мы собираем текущую схему работы, находим задержки, повторения, ручные переходы и исключения.
+                </p>
+                <p class="article-p fade-in">
+                    <strong>Третий шаг — проектирование целевой схемы работы.</strong> Не переносим старый процесс в ИИ один к одному, а задаёмся вопросом, как должна выглядеть вся цепочка, если часть работы выполняется агентами. Убираем лишние согласования, связываем данные, определяем правила исполнения.
+                </p>
+                <p class="article-p fade-in">
+                    <strong>Четвёртый шаг — прототипы и проверка эффекта.</strong> Выбираем один-два значимых процесса, измеряем скорость, стоимость и качество, а затем масштабируем удачные решения.
+                </p>
+                <p class="article-p fade-in">
+                    <strong>Пятый шаг — обучение людей.</strong> Инженер по автоматизации с ИИ проектирует и автоматизирует процессы, оператор ИИ-агентов управляет агентами, архитектор ИИ-системы отвечает за архитектуру системы. Руководители учатся контролировать не только людей, но и интеллектуальных исполнителей.
+                </p>
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-6 mb-6 text-apple-textMutedLight dark:text-apple-textMutedDark quote">
+                    💡 ИИ-агент без контекста, доступов, проверок и понятного результата<br>— не сотрудник, а ещё один источник ошибок.
+                </p>
+
+                <!-- Операционная ИИ-система -->
+                <h2 class="article-h2 fade-in">Когда агенты становятся единой системой</h2>
+                <p class="article-p fade-in">
+                    Один агент работает с почтой, другой — с системой учёта клиентов, третий — с документами, четвёртый — с аналитикой. Если у каждого своя память и отдельные процессы, сотрудник снова вынужден связывать их вручную.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому я рассматриваю AI-First компанию как единую операционную ИИ-систему. Она соединяет знания компании, данные, задачи, агентов, инструменты и метрики в замкнутый цикл.
+                </p>
+
+                <div class="glass-panel p-6 md:p-10 rounded-[2rem] text-center my-12 relative overflow-hidden fade-in">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-black dark:bg-white opacity-90"></div>
+                    <div class="font-mono text-3xl md:text-5xl font-black mb-8 tracking-widest text-black dark:text-white">
+                        ИИ-СИСТЕМА
+                    </div>
+                    <div class="flow os-chips mb-8">
+                        <span class="flow-step">🧠 Память</span><span class="flow-step">🗂️ Данные</span><span class="flow-step">📋 Задачи</span><span class="flow-step">🤖 Агенты</span><span class="flow-step">🛠️ Инструменты</span><span class="flow-step">📊 Метрики</span>
+                    </div>
+                    <p class="font-mono text-sm md:text-base text-black dark:text-white mb-4">Данные → контекст → решение → действие → результат → обновление данных</p>
+                    <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm md:text-base leading-relaxed m-0">Человек управляет целями, полномочиями и качеством.</p>
+                </div>
+
+                <p class="article-p fade-in">
+                    Новый клиент оставляет запрос. Система находит его историю, анализирует условия, выбирает действия и выполняет их в установленных пределах. Если возникает нестандартная ситуация, человек получает задачу вместе с контекстом и вариантами решения. Результат сохраняется в общей памяти.
+                </p>
+                <p class="article-p fade-in">
+                    Так сотрудники перестают вручную перемещать информацию между десятками инструментов. Их роль смещается к проектированию процессов, управлению агентами и ответственности за результат.
+                </p>
+
+                <figure class="article-figure medium fade-in">
+                    <div class="apple-img">
+                        <img src="https://dataist.ai/thoughts/ai-driven-vs-ai-native-ru/fig_2.jpg" alt="Комикс: начальник сидит, пока другие тянут тележку; лидер тянет вместе с командой; назначенный AI-Native лидер тянет тележку с директором." width="1106" height="1422" loading="lazy" decoding="async" class="w-full h-auto">
+                    </div>
+                    <figcaption class="article-caption">Когда объявили AI-Native, а вместо перестройки процессов просто назначили человека, который теперь тащит всё.</figcaption>
+                </figure>
+
+                <!-- Новая экономика -->
+                <h2 class="article-h2 fade-in">Меняется сама единица масштабирования бизнеса</h2>
+                <p class="article-p fade-in">
+                    В традиционном консалтинге увеличение числа клиентов обычно требует расширения команды. В AI-Enabled те же специалисты работают быстрее. В AI-Driven часть аналитики и решений выполняют модели. В AI-First агентам передаётся значительная часть стандартной работы.
+                </p>
+                <p class="article-p fade-in">
+                    А в AI-Native интеллектуальная функция может стать частью клиентского продукта. Дополнительный заказ не обязательно требует отдельного исполнителя — он потребляет вычисления, инфраструктуру и ресурсы поддержки системы.
+                </p>
+
+                <h3 class="article-h3 fade-in">Что масштабируется вместе с количеством клиентов</h3>
+                <div class="space-y-3 my-6 fade-in">
+                    <div class="list-card">
+                        <span class="list-emoji" aria-hidden="true">👩‍💼</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Традиционная модель.</strong> Люди выполняют работу: больше заказов обычно означает больше человеческого времени и исполнителей.</span>
+                    </div>
+                    <div class="list-card">
+                        <span class="list-emoji" aria-hidden="true">🤖</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">AI-First.</strong> Люди управляют агентами, а система выполняет стандартную операционную работу.</span>
+                    </div>
+                    <div class="list-card">
+                        <span class="list-emoji" aria-hidden="true">🚀</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">AI-Native.</strong> Интеллектуальная способность встроена в клиентское предложение и тиражируется как система.</span>
+                    </div>
+                </div>
+
+                <p class="article-p fade-in mt-8">
+                    Это не означает, что производство результата становится бесплатным. Остаются расходы на модели, вычисления, интеграции, безопасность, разработку и поддержку. ИИ не гарантирует прибыльность, если стоимость ошибок и контроля превышает экономию.
+                </p>
+                <p class="article-p fade-in">
+                    Но меняется зависимость между объёмом работы и количеством исполнителей. Именно это видно и в исследованиях молодых компаний, и в примерах перепроектирования сквозных процессов.
+                </p>
+
+                <div class="glass-panel p-6 md:p-8 rounded-2xl text-center my-10 fade-in">
+                    <p class="font-sans font-bold text-lg md:text-xl m-0 leading-relaxed text-black dark:text-white quote">
+                        💡 Новая единица масштабирования бизнеса<br>— не сотрудник, а воспроизводимый ИИ-процесс.
+                    </p>
+                </div>
+
+                <p class="article-p fade-in">
+                    Отдельный путь хорошо иллюстрирует пример Ranger из <a href="https://www.insead.edu/faculty-research/publications/working-papers/mapping-ai-production-a-field-experiment-firm" target="_blank" rel="noopener" class="article-link">полевого исследования</a>. Предприниматель начал с продажи услуги, изучил повторяемые задачи клиентов и постепенно переносил их выполнение в ИИ-системы. Так оказание услуг может становиться основой программного продукта, а потребность в крупных инвестициях на старте — снижаться.
+                </p>
+                <p class="article-p fade-in">
+                    Но ИИ способен и быстрее привести к ошибке. Если молодая компания не понимает потребностей клиентов, её основатель может за неделю построить продукт, который раньше разрабатывал бы полгода, — и обнаружить, что этот продукт никому не нужен.
+                </p>
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-6 mb-6 text-apple-textMutedLight dark:text-apple-textMutedDark quote">
+                    💡 Если раньше основатель мог месяцами разрабатывать неправильный продукт, сегодня он способен сделать это за неделю.
+                </p>
+
+                <!-- Пять вопросов -->
+                <h2 class="article-h2 fade-in">Пять вопросов к своей компании</h2>
+                <p class="article-p fade-in">
+                    Чтобы предварительно определить свой уровень, я бы начал с пяти вопросов. Они не заменяют полноценную диагностику, но помогают увидеть, что именно нужно измерять.
+                </p>
+                <div class="space-y-3 my-6 fade-in">
+                    <div class="list-card">
+                        <span class="list-num">01</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Кто выполняет основную работу?</strong> Сотрудники с помощью инструментов, ИИ-модели через рекомендации или агенты как основные исполнители?</span>
+                    </div>
+                    <div class="list-card">
+                        <span class="list-num">02</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Может ли система завершить процесс самостоятельно?</strong> От первого запроса до результата — с нужным качеством, а не только отдельные операции?</span>
+                    </div>
+                    <div class="list-card">
+                        <span class="list-num">03</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Какую часть ключевой цепочки охватывает ИИ?</strong> Несколько вспомогательных задач или основную работу, за которую платит клиент?</span>
+                    </div>
+                    <div class="list-card">
+                        <span class="list-num">04</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Что ограничивает масштабирование?</strong> Новый заказ требует нового специалиста или система способна обслуживать больше запросов преимущественно за счёт вычислений?</span>
+                    </div>
+                    <div class="list-card">
+                        <span class="list-num">05</span>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85"><strong class="text-black dark:text-white">Что произойдёт, если убрать ИИ?</strong> Бизнес продолжит предоставлять прежнюю ценность медленнее — или исчезнет сама основная возможность продукта?</span>
+                    </div>
+                </div>
+                <p class="article-p fade-in mt-8">
+                    Последний вопрос особенно полезен при разграничении AI-First и AI-Native. Но реальную зрелость определяют данные о процессах, качестве и экономике, а не только самооценка руководителя.
+                </p>
+
+                <!-- Вывод -->
+                <p class="article-p fade-in">
+                    В результате важны не число агентов и не количество сокращённых должностей, а завершённые задачи, качество, себестоимость и новая возможность масштабировать интеллектуальную работу.
+                </p>
+
+                <div class="glass-panel p-6 md:p-10 rounded-[2rem] text-center my-12 relative overflow-hidden fade-in">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-black dark:bg-white opacity-90"></div>
+                    <p class="font-sans font-bold text-lg md:text-2xl m-0 leading-snug text-black dark:text-white quote">
+                        💡 В старой экономике масштабирование интеллектуального труда требовало найма людей.
+                        <br><br><span class="text-apple-textMutedLight dark:text-apple-textMutedDark">В новой — масштабирования интеллекта.</span>
+                    </p>
+                </div>
+
+                <p class="article-p fade-in mb-16 md:mb-24">
+                    Для меня смысл ИИ-трансформации — дать людям возможность создавать больше ценности, не превращая масштабирование в увеличение ручного труда.
+                </p>
+                <!-- ======================================================
+                     Лента «Читайте также». До неё у страницы раздела было
+                     ровно две внутренние ссылки — на главную и на себя, — и
+                     ни одной на соседний материал. Робот, дочитав статью,
+                     обязан был вернуться на витрину, чтобы дойти до
+                     следующей; читателю идти было некуда.
+
+                     В разметке двенадцать карточек: сначала соседи по
+                     разделу, затем свежие разборы работ. Их видит и робот
+                     на первом проходе, и читатель без JS, и Instant View.
+                     Скрипт ниже дотягивает ленту до полного списка
+                     разборов — это уже только для читателя.
+                     ====================================================== -->
+                <section class="mt-16 md:mt-20 mb-8 md:mb-10 fade-in" aria-labelledby="rel-heading">
+                    <div class="flex items-end justify-between gap-5 mb-6 md:mb-8">
+                        <h2 id="rel-heading"
+                            class="font-sans font-bold text-xl md:text-2xl text-black dark:text-white tracking-tight m-0">
+                            Читайте также
+                        </h2>
+                        <a href="https://dataist.ai/category/thoughts"
+                           class="shrink-0 inline-flex items-center gap-1.5 no-underline whitespace-nowrap text-[0.8125rem] font-semibold text-black/50 dark:text-white/50 hover:text-black dark:hover:text-white transition-colors">
+                            Все мысли
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    <!-- Отрицательные поля — чтобы лента доходила до края
+                         экрана и обрез последней карточки читался как
+                         «листай», а не как ошибка вёрстки. Ровно 16
+                         пикселей: столько же колонка отступает от края на
+                         телефоне (px-4 у main), и на пиксель больше — это
+                         уже горизонтальная прокрутка всей страницы.
+                         scroll-padding обязателен, иначе прилипание съедает
+                         отступ и первая карточка липнет к краю. -->
+                    <div class="rel-wrap -mx-4 md:mx-0" data-left="0" data-right="1"
+                         data-date="2026-10-10">
+                        <span class="rel-fade rel-fade-l" aria-hidden="true"></span>
+                        <span class="rel-fade rel-fade-r" aria-hidden="true"></span>
+                        <button type="button" class="rel-arrow rel-arrow-l" aria-label="Предыдущие материалы">
+                            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                        </button>
+                        <button type="button" class="rel-arrow rel-arrow-r" aria-label="Следующие материалы">
+                            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                        </button>
+                        <div class="rel-rail px-4 scroll-pl-4 md:px-0 md:scroll-pl-0" tabindex="0" role="list">
+                            <a href="https://dataist.ai/thoughts/top10-ai-fails/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/cases/top10-ai-fails/title.png" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-06-23">23.06.2026</time>
+                                <span class="rel-title">10 причин провала ИИ-трансформации — и почему ИИ-компанию бывает проще запустить с нуля</span>
+                            </a>
+                            <a href="https://dataist.ai/thoughts/consciousness/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/consciousness/_123ChatGPT%20Image%20Apr%202%2C%202026%2C%2012_52_16%20AM.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-04-01">01.04.2026</time>
+                                <span class="rel-title">Что такое сознание в теории эволюционирующих саморепрезентаций</span>
+                            </a>
+                            <a href="https://dataist.ai/thoughts/life-intelligence/" role="listitem">
+                                <span class="rel-thumb"><img src="https://i.ibb.co/kkW2mh9/1.png" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-03-11">11.03.2026</time>
+                                <span class="rel-title">О жизни и вычислениях: интеллект как свойство сложных систем</span>
+                            </a>
+                            <a href="https://dataist.ai/thoughts/economics-society/" role="listitem">
+                                <span class="rel-thumb"><img src="https://i.ibb.co/fdfRSt1v/Chat-GPT-Image-Mar-5-2026-12-48-48-PM9-AI.png" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-03-05">05.03.2026</time>
+                                <span class="rel-title">Об экономике и обществе: скорость изменений превысила скорость адаптации</span>
+                            </a>
+                        </div>
+                    </div>
+                    <script>
+                        (function () {
+                            var root = document.currentScript.parentNode;
+                            var wrap = root.querySelector('.rel-wrap');
+                            var rail = root.querySelector('.rel-rail');
+                            var back = root.querySelector('.rel-arrow-l');
+                            var fwd  = root.querySelector('.rel-arrow-r');
+                            if (!wrap || !rail) return;
+
+                            function sync() {
+                                var max = rail.scrollWidth - rail.clientWidth;
+                                var x = rail.scrollLeft;
+                                // Восемь пикселей запаса: браузеры округляют
+                                // ширину по-разному, и без него стрелка
+                                // мигает в самом конце ленты.
+                                wrap.dataset.left = x > 8 ? '1' : '0';
+                                wrap.dataset.right = (max - x) > 8 ? '1' : '0';
+                            }
+
+                            // ЛЕНТА ВСТАЁТ НА МЕСТО ЭТОЙ СТАТЬИ, а не в
+                            // начало раздела. Влево от стартовой позиции
+                            // остаётся то, что вышло ПОСЛЕ неё, вправо — то,
+                            // что было ДО. Иначе на каждой странице раздела
+                            // лента одинаковая и начинается с самой свежей,
+                            // а соседство по времени — то, ради чего блок и
+                            // нужен, — пропадает.
+                            //
+                            // Дату страницы кладём в data-date. Сравниваем по
+                            // ней: первая карточка СТАРШЕ этой статьи и есть
+                            // «здесь». Если старше нет вовсе — статья самая
+                            // ранняя в разделе, и лента упирается в конец.
+                            function place(rows) {
+                                var mine = wrap.dataset.date || '';
+                                if (!mine) { rail.scrollLeft = 0; return; }
+                                var at = rows ? rows.length : rail.children.length;
+                                var list = rows || Array.prototype.map.call(
+                                    rail.children, function (el) {
+                                        var t = el.querySelector('time');
+                                        return { date: t ? t.getAttribute('datetime') : '' };
+                                    });
+                                for (var k = 0; k < list.length; k++) {
+                                    var d = String(list[k].published_at || list[k].date || '');
+                                    if (d.slice(0, 10) < mine.slice(0, 10)) { at = k; break; }
+                                }
+                                if (at > rail.children.length - 1) at = rail.children.length - 1;
+                                var target = rail.children[at];
+                                if (target) {
+                                    rail.scrollLeft = target.offsetLeft - rail.offsetLeft;
+                                }
+                            }
+                            function step(dir) {
+                                var delta = Math.max(rail.clientWidth - 96, 200);
+                                rail.scrollBy({ left: dir * delta, behavior: 'smooth' });
+                            }
+                            back && back.addEventListener('click', function () { step(-1); });
+                            fwd && fwd.addEventListener('click', function () { step(1); });
+                            rail.addEventListener('scroll', sync, { passive: true });
+                            window.addEventListener('resize', sync);
+                            rail.addEventListener('keydown', function (e) {
+                                if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+                                if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+                            });
+                            place(null);
+                            sync();
+
+                            function ru(iso) {
+                                var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ''));
+                                return m ? m[3] + '.' + m[2] + '.' + m[1] : '';
+                            }
+                            // Карточка строится теми же узлами, что и в
+                            // разметке, а текст ставится через textContent:
+                            // заголовки приходят из фида, и разметка из них
+                            // в страницу попадать не должна.
+                            function card(item) {
+                                var a = document.createElement('a');
+                                a.href = item.url;
+                                a.setAttribute('role', 'listitem');
+                                var thumb = document.createElement('span');
+                                thumb.className = 'rel-thumb';
+                                if (item.cover) {
+                                    var img = document.createElement('img');
+                                    img.src = item.cover;
+                                    img.alt = '';
+                                    img.loading = 'lazy';
+                                    img.decoding = 'async';
+                                    // Битая обложка оставляет пустую
+                                    // подложку, а не значок сломанной
+                                    // картинки посреди ленты.
+                                    img.addEventListener('error', function () { img.remove(); });
+                                    thumb.appendChild(img);
+                                }
+                                a.appendChild(thumb);
+                                var t = document.createElement('time');
+                                if (item.date) { t.dateTime = item.date; t.textContent = ru(item.date); }
+                                a.appendChild(t);
+                                var h = document.createElement('span');
+                                h.className = 'rel-title';
+                                h.textContent = item.title || '';
+                                a.appendChild(h);
+                                return a;
+                            }
+
+                            // Лента не устаревает вместе со страницей: список
+                            // раздела берётся из его же индекса. Раздел
+                            // маленький, поэтому в разметке лежит он весь —
+                            // запрос только подхватывает новые статьи.
+                            var SOURCES = ['/thoughts/index.json',
+                                           'https://dataist.ai/thoughts/index.json'];
+                            function path(href) {
+                                try { return new URL(href, location.href).pathname; }
+                                catch (e) { return ''; }
+                            }
+                            function load(i) {
+                                if (i >= SOURCES.length) return;
+                                fetch(SOURCES[i], { cache: 'no-cache' })
+                                    .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+                                    .then(function (list) {
+                                        if (!Array.isArray(list) || !list.length) throw 0;
+                                        var rows = list.filter(function (x) {
+                                            return x && x.url && x.title && path(x.url) !== location.pathname;
+                                        }).sort(function (a, b) {
+                                            return String(b.published_at || b.date || '')
+                                                .localeCompare(String(a.published_at || a.date || ''));
+                                        });
+                                        if (!rows.length) throw 0;
+                                        rail.replaceChildren.apply(rail, rows.map(card));
+                                        place(rows);
+                                        sync();
+                                    })
+                                    .catch(function () { load(i + 1); });
+                            }
+                            load(0);
+                        })();
+                    </script>
+                </section>
+
+                <!-- Главный вывод / Финал (Акцентная премиум-карточка) -->
+                <div class="relative bg-white dark:bg-[#1C1C1E] border border-black/10 dark:border-white/10 p-8 md:p-12 lg:p-14 rounded-[2rem] md:rounded-[3rem] shadow-[0_8px_30px_rgba(0,0,0,0.08)] dark:shadow-[0_8px_30px_rgba(255,255,255,0.03)] overflow-hidden fade-in group">
+
+                    <!-- Декоративные элементы (свет/тень в стиле хай-тек) -->
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-black dark:bg-white opacity-90"></div>
+                    <div class="absolute -top-32 -right-32 w-64 h-64 bg-black/[0.02] dark:bg-white/[0.02] rounded-full blur-3xl pointer-events-none"></div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-12 h-12 rounded-full bg-black/5 dark:bg-white/10 flex items-center justify-center shrink-0">
+                                <i data-lucide="gauge" class="w-6 h-6 text-black dark:text-white"></i>
+                            </div>
+                            <h2 class="font-sans font-bold text-2xl md:text-3xl lg:text-4xl text-black dark:text-white tracking-tight m-0">
+                                Каков уровень вашей компании?
+                            </h2>
+                        </div>
+
+                        <div class="space-y-6 mb-10">
+                            <p class="font-sans text-lg md:text-xl leading-relaxed text-black/80 dark:text-white/80 font-medium">
+                                Проверьте ИИ-зрелость компании по семи направлениям, оцените сильные и слабые стороны и определите следующий шаг трансформации.
+                            </p>
+                        </div>
+
+                        <!-- Интегрированная CTA (Кнопка) -->
+                        <div class="pt-8 md:pt-10 border-t border-black/10 dark:border-white/10 cta-row">
+                            <p class="text-xl md:text-2xl font-bold text-black dark:text-white tracking-tight max-w-md">
+                                Диагностика ИИ-зрелости:<br><span class="cta-nowrap">7&nbsp;направлений, 35&nbsp;критериев.</span>
+                            </p>
+
+                            <a href="https://maturity.andre.technology/" target="_blank" rel="noopener" class="shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-black dark:bg-white text-white dark:text-black rounded-full hover:scale-105 active:scale-95 transition-all shadow-xl hover:shadow-2xl group/btn">
+                                <span class="font-sans text-base md:text-lg font-semibold">Пройти диагностику</span>
+                                <i data-lucide="arrow-up-right" class="w-5 h-5 transition-transform group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </article>
+    </main>
+
+    <!-- Прогресс бар снизу (Черно-белый) -->
+    <div class="fixed bottom-0 left-0 w-full h-1.5 bg-transparent z-50">
+        <div id="progress-bar" class="h-full bg-black dark:bg-white w-0 transition-all duration-100 ease-out"></div>
+    </div>
+
+    <!-- Инициализация и скрипты -->
+    <script>
+        lucide.createIcons();
+
+        // Логика смены темы
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+
+        function applyTheme(isDark) {
+            if (isDark) {
+                html.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                html.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            }
+            // Перерисовка иконок при смене темы, если требуется
+            setTimeout(() => lucide.createIcons(), 50);
+        }
+
+        // Telegram Web App
+        const tg = window.Telegram?.WebApp;
+        if (tg && tg.initData) {
+            tg.ready();
+            tg.expand();
+            if (tg.colorScheme) {
+                applyTheme(tg.colorScheme === 'dark');
+                tg.onEvent('themeChanged', function() {
+                    applyTheme(tg.colorScheme === 'dark');
+                });
+            }
+        }
+
+        // Ручное переключение
+        themeToggleBtn.addEventListener('click', () => {
+            const isCurrentlyDark = html.classList.contains('dark');
+            applyTheme(!isCurrentlyDark);
+        });
+
+        // Прогресс-бар
+        window.addEventListener('scroll', () => {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        });
+
+        // Анимация при скролле (Intersection Observer)
+        document.addEventListener("DOMContentLoaded", function() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.05
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

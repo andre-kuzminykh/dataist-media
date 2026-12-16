@@ -1,0 +1,1178 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="max-image-preview:large">
+    <title>Что такое сознание в теории эволюционирующих саморепрезентаций</title>
+    <link rel="icon" type="image/png" href="https://dataist.ai/favicon.png">
+    <link rel="apple-touch-icon" href="https://dataist.ai/favicon.png">
+
+    <!-- Open Graph для Telegram и других соцсетей -->
+    <meta property="og:site_name" content="Датаист / Мысли" />
+    <meta property="og:title" content="Что такое сознание в теории эволюционирующих саморепрезентаций" />
+    <meta property="og:description" content="От гомеостаза до AGI: разбираем, как эволюционно и функционально возникают слои саморепрезентации, внимания и субъективного опыта." />
+    <meta name="description" content="От гомеостаза до AGI: разбираем, как эволюционно и функционально возникают слои саморепрезентации, внимания и субъективного опыта.">
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://dataist.ai/thoughts/consciousness/" />
+    <link rel="canonical" href="https://dataist.ai/thoughts/consciousness/">
+    <meta property="og:image" content="https://dataist.ai/consciousness/_123ChatGPT%20Image%20Apr%202%2C%202026%2C%2012_52_16%20AM.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Дополнительно для Twitter (X) и Telegram -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dataist.ai/consciousness/_123ChatGPT%20Image%20Apr%202%2C%202026%2C%2012_52_16%20AM.jpg" />
+
+    <!-- Telegram Web App Script -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <!-- Инициализация темы -->
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var dark = stored ? stored === 'dark' : prefersDark;
+                if (dark) document.documentElement.classList.add('dark');
+            } catch (e) { document.documentElement.classList.add('dark'); }
+        })();
+    </script>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/static/css/tailwind.css">
+
+    <!-- Шрифты: Inter и Space Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Иконки Lucide -->
+    <script src="https://unpkg.com/lucide@1.31.0"></script>
+
+
+    <style>.glass-header{border-bottom-width:1px;border-color:rgba(0,0,0,.05);background-color:hsla(0,0%,100%,.7);--tw-backdrop-blur:blur(40px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.glass-header:is(.dark *){border-color:hsla(0,0%,100%,.1);background-color:rgba(0,0,0,.7)}.glass-panel{border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.glass-panel:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}.list-card{display:flex;align-items:flex-start;gap:1rem;border-radius:1rem;border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));padding:1.25rem;--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.list-card:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}@media (min-width:768px){.list-card{padding:1.5rem}}body{--tw-bg-opacity:1;background-color:rgb(245 245 247/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1));transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.3s}body:is(.dark *){--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}::-moz-selection{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}::selection{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}:is(.dark *)::-moz-selection{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}:is(.dark *)::selection{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-p{margin-bottom:1.5rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.125rem;line-height:1.75rem;line-height:1.625;color:rgba(0,0,0,.85)}.article-p:is(.dark *){color:hsla(0,0%,100%,.85)}@media (min-width:768px){.article-p{margin-bottom:2rem;font-size:21px}}.article-h2{margin-top:4rem;margin-bottom:2rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.5rem;line-height:2rem;font-weight:700;letter-spacing:-.025em;--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-h2:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:768px){.article-h2{font-size:1.875rem;line-height:2.25rem}}@media (min-width:1024px){.article-h2{font-size:2.25rem;line-height:2.5rem}}.article-h3{margin-top:3rem;margin-bottom:1.5rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.25rem;line-height:1.75rem;font-weight:700;letter-spacing:-.025em;--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-h3:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:768px){.article-h3{font-size:1.5rem;line-height:2rem}}.article-link{text-decoration-line:underline;text-decoration-color:rgba(0,0,0,.3);text-underline-offset:4px;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.article-link:hover{text-decoration-color:#000}.article-link:is(.dark *){text-decoration-color:hsla(0,0%,100%,.3)}.article-link:hover:is(.dark *){text-decoration-color:#fff}.apple-img{margin-top:3rem;margin-bottom:3rem;width:100%;overflow:hidden;border-radius:1rem;border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.apple-img:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}@media (min-width:768px){.apple-img{border-radius:1.5rem}}.rel-wrap{position:relative}.rel-rail{display:flex;gap:16px;overflow-x:auto;scroll-behavior:smooth;scroll-snap-type:x proximity;padding:4px 2px 12px;overscroll-behavior-x:contain;scrollbar-width:none;-ms-overflow-style:none}.rel-rail::-webkit-scrollbar{display:none}.rel-rail>a{flex:0 0 auto;width:208px;scroll-snap-align:start;text-decoration:none;display:block;transition:transform .25s cubic-bezier(.2,.8,.2,1)}@media (min-width:640px){.rel-rail>a{width:244px}}.rel-rail>a:hover{transform:translateY(-4px)}.rel-thumb{display:block;position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;border-radius:18px;background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.1);box-shadow:0 4px 24px rgba(0,0,0,.05)}.dark .rel-thumb{background:hsla(0,0%,100%,.045);border-color:hsla(0,0%,100%,.14);box-shadow:0 4px 24px hsla(0,0%,100%,.04)}.rel-thumb img{width:100%;height:100%;-o-object-fit:cover;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.rel-rail>a:hover .rel-thumb img{transform:scale(1.05)}.rel-rail time{display:block;margin:12px 0 5px;font-family:Space Mono,monospace;font-size:.625rem;letter-spacing:.08em;color:#86868b}.dark .rel-rail time{color:#8e8e93}.rel-title{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.875rem;font-weight:600;line-height:1.4;letter-spacing:-.01em;color:#000}.dark .rel-title{color:#fff}.rel-fade{position:absolute;top:0;bottom:12px;width:96px;pointer-events:none;opacity:0;z-index:2;transition:opacity .35s ease}.rel-fade-l{left:0;background:linear-gradient(90deg,#f5f5f7 12%,rgba(245,245,247,.55) 58%,rgba(245,245,247,0))}.rel-fade-r{right:0;background:linear-gradient(270deg,#f5f5f7 12%,rgba(245,245,247,.55) 58%,rgba(245,245,247,0))}.dark .rel-fade-l{background:linear-gradient(90deg,#000 12%,rgba(0,0,0,.55) 58%,transparent)}.dark .rel-fade-r{background:linear-gradient(270deg,#000 12%,rgba(0,0,0,.55) 58%,transparent)}.rel-arrow{position:absolute;top:calc(50% - 34px);translate:0 -50%;z-index:3;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer;border:1px solid rgba(0,0,0,.1);background:#fff;color:#000;box-shadow:0 8px 26px rgba(0,0,0,.14);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease,transform .25s ease}.dark .rel-arrow{border-color:hsla(0,0%,100%,.14);background:#1c1c1e;color:#fff}.rel-arrow:hover{transform:scale(1.08)}.rel-arrow-l{left:6px}.rel-arrow-r{right:6px}.rel-wrap[data-left="1"] .rel-fade-l,.rel-wrap[data-right="1"] .rel-fade-r{opacity:1}.rel-wrap[data-left="1"] .rel-arrow-l,.rel-wrap[data-right="1"] .rel-arrow-r{opacity:1;visibility:visible;pointer-events:auto}@media (hover:none){.rel-arrow{display:none}}@media (prefers-reduced-motion:reduce){.rel-arrow,.rel-fade,.rel-rail>a,.rel-thumb img{transition:none}}</style>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Что такое сознание в теории эволюционирующих саморепрезентаций",
+    "url": "https://dataist.ai/thoughts/consciousness/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://dataist.ai/thoughts/consciousness/"
+    },
+    "inLanguage": "ru",
+    "author": {
+      "@type": "Person",
+      "name": "@andre_dataist"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Dataist AI",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dataist.ai/AIT_logo.png"
+      }
+    },
+    "description": "От гомеостаза до AGI: разбираем, как эволюционно и функционально возникают слои саморепрезентации, внимания и субъективного опыта.",
+    "image": "https://dataist.ai/consciousness/_123ChatGPT%20Image%20Apr%202%2C%202026%2C%2012_52_16%20AM.jpg",
+    "datePublished": "2026-04-01"
+  }
+</script>
+    <style>
+        /* --- ряд рубрик в шапке -----------------------------------------
+           Палитра витрин. На странице статьи её не было вовсе: переменные
+           живут в styles.css приложения, которого страница не подключает.
+           Из-за этого и переключатель языка рисовал неактивный язык тем же
+           цветом, что активный — значение var(--text-muted) не определено,
+           объявление отбрасывается, цвет наследуется. */
+        :root {
+            --bg-color: #F5F5F7;
+            --text-main: #1d1d1f;
+            --text-muted: #86868B;
+            --chip-border: rgba(0, 0, 0, 0.08);
+        }
+        .dark {
+            --bg-color: #000000;
+            --text-main: #f5f5f7;
+            --text-muted: #8E8E93;
+            /* 0.19, а не 0.10: на чистом чёрном десятая доля даёт
+               rgb(25,25,25) — ряд читается не кнопками, а россыпью слов. */
+            --chip-border: rgba(255, 255, 255, 0.19);
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Края растворяет МАСКА самого ряда, а не градиент поверх него:
+           накладной прямоугольник пришлось бы красить фоном страницы, и на
+           границе тем он выглядел бы грязным мазком.
+
+           Правый край растворён сразу, ещё до пересчёта скриптом: рубрики
+           в шапку обычно не помещаются, и до первого замера честнее
+           показать растворение, чем сухой обрез. Не понадобится — скрипт
+           обнулит. */
+        #category-scroll {
+            --fade-l: 0px;
+            --fade-r: 56px;
+            -webkit-mask-image: linear-gradient(to right,
+                transparent 0, #000 var(--fade-l),
+                #000 calc(100% - var(--fade-r)), transparent 100%);
+            mask-image: linear-gradient(to right,
+                transparent 0, #000 var(--fade-l),
+                #000 calc(100% - var(--fade-r)), transparent 100%);
+        }
+
+        /* Заливки у рубрики нет, всю форму держит рамка — значит и рамка
+           задаётся здесь, а не только утилитой Tailwind. */
+        .category-btn {
+            transition: all 0.25s ease;
+            background: transparent;
+            border: 1px solid var(--chip-border);
+        }
+        .category-btn.active,
+        .category-btn.active:hover {
+            background: var(--text-main);
+            color: var(--bg-color);
+            border-color: var(--text-main);
+        }
+
+        /* Выбор рубрики на телефоне — на <details>, то есть без единой
+           строки JavaScript: раскрытие списка не должно зависеть от того,
+           доехала ли чужая библиотека. */
+        #cat-menu > summary { list-style: none; cursor: pointer; }
+        #cat-menu > summary::-webkit-details-marker { display: none; }
+        #cat-menu > summary::marker { content: ""; }
+        #cat-menu[open] > summary .cat-caret { transform: rotate(180deg); }
+        .cat-caret { transition: transform 0.2s ease; }
+        /* Подпись на кнопке телефона не должна раздувать шапку, и её ширина не
+           должна зависеть от длины названия рубрики. У «Исследований» кнопка
+           выходила на 135 пикселей против 106 у «Новостей», и правый край
+           «Telegram» уезжал за экран на 390. Замер поймал; на широком экране
+           этого не видно вовсе.
+
+           3.5rem, а не 4.5: с четырьмя с половиной не хватало ровно четырёх
+           пикселей. Теперь длина названия на ширину шапки не влияет никак. */
+        #cat-menu > summary > span {
+            max-width: 3.5rem; overflow: hidden;
+            text-overflow: ellipsis; white-space: nowrap;
+        }
+        #cat-menu .cat-item {
+            display: flex; align-items: center; gap: 0.625rem;
+            padding: 0.625rem 0.75rem; border-radius: 0.75rem;
+            font-family: "Space Mono", monospace; font-size: 11px;
+            font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase;
+            color: var(--text-muted); text-decoration: none;
+        }
+        #cat-menu .cat-item.active {
+            background: var(--text-main); color: var(--bg-color);
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased min-h-[100dvh] w-full flex flex-col relative">
+
+    <!-- Хедер -->
+    <header class="fixed top-0 w-full h-16 md:h-20 z-50 flex justify-between items-center px-4 md:px-8 glass-header transition-colors shrink-0 gap-4">
+
+        <div class="flex items-center gap-4 shrink-0">
+            <!-- Кнопка Назад (вместо поиска в статье) -->
+            <a href="/" class="p-2 -ml-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-black dark:text-white">
+                <i data-lucide="arrow-left" class="w-5 h-5 md:w-6 md:h-6"></i>
+            </a>
+
+            <!-- Логотип -->
+            <a href="/" class="flex items-center gap-3 shrink-0 no-underline group">
+                <div class="w-6 h-6 md:w-8 md:h-8 rounded-full bg-black dark:bg-white text-white dark:text-black flex items-center justify-center text-xs md:text-sm font-bold font-mono leading-none transition-transform group-hover:scale-105">
+                    i
+                </div>
+                <div class="font-sans font-semibold text-lg md:text-xl tracking-tight text-black dark:text-white leading-none mt-[2px] hidden sm:block">
+                    ДАТАИСТ
+                </div>
+            </a>
+        </div>
+
+        <!-- Кнопки управления -->
+                    <div id="category-scroll" class="hidden sm:block flex-1 min-w-0 overflow-x-auto no-scrollbar">
+                <nav aria-label="Рубрики" class="flex flex-nowrap items-center gap-2 w-max mx-auto">
+                    <a href="/ru/?cat=all" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="all" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i><span>Все</span></a>
+                    <a href="/ru/?cat=learning" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="learning" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="graduation-cap" class="w-3.5 h-3.5 shrink-0"></i><span>Обучение</span></a>
+                    <a href="/ru/?cat=research" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="research" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="microscope" class="w-3.5 h-3.5 shrink-0"></i><span>Исследования</span></a>
+                    <a href="/ru/?cat=tech" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="tech" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="cpu" class="w-3.5 h-3.5 shrink-0"></i><span>Технологии</span></a>
+                    <a href="/ru/?cat=cases" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="cases" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="briefcase" class="w-3.5 h-3.5 shrink-0"></i><span>Кейсы</span></a>
+                    <a href="/ru/?cat=thoughts" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="thoughts" aria-current="page" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white active"><i data-lucide="brain" class="w-3.5 h-3.5 shrink-0"></i><span>Мысли</span></a>
+                    <a href="/ru/?cat=news" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="news" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="newspaper" class="w-3.5 h-3.5 shrink-0"></i><span>Новости</span></a>
+                </nav>
+            </div>
+<div class="flex items-center gap-2 md:gap-4 shrink-0">
+            <details id="cat-menu" class="sm:hidden relative">
+                <summary class="category-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-full font-mono text-[10px] font-bold tracking-tight uppercase text-black dark:text-white" aria-label="Выбрать рубрику">
+                    <i data-lucide="brain" class="w-3.5 h-3.5 shrink-0"></i>
+                    <span>Мысли</span>
+                    <i data-lucide="chevron-down" class="cat-caret w-3.5 h-3.5 shrink-0"></i>
+                </summary>
+                <div class="absolute right-0 top-full mt-2 w-56 p-2 rounded-2xl glass-panel flex flex-col gap-0.5 z-50">
+                    <a href="/ru/?cat=all" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="sparkles" class="w-4 h-4 shrink-0"></i><span>Все</span></a>
+                    <a href="/ru/?cat=learning" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="graduation-cap" class="w-4 h-4 shrink-0"></i><span>Обучение</span></a>
+                    <a href="/ru/?cat=research" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="microscope" class="w-4 h-4 shrink-0"></i><span>Исследования</span></a>
+                    <a href="/ru/?cat=tech" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="cpu" class="w-4 h-4 shrink-0"></i><span>Технологии</span></a>
+                    <a href="/ru/?cat=cases" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="briefcase" class="w-4 h-4 shrink-0"></i><span>Кейсы</span></a>
+                    <a href="/ru/?cat=thoughts" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" aria-current="page" class="cat-item active"><i data-lucide="brain" class="w-4 h-4 shrink-0"></i><span>Мысли</span></a>
+                    <a href="/ru/?cat=news" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="newspaper" class="w-4 h-4 shrink-0"></i><span>Новости</span></a>
+                </div>
+            </details>
+            <nav id="lang-switch" aria-label="Язык" class="flex items-center gap-1.5 md:gap-2 font-mono text-[11px] md:text-sm font-bold uppercase tracking-widest select-none"><span aria-current="true" class="text-black dark:text-white">RU</span><span aria-hidden="true" class="text-[var(--text-muted)] opacity-40">|</span><a href="/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dataist_lang','en')}catch(e){}" class="text-[var(--text-muted)] hover:text-black dark:hover:text-white transition-colors no-underline">EN</a></nav>
+                    <button id="theme-toggle" class="p-2 md:p-2.5 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-all text-black dark:text-white cursor-pointer" title="Сменить тему">
+                <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+            </button>
+
+            <a href="https://t.me/+AXsoJ7OiMG4zMzFi" target="_blank" rel="noopener"
+               class="flex items-center gap-2 px-4 py-2 md:px-6 md:py-2.5 bg-black dark:bg-white text-white dark:text-black rounded-full transition-all text-[12px] md:text-sm font-sans font-medium hover:scale-105 active:scale-95">
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                <span class="hidden sm:inline">Telegram</span>
+            </a>
+        </div>
+    </header>
+    <script>
+        /* Растворение краёв ряда рубрик.
+
+           Отдельным блоком намеренно: в общем блоке внизу страницы первой
+           строкой идёт обращение к библиотеке иконок с unpkg.com, и если
+           она не ответила, весь тот блок не исполняется. Ряду рубрик до
+           этого дела быть не должно. */
+        (function () {
+            var el = document.getElementById('category-scroll');
+            if (!el) return;
+            var row = el.firstElementChild;
+            var RAMP = 48, MAX = 56;          // те же числа, что на витрине
+            var placed = false;
+
+            function update() {
+                var max = el.scrollWidth - el.clientWidth;
+                var w = function (v) {
+                    return max <= 8 ? 0
+                        : Math.round(Math.min(1, Math.max(0, v) / RAMP) * MAX);
+                };
+                el.style.setProperty('--fade-l', w(el.scrollLeft) + 'px');
+                el.style.setProperty('--fade-r', w(max - el.scrollLeft) + 'px');
+
+                if (!placed && max > 8) {
+                    placed = true;
+                    var active = el.querySelector('.category-btn.active');
+                    if (active) {
+                        /* Ровно настолько, чтобы текущая рубрика влезла, и
+                           ни пикселем больше: центрирование утаскивало ряд
+                           до упора и прятало «Все» за краем насовсем.
+                           Запас 64 шире растворения (56), иначе рубрика
+                           встаёт под маску и читается наполовину. */
+                        var pad = 64;
+                        var l = active.offsetLeft - pad;
+                        var r = active.offsetLeft + active.offsetWidth + pad;
+                        if (r > el.scrollLeft + el.clientWidth) el.scrollLeft = r - el.clientWidth;
+                        else if (l < el.scrollLeft) el.scrollLeft = Math.max(0, l);
+                        max = el.scrollWidth - el.clientWidth;
+                        el.style.setProperty('--fade-l', w(el.scrollLeft) + 'px');
+                        el.style.setProperty('--fade-r', w(max - el.scrollLeft) + 'px');
+                    }
+                }
+            }
+
+            el.addEventListener('scroll', update, { passive: true });
+            window.addEventListener('resize', update);
+
+            /* Главное. Ряд меняет ширину ПОСЛЕ первого замера: `<i
+               data-lucide>` превращается в svg, когда догрузится библиотека
+               иконок, и рубрики раздаются. Разовый замер этого не ловит —
+               край резался насухо. Наблюдатель ловит любое изменение
+               размера, чем бы оно ни было вызвано. */
+            if (window.ResizeObserver && row) new ResizeObserver(update).observe(row);
+            window.addEventListener('load', update);
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
+
+            update();
+        })();
+
+        /* Меню рубрик на телефоне закрывается нажатием мимо него.
+           Раскрытие держится на <details> и работает без скрипта; это лишь
+           удобство — не сработает, меню закроется повторным нажатием. */
+        (function () {
+            var menu = document.getElementById('cat-menu');
+            if (!menu) return;
+            document.addEventListener('click', function (e) {
+                if (menu.open && !menu.contains(e.target)) menu.open = false;
+            });
+        })();
+    </script>
+
+
+    <!-- Основной контейнер статьи -->
+    <main class="pt-28 md:pt-36 pb-10 px-4 md:px-8 w-full max-w-4xl mx-auto relative z-30">
+        <article class="w-full flex flex-col relative">
+
+            <!-- ОБЛОЖКА СТАТЬИ -->
+            <header class="text-center mb-6 md:mb-10 fade-in">
+
+                <!-- Тег категории -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 rounded-full border border-black/10 dark:border-white/20 text-black dark:text-white text-xs font-mono font-bold tracking-widest uppercase bg-black/5 dark:bg-white/5">
+                    <i data-lucide="lightbulb" class="w-3.5 h-3.5"></i>
+                    <span>Мысли</span>
+                </div>
+
+                <!-- Заголовок -->
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-[4.5rem] font-sans font-bold tracking-tighter mb-6 leading-[1.05] text-black dark:text-white">
+                    Что такое сознание<br>
+                    <span class="text-xl sm:text-2xl md:text-3xl lg:text-4xl text-apple-textMutedLight dark:text-apple-textMutedDark font-medium tracking-tight block mt-6">в теории эволюционирующих саморепрезентаций</span>
+                </h1>
+
+                <!-- Главная обложка -->
+                <div class="w-full rounded-2xl md:rounded-3xl border border-black/5 dark:border-white/10 shadow-apple dark:shadow-apple-dark overflow-hidden mt-10 md:mt-14 mb-4 md:mb-8">
+                    <img src="https://dataist.ai/consciousness/_123ChatGPT%20Image%20Apr%202%2C%202026%2C%2012_52_16%20AM.jpg"
+                         alt="Сознание и ИИ"
+                         class="w-full h-auto object-cover">
+                </div>
+            </header>
+
+            <!-- КОНТЕНТ СТАТЬИ -->
+            <div class="max-w-3xl mx-auto w-full">
+
+                <!-- Лид / Вступление -->
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-2 mb-12 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    От гомеостаза до AGI: разбираем, как эволюционно и функционально возникают слои саморепрезентации, внимания и субъективного опыта.
+                </p>
+
+                <p class="article-p fade-in">
+                    В разговоре о сознании и ИИ слишком разные вопросы смешиваются в один. Мы одновременно спрашиваем, умеет ли система решать задачи, может ли она действовать автономно, обладает ли она внутренней моделью себя и есть ли у неё субъективный опыт. В результате мы сами не понимаем о чем спорим. Интеллект, субъектность, сознание и самосознание начинают звучать как синонимы, хотя на деле это разные уровни организации.
+                </p>
+                <p class="article-p fade-in">
+                    Особенно заметно это в дискуссии об AGI. Когда звучит вопрос «когда ИИ превзойдет человека?», обычно остается неясным, что именно имеется в виду. Речь о способности выигрывать на бенчмарках? О вытеснении человека из большей части экономически значимой работы? О надежной автономности в открытой среде? Или о чём-то ещё более сильном — о появлении субъекта, которому можно приписывать внутренний опыт? Пока эти вопросы не разведены, разговор о сроках остается поверхностным.
+                </p>
+                <p class="article-p fade-in">
+                    Именно поэтому тема сознания снова вышла на первый план. Но не потому, что у науки уже есть готовый ответ, а потому, что стало ясно: без более точного языка мы не можем внятно описать, что именно пытаемся построить и что именно уже наблюдаем. Нам нужен фреймворк, который позволит обсуждать не только скорость прогресса, но и устройство возникающих систем.
+                </p>
+
+                <!-- Трудная проблема сознания -->
+                <h2 class="article-h2 fade-in">
+                    <a href="https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D1%83%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BF%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D0%B0_%D1%81%D0%BE%D0%B7%D0%BD%D0%B0%D0%BD%D0%B8%D1%8F" target="_blank" class="article-link">Трудная проблема сознания</a>
+                </h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_1.jpg" alt="Трудная проблема сознания" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Здесь полезно вспомнить различие, предложенное Дэвидом Чалмерсом. Он разделил проблемы сознания на «лёгкую» и «трудную». Легкая — в кавычках, потому что на практике она совсем не простая, — она касаются функций: как система различает стимулы, интегрирует информацию, распределяет внимание, запоминает, сообщает о состоянии, управляет поведением. Всё это можно рассматривать как механическую задачу, пусть чрезвычайно сложную.
+                </p>
+                <p class="article-p fade-in">
+                    Трудная проблема поставлена иначе: почему вся эта обработка вообще сопровождается субъективным переживанием? Почему существует не только поведенческая и вычислительная сторона процесса, но и внутреннее «как это ощущается»? Почему боль не просто запускает реакцию избегания, а переживается как боль; почему зрительное восприятие не просто обрабатывает длины волн, а даёт качество цвета; почему вообще есть опыт, а не только функция?
+                </p>
+                <p class="article-p fade-in">
+                    Этот вопрос не имеет общепринятого ответа Более того, именно он и создаёт главный разрыв между инженерией интеллекта и философией сознания. Мы уже умеем строить системы, которые умеют анализировать, планировать, считать и действовать. Но из этого ещё не следует, что мы поняли, откуда берётся субъектность как таковая.
+                </p>
+
+                <!-- Сознание у животных -->
+                <h2 class="article-h2 fade-in">Сознание у животных</h2>
+                <p class="article-p fade-in">
+                    При этом наука за последние десятилетия перестала рассматривать сознание как исключительную особенность человека. Сначала серьёзное обсуждение касалось главным образом приматов и других млекопитающих. Затем стало всё труднее отрицать наличие сознательных состояний у кошек и лошадей, а затем и у существ с совершенно иной архитектурой нервной системы. Сегодня осторожная, но уже вполне респектабельная научная позиция допускает, что сознательный опыт в той или иной форме может существовать не только у лошадей, кошек или собак, но и у осьминогов, крабов и лобстеров.
+                </p>
+                <p class="article-p fade-in">
+                    Так если сознание в мире распределено шире, чем мы привыкли думать, значит, оно, вероятно, не является магическим свойством, которое либо есть, либо нет? Гораздо правдоподобнее рассматривать его как слоенную структуру: разные системы могут обладать разными уровнями интеграции, внимания, памяти, оценки среды, пространственного восприятия и моделирования себя. Иными словами, вместо бинарного «сознательно / несознательно» появляется архитектурный вопрос: какие именно механизмы уже реализованы в системе и как глубоко они связаны между собой.
+                </p>
+
+                <!-- Функционализм -->
+                <h2 class="article-h2 fade-in">Функционализм</h2>
+                <p class="article-p fade-in">
+                    Тут полезно отказаться от языка метафизических сущностей и перейти к языку функций. Это не отменяет трудную проблему Чалмерса, но позволяет не зависать в ней как в тупике. Мы можем не знать, почему опыт вообще переживается, и одновременно исследовать, как могли возникать те уровни регуляции, интеграции и саморепрезентации, которые у живых систем сопровождаются тем, что мы называем сознанием.
+                </p>
+                <p class="article-p fade-in">
+                    Такой взгляд позволяет объединить разные теории сознания как описания разных аспектов одной и той же архитектуры. Одни теории делают акцент на глобальной доступности информации внутри системы. Другие — на степени ее внутренней интеграции. Третьи — на моделировании собственного внимания. Четвёртые — на специфике высокоуровневой организации когнитивных единиц. Даже самые спорные гипотезы о физическом субстрате можно в этом ключе рассматривать не как альтернативу всему остальному, а как отдельный вопрос о том, на каком носителе может реализовываться сознательный процесс. Тогда спор смещается в сторону того «какой уровень описания мы сейчас обсуждаем».
+                </p>
+                <p class="article-p fade-in">
+                    Мы живём в момент, когда вопрос «Когда ИИ превзойдет человека?» звучит уже не как философская провокация, а как инженерная и экономическая повестка. Руководители ведущих лабораторий говорят о горизонте нескольких лет. Эксперты прогнозируют, что это произойдет в середине века. Более осторожные аналитики переносят сроки за 2075 год.
+                </p>
+                <p class="article-p fade-in">
+                    Причина расхождения — не только в разной скорости прогресса. Главная проблема глубже: мы не договорились, что именно называем AGI и что значит «превзойти человека». Победа на бенчмарках? Способность выполнять большую часть экономически полезной работы? Устойчивая автономность в открытом мире? Это три разных цели — и три разных таймлайна.
+                </p>
+                <p class="article-p fade-in">
+                    Дополнительный источник путаницы — смешение интеллекта и сознания. Коротко интеллект можно определять как способность достигать целей в широком диапазоне сред. Сознание же — это субъективный опыт того «какого быть летучей мышью» или кем-либо еще. И именно здесь начинается “трудная проблема”.
+                </p>
+
+                <div class="glass-panel p-6 md:p-8 rounded-2xl text-center my-10 fade-in">
+                    <p class="font-sans font-bold text-lg md:text-xl m-0 leading-relaxed text-black dark:text-white">
+                        Давайте разберем основные теории сознания, и почему ни одна из них пока не дает окончательного ответа на вопрос <br><span class="text-apple-textMutedLight dark:text-apple-textMutedDark">“что это вообще такое?”.</span>
+                    </p>
+                </div>
+
+                <!-- Теории сознания -->
+                <h2 class="article-h2 fade-in">
+                    <a href="https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%B3%D0%BB%D0%BE%D0%B1%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE_%D1%80%D0%B0%D0%B1%D0%BE%D1%87%D0%B5%D0%B3%D0%BE_%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%B0" target="_blank" class="article-link">Теория глобального нейронного рабочего пространства</a>
+                </h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_2.jpg" alt="Теория глобального рабочего пространства" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Теория глобального рабочего пространства исходит из того, что сознание — это особый режим работы мозга, при котором возникает общее пространство обмена информацией между обычно разобщенными когнитивными процессами. Именно это пространство делает разные участки мозга взаимно доступными друг для друга и позволяет им работать согласованно, как единой системе. Без такого механизма интеграции мозг не может полноценно функционировать как целое.
+                </p>
+                <p class="article-p fade-in">
+                    Сознание в этой логике возникает тогда, когда формируется рабочее пространство, создаваемое когнитивными процессами для решения актуальной задачи — например, для достижения цели, оценки ситуации или формирования эмоции. Разные нейронные комплексы получают доступ к этому пространству, могут обмениваться через него информацией и координировать свою работу.
+                </p>
+                <p class="article-p fade-in">
+                    Эта идея близка к понятию рабочей памяти, поскольку именно она часто рассматривается как основная сцена, на которой разворачивается сознательная когнитивная деятельность. При этом доступ к рабочему пространству ограничен: разные содержания конкурируют между собой, и в каждый момент времени в фокусе оказывается только один доминирующий процесс.
+                </p>
+
+                <h2 class="article-h2 fade-in">
+                    <a href="https://ru.wikipedia.org/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B8%D1%8F_%D0%B8%D0%BD%D1%82%D0%B5%D0%B3%D1%80%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9_%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%B8" target="_blank" class="article-link">Теория интегрированной информации (IIT)</a>
+                </h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_3.jpg" alt="Теория интегрированной информации" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Теория интегрированной информации (IIT) утверждает, что сознание связано не просто с обработкой сигналов, а с тем, насколько система внутренне интегрирована и не сводится к независимым частям. Её ключевая идея в том, что субъективный опыт соответствует причинно-следственной структуре системы: чем выше ее внутренняя связанность и несводимость, тем выше уровень сознания.
+                </p>
+                <p class="article-p fade-in">
+                    В этой теории мерой сознания выступает Φ — показатель интегрированной информации. IIT пытается ответить не только на вопрос, почему мозг обладает сознанием, но и какие вообще физические системы могут быть сознательными.
+                </p>
+
+                <h2 class="article-h2 fade-in">
+                    <a href="https://ru.wikipedia.org/wiki/%D0%9A%D0%BE%D0%B3%D0%BD%D0%B8%D1%82%D0%BE%D0%BC" target="_blank" class="article-link">Когнитом</a>
+                </h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_4.jpg" alt="Когнитом" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Константин Анохин утверждает, что «трудная проблема» сознания решается с использованием неполной карты: мы фокусируемся на связке «сознание — мозг», при этом не имея детальной теории носителя сознательного опыта — того, что исторически называлось «разумом». Он предлагает когнитом как высокоуровневую структуру мозга: нейронную гиперсеть, структура которой соответствует разуму; сознание описывается как особая форма динамики гиперсети — крупномасштабная интеграция когнитивных элементов.
+                </p>
+
+                <h2 class="article-h2 fade-in">Квантовая теория сознания</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_5.jpg" alt="Квантовая теория" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Стюарт Хамерофф и Роджер Пенроуз предлагают Orch-OR («оркестрированное объективное редуцирование»), согласно которому сознание возникает из квантовых вычислений в микротрубочках нейронов, чьи квантовые состояния претерпевают объективные редукции, связанные с фундаментальной физикой.
+                </p>
+                <p class="article-p fade-in">
+                    В этой модели моменты сознания соответствуют оркестрированным квантовым событиям, а не чисто классическим нейронным вычислениям.
+                </p>
+
+                <h2 class="article-h2 fade-in">Теория схемы внимания</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_6.jpg" alt="Теория схемы внимания" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Теория схемы внимания (AST) Майкла Грациано утверждает, что мозг формирует упрощенную внутреннюю модель внимания, используемую для контроля и предсказания.
+                </p>
+                <p class="article-p fade-in">
+                    Субъективная осознанность объясняется как модельное описание системой собственного состояния внимания — по аналогии с тем, как схема тела поддерживает моторный контроль.
+                </p>
+                <p class="article-p fade-in">
+                    Механизм AST ориентирован на управление: внимание — это процесс распределения ограниченных вычислительных ресурсов; мозг строит схему, отслеживающую «на что направлено внимание», что позволяет адаптивно управлять вниманием и предсказывать поведение (свое и других). Осознанность при этом трактуется как полезный внутренний интерфейс.
+                </p>
+
+                <!-- Теория эволюционирующих саморепрезентаций -->
+                <h2 class="article-h2 fade-in">Теория эволюционирующих саморепрезентаций</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/__00.jpg" alt="Теория саморепрезентаций" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Но сегодня, кажется, появляется новый более продуктивный подход: смотреть на то, как эволюционно и функционально возникают слои саморепрезентации.
+                </p>
+                <p class="article-p fade-in">
+                    Подход предложил Игорь Пивоваров, он предлагает не спрашивать: «есть ли у системы сознание?», а разложить проблему по уровням. Сначала система должна удерживать себя. Затем — различать сигналы. Потом — собирать из них объекты. Затем — локализовать себя в мире. Потом — выделять главное среди перегрузки сигналов. И только после этого возникает интегрированная сцена опыта, которую мы и склонны называть сознанием.
+                </p>
+
+                <h3 class="article-h3 fade-in">Зачем вообще нужна новая теория</h3>
+                <p class="article-p fade-in">
+                    Когда мы произносим слова «сознание», «интеллект», «субъект», нам часто кажется, что мы понимаем друг друга. На практике почти всегда происходит обратное: каждый вкладывает в эти слова свой смысл. Для одного сознание — это субъективный опыт, для другого — доступность информации, для третьего — рефлексия, для четвёртого — просто способность отчитываться о собственном состоянии. В результате спор очень быстро превращается в спор не о сути, а о словах.
+                </p>
+                <p class="article-p fade-in">
+                    Проблема здесь не в том, что явления вымышлены. Проблема в том, что язык, которым мы их описываем, слишком грубый. Он удобен для философских размышлений, но плохо подходит для точного анализа. Одним и тем же словом мы обозначаем и базовое переживание боли, и способность строить модель себя, и развитый внутренний монолог, и высокоуровневую мысль. Это создает ложное ощущение единства там, где на самом деле скрывается несколько разных архитектурных слоев.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому задача новой теории — не добавить ещё одну красивую интерпретацию сознания, а разложить большие туманные понятия на функциональные компоненты. Такие компоненты, которые можно хотя бы в принципе наблюдать, соотносить с механизмами, связывать с эволюционной полезностью и, в идеале, воспроизводить в инженерных системах.
+                </p>
+
+                <!-- Принципы Фреймворка -->
+                <h3 class="article-h3 fade-in">Принципы, на которых строится новый фреймворк</h3>
+                <p class="article-p fade-in mb-6">
+                    Теория начинается не с ответа на вопрос «что такое сознание?», а с более скромного и более полезного: с набора ограничений на то, как вообще стоит рассуждать о подобных вещах.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 my-8 fade-in">
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">1. Не умножать сущности</h4>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm md:text-base leading-relaxed">Если явление можно объяснить через физику, биологию, кибернетику, теорию управления или эволюцию, нет оснований добавлять ещё одну специальную субстанцию. Пока можно обойтись меньшим числом механизмов, мы это делаем.</p>
+                    </div>
+
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">2. Эволюционная оправданность</h4>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm md:text-base leading-relaxed">Если какой-то уровень организации устойчиво возник и закрепился, значит, он давал системе преимущество. Функционально значимое преимущество. Эволюция сохраняет то, что помогает выигрывать в борьбе с неопределенностью.</p>
+                    </div>
+
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">3. Энергетическая обеспеченность</h4>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm md:text-base leading-relaxed">Любой новый уровень стоит ресурса. Если механизм слишком дорог, но почти ничего не даёт, он не закрепится. Сознание, как функция, должно быть энергетически оправданным режимом управления.</p>
+                    </div>
+
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start">
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">4. Конструктивность</h4>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm md:text-base leading-relaxed">За каждым словом должна стоять функция, за функцией — механизм, за механизмом — архитектурный принцип. Если понятие нельзя перевести в конструкцию, значит, оно пока недостаточно прояснено.</p>
+                    </div>
+
+                    <div class="glass-panel p-6 rounded-2xl flex flex-col justify-start md:col-span-2">
+                        <h4 class="font-bold text-lg mb-2 text-black dark:text-white">5. Работа с «ошибкой выживших»</h4>
+                        <p class="text-apple-textMutedLight dark:text-apple-textMutedDark text-sm md:text-base leading-relaxed">Да, мы наблюдаем только те формы организации, которые выжили. Но в эволюции это критерий отбора. Нас интересуют те архитектуры, которые доказали свою устойчивость в реальном мире.</p>
+                    </div>
+                </div>
+
+                <p class="article-p fade-in font-medium border-l-2 border-black dark:border-white pl-5 md:pl-8 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    Из этих принципов и собирается фреймворк: сознание и интеллект рассматриваются как результат слоистого роста механизмов саморегуляции и саморепрезентации.
+                </p>
+
+                <h3 class="article-h3 fade-in">С чего всё начинается: система, регулятор и внутренняя модель</h3>
+                <p class="article-p fade-in">
+                    Прежде чем говорить о сознании, нужно спуститься на самый нижний этаж — туда, где ещё нет ни ощущений, ни субъекта, ни опыта. Есть только система, которая должна удержать себя от распада.
+                </p>
+                <p class="article-p fade-in">
+                    Система — это не просто набор частей. Это такая организация частей, которая сохраняет себя во времени. Для живого это особенно важно: молекулы могут меняться, обмениваться, приходить и уходить, но форма организации должна оставаться. Жизнь существует не потому, что в ней есть какие-то особые молекулы, а потому что в ней есть контур поддержания этой организации.
+                </p>
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-6 mb-6 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    Гомеостаз — это и есть такое поддержание. Живое удерживает внутренние параметры в допустимых пределах. Жизнь — это не равновесие, а управляемое неравновесие.
+                </p>
+                <p class="article-p fade-in">
+                    Отсюда появляется регулятор — подсистема, которая отслеживает состояние, сравнивает его с допустимым диапазоном и вносит корректировки. На самом примитивном уровне это может быть ионный насос. На сложном — нервная система. Но логика одна и та же.
+                </p>
+                <p class="article-p fade-in">
+                    Здесь полезно вспомнить теорему о хорошем регуляторе: любой хороший регулятор должен содержать модель регулируемой системы. Чтобы удерживать объект в нужном состоянии, недостаточно просто реагировать на раздражители. Нужно иметь хотя бы минимальное внутреннее представление о том, чем ты управляешь. Именно здесь рождается ключевое понятие всего фреймворка: саморепрезентация.
+                </p>
+
+                <h3 class="article-h3 fade-in">Что такое саморепрезентация</h3>
+                <p class="article-p fade-in">
+                    Репрезентация — это описание системы. Но не всякое описание равно саморепрезентации. Математическая модель клетки, построенная биологом, — это репрезентация. Но это внешняя модель.
+                </p>
+                <p class="article-p fade-in">
+                    Саморепрезентация — это другое. Это такая внутренняя модель, которая принадлежит самой системе и используется ею для регуляции собственного состояния. Ключевое отличие тут не в сложности и не в символичности, а в функции. Внешняя модель объясняет. Внутренняя — управляет.
+                </p>
+                <p class="article-p fade-in">
+                    В общем смысле саморепрезентация — это совокупность внутренних моделей, которыми располагают регуляторы системы. Это фундаментально важно, потому что с этого момента возникает замкнутый контур: система формирует внутреннее представление о себе, использует его для воздействия на себя и тем самым меняет саму себя. Все будущие слои — субъект, внимание, интеллект, самосознание — вырастают именно из этой петли.
+                </p>
+
+                <h3 class="article-h3 fade-in">Почему жизнь начинается не с ДНК</h3>
+                <p class="article-p fade-in">
+                    Есть очень устойчивое интуитивное упрощение: жизнь начинается с ДНК. Но это верно только частично. ДНК действительно хранит информацию, но сама по себе она ничего не делает. Она становится значимой только внутри уже существующей системы, которая умеет себя поддерживать, читать этот код и использовать в управлении.
+                </p>
+                <p class="article-p fade-in">
+                    Без гомеостаза любая молекула — просто химия. Информационный код становится биологически значимым только там, где уже есть что-то, что удерживает организацию от энтропии. Поэтому отправная точка жизни — регуляция. Не код, а система.
+                </p>
+
+                <!-- УРОВНИ -->
+                <!-- Уровень 0 -->
+                <h2 class="article-h2 fade-in">Уровень 0. Гомеостаз: рождение первой саморепрезентации</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_8.jpg" alt="0 уровень: гомеостаз" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    В самом начале нет ни психики, ни восприятия, ни «внутреннего мира». Есть физическая система, которая оказывается перед простым и жестоким выбором: либо удерживать границу и внутренние параметры, либо распасться.
+                </p>
+                <p class="article-p fade-in">
+                    Жизнь требует работы. Нужно тратить энергию, поддерживать границу, регулировать потоки вещества, удерживать параметры в допустимом диапазоне. Это и есть гомеостаз — устойчивость через активную регуляцию.
+                </p>
+                <p class="article-p fade-in">
+                    На этом уровне саморепрезентация минимальна, но уже реальна. Система не знает себя в человеческом смысле, но отслеживает ключевые параметры, от которых зависит ее выживание. Она «знает» их функционально: через внутренние переменные, по которым действует регулятор. Это уже модель себя в рабочем смысле.
+                </p>
+
+                <!-- Уровень 1 -->
+                <h2 class="article-h2 fade-in">Уровень 1. Нервная интеграция: от отдельных регуляторов к сети</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_9.jpg" alt="1 уровень: нервная интеграция" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Следующий большой шаг связан с многоклеточностью. Пока система состоит из одной клетки, достаточно множества локальных регуляторов. Но когда организм состоит из миллионов клеток, возникает новая задача: координация. Локального контроля уже недостаточно. Нужно распределенное управление.
+                </p>
+                <p class="article-p fade-in">
+                    Так появляются специализированные управляющие клетки — предшественники нервной системы. Сначала это довольно жёсткие механизмы: стимул вызывает фиксированную реакцию. Это ещё не гибкость, не обучение и не внутреннее моделирование ситуации. Это скорее эволюционно закрепленные рефлексы.
+                </p>
+                <p class="article-p fade-in">
+                    Но по мере роста числа связей возникает качественный скачок. Сеть начинает производить динамические режимы, которые нельзя свести к отдельным импульсам отдельных нейронов. Формируются устойчивые паттерны активности. Сеть начинает организовывать саму себя сверху вниз.
+                </p>
+                <p class="article-p fade-in">
+                    Если на нулевом уровне каждый регулятор действовал отдельно, то здесь появляется распределённая саморепрезентация. Система начинает существовать не просто как сумма локальных корректировок, а как согласованная динамика множества элементов.
+                </p>
+
+                <!-- Уровень 2 -->
+                <h2 class="article-h2 fade-in">Уровень 2. Различенные ощущения: рождение качественных каналов</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_10.jpg" alt="2 уровень: различенные ощущения" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    До этого момента мы мыслили о нейронных сигналах абстрактно: импульс есть импульс. Но если все сигналы одинаковы по форме, как системе различать, что именно пришло на вход? Где повреждение, где холод, где давление, где свет?
+                </p>
+                <p class="article-p fade-in">
+                    Природа решает это через архитектуру. Разные сенсорные потоки разводятся по разным каналам, приходят в разные зоны, проходят через разные цепочки обработки и формируют устойчиво различимые паттерны. Сигнал перестает быть просто возбуждением и становится сигналом определённого типа.
+                </p>
+                <p class="article-p fade-in">
+                    Это и есть появление различённых ощущений. Еще нет рефлексивного сознания, но уже есть качественная разметка мира: холод отличается от боли, свет — от давления. Появляется протопсихика: встроенная в систему различимость классов входов.
+                </p>
+
+                <!-- Уровень 3 -->
+                <h2 class="article-h2 fade-in">Уровень 3. Эмоции: глобальная свертка значимости</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_11.jpg" alt="3 уровень: эмоции" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Когда сенсорные сигналы становятся различимыми, следующая проблема — как быстро превратить их в поведение. Мир слишком сложен, чтобы каждый раз всё вычислять с нуля. Нужен механизм быстрой интегральной оценки ситуации.
+                </p>
+                <p class="article-p fade-in">
+                    Так возникает эмоция. Не в романтическом и не в культурном смысле, а как древний вычислительный формат работы с информацией: сжатая глобальная оценка значимости происходящего. Эмоция отвечает не на вопрос «что именно это такое?», а на вопрос «что это значит для меня прямо сейчас?». Опасно или безопасно, приближаться или избегать, атаковать или замирать.
+                </p>
+                <p class="article-p fade-in">
+                    В этом смысле эмоция — это очень эффективная свертка множества сигналов в одно действие. С этого уровня регуляция становится не только физиологической, но и поведенческой.
+                </p>
+
+                <!-- Уровень 4 -->
+                <h2 class="article-h2 fade-in">Уровень 4. Пространственный субъект: «я здесь»</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_13.jpg" alt="4 уровень: пространственный субъект" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Следующий скачок связан с появлением билатеральной организации тела и парных сенсоров. Два глаза, два уха, парные рецепторы создают возможность стереоэффекта, а значит — глубины, дистанции, направления. Мир начинает организовываться как пространство вокруг центра действий.
+                </p>
+                <p class="article-p fade-in">
+                    Здесь и появляется ранний субъект. Но не как философское «я» и не как объект рефлексии. Ранний субъект — это точка отсчёта. Система, которая умеет локализовать себя относительно среды и действовать из этой координаты.
+                </p>
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-6 mb-6 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    Субъект начинается не с мысли о себе, а с позиции в пространстве. «Я» здесь — это ещё не рассказ о себе. Это «я-как-центр действия», «я-как-координата».
+                </p>
+                <p class="article-p fade-in">
+                    С этого момента саморепрезентация превращается в схему «система + ее положение + ближайшая среда». Это основа будущего субъекта.
+                </p>
+
+                <!-- Уровень 5 -->
+                <h2 class="article-h2 fade-in">Уровень 5. Внимание: приоритизация ограниченных ресурсов</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_14_binary-data.jpg" alt="5 уровень: внимание" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Как только мир становится пространственно структурированным, возникает новая проблема. Сигналов слишком много. Скорость растёт. Ошибки дорожают. Невозможно обрабатывать всё сразу.
+                </p>
+                <p class="article-p fade-in">
+                    Отсюда появляется внимание — механизм распределения ограниченных вычислительных ресурсов. Внимание не добавляет миру новые объекты; оно решает, какие из уже доступных сигналов получат усиление, а какие будут подавлены. Это не «луч сознания» в мистическом смысле, а селективный фильтр и усилитель. Эволюционно внимание почти неизбежно.
+                </p>
+                <p class="article-p fade-in">
+                    Но важно и другое: внимание добавляет новый слой саморепрезентации. Система начинает учитывать не только мир и своё положение в нём, но и собственное распределение ресурсов. Она частично моделирует, на что сама сейчас ориентирована. Это ещё не самосознание, но уже шаг к мета-уровню управления.
+                </p>
+
+                <!-- Уровень 6 -->
+                <h2 class="article-h2 fade-in">Уровень 6. Объекты и память: рождение «субъекта сейчас»</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_15_binary-data.jpg" alt="6 уровень: объекты и память" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    До этого момента мир можно мыслить как поток сигналов. Но для сложного поведения этого недостаточно. Нужно сжимать поток в устойчивые сущности. Так возникает объект.
+                </p>
+                <p class="article-p fade-in">
+                    Объект — это не просто набор признаков, а конфигурация, сохраняющая идентичность во времени. Чтобы распознать объект, система должна не только интегрировать признаки, но и удерживать их достаточно долго, чтобы сравнить текущее состояние с предыдущим. Иначе говоря, объекты невозможны без памяти.
+                </p>
+                <p class="article-p fade-in">
+                    Именно поэтому различение объектов автоматически ведёт к появлению временной глубины. Мир перестает быть набором мгновенных вспышек. Он становится сценой, в которой есть устойчивые сущности, их траектории, изменения, ожидания.
+                </p>
+                <p class="article-p fade-in">
+                    На этом уровне возникает то, что можно назвать «субъект сейчас». Это ещё не самосознание. Но это уже система, которая: локализована в пространстве, удерживает короткий хвост прошлого, выделяет объекты и распределяет внимание между ними.
+                </p>
+
+                <!-- Уровень 7 -->
+                <h2 class="article-h2 fade-in">Уровень 7. Интегрированная сцена: здесь появляется сознание</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_16.jpg" alt="7 уровень: интегрированная сцена" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Сознание не помещается в начало архитектуры и не совпадает с самосознанием. Оно возникает здесь — на уровне, где все предыдущие механизмы начинают работать как единая система.
+                </p>
+                <p class="article-p fade-in">
+                    Чтобы появилось базовое сознание, недостаточно просто иметь ощущения. Недостаточно внимания. Недостаточно пространственной локализации. Недостаточно объектов и памяти по отдельности. Нужно, чтобы всё это было собрано в единую, приоритизированную, временно связанную модель мира с включенной в нее точкой субъекта.
+                </p>
+                <p class="article-p fade-in">
+                    Это и есть интегрированная сцена. В ней есть я-позиция, есть объекты, есть выделение значимого, есть минимальная временная протяжённость, есть единое поле текущего опыта. Система уже не просто реагирует. Она действует внутри внутренне организованной картины мира.
+                </p>
+                <p class="article-p fade-in">
+                    Сознание — это целостное поле актуального опыта. Можно быть сознательным, не думая о себе. Человек, несущийся на сноуборде или увлеченный сложной работой, может быть максимально вовлечен в ситуацию и почти не иметь рефлексии о себе. Это сознание без самосознания.
+                </p>
+
+                <h3 class="article-h3 fade-in">Квалиа: сжатие значимости</h3>
+                <p class="article-p fade-in">
+                    На этом же уровне можно по-новому взглянуть на квалиа. В философии квалиа обычно описываются как неведомое «как это ощущается». Но в функциональной парадигме можно добавить ещё один слой понимания.
+                </p>
+                <p class="article-p fade-in">
+                    Когда система распознаёт объект, она не просто видит форму. Вместе с объектом подтягиваются память, эмоции, оценка риска, моторные возможности и ожидания последствий. Квалиа в этой логике можно понимать как компактную упаковку значимой информации, как интерфейс, в котором восприятие уже связано с готовностью к действию. «Качество переживания» можно рассматривать как чрезвычайно плотный формат интеграции памяти, оценки и мотивации.
+                </p>
+
+                <!-- Уровень 8 -->
+                <h2 class="article-h2 fade-in">Уровень 8. Интеллект: работа с будущим</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_17.jpg" alt="8 уровень: интеллект" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    После того как система научилась быть в мире, возникает следующий естественный вопрос: можно ли не просто реагировать на происходящее, а предвосхищать его? Здесь работает интеллект.
+                </p>
+                <p class="article-p fade-in">
+                    В этой теории интеллект определяется функционально: как способность строить причинные ожидания и готовить поведение к будущим сценариям. Реакция всегда запаздывает. Прогноз выигрывает время. Поэтому даже довольно простая форма предсказания резко повышает адаптивность.
+                </p>
+                <p class="article-p fade-in">
+                    Главное здесь в том, что интеллект добавляет к саморепрезентации новую временную ось. Если интегрированная сцена — это поле «что происходит сейчас», то интеллект — это поле «что будет, если…». Именно здесь поведение по-настоящему выходит за пределы одного момента.
+                </p>
+                <p class="article-p fade-in">
+                    И важно еще одно: интеллект может быть развитым и без языка. Он может существовать как интеллект поведения, прогнозирования и действия без внутреннего монолога и без символьной абстракции.
+                </p>
+
+                <!-- Уровень 9 -->
+                <h2 class="article-h2 fade-in">Уровень 9. Социальное моделирование: другие тоже субъекты</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_18.jpg" alt="9 уровень: социальное моделирование" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Следующий уровень происходит не внутри одного организма, а между организмами. Групповая жизнь создает совершенно новый тип сложности. Мир теперь состоит не только из объектов и угроз, но и из других агентов, которые сами что-то хотят, чего-то боятся, куда-то смотрят и на что-то рассчитывают.
+                </p>
+                <p class="article-p fade-in">
+                    Чтобы эффективно жить в группе, недостаточно просто воспринимать другого как движущийся объект. Нужно строить модель другого субъекта: его намерений, его внимания, его эмоций, его вероятного поведения. Это и есть социальное моделирование.
+                </p>
+                <p class="article-p fade-in">
+                    На этом уровне саморепрезентация расширяется еще сильнее. Возникает зеркальность. Мы не только читаем поведение других, но и начинаем выражать свои внутренние состояния так, чтобы они были прочитаны группой. Саморепрезентация становится инструментом социальной синхронизации.
+                </p>
+
+                <!-- Уровень 10 -->
+                <h2 class="article-h2 fade-in">Уровень 10. Самосознание: я становлюсь объектом собственной модели</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_19.jpg" alt="10 уровень: самосознание" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Вот здесь появляется то, что в повседневной речи часто и называют сознанием, хотя на самом деле это более поздний уровень. Самосознание возникает тогда, когда система начинает включать в свою модель не только мир и других, но и саму себя как объект.
+                </p>
+                <p class="article-p fade-in">
+                    Самосознание рождается из социальной адресации. Когда тебя называют, оценивают, выделяют, ожидают от тебя определенного поведения, ты начинаешь учитывать модель себя в глазах других. Возникает следующее: другие моделируют тебя, ты учитываешь их модель, а затем строишь собственную модель себя.
+                </p>
+                <p class="article-p fade-in">
+                    Так субъект перестает быть просто точкой отсчёта и становится объектом внутреннего представления. Появляется устойчивое «я» — как образ, идентичность, социальная позиция, носитель истории и свойств.
+                </p>
+                <p class="article-p fade-in">
+                    Онтогенез человека здесь очень показателен. Устойчивое «я» не дано ребёнку с рождения. Оно складывается постепенно, в тесной связи с социальной средой, зеркальным распознаванием, обращением по имени, местоимениями и языком.
+                </p>
+
+                <!-- Уровень 11 -->
+                <h2 class="article-h2 fade-in">Уровень 11. Язык: вершина, которая не должна висеть в воздухе</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_20.jpg" alt="11 уровень: язык" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Язык — последний верхний слой этой архитектуры. Он не создаёт сознание с нуля, но радикально усиливает всё, что уже было построено раньше. Благодаря языку система получает возможность сжимать сложный опыт в символы, переносить знания между контекстами, строить абстракции, мыслить о несуществующем, моделировать мысли о мыслях.
+                </p>
+                <p class="article-p fade-in">
+                    Символ — это ускоритель. За счёт этого интеллект становится масштабируемым. Но именно здесь возникает и опасность. Если символьный уровень отрывается от нижних слоёв — сенсорики, тела, внимания, объектов, причинных моделей поведения, — он начинает жить собственной жизнью. Появляется мощная игра символов, которая может быть почти не связана с реальным миром.
+                </p>
+                <p class="article-p fade-in">
+                    Это особенно важно в контексте ИИ. Современные большие языковые модели очень хорошо напоминают именно верхний слой: они работают с символьной информацией, строят абстракции, умеют комбинировать понятия. Но у них нет полного набора нижних уровней: нет гомеостатического тела, нет эволюционно сформированной мотивации, нет встроенного сенсомоторного цикла, нет собственной борьбы за устойчивость в мире.
+                </p>
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-6 mb-6 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    Язык — вершина. Но вершина не может висеть в воздухе.
+                </p>
+
+                <!-- Главная мысль фреймворка -->
+                <div class="glass-panel p-6 md:p-10 rounded-[2rem] relative overflow-hidden fade-in my-16">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-black dark:bg-white opacity-90"></div>
+                    <h2 class="font-sans font-bold text-xl md:text-3xl mb-6 text-black dark:text-white text-center tracking-tight">Главная мысль всего фреймворка</h2>
+
+                    <p class="article-p text-black dark:text-white">
+                        В этом фреймворке сознание — это определённый уровень организации. Интеллект — инструмент для предсказаний. Субъект — центр управления в системе, моделирующей себя и мир. А самосознание — поздняя социальная надстройка.
+                    </p>
+                    <p class="article-p text-black dark:text-white">
+                        Именно поэтому эта теория так важна контексте AGI. Вопрос не в том «появилась ли у машины душа?», а «какие контуры саморепрезентации, регуляции, внимания, памяти, прогнозирования и самомоделирования в ней реально существуют — и насколько глубоко они интегрированы?»
+                    </p>
+                    <p class="article-p text-black dark:text-white mb-0">
+                        То есть сознание здесь — это режим работы сложной системы, в которой есть модель мира, точка субъекта, временная связность и механизм приоритезации. Это важно: AGI необязательно требует решения «трудной проблемы сознания». Но он почти наверняка требует всё более глубоких уровней саморепрезентации.
+                    </p>
+                </div>
+
+                <!-- Датаизм -->
+                <h2 class="article-h2 fade-in">Датаизм</h2>
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/consciousness/_end.jpg" alt="Датаизм" class="w-full h-auto">
+                </div>
+                <p class="article-p fade-in">
+                    Любая адаптивная система работает как цикл обработки данных. Мир дает нам данные. Система воспринимает их, как информацию с помощью сенсоров, строит внутреннюю модель знаний о себе и мире, обновляет её, прогнозирует, действует — и снова обновляет. Разница между клеткой, животным, человеком и ИИ — в архитектуре этих моделей.
+                </p>
+
+                <div class="glass-panel p-6 md:p-8 rounded-2xl text-center my-10 fade-in">
+                    <p class="text-lg md:text-xl font-medium text-black dark:text-white mb-6">Любая адаптивная система может быть описана как:</p>
+                    <div class="font-mono text-3xl md:text-5xl font-black mb-8 tracking-widest text-black dark:text-white">
+                        S = (I,M,U,A)
+                    </div>
+                    <ul class="text-left inline-block space-y-3 text-apple-textMutedLight dark:text-apple-textMutedDark font-mono text-sm md:text-base">
+                        <li><strong class="text-black dark:text-white text-lg">I</strong> — входящие данные (сенсорные потоки)</li>
+                        <li><strong class="text-black dark:text-white text-lg">M</strong> — модель мира и себя</li>
+                        <li><strong class="text-black dark:text-white text-lg">U</strong> — механизм обновления модели</li>
+                        <li><strong class="text-black dark:text-white text-lg">A</strong> — действия, влияющие на среду</li>
+                    </ul>
+                </div>
+
+                <p class="article-p fade-in font-bold text-lg mb-4">Сознание возникает при выполнении условий:</p>
+                <div class="space-y-3 my-6 fade-in">
+                    <div class="list-card">
+                        <i data-lucide="check" class="w-5 h-5 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85">Модель M интегрирована.</span>
+                    </div>
+                    <div class="list-card">
+                        <i data-lucide="check" class="w-5 h-5 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85">M включает позицию субъекта.</span>
+                    </div>
+                    <div class="list-card">
+                        <i data-lucide="check" class="w-5 h-5 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85">Система поддерживает временную связность.</span>
+                    </div>
+                    <div class="list-card">
+                        <i data-lucide="check" class="w-5 h-5 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85">Внимание приоритизирует подмножество M.</span>
+                    </div>
+                    <div class="list-card">
+                        <i data-lucide="check" class="w-5 h-5 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="text-base md:text-lg text-black/85 dark:text-white/85">Поведение зависит от этой интегрированной модели.</span>
+                    </div>
+                </div>
+
+                <p class="article-p fade-in">
+                    Самосознание добавляет то, что в M появляется модель самого M. Таким образом система способна учитывать, что она — агент среди других агентов. Далее язык добавляет символическую компрессию и передачу M между агентами.
+                </p>
+                <p class="article-p fade-in">
+                    Таким образом сознание можно воспринимать, как интерфейс интеграции данных в единую сцену. Нет принципиальной границы между клеткой, животным, человеком и ИИ — есть различия в архитектуре цикла: восприятие → модель → обновление → действие. Сознание в этой логике — это режим работы модели, в котором данные собираются в единую, приоритизированную, временно связанную сцену с точкой субъекта. Это интерфейс, который позволяет системе не просто реагировать, а эффективно управлять собой в условиях неопределенности. Отсюда следует, что вопрос сознания является вопросом архитектуры системы: есть ли у системы интегрированная модель мира, есть ли позиция субъекта и внимание как механизм отбора, есть ли временная связность, и влияет ли всё это на поведение.
+                </p>
+                <p class="article-p fade-in">
+                    Если да — система становится более "сознательной". Если нет — перед нами просто сложный процесс обработки данных. Из этого вытекает ещё более интересный вывод: будущее не за самыми «умными» ИИ-системами, а за самыми целостными. Интеллект без интеграции — это калькулятор. Интеграция без внимания — это шум. Внимание без модели — просто реакция.
+                </p>
+                <p class="article-p fade-in">
+                    И только замкнутый цикл "данные → модель → внимание → действие → обновление" даёт систему, способную устойчиво действовать в мире. Поэтому AGI — система, у которых цикл данных замыкается в самоподдерживающуюся внутреннюю реальность. В рамках концепции датаизма сознанию можно дать достаточно короткое определение — это способ организации данных, который делает систему субъектом управления самой собой.
+                </p>
+
+                <!-- Выделенный блок для финала -->
+                <div class="glass-panel p-6 md:p-10 rounded-[2rem] text-center my-12 relative overflow-hidden fade-in">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-black dark:bg-white opacity-90"></div>
+                    <p class="font-sans font-bold text-lg md:text-2xl m-0 leading-snug text-black dark:text-white">
+                        И тогда главный вопрос — в какой момент внутренние данные системы начинают определять поведение самой системы.
+                        <br><br><span class="text-apple-textMutedLight dark:text-apple-textMutedDark">Вероятно, именно тогда и возникает субъект.</span>
+                    </p>
+                </div>
+
+                <!-- ======================================================
+                     Лента «Читайте также». До неё у страницы раздела было
+                     ровно две внутренние ссылки — на главную и на себя, — и
+                     ни одной на соседний материал. Робот, дочитав статью,
+                     обязан был вернуться на витрину, чтобы дойти до
+                     следующей; читателю идти было некуда.
+
+                     В разметке двенадцать карточек: сначала соседи по
+                     разделу, затем свежие разборы работ. Их видит и робот
+                     на первом проходе, и читатель без JS, и Instant View.
+                     Скрипт ниже дотягивает ленту до полного списка
+                     разборов — это уже только для читателя.
+                     ====================================================== -->
+                <section class="mt-16 md:mt-20 mb-16 md:mb-24 fade-in" aria-labelledby="rel-heading">
+                    <div class="flex items-end justify-between gap-5 mb-6 md:mb-8">
+                        <h2 id="rel-heading"
+                            class="font-sans font-bold text-xl md:text-2xl text-black dark:text-white tracking-tight m-0">
+                            Читайте также
+                        </h2>
+                        <a href="https://dataist.ai/category/thoughts"
+                           class="shrink-0 inline-flex items-center gap-1.5 no-underline whitespace-nowrap text-[0.8125rem] font-semibold text-black/50 dark:text-white/50 hover:text-black dark:hover:text-white transition-colors">
+                            Все мысли
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    <!-- Отрицательные поля — чтобы лента доходила до края
+                         экрана и обрез последней карточки читался как
+                         «листай», а не как ошибка вёрстки. Ровно 16
+                         пикселей: столько же колонка отступает от края на
+                         телефоне (px-4 у main), и на пиксель больше — это
+                         уже горизонтальная прокрутка всей страницы.
+                         scroll-padding обязателен, иначе прилипание съедает
+                         отступ и первая карточка липнет к краю. -->
+                    <div class="rel-wrap -mx-4 md:mx-0" data-left="0" data-right="1"
+                         data-date="2026-04-01">
+                        <span class="rel-fade rel-fade-l" aria-hidden="true"></span>
+                        <span class="rel-fade rel-fade-r" aria-hidden="true"></span>
+                        <button type="button" class="rel-arrow rel-arrow-l" aria-label="Предыдущие материалы">
+                            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                        </button>
+                        <button type="button" class="rel-arrow rel-arrow-r" aria-label="Следующие материалы">
+                            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                        </button>
+                        <div class="rel-rail px-4 scroll-pl-4 md:px-0 md:scroll-pl-0" tabindex="0" role="list">
+                                                        <a href="https://dataist.ai/thoughts/top10-ai-fails/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/cases/top10-ai-fails/title.png" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-06-23">23.06.2026</time>
+                                <span class="rel-title">10 причин провала ИИ-трансформации — и почему ИИ-компанию бывает проще запустить с нуля</span>
+                            </a>
+                            <a href="https://dataist.ai/thoughts/life-intelligence/" role="listitem">
+                                <span class="rel-thumb"><img src="https://i.ibb.co/kkW2mh9/1.png" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-03-11">11.03.2026</time>
+                                <span class="rel-title">О жизни и вычислениях: интеллект как свойство сложных систем</span>
+                            </a>
+                            <a href="https://dataist.ai/thoughts/economics-society/" role="listitem">
+                                <span class="rel-thumb"><img src="https://i.ibb.co/fdfRSt1v/Chat-GPT-Image-Mar-5-2026-12-48-48-PM9-AI.png" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-03-05">05.03.2026</time>
+                                <span class="rel-title">Об экономике и обществе: скорость изменений превысила скорость адаптации</span>
+                            </a>
+                        </div>
+                    </div>
+                    <script>
+                        (function () {
+                            var root = document.currentScript.parentNode;
+                            var wrap = root.querySelector('.rel-wrap');
+                            var rail = root.querySelector('.rel-rail');
+                            var back = root.querySelector('.rel-arrow-l');
+                            var fwd  = root.querySelector('.rel-arrow-r');
+                            if (!wrap || !rail) return;
+
+                            function sync() {
+                                var max = rail.scrollWidth - rail.clientWidth;
+                                var x = rail.scrollLeft;
+                                // Восемь пикселей запаса: браузеры округляют
+                                // ширину по-разному, и без него стрелка
+                                // мигает в самом конце ленты.
+                                wrap.dataset.left = x > 8 ? '1' : '0';
+                                wrap.dataset.right = (max - x) > 8 ? '1' : '0';
+                            }
+
+                            // ЛЕНТА ВСТАЁТ НА МЕСТО ЭТОЙ СТАТЬИ, а не в
+                            // начало раздела. Влево от стартовой позиции
+                            // остаётся то, что вышло ПОСЛЕ неё, вправо — то,
+                            // что было ДО. Иначе на каждой странице раздела
+                            // лента одинаковая и начинается с самой свежей,
+                            // а соседство по времени — то, ради чего блок и
+                            // нужен, — пропадает.
+                            //
+                            // Дату страницы кладём в data-date. Сравниваем по
+                            // ней: первая карточка СТАРШЕ этой статьи и есть
+                            // «здесь». Если старше нет вовсе — статья самая
+                            // ранняя в разделе, и лента упирается в конец.
+                            function place(rows) {
+                                var mine = wrap.dataset.date || '';
+                                if (!mine) { rail.scrollLeft = 0; return; }
+                                var at = rows ? rows.length : rail.children.length;
+                                var list = rows || Array.prototype.map.call(
+                                    rail.children, function (el) {
+                                        var t = el.querySelector('time');
+                                        return { date: t ? t.getAttribute('datetime') : '' };
+                                    });
+                                for (var k = 0; k < list.length; k++) {
+                                    var d = String(list[k].published_at || list[k].date || '');
+                                    if (d.slice(0, 10) < mine.slice(0, 10)) { at = k; break; }
+                                }
+                                if (at > rail.children.length - 1) at = rail.children.length - 1;
+                                var target = rail.children[at];
+                                if (target) {
+                                    rail.scrollLeft = target.offsetLeft - rail.offsetLeft;
+                                }
+                            }
+                            function step(dir) {
+                                var delta = Math.max(rail.clientWidth - 96, 200);
+                                rail.scrollBy({ left: dir * delta, behavior: 'smooth' });
+                            }
+                            back && back.addEventListener('click', function () { step(-1); });
+                            fwd && fwd.addEventListener('click', function () { step(1); });
+                            rail.addEventListener('scroll', sync, { passive: true });
+                            window.addEventListener('resize', sync);
+                            rail.addEventListener('keydown', function (e) {
+                                if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+                                if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+                            });
+                            place(null);
+                            sync();
+
+                            function ru(iso) {
+                                var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ''));
+                                return m ? m[3] + '.' + m[2] + '.' + m[1] : '';
+                            }
+                            // Карточка строится теми же узлами, что и в
+                            // разметке, а текст ставится через textContent:
+                            // заголовки приходят из фида, и разметка из них
+                            // в страницу попадать не должна.
+                            function card(item) {
+                                var a = document.createElement('a');
+                                a.href = item.url;
+                                a.setAttribute('role', 'listitem');
+                                var thumb = document.createElement('span');
+                                thumb.className = 'rel-thumb';
+                                if (item.cover) {
+                                    var img = document.createElement('img');
+                                    img.src = item.cover;
+                                    img.alt = '';
+                                    img.loading = 'lazy';
+                                    img.decoding = 'async';
+                                    // Битая обложка оставляет пустую
+                                    // подложку, а не значок сломанной
+                                    // картинки посреди ленты.
+                                    img.addEventListener('error', function () { img.remove(); });
+                                    thumb.appendChild(img);
+                                }
+                                a.appendChild(thumb);
+                                var t = document.createElement('time');
+                                if (item.date) { t.dateTime = item.date; t.textContent = ru(item.date); }
+                                a.appendChild(t);
+                                var h = document.createElement('span');
+                                h.className = 'rel-title';
+                                h.textContent = item.title || '';
+                                a.appendChild(h);
+                                return a;
+                            }
+
+                            // Лента не устаревает вместе со страницей: список
+                            // раздела берётся из его же индекса. Раздел
+                            // маленький, поэтому в разметке лежит он весь —
+                            // запрос только подхватывает новые статьи.
+                            var SOURCES = ['/thoughts/index.json',
+                                           'https://dataist.ai/thoughts/index.json'];
+                            function path(href) {
+                                try { return new URL(href, location.href).pathname; }
+                                catch (e) { return ''; }
+                            }
+                            function load(i) {
+                                if (i >= SOURCES.length) return;
+                                fetch(SOURCES[i], { cache: 'no-cache' })
+                                    .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+                                    .then(function (list) {
+                                        if (!Array.isArray(list) || !list.length) throw 0;
+                                        var rows = list.filter(function (x) {
+                                            return x && x.url && x.title && path(x.url) !== location.pathname;
+                                        }).sort(function (a, b) {
+                                            return String(b.published_at || b.date || '')
+                                                .localeCompare(String(a.published_at || a.date || ''));
+                                        });
+                                        if (!rows.length) throw 0;
+                                        rail.replaceChildren.apply(rail, rows.map(card));
+                                        place(rows);
+                                        sync();
+                                    })
+                                    .catch(function () { load(i + 1); });
+                            }
+                            load(0);
+                        })();
+                    </script>
+                <nav data-hub-nav aria-label="Темы и справочники"
+                     class="mt-8 md:mt-10 font-sans text-sm text-black/50 dark:text-white/50">
+                    Темы: <a href="https://dataist.ai/topic/society" class="no-underline text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white underline-offset-4 hover:underline">Общество и философия</a> · <a href="https://dataist.ai/papers" class="no-underline text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white underline-offset-4 hover:underline">Разобранные работы</a> · <a href="https://dataist.ai/glossary" class="no-underline text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white underline-offset-4 hover:underline">Словарь терминов</a>
+                </nav>
+                </section>
+
+                <!-- Главный вывод / Финал (Акцентная премиум-карточка) -->
+                <div class="relative bg-white dark:bg-[#1C1C1E] border border-black/10 dark:border-white/10 p-8 md:p-12 lg:p-14 rounded-[2rem] md:rounded-[3rem] shadow-[0_8px_30px_rgba(0,0,0,0.08)] dark:shadow-[0_8px_30px_rgba(255,255,255,0.03)] overflow-hidden fade-in group">
+
+                    <!-- Декоративные элементы (свет/тень в стиле хай-тек) -->
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-black dark:bg-white opacity-90"></div>
+                    <div class="absolute -top-32 -right-32 w-64 h-64 bg-black/[0.02] dark:bg-white/[0.02] rounded-full blur-3xl pointer-events-none"></div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-12 h-12 rounded-full bg-black/5 dark:bg-white/10 flex items-center justify-center shrink-0">
+                                <i data-lucide="zap" class="w-6 h-6 text-black dark:text-white"></i>
+                            </div>
+                            <h2 class="font-sans font-bold text-2xl md:text-3xl lg:text-4xl text-black dark:text-white tracking-tight m-0">
+                                Подписывайтесь на Датаист
+                            </h2>
+                        </div>
+
+                        <div class="space-y-6 mb-10">
+                            <p class="font-sans text-lg md:text-xl leading-relaxed text-black/80 dark:text-white/80 font-medium">
+                                Размышляю об ИИ, сознании, данных и будущем человека рядом с машинами. Подписывайтесь, чтобы читать новое.
+                            </p>
+                        </div>
+
+                        <!-- Интегрированная CTA (Кнопка) -->
+                        <div class="pt-8 md:pt-10 border-t border-black/10 dark:border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-8">
+                            <p class="text-xl md:text-2xl font-bold text-black dark:text-white tracking-tight max-w-md">
+                                Мысли об ИИ, данных и будущем — в Telegram.
+                            </p>
+
+                            <a href="https://t.me/+AXsoJ7OiMG4zMzFi" target="_blank" rel="noopener" class="shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-black dark:bg-white text-white dark:text-black rounded-full hover:scale-105 active:scale-95 transition-all shadow-xl hover:shadow-2xl group/btn">
+                                <span class="font-sans text-base md:text-lg font-semibold">В Telegram</span>
+                                <i data-lucide="arrow-up-right" class="w-5 h-5 transition-transform group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </article>
+    </main>
+
+    <!-- Прогресс бар снизу (Черно-белый) -->
+    <div class="fixed bottom-0 left-0 w-full h-1.5 bg-transparent z-50">
+        <div id="progress-bar" class="h-full bg-black dark:bg-white w-0 transition-all duration-100 ease-out"></div>
+    </div>
+
+    <!-- Инициализация и скрипты -->
+    <script>
+        lucide.createIcons();
+
+        // Логика смены темы
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+
+        function applyTheme(isDark) {
+            if (isDark) {
+                html.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                html.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            }
+            // Перерисовка иконок при смене темы, если требуется
+            setTimeout(() => lucide.createIcons(), 50);
+        }
+
+        // Telegram Web App
+        const tg = window.Telegram?.WebApp;
+        if (tg && tg.initData) {
+            tg.ready();
+            tg.expand();
+            if (tg.colorScheme) {
+                applyTheme(tg.colorScheme === 'dark');
+                tg.onEvent('themeChanged', function() {
+                    applyTheme(tg.colorScheme === 'dark');
+                });
+            }
+        }
+
+        // Ручное переключение
+        themeToggleBtn.addEventListener('click', () => {
+            const isCurrentlyDark = html.classList.contains('dark');
+            applyTheme(!isCurrentlyDark);
+        });
+
+        // Прогресс-бар
+        window.addEventListener('scroll', () => {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        });
+
+        // Анимация при скролле (Intersection Observer)
+        document.addEventListener("DOMContentLoaded", function() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.05
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

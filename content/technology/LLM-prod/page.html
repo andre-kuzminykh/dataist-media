@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="max-image-preview:large">
+    <title>Нельзя так просто взять и внедрить LLM в прод</title>
+    <link rel="icon" type="image/png" href="https://dataist.ai/favicon.png">
+    <link rel="apple-touch-icon" href="https://dataist.ai/favicon.png">
+
+    <!-- Open Graph для Telegram и других соцсетей -->
+    <meta property="og:site_name" content="Датаист / Технологии" />
+    <meta property="og:title" content="Нельзя так просто взять и внедрить LLM в прод: как управлять ИИ-системами в компании" />
+    <meta property="og:description" content="От DataOps до AIOps: разбираем, из чего на самом деле состоят ИИ-системы, готовые к продакшену, и почему сама по себе модель не приносит пользы бизнесу." />
+    <meta name="description" content="От DataOps до AIOps: разбираем, из чего на самом деле состоят ИИ-системы, готовые к продакшену, и почему сама по себе модель не приносит пользы бизнесу.">
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://dataist.ai/technology/LLM-prod/" />
+    <link rel="canonical" href="https://dataist.ai/technology/LLM-prod/">
+    <link rel="alternate" hreflang="ru" href="https://dataist.ai/technology/LLM-prod/">
+    <link rel="alternate" hreflang="en" href="https://dataist.ai/technology/en/one-does-not-simply-ship-an-llm-to-production/">
+    <meta property="og:image" content="https://dataist.ai/technology/___ChatGPT%20Image%20Apr%205%2C%202026%2C%2012_17_47%20AM.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Дополнительно для Twitter (X) и Telegram -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dataist.ai/technology/___ChatGPT%20Image%20Apr%205%2C%202026%2C%2012_17_47%20AM.jpg" />
+
+    <!-- Telegram Web App Script -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <!-- Инициализация темы -->
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var dark = stored ? stored === 'dark' : prefersDark;
+                if (dark) document.documentElement.classList.add('dark');
+            } catch (e) { document.documentElement.classList.add('dark'); }
+        })();
+    </script>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/static/css/tailwind.css">
+
+    <!-- Шрифты: Inter и Space Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Иконки Lucide -->
+    <script src="https://unpkg.com/lucide@1.31.0"></script>
+
+
+    <style>.glass-header{border-bottom-width:1px;border-color:rgba(0,0,0,.05);background-color:hsla(0,0%,100%,.7);--tw-backdrop-blur:blur(40px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.glass-header:is(.dark *){border-color:hsla(0,0%,100%,.1);background-color:rgba(0,0,0,.7)}.glass-panel{border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.glass-panel:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}.list-card{display:flex;align-items:flex-start;gap:1rem;border-radius:1rem;border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));padding:1.25rem;--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.list-card:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}@media (min-width:768px){.list-card{padding:1.5rem}}body{--tw-bg-opacity:1;background-color:rgb(245 245 247/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1));transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.3s}body:is(.dark *){--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}::-moz-selection{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}::selection{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}:is(.dark *)::-moz-selection{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}:is(.dark *)::selection{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-p{margin-bottom:1.5rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.125rem;line-height:1.75rem;line-height:1.625;color:rgba(0,0,0,.85)}.article-p:is(.dark *){color:hsla(0,0%,100%,.85)}@media (min-width:768px){.article-p{margin-bottom:2rem;font-size:21px}}.article-h2{margin-top:4rem;margin-bottom:2rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.5rem;line-height:2rem;font-weight:700;letter-spacing:-.025em;--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-h2:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:768px){.article-h2{font-size:1.875rem;line-height:2.25rem}}@media (min-width:1024px){.article-h2{font-size:2.25rem;line-height:2.5rem}}.reason-num{margin-right:.75rem;font-family:Space Mono,monospace;font-size:1.25rem;line-height:1.75rem;--tw-text-opacity:1;color:rgb(134 134 139/var(--tw-text-opacity,1))}.reason-num:is(.dark *){--tw-text-opacity:1;color:rgb(142 142 147/var(--tw-text-opacity,1))}@media (min-width:768px){.reason-num{font-size:1.5rem;line-height:2rem}}.apple-img{margin-top:3rem;margin-bottom:3rem;width:100%;overflow:hidden;border-radius:1rem;border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.apple-img:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}@media (min-width:768px){.apple-img{border-radius:1.5rem}}.rel-wrap{position:relative}.rel-rail{display:flex;gap:16px;overflow-x:auto;scroll-behavior:smooth;scroll-snap-type:x proximity;padding:4px 2px 12px;overscroll-behavior-x:contain;scrollbar-width:none;-ms-overflow-style:none}.rel-rail::-webkit-scrollbar{display:none}.rel-rail>a{flex:0 0 auto;width:208px;scroll-snap-align:start;text-decoration:none;display:block;transition:transform .25s cubic-bezier(.2,.8,.2,1)}@media (min-width:640px){.rel-rail>a{width:244px}}.rel-rail>a:hover{transform:translateY(-4px)}.rel-thumb{display:block;position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;border-radius:18px;background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.1);box-shadow:0 4px 24px rgba(0,0,0,.05)}.dark .rel-thumb{background:hsla(0,0%,100%,.045);border-color:hsla(0,0%,100%,.14);box-shadow:0 4px 24px hsla(0,0%,100%,.04)}.rel-thumb img{width:100%;height:100%;-o-object-fit:cover;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.rel-rail>a:hover .rel-thumb img{transform:scale(1.05)}.rel-rail time{display:block;margin:12px 0 5px;font-family:Space Mono,monospace;font-size:.625rem;letter-spacing:.08em;color:#86868b}.dark .rel-rail time{color:#8e8e93}.rel-title{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.875rem;font-weight:600;line-height:1.4;letter-spacing:-.01em;color:#000}.dark .rel-title{color:#fff}.rel-fade{position:absolute;top:0;bottom:12px;width:96px;pointer-events:none;opacity:0;z-index:2;transition:opacity .35s ease}.rel-fade-l{left:0;background:linear-gradient(90deg,#f5f5f7 12%,rgba(245,245,247,.55) 58%,rgba(245,245,247,0))}.rel-fade-r{right:0;background:linear-gradient(270deg,#f5f5f7 12%,rgba(245,245,247,.55) 58%,rgba(245,245,247,0))}.dark .rel-fade-l{background:linear-gradient(90deg,#000 12%,rgba(0,0,0,.55) 58%,transparent)}.dark .rel-fade-r{background:linear-gradient(270deg,#000 12%,rgba(0,0,0,.55) 58%,transparent)}.rel-arrow{position:absolute;top:calc(50% - 34px);translate:0 -50%;z-index:3;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer;border:1px solid rgba(0,0,0,.1);background:#fff;color:#000;box-shadow:0 8px 26px rgba(0,0,0,.14);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease,transform .25s ease}.dark .rel-arrow{border-color:hsla(0,0%,100%,.14);background:#1c1c1e;color:#fff}.rel-arrow:hover{transform:scale(1.08)}.rel-arrow-l{left:6px}.rel-arrow-r{right:6px}.rel-wrap[data-left="1"] .rel-fade-l,.rel-wrap[data-right="1"] .rel-fade-r{opacity:1}.rel-wrap[data-left="1"] .rel-arrow-l,.rel-wrap[data-right="1"] .rel-arrow-r{opacity:1;visibility:visible;pointer-events:auto}@media (hover:none){.rel-arrow{display:none}}@media (prefers-reduced-motion:reduce){.rel-arrow,.rel-fade,.rel-rail>a,.rel-thumb img{transition:none}}</style>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Нельзя так просто взять и внедрить LLM в прод: как управлять ИИ-системами в компании",
+    "url": "https://dataist.ai/technology/LLM-prod/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://dataist.ai/technology/LLM-prod/"
+    },
+    "inLanguage": "ru",
+    "author": {
+      "@type": "Person",
+      "name": "@andre_dataist"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Dataist AI",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dataist.ai/AIT_logo.png"
+      }
+    },
+    "description": "От DataOps до AIOps: разбираем, из чего на самом деле состоят ИИ-системы, готовые к продакшену, и почему сама по себе модель не приносит пользы бизнесу.",
+    "image": "https://dataist.ai/technology/___ChatGPT%20Image%20Apr%205%2C%202026%2C%2012_17_47%20AM.jpg",
+    "datePublished": "2026-04-05"
+  }
+</script>
+    <style>
+        /* --- ряд рубрик в шапке -----------------------------------------
+           Палитра витрин. На странице статьи её не было вовсе: переменные
+           живут в styles.css приложения, которого страница не подключает.
+           Из-за этого и переключатель языка рисовал неактивный язык тем же
+           цветом, что активный — значение var(--text-muted) не определено,
+           объявление отбрасывается, цвет наследуется. */
+        :root {
+            --bg-color: #F5F5F7;
+            --text-main: #1d1d1f;
+            --text-muted: #86868B;
+            --chip-border: rgba(0, 0, 0, 0.08);
+        }
+        .dark {
+            --bg-color: #000000;
+            --text-main: #f5f5f7;
+            --text-muted: #8E8E93;
+            /* 0.19, а не 0.10: на чистом чёрном десятая доля даёт
+               rgb(25,25,25) — ряд читается не кнопками, а россыпью слов. */
+            --chip-border: rgba(255, 255, 255, 0.19);
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Края растворяет МАСКА самого ряда, а не градиент поверх него:
+           накладной прямоугольник пришлось бы красить фоном страницы, и на
+           границе тем он выглядел бы грязным мазком.
+
+           Правый край растворён сразу, ещё до пересчёта скриптом: рубрики
+           в шапку обычно не помещаются, и до первого замера честнее
+           показать растворение, чем сухой обрез. Не понадобится — скрипт
+           обнулит. */
+        #category-scroll {
+            --fade-l: 0px;
+            --fade-r: 56px;
+            -webkit-mask-image: linear-gradient(to right,
+                transparent 0, #000 var(--fade-l),
+                #000 calc(100% - var(--fade-r)), transparent 100%);
+            mask-image: linear-gradient(to right,
+                transparent 0, #000 var(--fade-l),
+                #000 calc(100% - var(--fade-r)), transparent 100%);
+        }
+
+        /* Заливки у рубрики нет, всю форму держит рамка — значит и рамка
+           задаётся здесь, а не только утилитой Tailwind. */
+        .category-btn {
+            transition: all 0.25s ease;
+            background: transparent;
+            border: 1px solid var(--chip-border);
+        }
+        .category-btn.active,
+        .category-btn.active:hover {
+            background: var(--text-main);
+            color: var(--bg-color);
+            border-color: var(--text-main);
+        }
+
+        /* Выбор рубрики на телефоне — на <details>, то есть без единой
+           строки JavaScript: раскрытие списка не должно зависеть от того,
+           доехала ли чужая библиотека. */
+        #cat-menu > summary { list-style: none; cursor: pointer; }
+        #cat-menu > summary::-webkit-details-marker { display: none; }
+        #cat-menu > summary::marker { content: ""; }
+        #cat-menu[open] > summary .cat-caret { transform: rotate(180deg); }
+        .cat-caret { transition: transform 0.2s ease; }
+        /* Подпись на кнопке телефона не должна раздувать шапку, и её ширина не
+           должна зависеть от длины названия рубрики. У «Исследований» кнопка
+           выходила на 135 пикселей против 106 у «Новостей», и правый край
+           «Telegram» уезжал за экран на 390. Замер поймал; на широком экране
+           этого не видно вовсе.
+
+           3.5rem, а не 4.5: с четырьмя с половиной не хватало ровно четырёх
+           пикселей. Теперь длина названия на ширину шапки не влияет никак. */
+        #cat-menu > summary > span {
+            max-width: 3.5rem; overflow: hidden;
+            text-overflow: ellipsis; white-space: nowrap;
+        }
+        #cat-menu .cat-item {
+            display: flex; align-items: center; gap: 0.625rem;
+            padding: 0.625rem 0.75rem; border-radius: 0.75rem;
+            font-family: "Space Mono", monospace; font-size: 11px;
+            font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase;
+            color: var(--text-muted); text-decoration: none;
+        }
+        #cat-menu .cat-item.active {
+            background: var(--text-main); color: var(--bg-color);
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased min-h-[100dvh] w-full flex flex-col relative">
+
+    <!-- Хедер -->
+    <header class="fixed top-0 w-full h-16 md:h-20 z-50 flex justify-between items-center px-4 md:px-8 glass-header transition-colors shrink-0 gap-4">
+
+        <div class="flex items-center gap-4 shrink-0">
+            <!-- Кнопка Назад -->
+            <a href="/" class="p-2 -ml-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-black dark:text-white">
+                <i data-lucide="arrow-left" class="w-5 h-5 md:w-6 md:h-6"></i>
+            </a>
+
+            <!-- Логотип -->
+            <a href="/" class="flex items-center gap-3 shrink-0 no-underline group">
+                <div class="w-6 h-6 md:w-8 md:h-8 rounded-full bg-black dark:bg-white text-white dark:text-black flex items-center justify-center text-xs md:text-sm font-bold font-mono leading-none transition-transform group-hover:scale-105">
+                    i
+                </div>
+                <div class="font-sans font-semibold text-lg md:text-xl tracking-tight text-black dark:text-white leading-none mt-[2px] hidden sm:block">
+                    ДАТАИСТ
+                </div>
+            </a>
+        </div>
+
+        <!-- Кнопки управления -->
+                    <div id="category-scroll" class="hidden sm:block flex-1 min-w-0 overflow-x-auto no-scrollbar">
+                <nav aria-label="Рубрики" class="flex flex-nowrap items-center gap-2 w-max mx-auto">
+                    <a href="/ru/?cat=all" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="all" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i><span>Все</span></a>
+                    <a href="/ru/?cat=learning" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="learning" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="graduation-cap" class="w-3.5 h-3.5 shrink-0"></i><span>Обучение</span></a>
+                    <a href="/ru/?cat=research" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="research" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="microscope" class="w-3.5 h-3.5 shrink-0"></i><span>Исследования</span></a>
+                    <a href="/ru/?cat=tech" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="tech" aria-current="page" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white active"><i data-lucide="cpu" class="w-3.5 h-3.5 shrink-0"></i><span>Технологии</span></a>
+                    <a href="/ru/?cat=cases" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="cases" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="briefcase" class="w-3.5 h-3.5 shrink-0"></i><span>Кейсы</span></a>
+                    <a href="/ru/?cat=thoughts" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="thoughts" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="brain" class="w-3.5 h-3.5 shrink-0"></i><span>Мысли</span></a>
+                    <a href="/ru/?cat=news" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="news" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="newspaper" class="w-3.5 h-3.5 shrink-0"></i><span>Новости</span></a>
+                </nav>
+            </div>
+<div class="flex items-center gap-2 md:gap-4 shrink-0">
+            <details id="cat-menu" class="sm:hidden relative">
+                <summary class="category-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-full font-mono text-[10px] font-bold tracking-tight uppercase text-black dark:text-white" aria-label="Выбрать рубрику">
+                    <i data-lucide="cpu" class="w-3.5 h-3.5 shrink-0"></i>
+                    <span>Технологии</span>
+                    <i data-lucide="chevron-down" class="cat-caret w-3.5 h-3.5 shrink-0"></i>
+                </summary>
+                <div class="absolute right-0 top-full mt-2 w-56 p-2 rounded-2xl glass-panel flex flex-col gap-0.5 z-50">
+                    <a href="/ru/?cat=all" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="sparkles" class="w-4 h-4 shrink-0"></i><span>Все</span></a>
+                    <a href="/ru/?cat=learning" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="graduation-cap" class="w-4 h-4 shrink-0"></i><span>Обучение</span></a>
+                    <a href="/ru/?cat=research" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="microscope" class="w-4 h-4 shrink-0"></i><span>Исследования</span></a>
+                    <a href="/ru/?cat=tech" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" aria-current="page" class="cat-item active"><i data-lucide="cpu" class="w-4 h-4 shrink-0"></i><span>Технологии</span></a>
+                    <a href="/ru/?cat=cases" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="briefcase" class="w-4 h-4 shrink-0"></i><span>Кейсы</span></a>
+                    <a href="/ru/?cat=thoughts" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="brain" class="w-4 h-4 shrink-0"></i><span>Мысли</span></a>
+                    <a href="/ru/?cat=news" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="newspaper" class="w-4 h-4 shrink-0"></i><span>Новости</span></a>
+                </div>
+            </details>
+            <nav id="lang-switch" aria-label="Язык" class="flex items-center gap-1.5 md:gap-2 font-mono text-[11px] md:text-sm font-bold uppercase tracking-widest select-none"><span aria-current="true" class="text-black dark:text-white">RU</span><span aria-hidden="true" class="text-[var(--text-muted)] opacity-40">|</span><a href="https://dataist.ai/technology/en/one-does-not-simply-ship-an-llm-to-production/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dataist_lang','en')}catch(e){}" class="text-[var(--text-muted)] hover:text-black dark:hover:text-white transition-colors no-underline">EN</a></nav>
+                    <button id="theme-toggle" class="p-2 md:p-2.5 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-all text-black dark:text-white cursor-pointer" title="Сменить тему">
+                <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+            </button>
+
+            <a href="https://t.me/+AXsoJ7OiMG4zMzFi" target="_blank" rel="noopener"
+               class="flex items-center gap-2 px-4 py-2 md:px-6 md:py-2.5 bg-black dark:bg-white text-white dark:text-black rounded-full transition-all text-[12px] md:text-sm font-sans font-medium hover:scale-105 active:scale-95">
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                <span class="hidden sm:inline">Telegram</span>
+            </a>
+        </div>
+    </header>
+    <script>
+        /* Растворение краёв ряда рубрик.
+
+           Отдельным блоком намеренно: в общем блоке внизу страницы первой
+           строкой идёт обращение к библиотеке иконок с unpkg.com, и если
+           она не ответила, весь тот блок не исполняется. Ряду рубрик до
+           этого дела быть не должно. */
+        (function () {
+            var el = document.getElementById('category-scroll');
+            if (!el) return;
+            var row = el.firstElementChild;
+            var RAMP = 48, MAX = 56;          // те же числа, что на витрине
+            var placed = false;
+
+            function update() {
+                var max = el.scrollWidth - el.clientWidth;
+                var w = function (v) {
+                    return max <= 8 ? 0
+                        : Math.round(Math.min(1, Math.max(0, v) / RAMP) * MAX);
+                };
+                el.style.setProperty('--fade-l', w(el.scrollLeft) + 'px');
+                el.style.setProperty('--fade-r', w(max - el.scrollLeft) + 'px');
+
+                if (!placed && max > 8) {
+                    placed = true;
+                    var active = el.querySelector('.category-btn.active');
+                    if (active) {
+                        /* Ровно настолько, чтобы текущая рубрика влезла, и
+                           ни пикселем больше: центрирование утаскивало ряд
+                           до упора и прятало «Все» за краем насовсем.
+                           Запас 64 шире растворения (56), иначе рубрика
+                           встаёт под маску и читается наполовину. */
+                        var pad = 64;
+                        var l = active.offsetLeft - pad;
+                        var r = active.offsetLeft + active.offsetWidth + pad;
+                        if (r > el.scrollLeft + el.clientWidth) el.scrollLeft = r - el.clientWidth;
+                        else if (l < el.scrollLeft) el.scrollLeft = Math.max(0, l);
+                        max = el.scrollWidth - el.clientWidth;
+                        el.style.setProperty('--fade-l', w(el.scrollLeft) + 'px');
+                        el.style.setProperty('--fade-r', w(max - el.scrollLeft) + 'px');
+                    }
+                }
+            }
+
+            el.addEventListener('scroll', update, { passive: true });
+            window.addEventListener('resize', update);
+
+            /* Главное. Ряд меняет ширину ПОСЛЕ первого замера: `<i
+               data-lucide>` превращается в svg, когда догрузится библиотека
+               иконок, и рубрики раздаются. Разовый замер этого не ловит —
+               край резался насухо. Наблюдатель ловит любое изменение
+               размера, чем бы оно ни было вызвано. */
+            if (window.ResizeObserver && row) new ResizeObserver(update).observe(row);
+            window.addEventListener('load', update);
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
+
+            update();
+        })();
+
+        /* Меню рубрик на телефоне закрывается нажатием мимо него.
+           Раскрытие держится на <details> и работает без скрипта; это лишь
+           удобство — не сработает, меню закроется повторным нажатием. */
+        (function () {
+            var menu = document.getElementById('cat-menu');
+            if (!menu) return;
+            document.addEventListener('click', function (e) {
+                if (menu.open && !menu.contains(e.target)) menu.open = false;
+            });
+        })();
+    </script>
+
+
+    <!-- Основной контейнер статьи -->
+    <main class="pt-28 md:pt-36 pb-10 px-4 md:px-8 w-full max-w-4xl mx-auto relative z-30">
+        <article class="w-full flex flex-col relative">
+
+            <!-- ОБЛОЖКА СТАТЬИ -->
+            <header class="text-center mb-6 md:mb-10 fade-in">
+
+                <!-- Тег категории -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 rounded-full border border-black/10 dark:border-white/20 text-black dark:text-white text-xs font-mono font-bold tracking-widest uppercase bg-black/5 dark:bg-white/5">
+                    <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
+                    <span>Технологии</span>
+                </div>
+
+                <!-- Заголовок -->
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-[4.5rem] font-sans font-bold tracking-tighter mb-6 leading-[1.05] text-black dark:text-white">
+                    Нельзя так просто взять<br>и внедрить LLM в прод
+                </h1>
+
+                <!-- Подзаголовок -->
+                <p class="text-xl md:text-2xl lg:text-3xl text-apple-textMutedLight dark:text-apple-textMutedDark font-medium tracking-tight mt-6 max-w-3xl mx-auto">
+                    как управлять ИИ-системами в компании
+                </p>
+
+                <!-- Главная обложка -->
+                <div class="w-full rounded-2xl md:rounded-3xl border border-black/5 dark:border-white/10 shadow-apple dark:shadow-apple-dark overflow-hidden mt-10 md:mt-14 mb-4 md:mb-8">
+                    <img src="https://dataist.ai/technology/___ChatGPT%20Image%20Apr%205%2C%202026%2C%2012_17_47%20AM.jpg"
+                         alt="Управление ИИ-системами"
+                         class="w-full h-auto object-cover">
+                </div>
+            </header>
+
+            <!-- КОНТЕНТ СТАТЬИ -->
+            <div class="max-w-3xl mx-auto w-full">
+
+                <!-- Лид / Вступление -->
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-2 mb-12 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    От DataOps до AIOps: разбираем, из чего на самом деле состоят ИИ-системы, готовые к продакшену, и почему сама по себе модель не приносит пользы бизнесу.
+                </p>
+
+                <p class="article-p fade-in">
+                    Сегодня ИИ-агенты, которые что-то делают автономно, уже никого не удивляют. В демках всё выглядит шикарно, но в проде большинство таких агентов не работают. Но как же превратить их в готовое решение для продакшена? Давайте разберемся.
+                </p>
+
+                <!-- Раздел 1 -->
+                <h2 class="article-h2 fade-in">Не путаем LLM и систему на базе LLM</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/1_.png" alt="LLM vs Система" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Бизнесу сама по себе модель не нужна. Бизнесу нужна система, которая даёт предсказуемый, контролируемый, безопасный и экономически обоснованный результат в реальном процессе.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому выигрывает не компания с самой умной моделью, а компания с самой управляемой ИИ-системой. Такие системы нужно проектировать, измерять, контролировать и постепенно масштабировать.
+                </p>
+                <p class="article-p fade-in">
+                    Когда компании начинают внедрять ИИ, они часто думают, что достаточно выбрать модель, подключить интерфейс, дать доступ к данным — и волшебным образом компания станет AI-First (нет).
+                </p>
+                <p class="article-p fade-in">
+                    В продакшене модель — это интеллектуальное ядро. Но конечный результат создаёт система вокруг неё: управление контекстом, интеграции с различными сервисами, сложная оркестрация, механизмы передачи задачи человеку, а также экономические эффекты.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому внедрить LLM ещё не означает внедрить ИИ-систему, приносящую пользу бизнесу.
+                </p>
+
+                <!-- Раздел 2 -->
+                <h2 class="article-h2 fade-in">Почему между демками и продом такая пропасть</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/2_.png" alt="Демо vs Прод" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    В демо, как правило, всё стерильно: понятный запрос, хороший контекст и нет конфликтующих правил.
+                </p>
+                <p class="article-p fade-in">
+                    В проде всё наоборот: шумные данные, хаотичные формулировки, устаревшие документы, а ошибка может стоить денег, репутации или привести к серьёзному инциденту.
+                </p>
+                <p class="article-p fade-in">
+                    В этот момент выясняется, что в проде сбоит не столько модель, сколько вся система вокруг неё: не тот документ попал в контекст или не сработал инструмент. Так из каких элементов на самом деле состоит готовая к продакшену ИИ-система в компании?
+                </p>
+
+                <!-- Раздел 3 -->
+                <h2 class="article-h2 fade-in">Где на самом деле создается ценность</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/3_.png" alt="Ценность ИИ" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Для бизнеса ценность появляется только тогда, когда ИИ улучшает бизнес-метрики: быстрее закрывает кейсы в поддержке, сокращает цикл разработки и повышает качество решений.
+                </p>
+                <p class="article-p fade-in">
+                    Если система выдала результат, который сотрудник ещё должен проверять десятки минут и переписывать вручную, то ценности от такой системы может не быть вовсе. Иногда ИИ в таком процессе только добавляет ещё один уровень работы.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому нужно понять, какую метрику мы улучшаем. У ИИ есть смысл в основном в трёх случаях: если он делает работу быстрее, дешевле или качественнее.
+                </p>
+
+                <!-- Раздел 4 -->
+                <h2 class="article-h2 fade-in">Начинать нужно не с модели, а со сценария использования</h2>
+
+                <p class="article-p fade-in">
+                    Большинство провальных ИИ-проектов стартует одинаково. Сначала команда обсуждает, как она будет файнтюнить очередную модель и навешивать на неё RAG. А потом придумывает, куда всё это пристроить.
+                </p>
+                <p class="article-p fade-in">
+                    Это неправильная логика. Правильный путь начинается с процесса. Какую задачу человек или команда реально решают? Где именно в процессе теряются время, деньги, качество или скорость? Где нужен ИИ, а где хватит обычной автоматизации? И как должна измениться роль человека после внедрения?
+                </p>
+                <p class="article-p fade-in">
+                    Сначала мы формализуем процесс в виде AS-IS-диаграммы. Затем выявляем точки автоматизации, потом проектируем TO-BE-процесс с новой ролью человека и ИИ-агентами. И только потом выбираем технологии под конкретную задачу.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/5_.png" alt="Сценарий использования" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Не каждой задаче нужна LLM. Если всё определяется жёсткими правилами, то это детерминированная логика. Если задача связана с прогнозом на больших массивах данных, то применяем классический ML. А если мы работаем с языком и смыслами, то вот здесь подключаем LLM. Зрелая архитектура почти всегда гибридна: жёсткие правила, вызов ML-моделей для отдельных задач и LLM для интерпретации смыслов.
+                </p>
+
+                <!-- Раздел 5 -->
+                <h2 class="article-h2 fade-in">Четыре роли ИИ в продукте</h2>
+
+                <p class="article-p fade-in">
+                    Одна из причин провала многих ИИ-проектов — попытка спроектировать все сценарии использования одинаково. Но у ИИ как минимум четыре разные роли.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 my-10">
+                    <div class="list-card fade-in">
+                        <i data-lucide="check" class="w-5 h-5 md:w-6 md:h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85">
+                            <strong>Функция.</strong> Это локальная автоматизация: суммаризация статьи, классификация документа или автозаполнение текста. Это самый простой и часто самый окупаемый уровень.
+                        </span>
+                    </div>
+                    <div class="list-card fade-in">
+                        <i data-lucide="check" class="w-5 h-5 md:w-6 md:h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85">
+                            <strong>Ассистент.</strong> Система отвечает на запрос и помогает найти релевантную информацию. Она не действует сама по себе, а работает по инициативе человека.
+                        </span>
+                    </div>
+                    <div class="list-card fade-in">
+                        <i data-lucide="check" class="w-5 h-5 md:w-6 md:h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85">
+                            <strong>Копилот.</strong> ИИ подсказывает шаги, готовит черновики, предлагает решения и помогает человеку двигаться по процессу быстрее.
+                        </span>
+                    </div>
+                    <div class="list-card fade-in">
+                        <i data-lucide="check" class="w-5 h-5 md:w-6 md:h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85">
+                            <strong>Ограниченный агент.</strong> Система сама запускает цепочку действий в заданных границах: вызывает инструменты и передаёт результат дальше по процессу.
+                        </span>
+                    </div>
+                </div>
+
+                <p class="article-p fade-in">
+                    Это четыре разных класса продукта. У них разные требования к UX, контролю, риску, метрикам и архитектуре. Но чем выше автономность, тем больше ответственности.
+                </p>
+                <p class="article-p fade-in">
+                    На агентном уровне уже недостаточно, чтобы система просто хорошо генерировала ответы. Нужны ограничения, подтверждения и механизмы откатов.
+                </p>
+
+                <!-- Раздел 6 -->
+                <h2 class="article-h2 fade-in">Главная проблема — контекст</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/8_.png" alt="Проблема контекста" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Компании часто думают, что модель является главным ограничением, но на практике даже небольшие модели могут приносить ощутимую пользу. Дело в неправильном использовании контекста.
+                </p>
+                <p class="article-p fade-in">
+                    Даже мощная LLM будет ошибаться, если ей дали плохой контекст. И хуже всего то, что ошибаться она будет убедительно.
+                </p>
+                <p class="article-p fade-in">
+                    Контекст в компании — это не просто база знаний. Это задача пользователя, состояние процесса, применимые правила и ограничения, история действий, доступные инструменты и корпоративная память: кейсы, исключения, шаблоны и накопленные решения.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/9_.png" alt="Инженерия контекста" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Поэтому инженерия контекста сегодня — это уже отдельное направление работы.
+                </p>
+
+                <!-- Раздел 7 -->
+                <h2 class="article-h2 fade-in">Автономность нельзя повышать быстрее, чем контроль</h2>
+
+                <p class="article-p fade-in">
+                    Это один из главных законов агентной архитектуры.
+                </p>
+                <p class="article-p fade-in">
+                    Пока ИИ работает как функция, ассистент или копилот, риск ограничен. Он помогает, но человек всё ещё принимает финальное решение.
+                </p>
+                <p class="article-p fade-in">
+                    Как только система начинает действовать самостоятельно, меняется и цена ошибки. В результате может получиться плохое решение, которое повлечёт за собой юридические, финансовые и репутационные риски для компании.
+                </p>
+                <p class="article-p fade-in font-bold text-black dark:text-white">
+                    Поэтому автономность должна расти только вместе с контролем.
+                </p>
+                <p class="article-p fade-in">
+                    Чем больше у агента возможностей, тем выше и степень его свободы. Но мы не должны делать вольных агентов: наши агенты должны помогать бизнесу, поэтому нам нужно больше ограничений.
+                </p>
+                <p class="article-p fade-in">
+                    Если автономность растёт быстрее, чем контроль, то в какой-то момент вы обязательно столкнётесь с инцидентом.
+                </p>
+
+                <div class="glass-panel rounded-2xl p-5 md:p-6 my-8 fade-in">
+                    <div class="flex gap-4">
+                        <i data-lucide="alert-triangle" class="w-6 h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <p class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85 m-0">
+                            Так у нас агент отрефакторил код, который рефакторить было не нужно, после чего бизнес-логика уже не работала должным образом. Инцидент выявили и починили, а агент получил <s class="opacity-50">по рукам</s> более строгую политику доступов в репозитории.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Раздел 8 -->
+                <h2 class="article-h2 fade-in">Без evals нет управления качеством</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/10_.png" alt="Управление качеством (evals)" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    LLM-системы опасны тем, что могут потихоньку деградировать.
+                </p>
+                <p class="article-p fade-in">
+                    Снаружи всё может выглядеть нормально: система отвечает, интерфейс живой, пользователи получают ответы. Но внутри качество уже просело.
+                </p>
+                <p class="article-p fade-in">
+                    Поменяли промпт — поломали соседний сценарий. Обновили API — агент стал хуже работать с инструментами. Пересобрали индекс в векторной базе — теперь мы извлекаем из RAG нерелевантную информацию. Но всё это можно не заметить, если нет системы оценки — evals.
+                </p>
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 my-8">
+                    Evals — это инструмент управления качеством.
+                </p>
+                <p class="article-p fade-in">
+                    Нужны два подхода. Первый — офлайн: golden datasets, эталонные и краевые сценарии использования. Второй — онлайн: реальные запросы, выборочные ревью, ошибки вызова инструментов и деградация системы уже в проде.
+                </p>
+
+                <!-- Раздел 9 -->
+                <h2 class="article-h2 fade-in">DataOps — подготовка контекста</h2>
+
+                <p class="article-p fade-in">
+                    Когда говорят про LLM в проде, внимание часто уходит на модель, а данные воспринимаются как что-то вторичное. Но на практике без хорошего DataOps ничего хорошего не бывает.
+                </p>
+                <p class="article-p fade-in">
+                    Система использует конкретный контекст, который нужно откуда-то брать, обновлять, очищать и держать в рабочем состоянии. Понятно, что весь цикл DataOps мы разбирать не будем: он гораздо шире и включает также governance, разметку, архитектуру хранилищ данных и многое другое. Но если говорить о базе для LLM-систем, то здесь есть несколько обязательных уровней.
+                </p>
+
+                <!-- DataOps Subsections as Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 lg:gap-6 my-10">
+                    <div class="list-card fade-in">
+                        <i data-lucide="check" class="w-5 h-5 md:w-6 md:h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85">
+                            <strong>Источники данных.</strong> CRM, почта, внутренние документы, базы знаний — всё это нужно синхронизировать. Без доступа к контексту ни о какой ИИ-системе вообще говорить не приходится.
+                        </span>
+                    </div>
+                    <div class="list-card fade-in">
+                        <i data-lucide="check" class="w-5 h-5 md:w-6 md:h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85">
+                            <strong>Очистка и нормализация.</strong> Реальные корпоративные данные часто славятся наличием дублей, мусора и разрозненных форматов. Если просто «скормить» всё это в векторную базу, то вы не получите умную систему.
+                        </span>
+                    </div>
+                    <div class="list-card fade-in">
+                        <i data-lucide="check" class="w-5 h-5 md:w-6 md:h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85">
+                            <strong>Эмбеддинги и индексы.</strong> Это уже вопрос того, как данные превращаются в механизм поиска и подачи контекста. Индексы нужно обновлять, а качество поиска — постоянно проверять.
+                        </span>
+                    </div>
+                    <div class="list-card fade-in">
+                        <i data-lucide="check" class="w-5 h-5 md:w-6 md:h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85">
+                            <strong>Актуальность и доступность.</strong> Недостаточно один раз загрузить данные: контекст нужно поддерживать в актуальном состоянии. Если система работает на вчерашней информации, то сегодня она будет принимать неверные решения.
+                        </span>
+                    </div>
+                    <div class="list-card fade-in">
+                        <i data-lucide="check" class="w-5 h-5 md:w-6 md:h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85">
+                            <strong>Качество данных.</strong> Здесь работает очень простой принцип: garbage in — garbage out. Если на входе у системы плохие данные, то на выходе не будет качественного результата.
+                        </span>
+                    </div>
+                    <div class="list-card fade-in">
+                        <i data-lucide="check" class="w-5 h-5 md:w-6 md:h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <span class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85">
+                            <strong>Безопасность и контроль.</strong> Контекст должен быть не только полным и актуальным, но и правильно ограниченным. ИИ-система не должна получать доступ ко всему подряд, а доступ должен быть ограничен согласно ролевой модели.
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Раздел 10 -->
+                <h2 class="article-h2 fade-in">MLOps — жизненный цикл модели</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/12_.png" alt="MLOps" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Если DataOps отвечает за данные и контекст, то MLOps — это уже про сам жизненный цикл модели. Опять же, в данной статье не целиком, а в контексте LLM.
+                </p>
+                <p class="article-p fade-in">
+                    Есть обучение модели или дообучение на новых данных, адаптация модели под домен или конкретную задачу. Есть управление версиями: какие веса используются, какая конфигурация сейчас в проде, что именно поменялось между релизами. Есть деплой и, конечно, мониторинг: как модель ведёт себя после релиза и не просело ли качество на ключевых сценариях из-за дрейфа данных.
+                </p>
+                <p class="article-p fade-in">
+                    В классическом ML MLOps является центром всей системы. Но сегодня даже идеальная модель не гарантирует, что вся ИИ-система работает хорошо. Тем не менее MLOps остаётся критичным там, где у вас есть собственные дообученные модели под ваши задачи.
+                </p>
+                <p class="article-p fade-in">
+                    В LLM-системах модель тоже должна существовать с версионностью, тестами, понятным циклом обновления и контролем изменений.
+                </p>
+
+                <!-- Раздел 11 -->
+                <h2 class="article-h2 fade-in">AIOps — управление всей ИИ-системой в проде</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/13_.png" alt="AIOps" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    А вот AIOps — это уже следующий уровень зрелости. Это управление всей ИИ-системой в проде.
+                </p>
+                <p class="article-p fade-in">
+                    Почему нужен отдельный термин? Потому что нам нужно контролировать не только модель, но и качество через evals, стоимость работы системы, задержки, инструменты, оркестрацию, контекст, RAG, безопасность, поведение агентов, фолбэки и всё, что происходит вокруг инференса, включая работу с пользователями.
+                </p>
+                <p class="article-p fade-in">
+                    Иными словами, AIOps — это управление поведением системы, а не только её вычислительным ядром.
+                </p>
+                <p class="article-p fade-in">
+                    Например, модель может быть стабильной, но retrieval деградировал — и качество уже падает. Или стоимость выросла не потому, что модель стала дороже, а потому, что контекст стал длиннее и оркестратор начал делать лишние вызовы. Да и вообще пользователи жалуются, что чатбот бесполезный. Всё это уже далеко не только про MLOps.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому в AIOps важны несколько вещей: качество, стоимость, задержки, надёжность инструментов, качество контекста, безопасность и наблюдаемость.
+                </p>
+                <p class="article-p fade-in font-bold text-black dark:text-white">
+                    В зрелой компании ИИ в проде — это операционная среда, где нужно видеть и контролировать весь процесс решения задачи: от входа и контекста до действия, результата, стоимости и риска.
+                </p>
+
+                <!-- Раздел 12 -->
+                <h2 class="article-h2 fade-in">Релиз LLM-системы — это управляемый эксперимент</h2>
+
+                <p class="article-p fade-in">
+                    Выкатывать LLM в прод как обычную продуктовую фичу — плохая идея.
+                </p>
+                <p class="article-p fade-in">
+                    Даже хорошо протестированная система в реальной среде сталкивается с тем, чего не было в тестах: странными формулировками, новыми типами кейсов, неожиданными цепочками действий и человеческим фактором.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому запуск такой системы должен происходить поэтапно. Сначала — скрытая проверка на реальных данных без влияния на пользователя. Затем — внутреннее использование командой на себе. Далее можно симулировать поведение реального пользователя. Потом — запуск на небольшой части реальных пользователей. После этого — постепенное расширение охвата. И только в самом конце — полноценное внедрение для всех.
+                </p>
+                <p class="article-p fade-in">
+                    Но ещё важнее другое: у релиза должны быть заранее определённые критерии отката. Если упала какая-то метрика, участились сбои вызова инструментов или просело качество, то релиз должен тормозиться автоматически.
+                </p>
+
+                <!-- Раздел 13 (Table) -->
+                <h2 class="article-h2 fade-in">Как измерять работу ИИ правильно</h2>
+
+                <p class="article-p fade-in">
+                    Бизнесу нужно измерять завершённую работу.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/6_.png" alt="Измерение ИИ" class="w-full h-auto">
+                </div>
+
+                <!-- Таблица метрик -->
+                <div class="overflow-x-auto fade-in my-10 rounded-2xl glass-panel">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="border-b border-black/10 dark:border-white/10 text-black dark:text-white">
+                                <th class="p-4 font-bold w-1/3">Метрика</th>
+                                <th class="p-4 font-bold">Что показывает</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-black/5 dark:divide-white/10 text-black/70 dark:text-white/70 font-sans">
+                            <tr>
+                                <td class="p-4 font-semibold text-black dark:text-white">Success Rate</td>
+                                <td class="p-4">Долю реально решённых задач</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-black dark:text-white">Deflection Rate</td>
+                                <td class="p-4">Сколько работы система сняла с человека</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-black dark:text-white">Handoff Rate</td>
+                                <td class="p-4">Как часто потребовалась передача человеку</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-black dark:text-white">Correction Rate</td>
+                                <td class="p-4">Как часто результат пришлось исправлять</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-black dark:text-white">Time Saved</td>
+                                <td class="p-4">Сколько времени реально сэкономлено</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-black dark:text-white">Adoption</td>
+                                <td class="p-4">Пользуются ли системой в реальности</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-black dark:text-white">Task Completion Time</td>
+                                <td class="p-4">Сколько занимает путь от входа до результата</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-black dark:text-white">Cost per Resolved Task</td>
+                                <td class="p-4">Сколько стоит одна полезно завершённая задача</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="article-p fade-in">
+                    Но и этого мало. ИИ-метрики должны подниматься выше — на уровень бизнеса: скорость вывода продуктов на рынок, маржа или стоимость операций.
+                </p>
+
+                <!-- Раздел 14 -->
+                <h2 class="article-h2 fade-in">Экономика ИИ: считать нужно не токены, а юнит</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/14_.png" alt="Экономика ИИ" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Наивно полагать, что экономика ИИ равна счёту за API.
+                </p>
+                <p class="article-p fade-in">
+                    Настоящая стоимость включает не только токены, но и работу всей системы: подготовку и хранение данных, RAG, оркестрацию запросов, вызов инструментов и эскалации на человека.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому актуальный вопрос — сколько стоит полезно выполненная задача. У зрелой компании экономика ИИ считается на уровне единицы работы или выпущенной продукции.
+                </p>
+
+                <!-- Раздел 15 -->
+                <h2 class="article-h2 fade-in">UX в ИИ — это дизайн доверия</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/15_.png" alt="UX и дизайн доверия" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    В обычных продуктах под UX обычно понимают удобство использования. В ИИ-системах UX — это ещё и управление доверием.
+                </p>
+                <p class="article-p fade-in">
+                    Проблема в том, что модель умеет звучать уверенно даже тогда, когда ошибается. Человек, естественно, склонен принимать уверенный тон за компетентность. Отсюда две крайности: слепое доверие или полное отторжение.
+                </p>
+                <p class="article-p fade-in font-bold text-black dark:text-white">
+                    Хороший ИИ-UX калибрует доверие.
+                </p>
+                <p class="article-p fade-in">
+                    Пользователь должен понимать, на чём основан ответ, какие данные использованы, какие правила применены, где система уверена, а где есть неопределённость.
+                </p>
+                <p class="article-p fade-in">
+                    Показывать нужно не «мышление модели», а основание решения: фактчекинг, что именно решено, на основе каких документов было принято это решение и какие ограничения действовали.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/16_.png" alt="Интерфейс доверия" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Эскалация тоже должна быть частью UX, а не признаком плохой работы системы. Хорошая система умеет вовремя остановиться и передать человеку уже собранный и структурированный кейс.
+                </p>
+
+                <!-- Блок примера KYC -->
+                <div class="glass-panel rounded-2xl p-5 md:p-6 my-8 fade-in">
+                    <div class="flex gap-4">
+                        <i data-lucide="info" class="w-6 h-6 text-black dark:text-white shrink-0 mt-1"></i>
+                        <p class="font-sans text-base md:text-lg leading-relaxed text-black/85 dark:text-white/85 m-0">
+                            Например, при KYC (Know Your Customer, процедуре проверки клиентов) клиентам с меньшим риском открывают счета в банке автоматически, а высокорисковых отправляют на подтверждение человеком с уже собранным досье из всего интернета.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/17_.png" alt="Эскалация как часть UX" class="w-full h-auto">
+                </div>
+
+                <!-- Раздел 16 -->
+                <h2 class="article-h2 fade-in">Governance должен быть исполняемым</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/18_.png" alt="Исполняемый Governance" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Многие компании совершают одну и ту же ошибку: пишут политики и регламенты, считая, что на этом governance внедрён.
+                </p>
+                <p class="article-p fade-in">
+                    Но это не так. Governance, который нельзя исполнить технически, бесполезен: он работает на уровне пожеланий, но никогда не работает в реальности.
+                </p>
+                <p class="article-p fade-in">
+                    Если агенту нельзя переводить деньги, это должно быть невозможно на уровне доступов. Если нельзя отправлять персональные данные в модель, это должно отсекаться на уровне guardrails. И если нужно расследовать инциденты, то каждый шаг должен быть зафиксирован.
+                </p>
+                <p class="article-p fade-in font-bold text-black dark:text-white">
+                    Настоящий governance — это политика, которая исполняется кодом.
+                </p>
+                <p class="article-p fade-in">
+                    И чем больше умеет агент, тем важнее этот принцип. Каждый новый навык агента — это не только рост пользы, но и рост возможных рисков.
+                </p>
+
+                <!-- Раздел 17 -->
+                <h2 class="article-h2 fade-in">Безопасность начинается с ограничения ущерба</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/19_.png" alt="Безопасность ИИ-систем" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Как только система получает доступ к документам, внешним сервисам, API и данным, возникает вполне прикладной операционный риск. Появляются инъекции промптов через документы и внешние источники, утечки контекста или ошибки инструментов.
+                </p>
+                <p class="article-p fade-in">
+                    Поэтому базовый принцип безопасности для агентных систем: нужно давать агентам минимально необходимый набор доступов. Только нужные данные и только нужные инструменты на определённое время. Всё остальное закрыто по умолчанию.
+                </p>
+                <p class="article-p fade-in">
+                    Безопасность должна строиться так, чтобы даже при ошибке ущерб оставался ограниченным и контролируемым.
+                </p>
+
+                <!-- Раздел 18 -->
+                <h2 class="article-h2 fade-in">Что компании реально могут сделать с ИИ уже сегодня</h2>
+
+                <p class="article-p fade-in">
+                    Большинство компаний не будут выигрывать за счёт собственной большой модели: у них нет ресурсов её обучить. Для них основной интеллектуальный актив находится в контексте, оркестрации, логике работы процессов, интеграциях, evals, governance и прикладной экономике.
+                </p>
+                <p class="article-p fade-in font-bold text-black dark:text-white">
+                    Именно здесь создается долгосрочное преимущество.
+                </p>
+                <p class="article-p fade-in">
+                    Не в самом доступе к модели, а в способности встроить её в компанию так, чтобы она работала лучше, дешевле, надёжнее и масштабируемее, чем у других.
+                </p>
+
+                <!-- Раздел 19 -->
+                <h2 class="article-h2 fade-in">ИИ-трансформация — это смена операционной модели</h2>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/20_.png" alt="Смена операционной модели" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Главная ошибка компаний — добавить ИИ в старый процесс: прикрутить новый интеллект поверх старой логики с неготовыми к изменениям людьми и отсутствием зрелой инфраструктуры.
+                </p>
+                <p class="article-p fade-in">
+                    Настоящая ИИ-трансформация начинается с вопросов: если часть когнитивной и операционной работы теперь может выполнять ИИ-система, как должен измениться сам процесс, сама роль человека и структура ответственности в компании? Как масштабировать компанию без роста штата и оставить людям только «человеческую» работу, а всё остальное доверить ИИ?
+                </p>
+                <p class="article-p fade-in">
+                    В AI-First-парадигме человек перестаёт быть исполнителем. Его роль смещается выше: теперь человек — оператор системы или менеджер ИИ-агентов.
+                </p>
+                <p class="article-p fade-in">
+                    Меняется не только скорость, но и сама суть работы. Люди не любят неопределённость и боятся, что ИИ их заменит. Но на самом деле меняется процесс их работы, поэтому нужно заранее начинать переобучение сотрудников после проектирования TO-BE-процесса.
+                </p>
+                <p class="article-p fade-in">
+                    Сначала меняется оргструктура компании под новые роли. Затем руководители каждой функции проводят командные встречи по внедрению ИИ, где каждый сотрудник демонстрирует прогресс: что было сделано, что сработало, что не получилось и какие выводы сделаны. Лучшие практики, рабочие кейсы и готовые агенты затем выносятся на уровень всей компании в формате демо-сессий и внутренних вебинаров.
+                </p>
+                <p class="article-p fade-in">
+                    Параллельно запускается отдельная серия обучающих вебинаров, посвящённых тому, как создавать агентов: от постановки задачи и проектирования роли агента до тестирования, внедрения и оценки эффекта. Все наработанные практики фиксируются в корпоративной обучающей платформе и становятся частью стандарта онбординга, чтобы каждый новый сотрудник с первого дня понимал новые процессы работы в компании.
+                </p>
+
+                <!-- Раздел 20 -->
+                <h2 class="article-h2 fade-in">Нужно строить масштабируемую ИИ-платформу</h2>
+
+                <p class="article-p fade-in">
+                    Попытка внедрить ИИ везде и сразу, как правило, заканчивается одинаково: локальные эксперименты, отдельные демки и пилоты, разный стек, отсутствие переиспользуемых паттернов и общего контекста, недостаточный контроль над мультиагентными системами и отсутствие общей экономики.
+                </p>
+                <p class="article-p fade-in">
+                    Правильный путь такой:
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/technology/21_.png" alt="Масштабируемая ИИ-платформа" class="w-full h-auto">
+                </div>
+
+                <div class="space-y-6 fade-in mb-8">
+                    <div class="flex flex-col md:flex-row gap-4 md:items-start border-l-2 border-black dark:border-white pl-4 md:pl-6">
+                        <h4 class="font-sans font-bold text-lg text-black dark:text-white w-48 shrink-0">Сначала — пилоты</h4>
+                        <p class="text-black/70 dark:text-white/70 text-base md:text-lg m-0">Один-два-три сценария, где есть острая боль, процесс зрелый и понятный, а эффект можно быстро измерить.</p>
+                    </div>
+                    <div class="flex flex-col md:flex-row gap-4 md:items-start border-l-2 border-black dark:border-white pl-4 md:pl-6">
+                        <h4 class="font-sans font-bold text-lg text-black dark:text-white w-48 shrink-0">Потом — платформа</h4>
+                        <p class="text-black/70 dark:text-white/70 text-base md:text-lg m-0">Единый контекстный слой, безопасные интеграции, evals, governance, мониторинг, контроль качества и стоимости.</p>
+                    </div>
+                    <div class="flex flex-col md:flex-row gap-4 md:items-start border-l-2 border-black dark:border-white pl-4 md:pl-6">
+                        <h4 class="font-sans font-bold text-lg text-black dark:text-white w-48 shrink-0">И только потом — масштабирование</h4>
+                        <p class="text-black/70 dark:text-white/70 text-base md:text-lg m-0">Расширение по продуктам и командам.</p>
+                    </div>
+                </div>
+
+                <p class="article-p fade-in font-bold text-xl md:text-2xl text-center text-black dark:text-white">
+                    Сначала ценность. Потом платформа. Потом масштаб.
+                </p>
+
+                <!-- Раздел 21 -->
+                <h2 class="article-h2 fade-in">Почему ИИ-проекты проваливаются</h2>
+
+                <p class="article-p fade-in">
+                    <a href="https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/" target="_blank" rel="noopener" class="font-bold underline decoration-black/30 dark:decoration-white/30 underline-offset-4 hover:decoration-black dark:hover:decoration-white transition-colors">95% ИИ-проектов терпят провал</a> не из-за технологий, а по очень приземлённым причинам.
+                </p>
+                <p class="article-p fade-in">
+                    Их делали ради демки, а не под прод. У них не было владельца результата. У них не было evals. Контекст оказался плохим. Интеграция в процесс была слабой или экономика не сошлась. Автономность обогнала контроль, а governance остался в PDF. Да и вообще никто не решил, как именно измерять успех.
+                </p>
+                <p class="article-p fade-in">
+                    Но почти все эти причины предсказуемы. А значит, ими можно управлять.
+                </p>
+
+                <!-- Раздел 22 (ВЫВОДЫ) -->
+                <div class="glass-panel rounded-[2rem] md:rounded-[3rem] p-8 md:p-12 lg:p-14 my-12 fade-in">
+                    <h2 class="article-h2 fade-in mt-0 mb-8 text-center uppercase">Выводы</h2>
+
+                    <p class="article-p font-medium text-black dark:text-white">
+                        LLM-система в компании — это не просто модель.
+                    </p>
+                    <p class="article-p text-black/85 dark:text-white/85">
+                        Это фреймворк из сценариев использования, контекста, архитектуры, интеграций, evals, мониторинга, governance, экономики и управления изменениями.
+                    </p>
+                    <p class="article-p text-black/85 dark:text-white/85">
+                        Если хотя бы один из них — слабое звено, то, согласно теории ограничений, устойчивость всей системы определяется самым слабым её элементом.
+                    </p>
+                    <p class="article-p text-black/85 dark:text-white/85">
+                        LLM сама по себе не меняет бизнес. Бизнес меняет только такая ИИ-система, которая встроена в процессы, ограничена правилами, измеряется метриками и управляется как часть бизнес-модели.
+                    </p>
+                    <p class="article-p mt-6 text-xl md:text-2xl leading-relaxed text-center font-bold text-black dark:text-white mb-0">
+                        Поэтому сегодня компании должны в меньшей степени думать о том, какую модель им выбрать, а сфокусироваться на создании ИИ-системы, которой можно доверить реальную работу.
+                    </p>
+                </div>
+
+                                <!-- ======================================================
+                     Лента «Читайте также». До неё у страницы раздела было
+                     ровно две внутренние ссылки — на главную и на себя, — и
+                     ни одной на соседний материал. Робот, дочитав статью,
+                     обязан был вернуться на витрину, чтобы дойти до
+                     следующей; читателю идти было некуда.
+
+                     В разметке двенадцать карточек: сначала соседи по
+                     разделу, затем свежие разборы работ. Их видит и робот
+                     на первом проходе, и читатель без JS, и Instant View.
+                     Скрипт ниже дотягивает ленту до полного списка
+                     разборов — это уже только для читателя.
+                     ====================================================== -->
+                <section class="mt-16 md:mt-20 mb-16 md:mb-24 fade-in" aria-labelledby="rel-heading">
+                    <div class="flex items-end justify-between gap-5 mb-6 md:mb-8">
+                        <h2 id="rel-heading"
+                            class="font-sans font-bold text-xl md:text-2xl text-black dark:text-white tracking-tight m-0">
+                            Читайте также
+                        </h2>
+                        <a href="https://dataist.ai/category/tech"
+                           class="shrink-0 inline-flex items-center gap-1.5 no-underline whitespace-nowrap text-[0.8125rem] font-semibold text-black/50 dark:text-white/50 hover:text-black dark:hover:text-white transition-colors">
+                            Все технологии
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    <!-- Отрицательные поля — чтобы лента доходила до края
+                         экрана и обрез последней карточки читался как
+                         «листай», а не как ошибка вёрстки. Ровно 16
+                         пикселей: столько же колонка отступает от края на
+                         телефоне (px-4 у main), и на пиксель больше — это
+                         уже горизонтальная прокрутка всей страницы.
+                         scroll-padding обязателен, иначе прилипание съедает
+                         отступ и первая карточка липнет к краю. -->
+                    <div class="rel-wrap -mx-4 md:mx-0" data-left="0" data-right="1">
+                        <span class="rel-fade rel-fade-l" aria-hidden="true"></span>
+                        <span class="rel-fade rel-fade-r" aria-hidden="true"></span>
+                        <button type="button" class="rel-arrow rel-arrow-l" aria-label="Предыдущие материалы">
+                            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                        </button>
+                        <button type="button" class="rel-arrow rel-arrow-r" aria-label="Следующие материалы">
+                            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                        </button>
+                        <div class="rel-rail px-4 scroll-pl-4 md:px-0 md:scroll-pl-0" tabindex="0" role="list">
+                            <a href="https://dataist.ai/technology/human_ai_sports/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/technology/human_ai_sports/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-09-02">02.09.2026</time>
+                                <span class="rel-title">Новая эпоха спорта: как ИИ меняет пределы человеческих возможностей</span>
+                            </a>
+                            <a href="https://dataist.ai/technology/agentic_robots/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/technology/agentic_robots/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-17">17.08.2026</time>
+                                <span class="rel-title">Как ИИ-агенты начинают самостоятельно обучать роботов</span>
+                            </a>
+                            <a href="https://dataist.ai/technology/ai-product-discovery/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/technology/ai-product-discovery/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-07-17">17.07.2026</time>
+                                <span class="rel-title">AI Product Discovery: как автоматизировать генерацию идей для продуктов</span>
+                            </a>
+                        </div>
+                    </div>
+                    <script>
+                        (function () {
+                            var root = document.currentScript.parentNode;
+                            var wrap = root.querySelector('.rel-wrap');
+                            var rail = root.querySelector('.rel-rail');
+                            var back = root.querySelector('.rel-arrow-l');
+                            var fwd  = root.querySelector('.rel-arrow-r');
+                            if (!wrap || !rail) return;
+
+                            function sync() {
+                                var max = rail.scrollWidth - rail.clientWidth;
+                                var x = rail.scrollLeft;
+                                // Восемь пикселей запаса: браузеры округляют
+                                // ширину по-разному, и без него стрелка
+                                // мигает в самом конце ленты.
+                                wrap.dataset.left = x > 8 ? '1' : '0';
+                                wrap.dataset.right = (max - x) > 8 ? '1' : '0';
+                            }
+                            function step(dir) {
+                                var delta = Math.max(rail.clientWidth - 96, 200);
+                                rail.scrollBy({ left: dir * delta, behavior: 'smooth' });
+                            }
+                            back && back.addEventListener('click', function () { step(-1); });
+                            fwd && fwd.addEventListener('click', function () { step(1); });
+                            rail.addEventListener('scroll', sync, { passive: true });
+                            window.addEventListener('resize', sync);
+                            rail.addEventListener('keydown', function (e) {
+                                if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+                                if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+                            });
+                            sync();
+
+                            function ru(iso) {
+                                var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ''));
+                                return m ? m[3] + '.' + m[2] + '.' + m[1] : '';
+                            }
+                            // Карточка строится теми же узлами, что и в
+                            // разметке, а текст ставится через textContent:
+                            // заголовки приходят из фида, и разметка из них
+                            // в страницу попадать не должна.
+                            function card(item) {
+                                var a = document.createElement('a');
+                                a.href = item.url;
+                                a.setAttribute('role', 'listitem');
+                                var thumb = document.createElement('span');
+                                thumb.className = 'rel-thumb';
+                                if (item.cover) {
+                                    var img = document.createElement('img');
+                                    img.src = item.cover;
+                                    img.alt = '';
+                                    img.loading = 'lazy';
+                                    img.decoding = 'async';
+                                    // Битая обложка оставляет пустую
+                                    // подложку, а не значок сломанной
+                                    // картинки посреди ленты.
+                                    img.addEventListener('error', function () { img.remove(); });
+                                    thumb.appendChild(img);
+                                }
+                                a.appendChild(thumb);
+                                var t = document.createElement('time');
+                                if (item.date) { t.dateTime = item.date; t.textContent = ru(item.date); }
+                                a.appendChild(t);
+                                var h = document.createElement('span');
+                                h.className = 'rel-title';
+                                h.textContent = item.title || '';
+                                a.appendChild(h);
+                                return a;
+                            }
+
+                            // Лента не устаревает вместе со страницей: список
+                            // раздела берётся из его же индекса. Раздел
+                            // маленький, поэтому в разметке лежит он весь —
+                            // запрос только подхватывает новые статьи.
+                            var SOURCES = ['/technology/index.json',
+                                           'https://dataist.ai/technology/index.json'];
+                            function path(href) {
+                                try { return new URL(href, location.href).pathname; }
+                                catch (e) { return ''; }
+                            }
+                            function load(i) {
+                                if (i >= SOURCES.length) return;
+                                fetch(SOURCES[i], { cache: 'no-cache' })
+                                    .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+                                    .then(function (list) {
+                                        if (!Array.isArray(list) || !list.length) throw 0;
+                                        var rows = list.filter(function (x) {
+                                            return x && x.url && x.title && path(x.url) !== location.pathname;
+                                        }).sort(function (a, b) {
+                                            return String(b.published_at || b.date || '')
+                                                .localeCompare(String(a.published_at || a.date || ''));
+                                        });
+                                        if (!rows.length) throw 0;
+                                        rail.replaceChildren.apply(rail, rows.map(card));
+                                        rail.scrollLeft = 0;
+                                        sync();
+                                    })
+                                    .catch(function () { load(i + 1); });
+                            }
+                            load(0);
+                        })();
+                    </script>
+                <nav data-hub-nav aria-label="Темы и справочники"
+                     class="mt-8 md:mt-10 font-sans text-sm text-black/50 dark:text-white/50">
+                    Темы: <a href="https://dataist.ai/topic/business" class="no-underline text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white underline-offset-4 hover:underline">ИИ в бизнесе</a> · <a href="https://dataist.ai/papers" class="no-underline text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white underline-offset-4 hover:underline">Разобранные работы</a> · <a href="https://dataist.ai/glossary" class="no-underline text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white underline-offset-4 hover:underline">Словарь терминов</a>
+                </nav>
+                </section>
+
+                <!-- Премиум CTA-карточка -->
+                <div class="relative bg-white dark:bg-[#1C1C1E] border border-black/10 dark:border-white/10 p-8 md:p-12 lg:p-14 rounded-[2rem] md:rounded-[3rem] shadow-[0_8px_30px_rgba(0,0,0,0.08)] dark:shadow-[0_8px_30px_rgba(255,255,255,0.03)] overflow-hidden fade-in group">
+
+                    <!-- Декоративные элементы -->
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-black dark:bg-white opacity-90"></div>
+                    <div class="absolute -top-32 -right-32 w-64 h-64 bg-black/[0.02] dark:bg-white/[0.02] rounded-full blur-3xl pointer-events-none"></div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-12 h-12 rounded-full bg-black/5 dark:bg-white/10 flex items-center justify-center shrink-0">
+                                <i data-lucide="zap" class="w-6 h-6 text-black dark:text-white"></i>
+                            </div>
+                            <h2 class="font-sans font-bold text-2xl md:text-3xl lg:text-4xl text-black dark:text-white tracking-tight m-0">
+                                Подписывайтесь на Датаист
+                            </h2>
+                        </div>
+
+                        <div class="space-y-6 mb-10">
+                            <p class="font-sans text-lg md:text-xl leading-relaxed text-black/80 dark:text-white/80 font-medium">
+                                Пишу о том, как устроены ИИ-системы внутри и как доводить их до продакшена. Подписывайтесь, чтобы не пропустить новое.
+                            </p>
+                        </div>
+
+                        <!-- Интегрированная CTA (Кнопка) -->
+                        <div class="pt-8 md:pt-10 border-t border-black/10 dark:border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-8">
+                            <p class="text-xl md:text-2xl font-bold text-black dark:text-white tracking-tight max-w-md">
+                                Технологии, мысли и практика ИИ — в Telegram.
+                            </p>
+
+                            <a href="https://t.me/+AXsoJ7OiMG4zMzFi" target="_blank" rel="noopener" class="shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-black dark:bg-white text-white dark:text-black rounded-full hover:scale-105 active:scale-95 transition-all shadow-xl hover:shadow-2xl group/btn">
+                                <span class="font-sans text-base md:text-lg font-semibold">В Telegram</span>
+                                <i data-lucide="arrow-up-right" class="w-5 h-5 transition-transform group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </article>
+    </main>
+
+    <!-- Прогресс бар снизу (Черно-белый) -->
+    <div class="fixed bottom-0 left-0 w-full h-1.5 bg-transparent z-50">
+        <div id="progress-bar" class="h-full bg-black dark:bg-white w-0 transition-all duration-100 ease-out"></div>
+    </div>
+
+    <!-- Инициализация и скрипты -->
+    <script>
+        lucide.createIcons();
+
+        // Логика смены темы
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+
+        function applyTheme(isDark) {
+            if (isDark) {
+                html.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                html.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            }
+            // Перерисовка иконок при смене темы, если требуется
+            setTimeout(() => lucide.createIcons(), 50);
+        }
+
+        // Telegram Web App
+        const tg = window.Telegram?.WebApp;
+        if (tg && tg.initData) {
+            tg.ready();
+            tg.expand();
+            if (tg.colorScheme) {
+                applyTheme(tg.colorScheme === 'dark');
+                tg.onEvent('themeChanged', function() {
+                    applyTheme(tg.colorScheme === 'dark');
+                });
+            }
+        }
+
+        // Ручное переключение
+        themeToggleBtn.addEventListener('click', () => {
+            const isCurrentlyDark = html.classList.contains('dark');
+            applyTheme(!isCurrentlyDark);
+        });
+
+        // Прогресс-бар
+        window.addEventListener('scroll', () => {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        });
+
+        // Анимация при скролле (Intersection Observer)
+        document.addEventListener("DOMContentLoaded", function() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.05
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

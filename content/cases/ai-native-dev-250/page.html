@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="robots" content="max-image-preview:large">
+    <title>Как перестроить разработку в AI-Native режим</title>
+    <link rel="icon" type="image/png" href="https://dataist.ai/favicon.png">
+    <link rel="apple-touch-icon" href="https://dataist.ai/favicon.png">
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content="Датаист / Кейсы" />
+    <meta property="og:title" content="Как перестроить разработку в AI-Native режим" />
+    <meta property="og:description" content="Реальный кейс ИИ-трансформации разработки: от легаси и хаоса к AI-Native подходу, спецификациям и сокращению рутины." />
+    <meta name="description" content="Реальный кейс ИИ-трансформации разработки: от легаси и хаоса к AI-Native подходу, спецификациям и сокращению рутины.">
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://dataist.ai/cases/ai-native-dev-250/" />
+    <link rel="canonical" href="https://dataist.ai/cases/ai-native-dev-250/">
+    <meta property="og:image" content="https://dataist.ai/cases/ai-native-dev-250/1.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="article:published_time" content="2026-05-11T10:00:00+03:00" />
+
+    <!-- Дополнительно для Twitter (X) и Telegram -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://dataist.ai/cases/ai-native-dev-250/1.png" />
+
+    <!-- Telegram Web App Script -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <!-- Инициализация темы -->
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var dark = stored ? stored === 'dark' : prefersDark;
+                if (dark) document.documentElement.classList.add('dark');
+            } catch (e) { document.documentElement.classList.add('dark'); }
+        })();
+    </script>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/static/css/tailwind.css">
+
+    <!-- Шрифты: Inter и Space Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Иконки Lucide -->
+    <script src="https://unpkg.com/lucide@1.31.0"></script>
+
+
+    <style>.glass-header{border-bottom-width:1px;border-color:rgba(0,0,0,.05);background-color:hsla(0,0%,100%,.7);--tw-backdrop-blur:blur(40px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.glass-header:is(.dark *){border-color:hsla(0,0%,100%,.1);background-color:rgba(0,0,0,.7)}.glass-panel{border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.glass-panel:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}body{--tw-bg-opacity:1;background-color:rgb(245 245 247/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1));transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.3s}body:is(.dark *){--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}::-moz-selection{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}::selection{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}:is(.dark *)::-moz-selection{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}:is(.dark *)::selection{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-p{margin-bottom:1.5rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.125rem;line-height:1.75rem;line-height:1.625;color:rgba(0,0,0,.85)}.article-p:is(.dark *){color:hsla(0,0%,100%,.85)}@media (min-width:768px){.article-p{margin-bottom:2rem;font-size:21px}}.article-h2{margin-top:4rem;margin-bottom:2rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.5rem;line-height:2rem;font-weight:700;letter-spacing:-.025em;--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-h2:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:768px){.article-h2{font-size:1.875rem;line-height:2.25rem}}@media (min-width:1024px){.article-h2{font-size:2.25rem;line-height:2.5rem}}.reason-num{margin-right:.75rem;font-family:Space Mono,monospace;font-size:1.25rem;line-height:1.75rem;--tw-text-opacity:1;color:rgb(134 134 139/var(--tw-text-opacity,1))}.reason-num:is(.dark *){--tw-text-opacity:1;color:rgb(142 142 147/var(--tw-text-opacity,1))}@media (min-width:768px){.reason-num{font-size:1.5rem;line-height:2rem}}.apple-img{margin-top:3rem;margin-bottom:3rem;width:100%;overflow:hidden;border-radius:1rem;border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.apple-img:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}@media (min-width:768px){.apple-img{border-radius:1.5rem}}.list-card{margin-bottom:1rem;display:flex;align-items:flex-start;gap:1rem;border-radius:1rem;border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));padding:1.25rem;--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.list-card:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}@media (min-width:768px){.list-card{padding:1.5rem}}</style>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Как перестроить разработку в AI-Native режим",
+    "url": "https://dataist.ai/cases/ai-native-dev-250/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://dataist.ai/cases/ai-native-dev-250/"
+    },
+    "inLanguage": "ru",
+    "author": {
+      "@type": "Person",
+      "name": "@andre_dataist"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Dataist AI",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dataist.ai/AIT_logo.png"
+      }
+    },
+    "description": "Реальный кейс ИИ-трансформации разработки: от легаси и хаоса к AI-Native подходу, спецификациям и сокращению рутины.",
+    "image": "https://dataist.ai/cases/ai-native-dev-250/1.png",
+    "datePublished": "2026-05-11"
+  }
+</script>
+    <style>
+        /* --- ряд рубрик в шапке -----------------------------------------
+           Палитра витрин. На странице статьи её не было вовсе: переменные
+           живут в styles.css приложения, которого страница не подключает.
+           Из-за этого и переключатель языка рисовал неактивный язык тем же
+           цветом, что активный — значение var(--text-muted) не определено,
+           объявление отбрасывается, цвет наследуется. */
+        :root {
+            --bg-color: #F5F5F7;
+            --text-main: #1d1d1f;
+            --text-muted: #86868B;
+            --chip-border: rgba(0, 0, 0, 0.08);
+        }
+        .dark {
+            --bg-color: #000000;
+            --text-main: #f5f5f7;
+            --text-muted: #8E8E93;
+            /* 0.19, а не 0.10: на чистом чёрном десятая доля даёт
+               rgb(25,25,25) — ряд читается не кнопками, а россыпью слов. */
+            --chip-border: rgba(255, 255, 255, 0.19);
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Края растворяет МАСКА самого ряда, а не градиент поверх него:
+           накладной прямоугольник пришлось бы красить фоном страницы, и на
+           границе тем он выглядел бы грязным мазком.
+
+           Правый край растворён сразу, ещё до пересчёта скриптом: рубрики
+           в шапку обычно не помещаются, и до первого замера честнее
+           показать растворение, чем сухой обрез. Не понадобится — скрипт
+           обнулит. */
+        #category-scroll {
+            --fade-l: 0px;
+            --fade-r: 56px;
+            -webkit-mask-image: linear-gradient(to right,
+                transparent 0, #000 var(--fade-l),
+                #000 calc(100% - var(--fade-r)), transparent 100%);
+            mask-image: linear-gradient(to right,
+                transparent 0, #000 var(--fade-l),
+                #000 calc(100% - var(--fade-r)), transparent 100%);
+        }
+
+        /* Заливки у рубрики нет, всю форму держит рамка — значит и рамка
+           задаётся здесь, а не только утилитой Tailwind. */
+        .category-btn {
+            transition: all 0.25s ease;
+            background: transparent;
+            border: 1px solid var(--chip-border);
+        }
+        .category-btn.active,
+        .category-btn.active:hover {
+            background: var(--text-main);
+            color: var(--bg-color);
+            border-color: var(--text-main);
+        }
+
+        /* Выбор рубрики на телефоне — на <details>, то есть без единой
+           строки JavaScript: раскрытие списка не должно зависеть от того,
+           доехала ли чужая библиотека. */
+        #cat-menu > summary { list-style: none; cursor: pointer; }
+        #cat-menu > summary::-webkit-details-marker { display: none; }
+        #cat-menu > summary::marker { content: ""; }
+        #cat-menu[open] > summary .cat-caret { transform: rotate(180deg); }
+        .cat-caret { transition: transform 0.2s ease; }
+        /* Подпись на кнопке телефона не должна раздувать шапку, и её ширина не
+           должна зависеть от длины названия рубрики. У «Исследований» кнопка
+           выходила на 135 пикселей против 106 у «Новостей», и правый край
+           «Telegram» уезжал за экран на 390. Замер поймал; на широком экране
+           этого не видно вовсе.
+
+           3.5rem, а не 4.5: с четырьмя с половиной не хватало ровно четырёх
+           пикселей. Теперь длина названия на ширину шапки не влияет никак. */
+        #cat-menu > summary > span {
+            max-width: 3.5rem; overflow: hidden;
+            text-overflow: ellipsis; white-space: nowrap;
+        }
+        #cat-menu .cat-item {
+            display: flex; align-items: center; gap: 0.625rem;
+            padding: 0.625rem 0.75rem; border-radius: 0.75rem;
+            font-family: "Space Mono", monospace; font-size: 11px;
+            font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase;
+            color: var(--text-muted); text-decoration: none;
+        }
+        #cat-menu .cat-item.active {
+            background: var(--text-main); color: var(--bg-color);
+        }
+    </style>
+</head>
+
+<body class="font-sans antialiased min-h-[100dvh] w-full flex flex-col relative">
+
+    <!-- Хедер -->
+    <header class="fixed top-0 w-full h-16 md:h-20 z-50 flex justify-between items-center px-4 md:px-8 glass-header transition-colors shrink-0 gap-4">
+
+        <div class="flex items-center gap-4 shrink-0">
+            <!-- Кнопка Назад -->
+            <a href="/" class="p-2 -ml-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-black dark:text-white">
+                <i data-lucide="arrow-left" class="w-5 h-5 md:w-6 md:h-6"></i>
+            </a>
+
+            <!-- Логотип -->
+            <a href="/" class="flex items-center gap-3 shrink-0 no-underline group">
+                <div class="w-6 h-6 md:w-8 md:h-8 rounded-full bg-black dark:bg-white text-white dark:text-black flex items-center justify-center text-xs md:text-sm font-bold font-mono leading-none transition-transform group-hover:scale-105">
+                    i
+                </div>
+                <div class="font-sans font-semibold text-lg md:text-xl tracking-tight text-black dark:text-white leading-none mt-[2px] hidden sm:block">
+                    ДАТАИСТ
+                </div>
+            </a>
+        </div>
+
+        <!-- Кнопки управления -->
+                    <div id="category-scroll" class="hidden sm:block flex-1 min-w-0 overflow-x-auto no-scrollbar">
+                <nav aria-label="Рубрики" class="flex flex-nowrap items-center gap-2 w-max mx-auto">
+                    <a href="/ru/?cat=all" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="all" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i><span>Все</span></a>
+                    <a href="/ru/?cat=learning" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="learning" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="graduation-cap" class="w-3.5 h-3.5 shrink-0"></i><span>Обучение</span></a>
+                    <a href="/ru/?cat=research" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="research" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="microscope" class="w-3.5 h-3.5 shrink-0"></i><span>Исследования</span></a>
+                    <a href="/ru/?cat=tech" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="tech" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="cpu" class="w-3.5 h-3.5 shrink-0"></i><span>Технологии</span></a>
+                    <a href="/ru/?cat=cases" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="cases" aria-current="page" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white active"><i data-lucide="briefcase" class="w-3.5 h-3.5 shrink-0"></i><span>Кейсы</span></a>
+                    <a href="/ru/?cat=thoughts" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="thoughts" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="brain" class="w-3.5 h-3.5 shrink-0"></i><span>Мысли</span></a>
+                    <a href="/ru/?cat=news" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="news" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="newspaper" class="w-3.5 h-3.5 shrink-0"></i><span>Новости</span></a>
+                </nav>
+            </div>
+<div class="flex items-center gap-2 md:gap-4 shrink-0">
+            <details id="cat-menu" class="sm:hidden relative">
+                <summary class="category-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-full font-mono text-[10px] font-bold tracking-tight uppercase text-black dark:text-white" aria-label="Выбрать рубрику">
+                    <i data-lucide="briefcase" class="w-3.5 h-3.5 shrink-0"></i>
+                    <span>Кейсы</span>
+                    <i data-lucide="chevron-down" class="cat-caret w-3.5 h-3.5 shrink-0"></i>
+                </summary>
+                <div class="absolute right-0 top-full mt-2 w-56 p-2 rounded-2xl glass-panel flex flex-col gap-0.5 z-50">
+                    <a href="/ru/?cat=all" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="sparkles" class="w-4 h-4 shrink-0"></i><span>Все</span></a>
+                    <a href="/ru/?cat=learning" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="graduation-cap" class="w-4 h-4 shrink-0"></i><span>Обучение</span></a>
+                    <a href="/ru/?cat=research" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="microscope" class="w-4 h-4 shrink-0"></i><span>Исследования</span></a>
+                    <a href="/ru/?cat=tech" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="cpu" class="w-4 h-4 shrink-0"></i><span>Технологии</span></a>
+                    <a href="/ru/?cat=cases" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" aria-current="page" class="cat-item active"><i data-lucide="briefcase" class="w-4 h-4 shrink-0"></i><span>Кейсы</span></a>
+                    <a href="/ru/?cat=thoughts" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="brain" class="w-4 h-4 shrink-0"></i><span>Мысли</span></a>
+                    <a href="/ru/?cat=news" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="newspaper" class="w-4 h-4 shrink-0"></i><span>Новости</span></a>
+                </div>
+            </details>
+            <nav id="lang-switch" aria-label="Язык" class="flex items-center gap-1.5 md:gap-2 font-mono text-[11px] md:text-sm font-bold uppercase tracking-widest select-none"><span aria-current="true" class="text-black dark:text-white">RU</span><span aria-hidden="true" class="text-[var(--text-muted)] opacity-40">|</span><a href="/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dataist_lang','en')}catch(e){}" class="text-[var(--text-muted)] hover:text-black dark:hover:text-white transition-colors no-underline">EN</a></nav>
+                    <button id="theme-toggle" class="p-2 md:p-2.5 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-all text-black dark:text-white cursor-pointer" title="Сменить тему">
+                <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+            </button>
+
+            <a href="https://t.me/+AXsoJ7OiMG4zMzFi" target="_blank" rel="noopener"
+               class="flex items-center gap-2 px-4 py-2 md:px-6 md:py-2.5 bg-black dark:bg-white text-white dark:text-black rounded-full transition-all text-[12px] md:text-sm font-sans font-medium hover:scale-105 active:scale-95">
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                <span class="hidden sm:inline">Telegram</span>
+            </a>
+        </div>
+    </header>
+    <script>
+        /* Растворение краёв ряда рубрик.
+
+           Отдельным блоком намеренно: в общем блоке внизу страницы первой
+           строкой идёт обращение к библиотеке иконок с unpkg.com, и если
+           она не ответила, весь тот блок не исполняется. Ряду рубрик до
+           этого дела быть не должно. */
+        (function () {
+            var el = document.getElementById('category-scroll');
+            if (!el) return;
+            var row = el.firstElementChild;
+            var RAMP = 48, MAX = 56;          // те же числа, что на витрине
+            var placed = false;
+
+            function update() {
+                var max = el.scrollWidth - el.clientWidth;
+                var w = function (v) {
+                    return max <= 8 ? 0
+                        : Math.round(Math.min(1, Math.max(0, v) / RAMP) * MAX);
+                };
+                el.style.setProperty('--fade-l', w(el.scrollLeft) + 'px');
+                el.style.setProperty('--fade-r', w(max - el.scrollLeft) + 'px');
+
+                if (!placed && max > 8) {
+                    placed = true;
+                    var active = el.querySelector('.category-btn.active');
+                    if (active) {
+                        /* Ровно настолько, чтобы текущая рубрика влезла, и
+                           ни пикселем больше: центрирование утаскивало ряд
+                           до упора и прятало «Все» за краем насовсем.
+                           Запас 64 шире растворения (56), иначе рубрика
+                           встаёт под маску и читается наполовину. */
+                        var pad = 64;
+                        var l = active.offsetLeft - pad;
+                        var r = active.offsetLeft + active.offsetWidth + pad;
+                        if (r > el.scrollLeft + el.clientWidth) el.scrollLeft = r - el.clientWidth;
+                        else if (l < el.scrollLeft) el.scrollLeft = Math.max(0, l);
+                        max = el.scrollWidth - el.clientWidth;
+                        el.style.setProperty('--fade-l', w(el.scrollLeft) + 'px');
+                        el.style.setProperty('--fade-r', w(max - el.scrollLeft) + 'px');
+                    }
+                }
+            }
+
+            el.addEventListener('scroll', update, { passive: true });
+            window.addEventListener('resize', update);
+
+            /* Главное. Ряд меняет ширину ПОСЛЕ первого замера: `<i
+               data-lucide>` превращается в svg, когда догрузится библиотека
+               иконок, и рубрики раздаются. Разовый замер этого не ловит —
+               край резался насухо. Наблюдатель ловит любое изменение
+               размера, чем бы оно ни было вызвано. */
+            if (window.ResizeObserver && row) new ResizeObserver(update).observe(row);
+            window.addEventListener('load', update);
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
+
+            update();
+        })();
+
+        /* Меню рубрик на телефоне закрывается нажатием мимо него.
+           Раскрытие держится на <details> и работает без скрипта; это лишь
+           удобство — не сработает, меню закроется повторным нажатием. */
+        (function () {
+            var menu = document.getElementById('cat-menu');
+            if (!menu) return;
+            document.addEventListener('click', function (e) {
+                if (menu.open && !menu.contains(e.target)) menu.open = false;
+            });
+        })();
+    </script>
+
+
+    <!-- Основной контейнер статьи -->
+    <main class="pt-28 md:pt-36 pb-10 px-4 md:px-8 w-full max-w-4xl mx-auto relative z-30">
+        <article class="w-full flex flex-col relative">
+
+            <!-- ОБЛОЖКА СТАТЬИ -->
+            <header class="text-center mb-6 md:mb-10 fade-in">
+
+                <!-- Тег категории -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 rounded-full border border-black/10 dark:border-white/20 text-black dark:text-white text-xs font-mono font-bold tracking-widest uppercase bg-black/5 dark:bg-white/5">
+                    <i data-lucide="briefcase" class="w-3.5 h-3.5"></i>
+                    <span>Кейсы</span>
+                </div>
+
+                <!-- Заголовок -->
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-[4.5rem] font-sans font-bold tracking-tighter mb-6 leading-[1.05] text-black dark:text-white">
+                    Как перестроить разработку
+                </h1>
+
+                <!-- Подзаголовок -->
+                <p class="text-xl md:text-2xl lg:text-3xl text-apple-textMutedLight dark:text-apple-textMutedDark font-medium tracking-tight mt-6 max-w-3xl mx-auto">
+                    в AI-Native режим или
+                </p>
+
+                <!-- Главная обложка -->
+                <div class="w-full rounded-2xl md:rounded-3xl border border-black/5 dark:border-white/10 shadow-apple dark:shadow-apple-dark overflow-hidden mt-10 md:mt-14 mb-4 md:mb-8">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/1.png"
+                         alt="AI-Native Разработка"
+                         class="w-full h-auto object-cover">
+                </div>
+            </header>
+
+            <!-- КОНТЕНТ СТАТЬИ -->
+            <div class="max-w-3xl mx-auto w-full">
+
+                <!-- Лид / Вступление -->
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-2 mb-12 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    Рассмотрим на реальном кейсе, как выглядит ИИ-трансформация разработки международной финтех-компании, где есть три продукта (платежная система, банк и крипта), миллионы пользователей, легаси, тяжелый переезд на новое банковское ядро, десятки платежных адаптеров, регуляторика, старые процессы, 500 инженеров, саботаж и вполне рациональный страх: если начать резко менять все везде и сразу, то компания может развалиться.
+                </p>
+
+                <p class="article-p fade-in">
+                    Основные задачи: ускорить миграцию банковского ядра, параллельно сократив время разработки платежных адаптеров. Моя роль — CAIO (Chief AI Officer). Формально задача звучала как внедрение ИИ в разработку, но по сути — перестройка всей производственной системы, потому что просто раздать людям Cursor или доступ к LLM в такой компании означает не ускорить разработку, а ускорить хаос.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/2.png" alt="Диагностика ИИ-зрелости" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    После диагностики ИИ-зрелости быстро стало понятно, что проблема не в отсутствии инструментов. Проблема была в том, что документации почти нет, знания размазаны по людям, большая часть бизнес-логики живет в головах старожилов, кодовая база содержит кучу легаси, архитектура фрагментирована (никто не знает как и что работает), тестов не хватает, а качество инженерных практик сильно отличается от команды к команде. Да и в целом уровень культуры инноваций оставлял желать лучшего. В такой ситуации ИИ лишь увеличивает скорость того процесса, который уже существует.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/3.png" alt="Принцип AI-Native" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Первый принцип трансформации: AI-Native разработка начинается со спецификации. Код — это уже следствие. До него должны появиться контекст, требования, архитектура, тесты и критерии приемки. В этом и разница между агентной разработкой и модным вайбкодингом, где разработчик быстро получает что-то похожее на решение, но никто до конца не понимает, соответствует ли оно бизнес-логике, архитектуре, требованиям безопасности и реальному поведению продукта.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/4.png" alt="Аудит кодовой базы" class="w-full h-auto">
+                </div>
+
+                <h2 class="article-h2 fade-in">Аудит и спецификация: с чего начинается AI-Native</h2>
+
+                <p class="article-p fade-in">
+                    Первым шагом стал аудит кодовой базы. Для этого нужен агент-археолог. Его задача — восстановить фактическое состояние системы. Не то, что написано в устаревшей документации, а то, как она реально работает сейчас. Агент проходит по коду, сервисам, API, схемам данных, интеграциям, пайплайнам, конфигурациям, инфраструктурным связям и собирает AS-IS описание продукта. На выходе появляется спецификация текущего состояния: какие сервисы существуют, как они связаны, какие данные куда текут, какие пользовательские сценарии поддерживаются, где находятся критические зависимости, какие компоненты являются легаси, где спрятана бизнес-логика и какие участки системы несут повышенный риск.
+                </p>
+
+                <p class="article-p fade-in">
+                    Параллельно кодовая база, документация и материалы по новому банковскому ядру укладываются в векторную базу для RAG. В финтехе это особенно важно, потому что кроме кода есть огромный массив документации в несколько сотен гигабайт: интеграционные описания, банковские регламенты, требования к платежным схемам, внутренние стандарты, ограничения по безопасности и регуляторике. ИИ без этого контекста будет постоянно ошибаться.
+                </p>
+
+                <p class="article-p fade-in">
+                    После археолога подключается агент-аналитик. Он работает со спецификацией как с живым артефактом, который постоянно обновляется. Спецификация не должна быть документом, который один раз написали, положили в Confluence и забыли. В AI-Native разработке спецификация становится центром управления продуктом. Через нее связываются продуктовые цели, бизнес-требования, архитектура, задачи, тесты, код, релизы и метрики.
+                </p>
+
+                <p class="article-p fade-in">
+                    У агента-аналитика есть два режима работы. Первый — greenfield, когда мы проектируем новый продукт, модуль или сервис с нуля. Второй — brownfield, когда мы вносим изменения в существующую систему с легаси, ограничениями, зависимостями и исторически сложившейся логикой. В энтерпрайзе почти всегда важнее второй режим, потому что реальные компании редко строят все заново.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/5.png" alt="Слои архитектуры" class="w-full h-auto">
+                </div>
+
+                <h2 class="article-h2 fade-in">Продукт как объект управления</h2>
+
+                <p class="article-p fade-in">
+                    Продукт в этой модели рассматривается как объект управления. Его нельзя держать только в головах продактов, аналитиков, архитекторов и разработчиков. Он должен быть описан на нескольких уровнях. Сначала фиксируется продуктовый слой: что это за продукт, какую задачу пользователя он решает, какие фичи существуют, какие пользовательские сценарии поддерживаются, какие продуктовые метрики важны и какие изменения планируются. Это нужно для того, чтобы разработка начиналась не с вопроса “какой код написать?”, а с вопроса “какое поведение продукта мы хотим получить?”.
+                </p>
+
+                <p class="article-p fade-in">
+                    Следующий слой — бизнес-требования. Здесь мы описываем сценарии использования по каждой фиче в формате Gherkin, через Given — When — Then. Это не дань моде, а способ сделать поведение системы проверяемым. Вместо абстрактной фразы “пользователь должен иметь возможность оплатить услугу картой” мы описываем конкретный сценарий: в каком состоянии находится пользователь, какое действие он совершает, что должна сделать система, какие проверки выполнить, какие статусы вернуть, что показать на интерфейсе и какие исключения обработать. Такой подход называется BDD — Behavior-driven development. Его смысл в том, чтобы бизнес, аналитик, инженер, тестировщик и агент работали с одним и тем же описанием поведения, а не каждый интерпретировал задачу по-своему.
+                </p>
+
+                <p class="article-p fade-in">
+                    На основе бизнес-сценариев формируются функциональные и нефункциональные требования. Функциональные требования описывают, что система должна делать. Нефункциональные фиксируют, как хорошо она должна это делать: производительность, надежность, безопасность, доступность, масштабируемость, наблюдаемость, устойчивость к сбоям, качество данных, соответствие регуляторным требованиям и качество ИИ-сервисов, если они встроены в продукт. Каждое требование получает ID. Без ID невозможно связать требование с тестом, задачей, кодом, релизом и метрикой. А без такой связки AI-Native разработка быстро превращается в набор несвязанных артефактов.
+                </p>
+
+                <p class="article-p fade-in">
+                    Дальше описывается технический слой: кодовая база, сервисы, API, UI, инфраструктура, схемы данных, потоки данных, интеграции, архитектурные ограничения, безопасность, CI/CD, ИИ-сервисы, RAG, промпты, модели, агентные цепочки и критерии качества ИИ. Очень важно, что ИИ-сервисы должны быть частью архитектуры. Промпт — это часть системы, контекст — часть системы. Версионирование промптов — тоже часть системы. И оценка качества ответа — также часть системы. Если это не описано, этим невозможно управлять.
+                </p>
+
+                <p class="article-p fade-in">
+                    Любое изменение в такой модели оформляется как Change Request. CR фиксирует, что именно меняется, зачем это нужно, какие элементы системы затрагиваются, какое текущее состояние AS-IS, какое целевое состояние TO-BE, какие требования меняются, какие тесты нужны, какие риски возникают и какие метрики должны улучшиться. Разница между AS-IS и TO-BE превращается в план разработки. Здесь подключается агент в роли Project Manager: он декомпозирует изменение в роадмап, фичи, задачи и подзадачи, а для каждой задачи формирует критерии приемки. Это критически важно, потому что если команда не может формально описать, что значит “готово”, агент тоже не сможет стабильно довести задачу до результата. Плохо поставленная задача с ИИ просто быстрее превращается в плохой результат.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/6.png" alt="Связка требования и тесты" class="w-full h-auto">
+                </div>
+
+                <h2 class="article-h2 fade-in">От спецификации к тестам и коду</h2>
+
+                <p class="article-p fade-in">
+                    После спецификации и Change Request подключается агент-инженер по тестированию. Его задача — не просто написать тесты, а построить стратегию проверки по слоям архитектуры. Он формирует юнит-тесты, интеграционные тесты, end-to-end сценарии, проверки API, данных, инфраструктуры, клиентской части и ИИ-сервисов. Каждое требование должно быть покрыто тестами, а ID требования должен связываться с ID теста. Так появляется цепочка: требование — тест — задача — код — релиз — метрика. Именно эта цепочка превращает разработку из набора ручных действий в управляемую производственную систему. Без тестов AI-Native подход остается вайбкодингом.
+                </p>
+
+                <p class="article-p fade-in">
+                    И только теперь мы переходим к написанию кода: после того, как есть спецификация, требования, тесты и критерии приемки. Это называется TDD — Test-driven development. Сначала требование, потом сценарий, потом тест, потом код, потом прогон тестов, потом проверка продукта как пользователь, потом обновление спецификации. В такой системе человек перестает быть писателем тысяч строк кода. Его роль становится выше: постановка задачи, управление контекстом, архитектурные решения, проверка результата и ответственность за продукт.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/7.png" alt="Операционная модель" class="w-full h-auto">
+                </div>
+
+                <h2 class="article-h2 fade-in">Изменение операционной модели и культуры</h2>
+
+                <p class="article-p fade-in">
+                    Но технической методологии недостаточно. Тут как раз и терпят неудачи большинство ИИ-трансформаций. Компания может собрать агентов, настроить RAG, описать спецификации, внедрить тесты и провести несколько воркшопов, но через два месяца все вернется к старому процессу, если не поменять операционную модель. AI-Native разработка — это не просто новые инструменты. Это изменение оргструктуры, ролей, культуры, обучения, онбординга, коммуникаций и технической организации работы.
+                </p>
+
+                <p class="article-p fade-in">
+                    Оргструктуру нужно менять через лидов. Во-первых, нужно перейти к матричной структуре, где есть продуктовые команды и вертикали, которые их сопровождают: аналитики, разработчики, тестировщики и так далее. У каждой вертикали свой лид, он и будет ответственным за ИИ-трансформацию.
+                </p>
+
+                <p class="article-p fade-in">
+                    Тимлиды, техлиды, архитекторы и сильные сеньор-инженеры должны первыми перейти в новую модель. Если лиды не приняли подход, команда будет его тихо саботировать. Формально все будут использовать ИИ, но фактически продолжат работать по-старому: генерировать куски кода, хранить контекст в личных заметках, обсуждать требования в чатах, не обновлять спецификацию и считать тесты чем-то вторичным.
+                </p>
+
+                <p class="article-p fade-in">
+                    Лид в AI-Native компании — это человек, который управляет производственной системой команды. Он должен понимать, как ставить задачи агентам, как работать со спецификацией, как поддерживать документацию актуальной, как проверять сгенерированный результат, как строить трассируемость требований, как организовывать тестирование, как строить и читать дашборды, как разбирать ошибки и как перевести команду в новый режим.
+                </p>
+
+                <p class="article-p fade-in">
+                    Методологию нельзя просто разослать в PDF. Люди должны встроить ее в ежедневную работу, а для этого нужны регулярные командные встречи, где разбирается, что реально работает, а что нет. На таких встречах команда смотрит, где агент ошибся, где не хватило контекста, какое требование было плохо сформулировано, какой тест не покрыл сценарий, какой промпт дал неправильный результат, где код прошел тесты, но не решил продуктовую задачу, где ИИ действительно ускорил работу, а где создал дополнительный риск. Так команда начинает смотреть на ИИ, как на часть производственной системы.
+                </p>
+
+                <p class="article-p fade-in">
+                    Для распространения практики нужен отдельный внутренний канал. Там должны накапливаться удачные и неудачные кейсы, разборы ошибок, шаблоны спецификаций, примеры спецификаций, подходы к тестовому покрытию, типовые ошибки агентов, записи вебинаров и ответы на частые вопросы. Через такой канал видно, что новый подход живет не в презентации CAIO, а в ежедневной работе команд. И особенно важно, чтобы там были активны лиды. Если лиды молчат, инициатива воспринимается как очередной корпоративный эксперимент. Если лиды показывают свою работу, ошибки и результаты, то культура начинает распространяться.
+                </p>
+
+                <p class="article-p fade-in">
+                    Следующий уровень — вебинары и практические сессии. Но вебинар не должен умирать после эфира. Каждая хорошая сессия должна превращаться во внутренний образовательный модуль: запись, конспект, шаблоны, примеры, чек-листы, практическое задание, разбор ошибок и критерии самопроверки. Так постепенно появляется внутренняя академия AI-native разработки. Это критично для масштабирования, потому что пока знания передаются устно, трансформация зависит от конкретных людей. Когда знания оформлены в академию, компания получает воспроизводимую систему обучения.
+                </p>
+
+                <p class="article-p fade-in">
+                    Новые сотрудники в такой системе онбордятся уже не через хаотичные созвоны и фразу “поговори с Васей, он точно знает”. Они заходят во внутреннюю академию и видят, как в компании принято работать: как устроена спецификация, как писать требования, как оформлять Change Request, как работать с агентами, как описывать Gherkin-сценарии, как строить тесты, как проверять сгенерированный код и как пользоваться дашбордом. Это резко снижает зависимость от старожилов и ускоряет включение новых людей в работу.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/8.png" alt="Внедрение дашбордов" class="w-full h-auto">
+                </div>
+
+                <h2 class="article-h2 fade-in">Инфраструктура и дашборды</h2>
+
+                <p class="article-p fade-in">
+                    Методология должна быть встроена и в технический контур разработки. Нужен единый репозиторий спецификаций, единый формат требований, единый формат Change Request, единая логика ID для требований, тестов, задач и релизов, правила работы с RAG, версионирование промптов, пайплайны генерации и проверки кода, CI/CD, регрессионные тесты, ревью безопасности и архитектуры, проверка моделей, а также продуктовый и технический дашборд для мониторинга.
+                </p>
+
+                <p class="article-p fade-in">
+                    Дашборд должен показывать состояние системы, продукта, ИИ-сервисов, стоимость ИИ-инференса, экономику фич, актуальность спецификаций и узкие места процесса. AI-Native разработка без дашборда — это самолет без приборной панели: вроде летим, но непонятно куда, на какой высоте и сколько осталось топлива.
+                </p>
+
+                <p class="article-p fade-in">
+                    В такой системе появляется новая роль — AI Product Engineer. Это не классический разработчик, не просто продакт или аналитик. AI Product Engineer — это человек, который понимает продукт, бизнес-требования, архитектуру и умеет управлять разработкой через ИИ-агентов. Он связывает пользовательскую потребность, бизнес-логику, спецификацию, требования, архитектуру, данные, тесты, код и метрики вместе. Раньше для этого требовалась команда из нескольких специалистов, но теперь часть работы можно отдать агентам, а ответственность все равно остается у человека.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/9.png" alt="Ответственность" class="w-full h-auto">
+                </div>
+
+                <h2 class="article-h2 fade-in">Ответственность за продукт</h2>
+
+                <p class="article-p fade-in">
+                    Именно ответственность становится главным человеческим навыком. В старой парадигме человек часто отвечал за выполнение задачи. В новой модели он отвечает за сам продукт.
+                </p>
+
+                <p class="article-p fade-in">
+                    Сопротивление в такой трансформации неизбежно. Оно было и в моем кейсе. Кто-то говорил, что использует ИИ-инструменты только для автодополнения, но полноценную фичу им не доверит. Кто-то считал, что быстрее напишет сам. Кто-то утверждал, что продукт слишком сложный и ИИ его не поймет. Кто-то говорил, что это подходит для пет-проектов, но не для энтерпрайза.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/10.png" alt="Саботаж и сопротивление" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Часть сопротивления была рациональной: люди действительно видели риски. Часть была защитной реакцией: менялась роль, статус и привычная зона контроля. Часть была саботажем: формально человек участвует, но делает все, чтобы новый процесс не прижился.
+                </p>
+
+                <p class="article-p fade-in">
+                    Интересное наблюдение: сильные инженеры часто переходят в новую роль быстрее. Не обязательно быть лучшим программистом в команде, но нужен технический склад ума, инженерная смекалка, системное мышление и способность брать ответственность за результат. Плохой инженер с ИИ просто быстрее производит плохие решения. Хороший инженер с ИИ начинает управлять системой на новом уровне.
+                </p>
+
+                <p class="article-p fade-in">
+                    Трансформация людей идет в трех направлениях. Первое — обучение текущей команды. Часть сотрудников можно перевести в новые роли, но не всех. AI-Native модель быстро показывает, кто способен учиться, работать с неопределенностью, управлять агентами и брать ответственность, а кто был эффективен только внутри старой производственной системы.
+                </p>
+
+                <p class="article-p fade-in">
+                    Второе направление — поиск новых людей и ИИ-чемпионов. Чемпионов нужно выявлять на хакатонах, интенсивах и буткемпах. В обычном интервью человек легко расскажет, что “работает с ИИ”, но в реальной задаче сразу видно, кто действительно мыслит через ИИ. Здесь же становится понятно, кто из текущих сотрудников способен перейти в новую роль, а кому комфортнее оставаться в старой.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/11.png" alt="Культура AI-Native" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    Для компании это вопрос не только обучения, но и проектирования новой культуры. Нужно заранее определить, какой должна быть целевая оргструктура AI-Native разработки, какие роли в ней появляются, какие компетенции критичны, какой процент команды можно перестроить изнутри, а какой нужно добрать с рынка. Новые люди важны не только как дополнительная экспертиза. Они задают другие метрики, другую скорость, другой стандарт работы с агентами и создают здоровую конкуренцию для текущей команды. Без этого трансформация рискует превратиться в мягкое переименование старых ролей, а не в реальное изменение операционной модели.
+                </p>
+
+                <p class="article-p fade-in">
+                    Третье направление — формирование новой культуры, в которой команды становятся меньше, коммуникации короче, контекст прозрачнее, циклы разработки быстрее, ручной рутины меньше, а ответственность теперь за весь продукт, а не решенные задачи.
+                </p>
+
+                <h2 class="article-h2 fade-in">Реальные эффекты и сокращения</h2>
+
+                <p class="article-p fade-in">
+                    Теперь вернемся к заголовку. “Как перестроить разработку и сократить 250 айтишников” звучит провокационно, но суть не в сокращении ради сокращения. Суть в том, что в старой модели компания может держать 500 разработчиков и все равно двигаться медленно.
+                </p>
+
+                <p class="article-p fade-in">
+                    Сотрудники ищут знания в головах друг друга, восстанавливают контекст, переспрашивают требования, фиксят старую документацию, пишут однотипный код, вручную проверяют очевидные вещи, долго онбордятся, ждут ревью днями, дублируют работу друг друга и тащат на себе легаси-процессы.
+                </p>
+
+                <p class="article-p fade-in">
+                    В новой модели часть этой работы забирают агенты, спецификации, тесты, RAG, дашборд, внутренняя академия и грамотно организованный процесс. Тогда меньшая команда может делать больше. Не потому что людей “заменили ИИ”, а потому что люди перестали работать в хаосе. ИИ дисциплинирует, а человек остается там, где он действительно нужен: в постановке целей, продуктовом мышлении, архитектурных решениях, управлении рисками, валидации результата, ответственности, работе с неопределенностью и принятии решений, где важны бизнес-контекст, безопасность, этика и здравый смысл.
+                </p>
+
+                <p class="article-p fade-in">
+                    Сокращения затронули аналитиков, разработчиков и тестировщиков. В такой модели 250 сильных продуктовых инженеров, лидов, архитекторов, аналитиков и ИИ-инженеров могут дать больше результата, чем 500 человек в старой системе. Но только при одном условии: компания действительно изменила операционную модель. Если просто сократить людей и оставить старые процессы, результат будет предсказуемым: деградация качества, рост рисков, потеря знаний и перегруз оставшейся команды.
+                </p>
+
+                <p class="article-p fade-in">
+                    По эффекту результаты были разными в зависимости от типа задач. Минимальное ускорение разработки составило около 20% (да, с учетом сокращения половины команды результаты только улучшились), среднее — примерно 40%, а на отдельных задачах, например в разработке платежных адаптеров, ускорение было от двух до четырех раз. Я считал время от постановки задачи до релиза, покрытие тестами, скорость онбординга и количество дефектов после релиза.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/12.png" alt="Результаты внедрения" class="w-full h-auto">
+                </div>
+
+                <p class="article-p fade-in">
+                    И я не думаю, что это предел. Когда выстраивается полноценная система — эффект начинает накапливаться. Ускоряется не только написание кода. Ускоряется понимание продукта, постановка задач, тестирование, онбординг, принятие решений, обновление документации и выпуск изменений. Одновременно снижается зависимость от отдельных людей, стоимость изменений и риск поломать систему вслепую.
+                </p>
+
+                <p class="article-p fade-in">
+                    Следующая тема — управление вниманием. Многие уже научились работать с одним ИИ-агентом. Но реальный скачок производительности начинается тогда, когда человек учится управлять несколькими агентами одновременно. Один агент восстанавливает спецификацию, второй пишет тесты, третий проверяет архитектуру, четвертый готовит Change Request, пятый анализирует риски, шестой собирает дашборд. Человек в этой системе становится дирижером оркестра ИИ-агентов. Нужно не просто уметь писать промты, нужно управлять своим вниманием, контекстом и целой производственной системой.
+                </p>
+
+                <div class="apple-img fade-in">
+                    <img src="https://dataist.ai/cases/ai-native-dev-250/13.png" alt="Управление вниманием и ИИ" class="w-full h-auto">
+                </div>
+
+                <h2 class="article-h2 fade-in">AI Product Engineer: Новая реальность</h2>
+
+                <p class="article-p fade-in">
+                    Главный вывод такой: AI-Native разработка — это не когда каждый разработчик пользуется ИИ. AI-Native разработка — это когда компания умеет превращать продуктовую цель в спецификацию, спецификацию — в требования, требования — в тесты, тесты — в код, код — в проверенный продуктовый результат, а результат — в измеримую бизнес-ценность. Для этого нужны не только инструменты. Нужны архитектура, процессы, лиды, обучение, командные ритуалы, внутренняя академия, техническая организация работы, дашборд и новая культура ответственности.
+                </p>
+
+                <p class="article-p fade-in">
+                    И тогда вопрос “как сократить 250 айтишников” превращается в более точный вопрос: какая команда нужна компании, если разработка больше не строится вокруг ручного написания кода? Ответ неприятный, но честный: меньшая, сильнее, ответственнее, технически организованнее и способная управлять ИИ-агентами как частью производственной системы.
+                </p>
+
+                <p class="article-p fade-in">
+                    Именно здесь появляется новая роль — AI Product Engineer. Думаю, она станет одной из ключевых ролей ближайших лет. И, возможно, под таких людей действительно нужно сделать отдельный проект. Поэтому следите за новостями.
+                </p>
+
+                <!-- Главный вывод / Финал (Акцентная премиум-карточка) -->
+                <div class="relative bg-white dark:bg-[#1C1C1E] border border-black/10 dark:border-white/10 p-8 md:p-12 lg:p-14 rounded-[2rem] md:rounded-[3rem] shadow-[0_8px_30px_rgba(0,0,0,0.08)] dark:shadow-[0_8px_30px_rgba(255,255,255,0.03)] overflow-hidden fade-in group">
+
+                    <!-- Декоративные элементы (свет/тень в стиле хай-тек) -->
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-black dark:bg-white opacity-90"></div>
+                    <div class="absolute -top-32 -right-32 w-64 h-64 bg-black/[0.02] dark:bg-white/[0.02] rounded-full blur-3xl pointer-events-none"></div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-12 h-12 rounded-full bg-black/5 dark:bg-white/10 flex items-center justify-center shrink-0">
+                                <i data-lucide="zap" class="w-6 h-6 text-black dark:text-white"></i>
+                            </div>
+                            <h2 class="font-sans font-bold text-2xl md:text-3xl lg:text-4xl text-black dark:text-white tracking-tight m-0">
+                                Подписывайтесь на Датаист
+                            </h2>
+                        </div>
+
+                        <div class="space-y-6 mb-10">
+                            <p class="font-sans text-lg md:text-xl leading-relaxed text-black/80 dark:text-white/80 font-medium">
+                                Разбираю реальные кейсы внедрения ИИ, делюсь практикой и мыслями о том, как меняется работа и бизнес. Подписывайтесь, чтобы не пропустить.
+                            </p>
+                        </div>
+
+                        <!-- Интегрированная CTA (Кнопка) -->
+                        <div class="pt-8 md:pt-10 border-t border-black/10 dark:border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-8">
+                            <p class="text-xl md:text-2xl font-bold text-black dark:text-white tracking-tight max-w-md">
+                                Кейсы, мысли и практика ИИ — в Telegram.
+                            </p>
+
+                            <a href="https://t.me/+AXsoJ7OiMG4zMzFi" target="_blank" rel="noopener" class="shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-black dark:bg-white text-white dark:text-black rounded-full hover:scale-105 active:scale-95 transition-all shadow-xl hover:shadow-2xl group/btn">
+                                <span class="font-sans text-base md:text-lg font-semibold">В Telegram</span>
+                                <i data-lucide="arrow-up-right" class="w-5 h-5 transition-transform group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </article>
+    </main>
+
+    <!-- Прогресс бар снизу (Черно-белый) -->
+    <div class="fixed bottom-0 left-0 w-full h-1.5 bg-transparent z-50">
+        <div id="progress-bar" class="h-full bg-black dark:bg-white w-0 transition-all duration-100 ease-out"></div>
+    </div>
+
+    <!-- Инициализация и скрипты -->
+    <script>
+        lucide.createIcons();
+
+        // Логика смены темы
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+
+        function applyTheme(isDark) {
+            if (isDark) {
+                html.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                html.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            }
+            // Перерисовка иконок при смене темы, если требуется
+            setTimeout(() => lucide.createIcons(), 50);
+        }
+
+        // Telegram Web App
+        const tg = window.Telegram?.WebApp;
+        if (tg && tg.initData) {
+            tg.ready();
+            tg.expand();
+            if (tg.colorScheme) {
+                applyTheme(tg.colorScheme === 'dark');
+                tg.onEvent('themeChanged', function() {
+                    applyTheme(tg.colorScheme === 'dark');
+                });
+            }
+        }
+
+        // Ручное переключение
+        themeToggleBtn.addEventListener('click', () => {
+            const isCurrentlyDark = html.classList.contains('dark');
+            applyTheme(!isCurrentlyDark);
+        });
+
+        // Прогресс-бар
+        window.addEventListener('scroll', () => {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        });
+
+        // Анимация при скролле (Intersection Observer)
+        document.addEventListener("DOMContentLoaded", function() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.05
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>

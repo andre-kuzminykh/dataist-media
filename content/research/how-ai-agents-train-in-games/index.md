@@ -1,0 +1,20 @@
+---
+layout: page
+lang: en
+title: How AI Agents Train in Games
+description: |-
+  Can AI learn to play games by helping build the games it needs to practice on?
+
+  Game2Player pairs an AI game-builder with two kinds of AI players: one that writes code and one that interprets what it sees. The builder turns existing web games into clear tasks with ways to track progress and confirm success, while the players test those tasks and flag problems. This creates a steady supply of checked gameplay examples, helping AI learn not just what a game looks like, but which actions move it closer to its goal.
+
+  In this review we look at how Game2Player creates and verifies game-playing practice, how the resulting experience is used to train AI agents, and what this approach could mean for learning to act in visual worlds.
+date: '2026-11-20'
+cover: https://dataist.ai/research/ru/kak-ii-agenty-treniruiutsia-v-igrakh_ru/cover_card.jpg
+translation: /research/ru/kak-ii-agenty-treniruiutsia-v-igrakh_ru/
+lists:
+  papers_en.json:
+    date: '2026-11-20'
+    title: 'Game2Player: How AI Agents Train in Games'
+    cover: https://dataist.ai/research/ru/kak-ii-agenty-treniruiutsia-v-igrakh_ru/cover_card.jpg
+    arxiv: '2611.24154'
+---

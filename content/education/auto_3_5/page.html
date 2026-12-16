@@ -1,0 +1,1815 @@
+
+
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="max-image-preview:large">
+    <title>Как данные движутся по ИИ-воркфлоу</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://dataist.ai/favicon.png">
+    <link rel="apple-touch-icon" href="https://dataist.ai/favicon.png">
+
+    <!-- Open Graph -->
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:image" content="https://dataist.ai/education/auto_3_5/cover.jpg">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1080">
+    <meta property="og:image:alt" content="Как данные движутся по ИИ-воркфлоу — обложка">
+    <meta name="twitter:image" content="https://dataist.ai/education/auto_3_5/cover.jpg">
+
+    <!-- Превью-карточка (Telegram, соцсети, вебвью): в описание выводится полный
+         лид статьи; платформа сама обрежет по своему лимиту. -->
+    <meta property="og:site_name" content="Датаист / Обучение" />
+    <meta property="og:title" content="Как данные движутся по ИИ-воркфлоу" />
+    <meta property="og:description" content="Надёжная автоматизация начинается с понимания того, какие данные получает каждый шаг и что передаёт дальше. Разберём, как шаги связаны маппингом, зачем преобразовывать данные и как ветвление, разветвление и объединение задают маршруты. Затем посмотрим, как циклы, пакеты и ожидание управляют выполнением процесса и как готовый воркфлоу становится инструментом агента." />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://dataist.ai/education/auto_3_5/" />
+    <meta property="article:published_time" content="2026-10-09T10:00:00+03:00" />
+    <link rel="canonical" href="https://dataist.ai/education/auto_3_5/">
+    <meta name="description" content="Надёжная автоматизация начинается с понимания того, какие данные получает каждый шаг и что передаёт дальше. Разберём, как шаги связаны маппингом, зачем преобразовывать данные и как ветвление, разветвление и объединение задают маршруты. Затем посмотрим, как циклы, пакеты и ожидание управляют выполнением процесса и как готовый воркфлоу становится инструментом агента.">
+
+    <!-- Дополнительно для Twitter (X) и Telegram -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Как данные движутся по ИИ-воркфлоу" />
+    <meta name="twitter:description" content="Надёжная автоматизация начинается с понимания того, какие данные получает каждый шаг и что передаёт дальше. Разберём, как шаги связаны маппингом, зачем преобразовывать данные и как ветвление, разветвление и объединение задают маршруты. Затем посмотрим, как циклы, пакеты и ожидание управляют выполнением процесса и как готовый воркфлоу становится инструментом агента." />
+
+    <!-- Telegram Web App Script -->
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+    <!-- Инициализация темы -->
+    <script>
+        (function () {
+            try {
+                var stored = localStorage.getItem('theme');
+                var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+                var dark = stored ? stored === 'dark' : prefersDark;
+                if (dark) document.documentElement.classList.add('dark');
+            } catch (e) { document.documentElement.classList.add('dark'); }
+        })();
+    </script>
+
+    <!-- Tailwind CSS -->
+    <link rel="stylesheet" href="/static/css/tailwind.css">
+
+    <!-- Шрифты: Inter и Space Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- Иконки Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+
+    <style>.glass-header{border-bottom-width:1px;border-color:rgba(0,0,0,.05);background-color:hsla(0,0%,100%,.7);--tw-backdrop-blur:blur(40px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.glass-header:is(.dark *){border-color:hsla(0,0%,100%,.1);background-color:rgba(0,0,0,.7)}.glass-panel{border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.glass-panel:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}body{--tw-bg-opacity:1;background-color:rgb(245 245 247/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1));transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.3s}body:is(.dark *){--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}::-moz-selection{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}::selection{--tw-bg-opacity:1;background-color:rgb(0 0 0/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}:is(.dark *)::-moz-selection{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}:is(.dark *)::selection{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-p{margin-bottom:1.5rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.125rem;line-height:1.75rem;line-height:1.625;color:rgba(0,0,0,.85)}.article-p:is(.dark *){color:hsla(0,0%,100%,.85)}@media (min-width:768px){.article-p{margin-bottom:2rem;font-size:21px}}.article-h2{margin-top:4rem;margin-bottom:2rem;font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1.5rem;line-height:2rem;font-weight:700;letter-spacing:-.025em;--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.article-h2:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:768px){.article-h2{font-size:1.875rem;line-height:2.25rem}}@media (min-width:1024px){.article-h2{font-size:2.25rem;line-height:2.5rem}}.reason-num{margin-right:.75rem;font-family:Space Mono,monospace;font-size:1.25rem;line-height:1.75rem;--tw-text-opacity:1;color:rgb(134 134 139/var(--tw-text-opacity,1))}.reason-num:is(.dark *){--tw-text-opacity:1;color:rgb(142 142 147/var(--tw-text-opacity,1))}@media (min-width:768px){.reason-num{font-size:1.5rem;line-height:2rem}}.list-card{margin-bottom:1rem;display:flex;align-items:flex-start;gap:1rem;border-radius:1rem;border-width:1px;border-color:rgba(0,0,0,.05);--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));padding:1.25rem;--tw-shadow:0 4px 24px rgba(0,0,0,.06);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.list-card:is(.dark *){border-color:hsla(0,0%,100%,.1);--tw-bg-opacity:1;background-color:rgb(28 28 30/var(--tw-bg-opacity,1));--tw-shadow:0 4px 24px hsla(0,0%,100%,.04);--tw-shadow-colored:0 4px 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow);--tw-shadow-color:#000;--tw-shadow:var(--tw-shadow-colored)}@media (min-width:768px){.list-card{padding:1.5rem}}.emoji-chip{display:flex;height:2.75rem;width:2.75rem;flex-shrink:0;align-items:center;justify-content:center;border-radius:9999px;background-color:rgba(0,0,0,.05);font-size:1.25rem;line-height:1.75rem;line-height:1}.emoji-chip:is(.dark *){background-color:hsla(0,0%,100%,.1)}@media (min-width:768px){.emoji-chip{height:3rem;width:3rem;font-size:1.5rem;line-height:2rem}}.card-title{font-family:-apple-system,BlinkMacSystemFont,Inter,sans-serif;font-size:1rem;line-height:1.5rem;font-weight:600;line-height:1.375;--tw-text-opacity:1;color:rgb(0 0 0/var(--tw-text-opacity,1))}.card-title:is(.dark *){--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}@media (min-width:768px){.card-title{font-size:1.125rem;line-height:1.75rem}}.card-sub{font-size:.875rem;line-height:1.25rem;line-height:1.625;--tw-text-opacity:1;color:rgb(134 134 139/var(--tw-text-opacity,1))}.card-sub:is(.dark *){--tw-text-opacity:1;color:rgb(142 142 147/var(--tw-text-opacity,1))}@media (min-width:768px){.card-sub{font-size:1rem;line-height:1.5rem}}.rel-wrap{position:relative}.rel-rail{display:flex;gap:16px;overflow-x:auto;scroll-behavior:smooth;scroll-snap-type:x proximity;padding:4px 2px 12px;overscroll-behavior-x:contain;scrollbar-width:none;-ms-overflow-style:none}.rel-rail::-webkit-scrollbar{display:none}.rel-rail>a{flex:0 0 auto;width:208px;scroll-snap-align:start;text-decoration:none;display:block;transition:transform .25s cubic-bezier(.2,.8,.2,1)}@media (min-width:640px){.rel-rail>a{width:244px}}.rel-rail>a:hover{transform:translateY(-4px)}.rel-thumb{display:block;position:relative;width:100%;aspect-ratio:16/10;overflow:hidden;border-radius:18px;background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.1);box-shadow:0 4px 24px rgba(0,0,0,.05)}.dark .rel-thumb{background:hsla(0,0%,100%,.045);border-color:hsla(0,0%,100%,.14);box-shadow:0 4px 24px hsla(0,0%,100%,.04)}.rel-thumb img{width:100%;height:100%;-o-object-fit:cover;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.2,.8,.2,1)}.rel-rail>a:hover .rel-thumb img{transform:scale(1.05)}.rel-rail time{display:block;margin:12px 0 5px;font-family:Space Mono,monospace;font-size:.625rem;letter-spacing:.08em;color:#86868b}.dark .rel-rail time{color:#8e8e93}.rel-title{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.875rem;font-weight:600;line-height:1.4;letter-spacing:-.01em;color:#000}.dark .rel-title{color:#fff}.rel-fade{position:absolute;top:0;bottom:12px;width:96px;pointer-events:none;opacity:0;z-index:2;transition:opacity .35s ease}.rel-fade-l{left:0;background:linear-gradient(90deg,#f5f5f7 12%,rgba(245,245,247,.55) 58%,rgba(245,245,247,0))}.rel-fade-r{right:0;background:linear-gradient(270deg,#f5f5f7 12%,rgba(245,245,247,.55) 58%,rgba(245,245,247,0))}.dark .rel-fade-l{background:linear-gradient(90deg,#000 12%,rgba(0,0,0,.55) 58%,transparent)}.dark .rel-fade-r{background:linear-gradient(270deg,#000 12%,rgba(0,0,0,.55) 58%,transparent)}.rel-arrow{position:absolute;top:calc(50% - 34px);translate:0 -50%;z-index:3;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;cursor:pointer;border:1px solid rgba(0,0,0,.1);background:#fff;color:#000;box-shadow:0 8px 26px rgba(0,0,0,.14);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease,transform .25s ease}.dark .rel-arrow{border-color:hsla(0,0%,100%,.14);background:#1c1c1e;color:#fff}.rel-arrow:hover{transform:scale(1.08)}.rel-arrow-l{left:6px}.rel-arrow-r{right:6px}.rel-wrap[data-left="1"] .rel-fade-l,.rel-wrap[data-right="1"] .rel-fade-r{opacity:1}.rel-wrap[data-left="1"] .rel-arrow-l,.rel-wrap[data-right="1"] .rel-arrow-r{opacity:1;visibility:visible;pointer-events:auto}@media (hover:none){.rel-arrow{display:none}}@media (prefers-reduced-motion:reduce){.rel-arrow,.rel-fade,.rel-rail>a,.rel-thumb img{transition:none}}</style>
+
+    <!-- Инфографика: лёгкие адаптивные схемы в стиле статьи (светлая/тёмная тема) -->
+    <style>
+        /* Акцентные цвета живут и вне .figx: .grad-text/.grad-card стоят прямо
+           в тексте статьи, а там локальных переменных нет — без этого градиент
+           не собирался и текст оставался прозрачным (то есть невидимым). */
+        :root{--flame:#F97316; --plum:#8B5CF6}
+
+        .figx{
+            --ink:#0a0a0a; --mut:rgba(0,0,0,.55); --faint:rgba(0,0,0,.34);
+            --line:rgba(0,0,0,.30); --brd:rgba(0,0,0,.10); --soft:rgba(0,0,0,.035);
+            --card:#ffffff; --flame:#F97316; --plum:#8B5CF6; --rail:rgba(0,0,0,.16);
+            background:var(--card); border:1px solid var(--brd); border-radius:22px;
+            padding:36px 22px; margin:2.6rem 0; box-shadow:0 4px 24px rgba(0,0,0,.04);
+            color:var(--ink); overflow:hidden;
+            font-family:-apple-system,BlinkMacSystemFont,'Inter',sans-serif;
+        }
+        .dark .figx{
+            --ink:#F5F5F7; --mut:rgba(255,255,255,.60); --faint:rgba(255,255,255,.36);
+            --line:rgba(255,255,255,.32); --brd:rgba(255,255,255,.12); --soft:rgba(255,255,255,.05);
+            --card:#1C1C1E; --rail:rgba(255,255,255,.20); box-shadow:0 4px 24px rgba(255,255,255,.04);
+        }
+        @media (min-width:768px){ .figx{padding:44px 36px; border-radius:26px} }
+
+        .figx .cap{margin-top:26px; text-align:center; font-size:13.5px; line-height:1.5; color:var(--mut)}
+        .figx .cap b{color:var(--ink); font-weight:600}
+
+        .fxrow{display:flex; align-items:center; justify-content:center; gap:14px 16px; flex-wrap:wrap}
+        .fxcol{display:flex; flex-direction:column; align-items:center; gap:18px}
+
+        .fxchip{border:1.5px solid var(--brd); background:var(--soft); border-radius:999px;
+            padding:9px 16px; font-size:14.5px; font-weight:600; white-space:nowrap; line-height:1.2}
+        .fxchip.f{border-color:rgba(249,115,22,.55); color:var(--flame); background:rgba(249,115,22,.07)}
+        .fxchip.p{border-color:rgba(139,92,246,.55); color:var(--plum); background:rgba(139,92,246,.08)}
+        .fxchip.dim{opacity:.52}
+
+        .fxnode{display:flex; flex-direction:column; align-items:center; gap:7px; text-align:center; min-width:86px}
+        .fxnode .em{font-size:34px; line-height:1}
+        .fxnode .lb{font-size:13.5px; font-weight:600; line-height:1.25; white-space:nowrap}
+        .fxnode .sb{font-size:12px; color:var(--mut); line-height:1.35}
+        .fxnode.dim{opacity:.5}
+
+        .fxarr{position:relative; flex:0 0 auto; width:15px; height:15px;
+            border-top:2.5px solid var(--line); border-right:2.5px solid var(--line);
+            transform:rotate(45deg); border-radius:2px; margin:0 4px}
+        .fxarr::before{content:""; position:absolute; left:50%; top:50%; width:21px; height:2.5px;
+            background:var(--line); border-radius:2px; transform:translate(-50%,-50%) rotate(-45deg)}
+        .fxarr.down{transform:rotate(135deg); margin:6px 0}
+        .fxseq{display:flex; align-items:center; gap:14px}
+        /* На узком экране ряд узлов переносится в столбик — стрелка между ними
+           обязана смотреть ВНИЗ, иначе она указывает поперёк потока. */
+        @media (max-width:560px){
+            .figx .fxrow > .fxarr:not(.down),
+            .figx .fxrow .fxseq > .fxarr:not(.down){transform:rotate(135deg)}
+            .figx .fxrow{flex-direction:column}
+            .figx .fxrow.tight{flex-direction:row}
+            .figx .fxrow .fxseq{flex-direction:column; gap:10px}
+        }
+        .fxrow.tight{flex-wrap:nowrap; gap:10px; align-items:flex-start; width:100%}
+        .fxrow.tight .fxnode{flex:1 1 0; min-width:0}
+        .fxrow.tight .fxnode .lb{white-space:normal; font-size:12.5px}
+        @media (max-width:640px){ .fxrow.tight .fxnode .lb{font-size:11px} .fxrow.tight .fxnode .em{font-size:26px} }
+        @media (max-width:480px){
+            .fxrow.tight{flex-wrap:wrap; justify-content:center; gap:18px 10px}
+            .fxrow.tight .fxnode{flex:0 0 28%}
+            .fxrow.tight .fxnode .em{font-size:28px}
+            .fxrow.tight .fxnode .lb{font-size:11.5px}
+        }
+
+        .grad-text{background:linear-gradient(100deg,var(--flame),var(--plum));
+            -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent}
+        .grad-card{border:1.5px solid transparent; border-radius:20px; padding:20px 26px; text-align:center;
+            background:linear-gradient(var(--card,#fff),var(--card,#fff)) padding-box,
+                       linear-gradient(140deg,#F97316,#8B5CF6) border-box}
+        .dark .grad-card{--card:#1C1C1E}
+
+        /* Степпер: этапы */
+        .fxsteps{display:grid; grid-template-columns:repeat(6,1fr); gap:10px; width:100%; max-width:860px; margin:0 auto}
+        .fxsteps.three{grid-template-columns:repeat(3,1fr)}
+        .fxsteps.four{grid-template-columns:repeat(4,1fr)}
+        .fxstep .dotrow{position:relative; width:100%; display:flex; justify-content:center}
+        /* Рельс рисуется по каждой ячейке: с запасом в 10px стыки соседних отрезков
+           перекрываются и линия не «рвётся» на дробных позициях сетки. */
+        .fxstep .dotrow::before{content:""; position:absolute; left:-10px; right:-10px; top:50%; height:2px;
+            transform:translateY(-50%); background:var(--rail)}
+        .fxstep:first-child .dotrow::before{left:50%}
+        .fxstep:last-child .dotrow::before{right:50%}
+        .fxstep{position:relative; display:flex; flex-direction:column; align-items:center; gap:8px; z-index:1}
+        .fxstep .em{font-size:32px; line-height:1; margin-bottom:4px}
+        .fxstep .dot{position:relative; z-index:1; width:34px; height:34px; border-radius:50%; background:var(--card); border:2px solid var(--brd);
+            display:flex; align-items:center; justify-content:center; font-size:14px; font-weight:800; color:var(--mut)}
+        .fxstep.hot .dot{border-color:var(--flame); color:var(--flame); box-shadow:0 0 22px -6px rgba(249,115,22,.65)}
+        .fxstep .lb{font-size:12.5px; font-weight:600; text-align:center; line-height:1.25}
+        .fxstep .sub{font-size:12px; color:var(--mut); text-align:center; line-height:1.35; margin-top:-2px}
+        .fxstep.hot .lb{color:var(--flame)}
+        @media (max-width:640px){
+            .fxsteps{grid-template-columns:repeat(3,1fr); gap:22px 10px}
+            .fxsteps.four{grid-template-columns:repeat(2,1fr)}
+            .fxstep .dotrow::before{display:none}
+        }
+        @media (max-width:420px){ .fxsteps.three{grid-template-columns:1fr; gap:18px} }
+
+        /* Конвейер: вход → ядро → инструменты */
+        .fxpipe{display:flex; align-items:stretch; justify-content:center; gap:12px; width:100%; max-width:820px; margin:0 auto}
+        .fxpipe .p{flex:1 1 0; min-width:0; border:1.5px solid var(--brd); background:var(--soft);
+            border-radius:18px; padding:18px 14px; text-align:center;
+            display:flex; flex-direction:column; align-items:center; gap:7px}
+        .fxpipe .p .em{font-size:30px; line-height:1}
+        .fxpipe .p .t{font-size:15px; font-weight:700; line-height:1.3}
+        .fxpipe .p .s{font-size:12.5px; color:var(--mut); line-height:1.45}
+        .fxpipe .p.core{position:relative; border-color:transparent;
+            background:linear-gradient(var(--card),var(--card)) padding-box,
+                       linear-gradient(140deg,#F97316,#8B5CF6) border-box}
+        .fxpipe .badge{position:absolute; top:-11px; left:50%; transform:translateX(-50%);
+            font-family:'Space Mono',monospace; font-size:10px; font-weight:700; letter-spacing:.14em;
+            text-transform:uppercase; white-space:nowrap; padding:3px 10px; border-radius:999px;
+            background:linear-gradient(100deg,#F97316,#8B5CF6); color:#fff}
+        .fxpipe .fxarr{align-self:center; margin:0}
+        .fxpipe .fxarr.down{display:none}
+        @media (max-width:700px){
+            .fxpipe{flex-direction:column; max-width:340px}
+            .fxpipe .fxarr:not(.down){display:none}
+            .fxpipe .fxarr.down{display:block; align-self:center}
+        }
+
+        /* Орбита: ядро и шесть свойств вокруг. Кружок держит ТОЛЬКО иконку,
+           подпись стоит ПОД ним — снаружи; серый пунктир проходит ЗА кружками
+           (он ниже по z-index и рисуется обычной CSS-границей, без SVG). */
+        .fxorbit{position:relative; width:min(100%,520px); aspect-ratio:1; margin:0 auto}
+        .fxorbit .oring{position:absolute; inset:20%; border:2px dashed var(--rail);
+            border-radius:50%; pointer-events:none; z-index:0}
+        .fxorbit .core, .fxorbit .sat{
+            position:absolute; left:var(--x,50%); top:var(--y,50%); transform:translate(-50%,-50%);
+            display:flex; flex-direction:column; align-items:center; gap:9px; z-index:1}
+        .fxorbit .bub{border-radius:50%; display:grid; place-items:center; flex:none;
+            border:1.5px solid var(--brd); background:var(--card)}
+        .fxorbit .sat .bub{width:74px; height:74px}
+        .fxorbit .sat .bub .em{font-size:38px; line-height:1}
+        .fxorbit .core .bub{width:96px; height:96px; border:2px solid transparent;
+            background:linear-gradient(var(--card),var(--card)) padding-box,
+                       linear-gradient(140deg,#F97316,#8B5CF6) border-box}
+        .fxorbit .core .bub .em{font-size:46px; line-height:1}
+        /* 152px — ширина под самое длинное слово («мультимодальность») в одну
+           строку: на 128px оно ломалось посередине. Соседние подписи при этой
+           ширине не пересекаются — проверено замером координат. */
+        .fxorbit .lb{font-size:13px; font-weight:700; line-height:1.25; text-align:center;
+            width:152px; hyphens:auto; overflow-wrap:break-word}
+        .fxorbit .core .lb{font-size:16px; font-weight:800; width:152px}
+        @media (max-width:560px){
+            /* На узком экране орбита не помещается — разворачиваем её в список,
+               кружок с иконкой остаётся, подпись встаёт справа от него.
+               Одна колонка: в двух «мультимодальность» ломалась посреди слова,
+               а min-width:0 обязателен — иначе grid-ячейка не сжимается по
+               длинному слову и строка вылезает за карточку (замер рендером). */
+            .fxorbit{aspect-ratio:auto; display:grid; grid-template-columns:1fr;
+                gap:8px; width:100%}
+            .fxorbit .oring{display:none}
+            .fxorbit .core, .fxorbit .sat{position:static; transform:none; min-width:0;
+                flex-direction:row; gap:11px; align-items:center; justify-content:flex-start;
+                border:1px solid var(--brd); background:var(--soft);
+                border-radius:16px; padding:11px 12px}
+            .fxorbit .core{grid-column:1 / -1; justify-content:center; background:transparent;
+                border-color:transparent}
+            .fxorbit .sat .bub{width:44px; height:44px}
+            .fxorbit .sat .bub .em{font-size:24px}
+            .fxorbit .core .bub{width:56px; height:56px}
+            .fxorbit .core .bub .em{font-size:30px}
+            .fxorbit .lb{width:auto; min-width:0; text-align:left; font-size:13.5px}
+            .fxorbit .core .lb{width:auto; min-width:0; font-size:16px}
+        }
+
+        /* Дорожки сравнения: один и тот же триггер — и две разные глубины
+           реакции. Цепочка чипов показывает, что агент делает НЕ один шаг. */
+        .fxlanes{display:flex; flex-direction:column; align-items:center; gap:12px;
+            width:100%; max-width:820px; margin:0 auto}
+        /* всё содержимое дорожки — по центру: и заголовок, и чипы, и сноска */
+        .fxlane{width:100%; border:1.5px solid var(--brd); background:var(--soft);
+            border-radius:18px; padding:16px 18px;
+            display:flex; flex-direction:column; align-items:center; gap:11px}
+        .fxlane .lh{display:flex; align-items:center; justify-content:center; gap:8px;
+            font-size:11.5px; font-weight:800; letter-spacing:.14em;
+            text-transform:uppercase; color:var(--mut); text-align:center}
+        .fxlane .lr{display:flex; align-items:center; justify-content:center;
+            flex-wrap:wrap; gap:8px}
+        .fxlane .ln{font-size:12.5px; color:var(--faint); line-height:1.4; text-align:center}
+        .fxlane.hot{border-color:transparent;
+            background:linear-gradient(var(--card),var(--card)) padding-box,
+                       linear-gradient(120deg,#F97316,#8B5CF6) border-box}
+        .fxlane.hot .lh{color:var(--flame)}
+        .fxlane .fxarr{width:11px; height:11px; border-width:2px; margin:0}
+        .fxlane .fxarr::before{width:15px; height:2px}
+        /* стрелка живёт В ОДНОЙ группе со СВОИМ чипом: при переносе строки
+           она уходит вниз вместе с ним, а не повисает в конце строки */
+        .fxlane .fxseq{gap:8px}
+        .fxchip.sm{padding:7px 13px; font-size:13px; white-space:normal}
+        .fxchip.pick{border-style:dashed}
+        /* Цепочка шагов: сетка с ФИКСИРОВАННЫМ числом колонок, стрелки рисуются
+           только МЕЖДУ соседями внутри ряда. Перенос строки авторский, а не
+           случайный, поэтому стрелка никогда не повисает в конце/начале строки. */
+        .fxchain{display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
+            gap:13px 26px; width:100%}
+        /* чип в сетке растягивается по высоте ряда, поэтому он ОБЯЗАН быть flex:
+           иначе текст прилипает к верхнему краю овала (span = display:block) */
+        .fxchain > .fxchip{position:relative; width:100%; display:flex;
+            align-items:center; justify-content:center; text-align:center}
+        .fxchain > .fxchip::after{content:""; position:absolute; right:-18px; top:50%;
+            width:9px; height:9px; border-top:2px solid var(--rail);
+            border-right:2px solid var(--rail); border-radius:1px;
+            transform:translateY(-50%) rotate(45deg)}
+        .fxchain > .fxchip:nth-child(3n)::after,
+        .fxchain > .fxchip:last-child::after{content:none}
+        /* цепочка из двух шагов не должна оставлять пустую третью колонку */
+        .fxchain.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+        /* .plain — не цепочка, а набор равноправных вариантов: стрелок нет */
+        .fxchain.plain{gap:9px 10px}
+        .fxchain.plain > .fxchip::after{content:none}
+        @media (max-width:560px){
+            /* На телефоне цепочка встаёт В СТОЛБИК — значит и стрелки должны
+               смотреть ВНИЗ, иначе они показывают вбок поперёк потока. */
+            .fxlane{padding:14px 13px}
+            .fxlane .lr{flex-direction:column; align-items:center; gap:6px}
+            .fxlane .fxseq{flex-direction:column; align-items:center; gap:6px}
+            .fxlane .fxarr{transform:rotate(135deg); margin:0}
+            .fxchip.sm{padding:6px 11px; font-size:12.5px}
+            /* Цепочка встаёт в один столбец — стрелки уезжают под чип и
+               разворачиваются вниз, по направлению потока. */
+            .fxchain{grid-template-columns:1fr; gap:23px 0}
+            .fxchain > .fxchip::after,
+            .fxchain > .fxchip:nth-child(3n)::after{content:""; right:auto; left:50%;
+                top:auto; bottom:-16px; transform:translateX(-50%) rotate(135deg)}
+            .fxchain > .fxchip:last-child::after{content:none}
+            .fxchain.plain{gap:7px 0}
+            .fxchain.plain > .fxchip::after,
+            .fxchain.plain > .fxchip:nth-child(3n)::after{content:none}
+        }
+
+        /* Петля обучения / замкнутый цикл */
+        .fxloop{position:relative}
+        .fxloop-svg{display:block; width:min(420px,80%); margin:2px auto 0}
+        /* На телефоне цепочка встаёт в столбик, и горизонтальная дуга теряет
+           смысл: возврат рисуем скобой слева, стрелка заходит обратно в «Сигнал». */
+        @media (max-width:560px){
+            .fxloop > .fxloop-svg{display:none}
+            /* скоба доводится до самих иконок: правый край — по центру колонки
+               минус радиус эмодзи, поэтому стрелка упирается прямо в первый шаг.
+               Левый край привязан к центру, а не к краю карточки: путь возврата
+               получается короче и всё равно не задевает подписи (замер рендером —
+               самая широкая подпись начинается на 13px правее линии). */
+            .fxloop::before{content:""; position:absolute; left:calc(50% - 86px); right:calc(50% + 30px);
+                top:17px; bottom:41px;
+                border:2.5px solid var(--plum); border-right:none;
+                border-radius:14px 0 0 14px; opacity:.9}
+            .fxloop::after{content:""; position:absolute; right:calc(50% + 19px); top:11px;
+                border-top:7px solid transparent; border-bottom:7px solid transparent;
+                border-left:11px solid var(--plum)}
+        }
+
+        /* Ключевая плашка внутри фигуры */
+        .fxkey{display:flex; align-items:center; justify-content:center; gap:9px; flex-wrap:wrap;
+            margin:22px auto 0; max-width:640px; padding:13px 20px; border-radius:16px;
+            border:1px solid var(--brd); background:var(--soft);
+            font-size:15px; font-weight:600; line-height:1.4; text-align:center}
+        .fxkey u{text-decoration:none; border-bottom:2px solid var(--flame); padding-bottom:1px; font-weight:800}
+
+        /* Двухколоночная схема «ветвление» */
+        .fxbranch{display:grid; grid-template-columns:1fr 1fr; gap:14px; width:100%; max-width:720px; margin:0 auto}
+        .fxbranch .b{border:1.5px solid var(--brd); background:var(--soft); border-radius:18px;
+            padding:18px 20px; text-align:center; display:flex; flex-direction:column; gap:7px; align-items:center}
+        .fxbranch .b .em{font-size:30px; line-height:1}
+        .fxbranch .b .t{font-size:15px; font-weight:700; line-height:1.3}
+        .fxbranch .b .s{font-size:13px; color:var(--mut); line-height:1.45}
+        .fxbranch .b.hot{border-color:rgba(249,115,22,.5); background:rgba(249,115,22,.06)}
+        .fxbranch .b.hot .t{color:var(--flame)}
+        @media (max-width:640px){ .fxbranch{grid-template-columns:1fr} }
+
+        /* Сравнение ❌ / ✅ */
+        .vsx{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:2.2rem 0;
+            --ink:#0a0a0a; --mut:rgba(0,0,0,.55); --brd:rgba(0,0,0,.10); --card:#fff; color:var(--ink)}
+        .dark .vsx{--ink:#F5F5F7; --mut:rgba(255,255,255,.6); --brd:rgba(255,255,255,.12); --card:#1C1C1E}
+        @media (max-width:640px){ .vsx{grid-template-columns:1fr} }
+        .vsx .col{border:1px solid var(--brd); background:var(--card); border-radius:18px; padding:20px 22px;
+            box-shadow:0 4px 24px rgba(0,0,0,.04)}
+        .dark .vsx .col{box-shadow:0 4px 24px rgba(255,255,255,.03)}
+        .vsx .hd{font-size:15px; font-weight:700; margin-bottom:10px; display:flex; align-items:center; gap:8px; color:var(--ink)}
+        .vsx .tx{font-size:15.5px; line-height:1.55; color:var(--mut)}
+        .vsx .tx b{color:var(--ink); font-weight:600}
+        .vsx .tx + .tx{margin-top:8px}
+
+        /* заголовок внутри схемы */
+        .figx .fxhd{text-align:center; font-size:11.5px; font-weight:800; letter-spacing:.14em;
+            text-transform:uppercase; color:var(--mut); margin-bottom:20px}
+
+        /* ── Таймлайн эпох ── */
+        .fxtime{position:relative; display:flex; flex-direction:column; gap:24px;
+            padding-left:34px; max-width:620px; margin:0 auto}
+        .fxtime::before{content:""; position:absolute; left:8px; top:8px; bottom:8px; width:2px;
+            background:var(--rail); border-radius:2px}
+        .fxtime .ev{position:relative; display:flex; flex-direction:column; align-items:flex-start; gap:5px}
+        .fxtime .ev .dot{position:absolute; left:-34px; top:2px; width:18px; height:18px;
+            border-radius:50%; box-sizing:border-box;
+            background:var(--card); border:3.5px solid var(--rail)}
+        .fxtime .ev .yr{font-family:'Space Mono',monospace; font-size:11px; font-weight:700;
+            letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .fxtime .ev .t{font-size:16.5px; font-weight:700; line-height:1.3}
+        .fxtime .ev .s{font-size:13.5px; color:var(--mut); line-height:1.5}
+        .fxtime .ev.now .dot{border-color:var(--flame); background:var(--flame);
+            box-shadow:0 0 0 5px rgba(249,115,22,.16)}
+        .fxtime .ev.now .yr{color:#fff; background:linear-gradient(100deg,#F97316,#8B5CF6);
+            padding:4px 11px; border-radius:999px; letter-spacing:.14em}
+        .fxtime .ev.now .t{font-size:18px; font-weight:800}
+        .fxtime .ev.now .s{color:var(--ink)}
+
+        /* ── Три равные карточки (ветвление на три) ── */
+        .fxbranch.three{grid-template-columns:repeat(3,1fr)}
+        @media (max-width:640px){ .fxbranch.three{grid-template-columns:1fr} }
+
+        /* приглушённая часть подписи внутри чипа */
+        .fxchip .mu{color:var(--mut); font-weight:500}
+
+
+        /* ── Зоны и типы процессов: карточка с нижней плашкой-целью ── */
+        .fxzones{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px}
+        .fxzones.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+        .fxzones .z{position:relative; overflow:hidden; min-width:0;
+            border:1.5px solid var(--brd); background:var(--soft); border-radius:18px;
+            padding:30px 16px 0; display:flex; flex-direction:column; align-items:center;
+            text-align:center; gap:7px}
+        .fxzones .z .em{font-size:30px; line-height:1}
+        .fxzones .z .t{font-size:19px; font-weight:800; line-height:1.15; letter-spacing:.01em}
+        .fxzones .z .k{font-family:'Space Mono',monospace; font-size:10px; font-weight:700;
+            letter-spacing:.12em; text-transform:uppercase; color:var(--faint); white-space:nowrap}
+        .fxzones .z .s{font-size:13px; color:var(--mut); line-height:1.45; flex:1 0 auto}
+        .fxzones .z .unc{display:flex; flex-direction:column; align-items:center; gap:6px; margin-top:2px}
+        .fxzones .z .unc .bars{display:flex; gap:4px}
+        .fxzones .z .unc i{display:block; width:22px; height:5px; border-radius:99px;
+            background:var(--rail); font-style:normal}
+        .fxzones .z .unc i.on{background:linear-gradient(90deg,#F97316,#8B5CF6)}
+        .fxzones .z .unc b{font-size:10px; font-weight:700; letter-spacing:.08em;
+            text-transform:uppercase; color:var(--faint); line-height:1.3}
+        .fxzones .z .goal{align-self:stretch; margin:14px -16px 0; padding:11px 14px;
+            border-top:1px solid var(--brd); background:var(--card);
+            font-size:12px; line-height:1.4; color:var(--mut)}
+        .fxzones .z .goal b{color:var(--ink); font-weight:700}
+        .fxzones .z.hot{border-color:transparent;
+            background:linear-gradient(var(--card),var(--card)) padding-box,
+                       linear-gradient(140deg,#F97316,#8B5CF6) border-box}
+        .fxzones .z.hot .t{color:var(--flame)}
+        .fxzones .z.hot .goal{background:var(--soft)}
+        .fxzones .z .badge{position:absolute; top:0; left:50%; transform:translateX(-50%);
+            font-family:'Space Mono',monospace; font-size:9.5px; font-weight:700; letter-spacing:.14em;
+            text-transform:uppercase; white-space:nowrap; padding:4px 13px; border-radius:0 0 11px 11px;
+            background:linear-gradient(100deg,#F97316,#8B5CF6); color:#fff}
+        @media (max-width:700px){ .fxzones{grid-template-columns:1fr} }
+        @media (max-width:640px){ .fxzones.four{grid-template-columns:1fr} }
+
+        /* ── Кто выполняет шаг цикла ── */
+        .fxown{display:flex; flex-direction:column; gap:9px; max-width:680px; margin:0 auto}
+        .fxown .hdr{display:grid; grid-template-columns:1fr 118px 138px; gap:12px; padding:0 15px;
+            font-size:10px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--faint)}
+        .fxown .hdr span:not(:first-child){text-align:center}
+        .fxown.two .hdr, .fxown.two .row{grid-template-columns:1fr 1fr}
+        .fxown .row{display:grid; grid-template-columns:1fr 118px 138px; align-items:center; gap:12px;
+            border:1px solid var(--brd); background:var(--soft); border-radius:14px; padding:12px 15px}
+        .fxown .row .st{font-size:13.5px; font-weight:700; line-height:1.3; min-width:0}
+        .fxown .row .who{font-size:11.5px; font-weight:700; line-height:1.2; text-align:center;
+            padding:6px 8px; border-radius:999px; border:1px solid var(--brd);
+            background:var(--card); color:var(--mut)}
+        .fxown .row .who.ai{color:var(--flame); border-color:rgba(249,115,22,.45);
+            background:rgba(249,115,22,.07)}
+        @media (max-width:600px){
+            .fxown .hdr{display:none}
+            .fxown .row, .fxown.two .row{grid-template-columns:1fr; gap:9px; justify-items:stretch}
+            .fxown .row .who{text-align:left; padding:7px 12px}
+            .fxown .row .who::before{content:attr(data-lb) " · "; color:var(--faint); font-weight:800;
+                font-size:10px; letter-spacing:.1em; text-transform:uppercase}
+        }
+
+
+        /* В колоночном флексе элемент получает свою max-content ширину и
+           вылезает за карточку вместо переноса; max-width:100% возвращает
+           перенос. :not() — для тех, кто выходит за края ПО ЗАМЫСЛУ. */
+        .fxzones .z > *:not(.goal){max-width:100%}
+        .fxbranch .b > *{max-width:100%}
+        /* Ячейка сетки по умолчанию не уже своего min-content: на 320px
+           колонка шага становилась шире дорожки. */
+        .fxsteps .fxstep{min-width:0}
+        .fxsteps .fxstep > *{max-width:100%}
+
+        /* Заголовок колонки .vsx — flex-строка из НЕСКОЛЬКИХ текстовых узлов,
+           а значит из нескольких flex-элементов. Без переноса строка держит
+           свою max-content ширину и растягивает всю колонку. */
+        .vsx .hd{flex-wrap:wrap}
+
+        /* ── Карта плиток ── */
+        .fxgrid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px}
+        .fxgrid .g{border:1px solid var(--brd); background:var(--soft); border-radius:15px;
+            padding:14px 10px; min-width:0;
+            display:flex; flex-direction:column; align-items:center; text-align:center; gap:5px}
+        .fxgrid .g > *{max-width:100%}
+        .fxgrid .g .em{font-size:22px; line-height:1}
+        .fxgrid .g .t{font-size:12.5px; font-weight:700; line-height:1.2; overflow-wrap:break-word}
+        .fxgrid .g .s{font-size:11px; color:var(--mut); line-height:1.35;
+            overflow-wrap:break-word}
+        .fxgrid .g .s b{color:var(--ink); font-weight:700}
+        .fxgrid .g.hot{border-color:transparent;
+            background:linear-gradient(var(--card),var(--card)) padding-box,
+                       linear-gradient(120deg,#F97316,#8B5CF6) border-box}
+        .fxgrid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+
+        /* Три колонки на телефоне уже длинного слова — плитка рвёт слово
+           посередине. На общей точке перелома разворачиваем в две.
+           Селектор через .figx — общий адаптив идёт ниже по файлу и при
+           равной силе перебил бы это правило. */
+        @media (max-width:640px){
+            .figx .fxgrid.three{grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px}
+            .figx .fxgrid.three .g{padding:14px 10px}
+            .figx .fxgrid.three .g .em{font-size:22px}
+            .figx .fxgrid.three .g .t{font-size:12.5px}
+            .figx .fxgrid.three .g .s{font-size:11px}
+        }
+
+        /* Длинная подпись шага в ряду из четырёх не помещается на 320px и
+           обрезается. По правилу адаптива колонки не трогаем, уменьшаем кегль —
+           и делаем это на общей точке перелома, а не на своей. */
+        @media (max-width:640px){ .fxsteps.four .fxstep .lb{font-size:11px} }
+
+        /* ── Таблица .fxown: три широкие колонки ──
+           Модификатор, а НЕ inline-style: иначе правило шире медиазапроса
+           и на телефоне колонки не схлопываются. */
+        .fxown.wide{max-width:760px}
+        .fxown.wide .hdr, .fxown.wide .row{
+            grid-template-columns:minmax(0,.85fr) minmax(0,1.2fr) minmax(0,1.25fr)}
+        .fxown.wide .hdr span:not(:first-child){text-align:left}
+        .fxown.wide .row .who{text-align:left; white-space:normal;
+            border-radius:12px; padding:8px 13px}
+        @media (max-width:640px){
+            .fxown.wide .row{grid-template-columns:minmax(0,1fr)}
+            .fxown.wide .hdr{display:none}
+        }
+        /* Метка режима H0–H3 стоит в первой колонке строкой над названием роли. */
+        .fxown .row .st em{display:block; margin-bottom:3px; font-style:normal;
+            font-family:'Space Mono',monospace; font-size:10px; font-weight:700;
+            letter-spacing:.14em; color:var(--flame); line-height:1.2}
+
+        /* ── Таблица .fxown: узкая левая колонка и широкая правая ── */
+        .fxown.units{max-width:700px}
+        .fxown.units .hdr, .fxown.units .row{
+            grid-template-columns:minmax(0,1.15fr) minmax(0,1.35fr)}
+        .fxown.units .hdr span:not(:first-child){text-align:left}
+        .fxown.units .row .who{text-align:left; white-space:normal;
+            border-radius:12px; padding:8px 13px}
+        @media (max-width:640px){
+            .fxown.units .row{grid-template-columns:minmax(0,1fr)}
+            .fxown.units .hdr{display:none}
+        }
+
+        /* Метка зоны в базовом словаре — nowrap; длинная метка при трёх
+           колонках не помещается уже на 768px. Здесь она переносится. */
+        .fxzones .z .k{white-space:normal}
+        /* Точка перелома в серии одна — 640px. Базовый словарь разворачивал
+           зоны в столбик уже на 700px, из-за чего между 641 и 700 появлялась
+           третья версия раскладки. Здесь диапазон возвращён в ряд из трёх. */
+        @media (min-width:641px) and (max-width:700px){
+            .fxzones{grid-template-columns:repeat(3,minmax(0,1fr))}
+        }
+
+        /* Плашка-вывод на 15px не помещается на 320px: фраза рассыпается на
+           строки из одного слова. Кегль мельче — и строки снова целые. */
+        @media (max-width:640px){ .fxkey{font-size:13.5px; padding:12px 15px} }
+
+        /* ── Дорожки «раньше / теперь»: цепочка из шести шагов ── */
+        @media (max-width:640px){
+            .fxchain{grid-template-columns:1fr; gap:23px 0}
+            .fxchain > .fxchip::after,
+            .fxchain > .fxchip:nth-child(3n)::after{content:""; right:auto; left:50%;
+                top:auto; bottom:-16px; transform:translateX(-50%) rotate(135deg)}
+            .fxchain > .fxchip:last-child::after{content:none}
+            .fxchip.sm{padding:6px 11px; font-size:12.5px}
+        }
+
+        /* ── Цепочка из четырёх шагов: ряд из четырёх, а не 3 + сирота ── */
+        .fxchain.four{grid-template-columns:repeat(4,minmax(0,1fr)); gap:13px 22px}
+        .fxchain.four > .fxchip:nth-child(3n)::after{content:""}
+        .fxchain.four > .fxchip:last-child::after{content:none}
+        @media (max-width:640px){
+            .fxchain.four{grid-template-columns:1fr; gap:23px 0}
+            .fxchain.four > .fxchip:nth-child(3n)::after{content:""; right:auto; left:50%;
+                top:auto; bottom:-16px; transform:translateX(-50%) rotate(135deg)}
+            .fxchain.four > .fxchip:last-child::after{content:none}
+        }
+
+        /* ── Реестр артефактов: номер строкой над названием ── */
+        .fxown.reg .row .st em{color:var(--faint); letter-spacing:.16em}
+
+        /* ══ АДАПТИВ: РОВНО ДВЕ ВЕРСИИ — ДЕСКТОП И МОБИЛЬНАЯ ══
+           Промежуточных состояний нет: одна точка перелома, 640px. На каждой
+           из двух версий раскладка либо полный ряд, либо симметричная фигура.
+           Сирот вида «2+1» или «3+1» быть не должно ни при какой ширине. */
+
+        /* Рельс степпера рисуется по каждой ячейке с перехлёстом, чтобы линия
+           не рвалась на дробных позициях сетки. Но полупрозрачный --rail в
+           месте перехлёста складывается сам с собой и даёт тёмные засечки —
+           поэтому здесь он заменён НЕПРОЗРАЧНЫМ эквивалентом того же оттенка
+           (rgba(0,0,0,.16) на белом = #D6D6D6; rgba(255,255,255,.20) на
+           #1C1C1E = #49494B). */
+        .figx{--railo:#D6D6D6}
+        .dark .figx{--railo:#49494B}
+        .figx .fxstep .dotrow::before{background:var(--railo)}
+
+        /* ── Три шага: всегда в ряд, включая телефон ── */
+        .fxsteps.three{grid-template-columns:repeat(3,1fr)}
+        @media (max-width:640px){
+            .fxsteps.three{grid-template-columns:repeat(3,1fr); gap:20px 8px}
+            .fxsteps.three .fxstep .em{font-size:26px}
+            .fxsteps.three .fxstep .lb{font-size:11.5px}
+            .fxsteps.three .fxstep .sub{font-size:10.5px}
+        }
+        @media (max-width:420px){ .fxsteps.three{grid-template-columns:repeat(3,1fr)} }
+
+        /* ── Пять шагов: три сверху, два снизу ровно ПОД ПРОМЕЖУТКАМИ верхних.
+           Сетка из шести колонок: верхние занимают 1–2, 3–4, 5–6, нижние 2–3 и
+           4–5 — поэтому их центры попадают точно между центрами верхнего ряда,
+           а не прижимаются к левому краю. ── */
+        .fxsteps.five{grid-template-columns:repeat(6,1fr)}
+        .fxsteps.five .fxstep:nth-child(1){grid-column:1 / span 2}
+        .fxsteps.five .fxstep:nth-child(2){grid-column:3 / span 2}
+        .fxsteps.five .fxstep:nth-child(3){grid-column:5 / span 2}
+        .fxsteps.five .fxstep:nth-child(4){grid-column:2 / span 2}
+        .fxsteps.five .fxstep:nth-child(5){grid-column:4 / span 2}
+        /* Рельса в этой раскладке нет: порядок несут нумерованные кружки, а
+           линия, разорванная на два ряда, читается как две разные цепочки.
+           ::before спозиционирован абсолютно, поэтому скрытие не влияет на
+           раскладку — ряды и центровка остаются прежними. */
+        .fxsteps.five .fxstep .dotrow::before{display:none}
+        @media (max-width:640px){
+            .fxsteps.five{grid-template-columns:repeat(6,1fr); gap:20px 6px}
+            .fxsteps.five .fxstep .em{font-size:25px}
+            .fxsteps.five .fxstep .lb{font-size:11px}
+            .fxsteps.five .fxstep .sub{font-size:10px}
+        }
+        @media (max-width:430px){ .fxsteps.five{grid-template-columns:repeat(6,1fr)} }
+
+        /* ── Четыре шага: ряд на десктопе, 2+2 на телефоне ── */
+        @media (max-width:640px){ .fxsteps.four{grid-template-columns:repeat(2,1fr)} }
+
+        /* ── Плитки: 4 в ряд на десктопе, 2 на телефоне.
+           Промежуточной трёхколоночной версии больше нет. ── */
+        .fxgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+        @media (max-width:700px){ .fxgrid{grid-template-columns:repeat(4,minmax(0,1fr))} }
+        @media (max-width:640px){ .fxgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+        @media (max-width:460px){ .fxgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+
+        /* ── Три плитки: всегда в ряд. На телефоне мельче кегль и поля,
+           но по-прежнему три колонки, а не 2+1. ── */
+        .fxgrid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+        @media (max-width:620px){ .fxgrid.three{grid-template-columns:repeat(3,minmax(0,1fr))} }
+        @media (max-width:640px){
+            .fxgrid.three{grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px}
+            .fxgrid.three .g{padding:11px 7px}
+            .fxgrid.three .g .em{font-size:19px}
+            .fxgrid.three .g .t{font-size:11.5px}
+            .fxgrid.three .g .s{font-size:10.5px}
+        }
+        @media (max-width:400px){ .fxgrid.three{grid-template-columns:repeat(3,minmax(0,1fr))} }
+
+    </style>
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Как данные движутся по ИИ-воркфлоу",
+    "url": "https://dataist.ai/education/auto_3_5/",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://dataist.ai/education/auto_3_5/"
+    },
+    "inLanguage": "ru",
+    "author": {
+      "@type": "Person",
+      "name": "@andre_dataist"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Dataist AI",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dataist.ai/AIT_logo.png"
+      }
+    },
+    "description": "Надёжная автоматизация начинается с понимания того, какие данные получает каждый шаг и что передаёт дальше. Разберём, как шаги связаны маппингом, зачем преобразовывать данные и как ветвление, разветвление и объединение задают маршруты. Затем посмотрим, как циклы, пакеты и ожидание управляют выполнением процесса и как готовый воркфлоу становится инструментом агента.",
+    "datePublished": "2026-10-09"
+  }
+</script>
+    <style>
+        /* --- ряд рубрик в шапке -----------------------------------------
+           Палитра витрин. На странице статьи её не было вовсе: переменные
+           живут в styles.css приложения, которого страница не подключает.
+           Из-за этого и переключатель языка рисовал неактивный язык тем же
+           цветом, что активный — значение var(--text-muted) не определено,
+           объявление отбрасывается, цвет наследуется. */
+        :root {
+            --bg-color: #F5F5F7;
+            --text-main: #1d1d1f;
+            --text-muted: #86868B;
+            --chip-border: rgba(0, 0, 0, 0.08);
+        }
+        .dark {
+            --bg-color: #000000;
+            --text-main: #f5f5f7;
+            --text-muted: #8E8E93;
+            /* 0.19, а не 0.10: на чистом чёрном десятая доля даёт
+               rgb(25,25,25) — ряд читается не кнопками, а россыпью слов. */
+            --chip-border: rgba(255, 255, 255, 0.19);
+        }
+
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+        /* Края растворяет МАСКА самого ряда, а не градиент поверх него:
+           накладной прямоугольник пришлось бы красить фоном страницы, и на
+           границе тем он выглядел бы грязным мазком.
+
+           Правый край растворён сразу, ещё до пересчёта скриптом: рубрики
+           в шапку обычно не помещаются, и до первого замера честнее
+           показать растворение, чем сухой обрез. Не понадобится — скрипт
+           обнулит. */
+        #category-scroll {
+            --fade-l: 0px;
+            --fade-r: 56px;
+            -webkit-mask-image: linear-gradient(to right,
+                transparent 0, #000 var(--fade-l),
+                #000 calc(100% - var(--fade-r)), transparent 100%);
+            mask-image: linear-gradient(to right,
+                transparent 0, #000 var(--fade-l),
+                #000 calc(100% - var(--fade-r)), transparent 100%);
+        }
+
+        /* Заливки у рубрики нет, всю форму держит рамка — значит и рамка
+           задаётся здесь, а не только утилитой Tailwind. */
+        .category-btn {
+            transition: all 0.25s ease;
+            background: transparent;
+            border: 1px solid var(--chip-border);
+        }
+        .category-btn.active,
+        .category-btn.active:hover {
+            background: var(--text-main);
+            color: var(--bg-color);
+            border-color: var(--text-main);
+        }
+
+        /* Выбор рубрики на телефоне — на <details>, то есть без единой
+           строки JavaScript: раскрытие списка не должно зависеть от того,
+           доехала ли чужая библиотека. */
+        #cat-menu > summary { list-style: none; cursor: pointer; }
+        #cat-menu > summary::-webkit-details-marker { display: none; }
+        #cat-menu > summary::marker { content: ""; }
+        #cat-menu[open] > summary .cat-caret { transform: rotate(180deg); }
+        .cat-caret { transition: transform 0.2s ease; }
+        /* Подпись на кнопке телефона не должна раздувать шапку, и её ширина не
+           должна зависеть от длины названия рубрики. У «Исследований» кнопка
+           выходила на 135 пикселей против 106 у «Новостей», и правый край
+           «Telegram» уезжал за экран на 390. Замер поймал; на широком экране
+           этого не видно вовсе.
+
+           3.5rem, а не 4.5: с четырьмя с половиной не хватало ровно четырёх
+           пикселей. Теперь длина названия на ширину шапки не влияет никак. */
+        #cat-menu > summary > span {
+            max-width: 3.5rem; overflow: hidden;
+            text-overflow: ellipsis; white-space: nowrap;
+        }
+        #cat-menu .cat-item {
+            display: flex; align-items: center; gap: 0.625rem;
+            padding: 0.625rem 0.75rem; border-radius: 0.75rem;
+            font-family: "Space Mono", monospace; font-size: 11px;
+            font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase;
+            color: var(--text-muted); text-decoration: none;
+        }
+        #cat-menu .cat-item.active {
+            background: var(--text-main); color: var(--bg-color);
+        }
+    </style>
+<style>.fade-in{opacity:1!important;transform:none!important}</style>
+<style>
+        .title-second {display:inline-block;font-size:.9em;line-height:1.14;}
+        .article-cover {position:relative; aspect-ratio:16/9; width:100%; margin:2.5rem 0 1rem; border:1px solid var(--chip-border); border-radius:24px; overflow:hidden; background:linear-gradient(135deg,rgba(139,92,246,.07),rgba(249,115,22,.07));}
+        .cover-placeholder {position:absolute;inset:0;display:grid;place-items:center;color:var(--text-muted);opacity:.45;}
+        .cover-placeholder[hidden] {display:none;}
+        .article-cover img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;}
+        .article-cover img[hidden] {display:none;}
+        @media (max-width:600px) {.title-second {font-size:.82em;line-height:1.16;margin-top:.18em;} .article-cover {border-radius:18px;margin-top:2rem;}}
+    </style>
+</head>
+
+<body class="font-sans antialiased min-h-[100dvh] w-full flex flex-col relative">
+
+    <!-- Хедер -->
+    <header class="fixed top-0 w-full h-16 md:h-20 z-50 flex justify-between items-center px-4 md:px-8 glass-header transition-colors shrink-0 gap-4">
+
+        <div class="flex items-center gap-4 shrink-0">
+            <!-- Кнопка Назад -->
+            <a href="/" class="p-2 -ml-2 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-black dark:text-white">
+                <i data-lucide="arrow-left" class="w-5 h-5 md:w-6 md:h-6"></i>
+            </a>
+
+            <!-- Логотип -->
+            <a href="/" class="flex items-center gap-3 shrink-0 no-underline group">
+                <div class="w-6 h-6 md:w-8 md:h-8 rounded-full bg-black dark:bg-white text-white dark:text-black flex items-center justify-center text-xs md:text-sm font-bold font-mono leading-none transition-transform group-hover:scale-105">
+                    i
+                </div>
+                <div class="font-sans font-semibold text-lg md:text-xl tracking-tight text-black dark:text-white leading-none mt-[2px] hidden sm:block">
+                    ДАТАИСТ
+                </div>
+            </a>
+        </div>
+
+        <!-- Кнопки управления -->
+                    <div id="category-scroll" class="hidden sm:block flex-1 min-w-0 overflow-x-auto no-scrollbar">
+                <nav aria-label="Рубрики" class="flex flex-nowrap items-center gap-2 w-max mx-auto">
+                    <a href="/ru/?cat=all" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="all" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0"></i><span>Все</span></a>
+                    <a href="/ru/?cat=learning" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="learning" aria-current="page" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white active"><i data-lucide="graduation-cap" class="w-3.5 h-3.5 shrink-0"></i><span>Обучение</span></a>
+                    <a href="/ru/?cat=research" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="research" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="microscope" class="w-3.5 h-3.5 shrink-0"></i><span>Исследования</span></a>
+                    <a href="/ru/?cat=tech" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="tech" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="cpu" class="w-3.5 h-3.5 shrink-0"></i><span>Технологии</span></a>
+                    <a href="/ru/?cat=cases" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="cases" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="briefcase" class="w-3.5 h-3.5 shrink-0"></i><span>Кейсы</span></a>
+                    <a href="/ru/?cat=thoughts" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="thoughts" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="brain" class="w-3.5 h-3.5 shrink-0"></i><span>Мысли</span></a>
+                    <a href="/ru/?cat=news" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" data-cat="news" class="category-btn inline-flex items-center justify-center gap-1.5 shrink-0 whitespace-nowrap px-4 py-2 rounded-full font-mono text-[10px] md:text-xs font-bold tracking-tight uppercase transition-all duration-300 text-apple-textMutedLight dark:text-apple-textMutedDark no-underline hover:border-apple-textMutedLight dark:hover:border-apple-textMutedDark hover:text-black dark:hover:text-white"><i data-lucide="newspaper" class="w-3.5 h-3.5 shrink-0"></i><span>Новости</span></a>
+                </nav>
+            </div>
+<div class="flex items-center gap-2 md:gap-4 shrink-0">
+            <details id="cat-menu" class="sm:hidden relative">
+                <summary class="category-btn inline-flex items-center gap-1.5 px-3 py-2 rounded-full font-mono text-[10px] font-bold tracking-tight uppercase text-black dark:text-white" aria-label="Выбрать рубрику">
+                    <i data-lucide="graduation-cap" class="w-3.5 h-3.5 shrink-0"></i>
+                    <span>Обучение</span>
+                    <i data-lucide="chevron-down" class="cat-caret w-3.5 h-3.5 shrink-0"></i>
+                </summary>
+                <div class="absolute right-0 top-full mt-2 w-56 p-2 rounded-2xl glass-panel flex flex-col gap-0.5 z-50">
+                    <a href="/ru/?cat=all" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="sparkles" class="w-4 h-4 shrink-0"></i><span>Все</span></a>
+                    <a href="/ru/?cat=learning" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" aria-current="page" class="cat-item active"><i data-lucide="graduation-cap" class="w-4 h-4 shrink-0"></i><span>Обучение</span></a>
+                    <a href="/ru/?cat=research" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="microscope" class="w-4 h-4 shrink-0"></i><span>Исследования</span></a>
+                    <a href="/ru/?cat=tech" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="cpu" class="w-4 h-4 shrink-0"></i><span>Технологии</span></a>
+                    <a href="/ru/?cat=cases" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="briefcase" class="w-4 h-4 shrink-0"></i><span>Кейсы</span></a>
+                    <a href="/ru/?cat=thoughts" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="brain" class="w-4 h-4 shrink-0"></i><span>Мысли</span></a>
+                    <a href="/ru/?cat=news" onclick="try{localStorage.setItem('dataist_lang','ru')}catch(e){}" class="cat-item"><i data-lucide="newspaper" class="w-4 h-4 shrink-0"></i><span>Новости</span></a>
+                </div>
+            </details>
+            <nav id="lang-switch" aria-label="Язык" class="flex items-center gap-1.5 md:gap-2 font-mono text-[11px] md:text-sm font-bold uppercase tracking-widest select-none"><span aria-current="true" class="text-black dark:text-white">RU</span><span aria-hidden="true" class="text-[var(--text-muted)] opacity-40">|</span><a href="/" hreflang="en" lang="en" onclick="try{localStorage.setItem('dataist_lang','en')}catch(e){}" class="text-[var(--text-muted)] hover:text-black dark:hover:text-white transition-colors no-underline">EN</a></nav>
+                    <button id="theme-toggle" class="p-2 md:p-2.5 rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-all text-black dark:text-white cursor-pointer" title="Сменить тему">
+                <i data-lucide="sun" class="w-5 h-5 hidden dark:block"></i>
+                <i data-lucide="moon" class="w-5 h-5 block dark:hidden"></i>
+            </button>
+
+            <a href="https://t.me/dataist_academy" target="_blank" rel="noopener"
+               class="flex items-center gap-2 px-4 py-2 md:px-6 md:py-2.5 bg-black dark:bg-white text-white dark:text-black rounded-full transition-all text-[12px] md:text-sm font-sans font-medium hover:scale-105 active:scale-95">
+                <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                <span class="hidden sm:inline">Telegram</span>
+            </a>
+        </div>
+    </header>
+    <script>
+        /* Растворение краёв ряда рубрик.
+
+           Отдельным блоком намеренно: в общем блоке внизу страницы первой
+           строкой идёт обращение к библиотеке иконок с unpkg.com, и если
+           она не ответила, весь тот блок не исполняется. Ряду рубрик до
+           этого дела быть не должно. */
+        (function () {
+            var el = document.getElementById('category-scroll');
+            if (!el) return;
+            var row = el.firstElementChild;
+            var RAMP = 48, MAX = 56;          // те же числа, что на витрине
+            var placed = false;
+
+            function update() {
+                var max = el.scrollWidth - el.clientWidth;
+                var w = function (v) {
+                    return max <= 8 ? 0
+                        : Math.round(Math.min(1, Math.max(0, v) / RAMP) * MAX);
+                };
+                el.style.setProperty('--fade-l', w(el.scrollLeft) + 'px');
+                el.style.setProperty('--fade-r', w(max - el.scrollLeft) + 'px');
+
+                if (!placed && max > 8) {
+                    placed = true;
+                    var active = el.querySelector('.category-btn.active');
+                    if (active) {
+                        /* Ровно настолько, чтобы текущая рубрика влезла, и
+                           ни пикселем больше: центрирование утаскивало ряд
+                           до упора и прятало «Все» за краем насовсем.
+                           Запас 64 шире растворения (56), иначе рубрика
+                           встаёт под маску и читается наполовину. */
+                        var pad = 64;
+                        var l = active.offsetLeft - pad;
+                        var r = active.offsetLeft + active.offsetWidth + pad;
+                        if (r > el.scrollLeft + el.clientWidth) el.scrollLeft = r - el.clientWidth;
+                        else if (l < el.scrollLeft) el.scrollLeft = Math.max(0, l);
+                        max = el.scrollWidth - el.clientWidth;
+                        el.style.setProperty('--fade-l', w(el.scrollLeft) + 'px');
+                        el.style.setProperty('--fade-r', w(max - el.scrollLeft) + 'px');
+                    }
+                }
+            }
+
+            el.addEventListener('scroll', update, { passive: true });
+            window.addEventListener('resize', update);
+
+            /* Главное. Ряд меняет ширину ПОСЛЕ первого замера: `<i
+               data-lucide>` превращается в svg, когда догрузится библиотека
+               иконок, и рубрики раздаются. Разовый замер этого не ловит —
+               край резался насухо. Наблюдатель ловит любое изменение
+               размера, чем бы оно ни было вызвано. */
+            if (window.ResizeObserver && row) new ResizeObserver(update).observe(row);
+            window.addEventListener('load', update);
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
+
+            update();
+        })();
+
+        /* Меню рубрик на телефоне закрывается нажатием мимо него.
+           Раскрытие держится на <details> и работает без скрипта; это лишь
+           удобство — не сработает, меню закроется повторным нажатием. */
+        (function () {
+            var menu = document.getElementById('cat-menu');
+            if (!menu) return;
+            document.addEventListener('click', function (e) {
+                if (menu.open && !menu.contains(e.target)) menu.open = false;
+            });
+        })();
+    </script>
+
+
+    <!-- Основной контейнер статьи -->
+    <main class="pt-28 md:pt-36 pb-10 px-4 md:px-8 w-full max-w-4xl mx-auto relative z-30">
+        <article class="w-full flex flex-col relative">
+
+            <!-- ОБЛОЖКА СТАТЬИ -->
+            <header class="text-center mb-6 md:mb-10 fade-in">
+
+                <!-- Тег категории -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 mb-8 rounded-full border border-black/10 dark:border-white/20 text-black dark:text-white text-xs font-mono font-bold tracking-widest uppercase bg-black/5 dark:bg-white/5">
+                    <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+                    <span>Обучение</span>
+                </div>
+
+                <!-- Заголовок -->
+                <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-[3.5rem] font-sans font-bold tracking-tighter mb-6 leading-[1.08] text-black dark:text-white max-w-4xl mx-auto">
+                    Как данные движутся по ИИ-воркфлоу
+                </h1>
+
+                <!-- Подзаголовок -->
+                <p class="text-xl md:text-2xl lg:text-3xl text-apple-textMutedLight dark:text-apple-textMutedDark font-medium tracking-tight mt-6 max-w-3xl mx-auto">
+                    Потоки данных, их преобразование и маршрутизация, воркфлоу как инструмент
+                </p>
+            
+                <!-- Обложку можно добавить файлом cover.jpg рядом с HTML. -->
+                <figure class="article-cover">
+                    <div class="cover-placeholder" aria-hidden="true">
+                        <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m3 17 5-5 4 4 4-6 5 7"/></svg>
+                    </div>
+                    <img src="cover.jpg" width="1920" height="1080" fetchpriority="high" alt="Как данные движутся по ИИ-воркфлоу — обложка" onload="this.style.opacity='1';this.previousElementSibling.hidden=true" onerror="this.hidden=true">
+                </figure>
+            </header>
+
+            <!-- КОНТЕНТ СТАТЬИ -->
+            <div class="max-w-3xl mx-auto w-full">
+
+                <!-- Лид / Вступление -->
+                <p class="article-p fade-in font-medium text-xl md:text-2xl border-l-2 border-black dark:border-white pl-5 md:pl-8 mt-2 mb-12 text-apple-textMutedLight dark:text-apple-textMutedDark">
+                    Надёжная автоматизация начинается с понимания того, какие данные получает каждый шаг и что передаёт дальше. Разберём, как шаги связаны маппингом, зачем преобразовывать данные и как ветвление, разветвление и объединение задают маршруты. Затем посмотрим, как циклы, пакеты и ожидание управляют выполнением процесса и как готовый воркфлоу становится инструментом агента.
+                </p>
+
+                <h2 class="article-h2 fade-in" style="margin-top:0">Что движется по схеме</h2>
+
+                <p class="article-p fade-in">
+                    <b>Воркфлоу задаёт порядок выполнения шагов и передачи данных между ними.</b>
+                </p>
+
+                <p class="article-p fade-in">
+                    Каждый шаг удобно описывать через три части: <b>входные данные, операцию с параметрами и результат.</b> Вход и выход задают контракт шага: какие данные он принимает и что возвращает. Например, шаг получает номер заказа, находит связанного с ним клиента в CRM и возвращает его данные. Следующий шаг использует их, чтобы отправить клиенту письмо.
+                </p>
+
+                <p class="article-p fade-in">
+                    Структурированные данные между шагами часто передают в формате <b>JSON</b>. Чтобы следующий шаг получил нужное значение, используют <b>переменные и выражения</b>. Например, значение поля <code>customer.email</code> из результата поиска подставляют в поле получателя письма. Такое сопоставление источника данных и поля назначения называют <b>маппингом данных.</b> Источником может быть результат предыдущего шага или другого уже выполненного шага.
+                </p>
+
+                <!-- ИНФОГРАФИКА 1: как данные проходят через два шага -->
+                <div class="figx fade-in">
+                    <div class="fxhd">Два шага и данные между ними</div>
+                    <div class="fxpipe">
+                        <div class="p">
+                            <div class="em">📥</div>
+                            <div class="t">Вход</div>
+                            <div class="s">номер заказа в JSON: {&nbsp;"ID":&nbsp;10482&nbsp;}</div>
+                        </div>
+                        <span class="fxarr"></span>
+                        <span class="fxarr down"></span>
+                        <div class="p">
+                            <div class="em">🔎</div>
+                            <div class="t">Операция</div>
+                            <div class="s">найти клиента в CRM по номеру заказа</div>
+                        </div>
+                        <span class="fxarr"></span>
+                        <span class="fxarr down"></span>
+                        <div class="p">
+                            <div class="em">📦</div>
+                            <div class="t">Результат</div>
+                            <div class="s">объект клиента в JSON с полем customer.email</div>
+                        </div>
+                        <span class="fxarr"></span>
+                        <span class="fxarr down"></span>
+                        <div class="p core">
+                            <span class="badge">маппинг</span>
+                            <div class="em">✉️</div>
+                            <div class="t">Следующий шаг</div>
+                            <div class="s">отправить письмо, получатель — {{&nbsp;customer.email&nbsp;}}</div>
+                        </div>
+                    </div>
+                    <div class="fxkey"><span>Результат одного шага становится <u>входом следующего</u></span></div>
+                    <div class="cap">Поиск клиента и отправка письма — отдельные операции. <b>Маппинг передаёт нужные значения между шагами</b></div>
+                </div>
+
+                <!-- ИНФОГРАФИКА 2: поля следующего шага -->
+                <div class="figx fade-in">
+                    <div class="fxhd">Поля следующего шага</div>
+                    <div class="fxown units">
+                        <div class="hdr"><span>Поле письма</span><span>Значение</span></div>
+                        <div class="row">
+                            <span class="st">📧 Получатель</span>
+                            <span class="who ai" data-lb="значение">{{&nbsp;customer.email&nbsp;}} — адрес подставляется из результата поиска</span>
+                        </div>
+                        <div class="row">
+                            <span class="st">🏷️ Тема</span>
+                            <span class="who ai" data-lb="значение">«Заказ собран»</span>
+                        </div>
+                        <div class="row">
+                            <span class="st">✍️ Текст</span>
+                            <span class="who ai" data-lb="значение">«Здравствуйте! …»</span>
+                        </div>
+                    </div>
+                    <div class="cap">Получатель пришёл из предыдущего шага через маппинг. <b>Про каждое поле можно спросить, откуда взялось его значение</b></div>
+                </div>
+
+                <h2 class="article-h2 fade-in">Откуда взялось значение</h2>
+
+                <p class="article-p fade-in">
+                    <b>Именно на маппинге часто возникают ошибки.</b>
+                </p>
+
+                <p class="article-p fade-in">
+                    Один шаг ищет клиента, другой отправляет письмо. Каждый по отдельности может работать правильно, но второй получает не то поле, данные другого клиента или значение неподходящего типа.
+                </p>
+
+                <!-- ИНФОГРАФИКА 3: три ошибки маппинга -->
+                <div class="figx fade-in">
+                    <div class="fxhd">Каждый блок работает — а данные не те</div>
+                    <div class="fxbranch three">
+                        <div class="b">
+                            <span class="em">🏷️</span>
+                            <span class="t">Не то поле</span>
+                            <span class="s">в получателе "Анна" — <b>имя вместо почты</b></span>
+                        </div>
+                        <div class="b">
+                            <span class="em">👤</span>
+                            <span class="t">Не тот объект</span>
+                            <span class="s">в получателе "менеджер@почта.рф" — <b>почта, но не клиента</b></span>
+                        </div>
+                        <div class="b">
+                            <span class="em">🧺</span>
+                            <span class="t">Не тот тип</span>
+                            <span class="s">в получателе [&nbsp;"анна@почта.рф"&nbsp;] — <b>адрес верный, но это массив вместо строки</b></span>
+                        </div>
+                    </div>
+                    <div class="fxkey"><span>Главный вопрос отладки:<br><u>откуда на этом шаге взялось каждое значение?</u></span></div>
+                    <div class="cap">Проверьте <b>источник данных, выбранное поле и тип значения</b></div>
+                </div>
+
+                <p class="article-p fade-in">
+                    Поэтому главный вопрос при отладке — <b>откуда именно на этом шаге взялось каждое значение.</b> Ответ помогает найти источник: результат другого шага, заданное вручную значение или выражение. Если данные пришли от предыдущей операции, нужно проверить и её результат, и выражение, которое выбирает нужное поле. Так можно проследить весь путь данных и найти место ошибки.
+                </p>
+
+                <h2 class="article-h2 fade-in">Данные приходят не в том виде</h2>
+
+                <p class="article-p fade-in">
+                    <b>Верное решение ИИ-агента может не привести к действию, если следующий шаг получает данные в неподходящем формате.</b>
+                </p>
+
+                <p class="article-p fade-in">
+                    Разные сервисы часто ожидают данные в разных форматах. Дата может прийти строкой в формате ДД/ММ/ГГ, а следующему сервису нужен формат ГГГГ-ММ-ДД. Телефон может содержать пробелы и местный префикс, а сумма — пробелы, запятую и знак рубля. Перед преобразованием важно знать исходный формат, страну номера и валюту: недостающие сведения нельзя просто угадывать.
+                </p>
+
+                <!-- ИНФОГРАФИКА 4: три значения до и после преобразования -->
+                <div class="figx fade-in">
+                    <div class="fxhd">Одно значение — две формы</div>
+                    <div class="fxown wide">
+                        <div class="hdr"><span>Поле</span><span>Пришло</span><span>Нужно следующему шагу</span></div>
+                        <div class="row">
+                            <span class="st">📅 Дата</span>
+                            <span class="who" data-lb="пришло">«03/07/24» — ДД/ММ/ГГ</span>
+                            <span class="who ai" data-lb="нужно">2024-07-03 — ГГГГ-ММ-ДД</span>
+                        </div>
+                        <div class="row">
+                            <span class="st">📞 Телефон</span>
+                            <span class="who" data-lb="пришло">«8&nbsp;916&nbsp;123&nbsp;45&nbsp;67»</span>
+                            <span class="who ai" data-lb="нужно">+79161234567 — для российского номера</span>
+                        </div>
+                        <div class="row">
+                            <span class="st">💰 Сумма</span>
+                            <span class="who" data-lb="пришло">«12&nbsp;000,00&nbsp;₽»</span>
+                            <span class="who ai" data-lb="нужно">12000.00 — число вместо строки</span>
+                        </div>
+                    </div>
+                    <div class="cap">При известном исходном формате <b>меняется представление, а смысл значения сохраняется</b></div>
+                </div>
+
+                <p class="article-p fade-in">
+                    Значительная часть воркфлоу — это <b>преобразование данных:</b> поля переименовывают, меняют типы значений, приводят даты к единому формату, очищают текст и удаляют лишние поля. Иногда массив разделяют на отдельные записи, а иногда, наоборот, собирают записи в общий массив или сводный объект. Сюда же относятся фильтрация, сортировка, удаление дубликатов и агрегация — например, расчёт суммы заказов или группировка клиентов по сегментам.
+                </p>
+
+                <!-- ИНФОГРАФИКА 5: три группы преобразований -->
+                <div class="figx fade-in">
+                    <div class="fxhd">Три группы преобразований</div>
+                    <div class="fxzones">
+                        <div class="z">
+                            <span class="em">🧹</span>
+                            <span class="k">поля и значения</span>
+                            <span class="t">Привести в порядок</span>
+                            <span class="s">Переименовать поля, изменить типы, нормализовать даты, очистить текст, удалить лишнее</span>
+                            <span class="goal">Цель — <b>ожидаемый формат</b> каждого значения</span>
+                        </div>
+                        <div class="z">
+                            <span class="em">✂️</span>
+                            <span class="k">форма набора</span>
+                            <span class="t">Разделить или собрать</span>
+                            <span class="s">Массив — на отдельные записи; записи — в общий массив или сводный объект</span>
+                            <span class="goal">Цель — <b>нужная структура</b> для следующей операции</span>
+                        </div>
+                        <div class="z hot">
+                            <span class="em">📊</span>
+                            <span class="k">состав и порядок</span>
+                            <span class="t">Отобрать, упорядочить, свести</span>
+                            <span class="s">Фильтрация, сортировка, удаление дубликатов, агрегация</span>
+                            <span class="goal">Цель — <b>нужные записи</b> или сводка: сумма заказов, группировка клиентов по сегментам</span>
+                        </div>
+                    </div>
+                    <div class="cap">Операции разные, а задача одна: <b>следующий шаг получает данные в том виде, который он ожидает</b></div>
+                </div>
+
+                <p class="article-p fade-in">
+                    Ошибки преобразования могут остановить весь процесс. Допустим, агент верно решил, что платёж нужно остановить, а инструмент ожидает сумму числом. Если он получает строку в неожиданном формате, вызов может завершиться ошибкой. Поэтому <b>преобразование и проверка данных — основа надёжной автоматизации.</b> Правильный формат позволяет выполнить вызов, а результат операции нужно проверить отдельно.
+                </p>
+
+                <!-- ИНФОГРАФИКА 6: верное решение и неверный формат -->
+                <div class="figx fade-in">
+                    <div class="fxhd">Решение верное, формат — нет</div>
+                    <div class="fxlanes">
+                        <div class="fxlane">
+                            <div class="lh">Без преобразования</div>
+                            <div class="fxchain">
+                                <span class="fxchip sm">🤖 Решение: остановить платёж</span>
+                                <span class="fxchip sm">💬 Сумма строкой: «12&nbsp;000,00&nbsp;₽»</span>
+                                <span class="fxchip sm">⛔ Шаг не выполнен</span>
+                            </div>
+                            <div class="ln">Верное решение не привело к действию</div>
+                        </div>
+                        <div class="fxlane hot">
+                            <div class="lh">С преобразованием</div>
+                            <div class="fxchain">
+                                <span class="fxchip sm">🤖 Решение: остановить платёж</span>
+                                <span class="fxchip sm">🔢 Сумма числом: 12000.00</span>
+                                <span class="fxchip sm">✅ Проверка формата пройдена</span>
+                            </div>
+                            <div class="ln">Можно выполнить вызов и проверить результат</div>
+                        </div>
+                    </div>
+                    <div class="cap">Формат данных влияет на выполнение вызова. <b>Результат операции проверяют отдельно</b></div>
+                </div>
+
+                <h2 class="article-h2 fade-in">Маршрутизация данных</h2>
+
+                <p class="article-p fade-in">
+                    <b>Воркфлоу может идти по одной цепочке, выбирать разные маршруты или запускать несколько веток.</b>
+                </p>
+
+                <p class="article-p fade-in">
+                    <b>Маршрутизация</b> определяет, куда данные пойдут дальше. Один из вариантов — <b>ветвление</b> по условию: если критерий выполнен, данные идут по одной ветке, если нет — по другой. Когда нужен выбор из нескольких маршрутов, задают правила, по которым система выбирает подходящий. В некоторых настройках условная маршрутизация допускает несколько совпавших веток; здесь рассматриваем вариант с выбором одной.
+                </p>
+
+                <p class="article-p fade-in">
+                    Другой вариант — <b>разветвление</b>: один результат передают в несколько веток. Например, после обработки заказа нужно обновить CRM, создать задачу на доставку и отправить уведомление клиенту. Здесь должны выполниться все три действия, а порядок их запуска зависит от среды исполнения.
+                </p>
+
+                <!-- ИНФОГРАФИКА 7: ветвление и разветвление -->
+                <div class="figx fade-in">
+                    <div class="fxhd">Выбрать одну ветку или запустить все</div>
+                    <div class="vsx" style="margin:0">
+                        <div class="col">
+                            <div class="hd">🔀 Ветвление · <b>выбирает маршрут</b></div>
+                            <p class="tx">Условие: критерий выполнен — одна ветка, не выполнен — другая.</p>
+                            <p class="tx">
+                    В этом варианте выбирается одна подходящая ветка. Остальные не запускаются.
+                </p>
+                        </div>
+                        <div class="col">
+                            <div class="hd">📣 Разветвление · <b>запускает все</b></div>
+                            <p class="tx">Выбора нет: результат уходит сразу в несколько направлений.</p>
+                            <p class="tx">Заказ обработан — обновить CRM, создать задачу для доставки, уведомить клиента.</p>
+                        </div>
+                    </div>
+                    <div class="cap">На схеме оба случая — несколько стрелок из одного блока. <b>Различает их число веток, которые запустятся</b></div>
+                </div>
+
+                <p class="article-p fade-in">
+                    <b>Объединение</b> нужно, когда результаты нескольких веток требуется собрать для следующего шага. Заранее определяют, как их соединять: добавлять записи в общий список или сопоставлять по ключу, например по номеру заказа.
+                </p>
+
+                <!-- ИНФОГРАФИКА 8: заказ проходит разветвление и объединение -->
+                <div class="figx fade-in">
+                    <div class="fxhd">Заказ обработан → три ветки → итог</div>
+                    <div class="fxbranch three">
+                        <div class="b">
+                            <span class="em">🗂️</span>
+                            <span class="t">Обновить CRM</span>
+                            <span class="s">ветка <b>обновляет запись клиента</b></span>
+                        </div>
+                        <div class="b">
+                            <span class="em">🚚</span>
+                            <span class="t">Создать доставку</span>
+                            <span class="s">ветка <b>создаёт задачу на доставку</b></span>
+                        </div>
+                        <div class="b">
+                            <span class="em">🔔</span>
+                            <span class="t">Уведомить клиента</span>
+                            <span class="s">ветка <b>отправляет уведомление</b></span>
+                        </div>
+                    </div>
+                    <div class="fxkey"><span>Объединение: результаты трёх веток → <u>общий итог по заказу</u></span></div>
+                    <div class="cap">Ветки делают каждая свою часть работы, <b>а объединение снова сводит их результаты в одну линию процесса</b></div>
+                </div>
+
+                <p class="article-p fade-in">
+                    <b>Ветвление выбирает маршрут, разветвление запускает несколько направлений, а объединение собирает их результаты.</b> Независимые ветки на схеме не обязательно выполняются одновременно. Порядок и возможность параллельного выполнения зависят от среды исполнения, зависимостей между шагами и настроек процесса.
+                </p>
+
+                <h2 class="article-h2 fade-in">Тысяча клиентов и один договор</h2>
+
+                <p class="article-p fade-in">
+                    <b>Воркфлоу может обрабатывать много объектов и ждать внешнего события.</b>
+                </p>
+
+                <p class="article-p fade-in">
+                    Что делать, если нужно обработать тысячу клиентов, дождаться человека и потом продолжить процесс?
+                </p>
+
+                <p class="article-p fade-in">
+                    <b>Цикл</b> позволяет повторять действие или последовательность шагов для каждого объекта либо до выполнения условия. Например, нужно обработать тысячу клиентов. Чтобы управлять нагрузкой, данные делят на <b>пакеты</b> — допустим, по сто записей. Размер пакета выбирают с учётом ограничений сервиса; он не задаёт число одновременных запросов. Скорость вызовов, параллельность и паузы между пакетами настраивают отдельно.
+                </p>
+
+                <!-- ИНФОГРАФИКА 9: тысяча клиентов одной волной и пакетами -->
+                <div class="figx fade-in">
+                    <div class="fxhd">Тысяча клиентов: сразу или пакетами</div>
+                    <div class="fxlanes">
+                        <div class="fxlane">
+                            <div class="lh">Все запросы сразу</div>
+                            <div class="fxchain">
+                                <span class="fxchip sm">👥 1000 клиентов</span>
+                                <span class="fxchip sm">🌊 1000 запросов сразу</span>
+                                <span class="fxchip sm">⛔ Ограничения, перегрузка сервиса</span>
+                            </div>
+                            <div class="ln">Есть риск превысить лимиты или перегрузить сервис</div>
+                        </div>
+                        <div class="fxlane hot">
+                            <div class="lh">Цикл пакетами</div>
+                            <div class="fxchain">
+                                <span class="fxchip sm">👥 1000 клиентов</span>
+                                <span class="fxchip sm">📦 По 100 за раз</span>
+                                <span class="fxchip sm">🔁 Десять проходов цикла</span>
+                            </div>
+                            <div class="ln">В обработке — один пакет; скорость и параллельность задают отдельно</div>
+                        </div>
+                    </div>
+                    <div class="cap">Размер пакета задаёт объём данных за один проход. <b>Он не равен числу одновременных запросов</b></div>
+                </div>
+
+                <p class="article-p fade-in">
+                    Другой сценарий — <b>ожидание</b> ответа человека. Система отправляет договор на согласование, сохраняет состояние и приостанавливает выполнение. Когда приходит ответ, процесс продолжается с нужного места. Стоит также определить, сколько ждать и что делать, если ответа нет. Как среда исполнения поддерживает такую паузу, мы разбирали в статье о платформе.
+                </p>
+
+                <!-- ИНФОГРАФИКА 10: четыре приёма управления воркфлоу -->
+                <div class="figx fade-in">
+                    <div class="fxhd">Четыре приёма управления воркфлоу</div>
+                    <div class="fxzones four">
+                        <div class="z">
+                            <span class="em">🔁</span>
+                            <span class="k">много объектов</span>
+                            <span class="t">Цикл</span>
+                            <span class="s">Повторяет действие или последовательность шагов</span>
+                            <span class="goal">Одно действие — <b>для каждого из тысячи клиентов</b></span>
+                        </div>
+                        <div class="z">
+                            <span class="em">📦</span>
+                            <span class="k">нагрузка</span>
+                            <span class="t">Пакеты</span>
+                            <span class="s">Тысячу клиентов делят на части и обрабатывают по сто за раз</span>
+                            <span class="goal">Управлять объёмом обработки <b>вместе с ограничением скорости</b></span>
+                        </div>
+                        <div class="z">
+                            <span class="em">⏳</span>
+                            <span class="k">ответ человека</span>
+                            <span class="t">Ожида&shy;ние</span>
+                            <span class="s">Договор ушёл на согласование: состояние сохранено, процесс ждёт человека</span>
+                            <span class="goal">Продолжить <b>с нужного места</b></span>
+                        </div>
+                        <div class="z hot">
+                            <span class="em">🧩</span>
+                            <span class="k">сборка из частей</span>
+                            <span class="t">Подпро&shy;цесс</span>
+                            <span class="s">Проверку клиента выносят в отдельный небольшой процесс</span>
+                            <span class="goal">Одна проверка — <b>для продаж, финансов и поддержки</b></span>
+                        </div>
+                    </div>
+                    <div class="cap">Цикл и пакеты справляются с объёмом, ожидание — с паузой, подпроцесс — с повторяющимися частями: <b>у каждого приёма своя задача</b></div>
+                </div>
+
+                <h2 class="article-h2 fade-in">Процесс как навык агента</h2>
+
+                <p class="article-p fade-in">
+                    <b>Повторяющиеся части большого процесса удобно выносить в отдельные подпроцессы.</b>
+                </p>
+
+                <p class="article-p fade-in">
+                    <b>Подпроцесс</b> создают один раз и вызывают там, где он нужен. Например, одну и ту же проверку клиента можно использовать в продажах, финансах и поддержке. Для неё определяют входные данные, параметры и ожидаемый результат — так другие процессы знают, как её запускать.
+                </p>
+
+                <p class="article-p fade-in">
+                    Если такой подпроцесс доступен агенту через описание инструмента, получается <b>воркфлоу как инструмент</b>. Модель выбирает вызов и формирует аргументы, а среда исполнения проверяет их, запускает воркфлоу и возвращает результат. Так проверка клиента или другой готовый процесс становится одной из возможностей агента — его навыком. <b>Сложную систему можно собрать из повторно используемых компонентов.</b>
+                </p>
+
+                <!-- ИНФОГРАФИКА 11: от подпроцесса к навыку агента -->
+                <div class="figx fade-in">
+                    <div class="fxhd">От подпроцесса к навыку агента</div>
+                    <div class="fxsteps three">
+                        <div class="fxstep">
+                            <div class="em">🧩</div>
+                            <div class="dotrow"><div class="dot">1</div></div>
+                            <div class="lb">Подпроцесс</div>
+                            <div class="sub">проверка клиента создана один раз</div>
+                        </div>
+                        <div class="fxstep">
+                            <div class="em">♻️</div>
+                            <div class="dotrow"><div class="dot">2</div></div>
+                            <div class="lb">Переисполь&shy;зование</div>
+                            <div class="sub">продажи, финансы и поддержка</div>
+                        </div>
+                        <div class="fxstep hot">
+                            <div class="em">🤖</div>
+                            <div class="dotrow"><div class="dot">3</div></div>
+                            <div class="lb">Инструмент агента</div>
+                            <div class="sub">бизнес-процесс становится навыком</div>
+                        </div>
+                    </div>
+                    <div class="cap">Один подпроцесс используют в разных отделах <b>и предоставляют агенту как инструмент</b></div>
+                </div>
+
+                <h2 class="article-h2 fade-in">Что важно запомнить</h2>
+
+                <div class="fade-in">
+                    <div class="list-card">
+                        <div class="emoji-chip">🔗</div>
+                        <p class="card-sub">
+                    <b class="card-title">Шаги связывает маппинг</b><br>Переменные и выражения выбирают значения из результатов уже выполненных шагов и подставляют их в параметры следующих операций. Например, <code>customer.email</code> становится получателем письма.
+                </p>
+                    </div>
+                    <div class="list-card">
+                        <div class="emoji-chip">🔎</div>
+                        <p class="card-sub">
+                    <b class="card-title">Главный вопрос отладки</b><br>Откуда на этом шаге взялось каждое значение? Даже работающие по отдельности шаги могут передавать друг другу не то поле, данные другой записи или значение неподходящего типа.
+                </p>
+                    </div>
+                    <div class="list-card">
+                        <div class="emoji-chip">🧹</div>
+                        <p class="card-sub">
+                    <b class="card-title">Преобразование — основа надёжности</b><br>Даты, телефоны и суммы нужно приводить к формату, который ожидает следующий шаг. Исходный формат и смысл данных должны быть известны; после преобразования результат проверяют.
+                </p>
+                    </div>
+                    <div class="list-card">
+                        <div class="emoji-chip">🔀</div>
+                        <p class="card-sub">
+                    <b class="card-title">Три приёма маршрутизации</b><br>Ветвление выбирает маршрут, разветвление запускает несколько направлений, объединение собирает результаты. Возможность параллельного выполнения зависит от среды и настроек процесса.
+                </p>
+                    </div>
+                    <div class="list-card">
+                        <div class="emoji-chip">⏸️</div>
+                        <p class="card-sub">
+                    <b class="card-title">Циклы, пакеты и ожидание</b><br>Циклы повторяют обработку, пакеты делят данные на части, а ограничения скорости и параллельности управляют нагрузкой. Во время ожидания состояние сохраняют, чтобы продолжить после ответа.
+                </p>
+                    </div>
+                    <div class="list-card">
+                        <div class="emoji-chip">🤖</div>
+                        <p class="card-sub">
+                    <b class="card-title">Воркфлоу как инструмент</b><br>Подпроцесс можно использовать в разных отделах и предоставить агенту как инструмент. Модель выбирает вызов, среда исполнения запускает процесс и возвращает результат.
+                </p>
+                    </div>
+                </div>
+
+                <!-- Финальная цитата -->
+                <div class="grad-card fade-in" style="margin:2.6rem 0; padding:34px 30px">
+                    <div style="font-size:34px; line-height:1; margin-bottom:14px">🧵</div>
+                    <div class="text-black dark:text-white" style="font-size:clamp(19px,3.4vw,26px); font-weight:800; line-height:1.4; letter-spacing:-.01em">
+                        Каждый блок может работать правильно.<br>
+                        <span class="grad-text">Ошибка может возникнуть в передаче данных.</span>
+                    </div>
+                </div>
+
+                <!-- ======================================================
+                     Лента «Читайте также». До неё у страницы раздела было
+                     ровно две внутренние ссылки — на главную и на себя, — и
+                     ни одной на соседний материал. Робот, дочитав статью,
+                     обязан был вернуться на витрину, чтобы дойти до
+                     следующей; читателю идти было некуда.
+
+                     В разметке двенадцать карточек: сначала соседи по
+                     разделу, затем свежие разборы работ. Их видит и робот
+                     на первом проходе, и читатель без JS, и Instant View.
+                     Скрипт ниже дотягивает ленту до полного списка
+                     разборов — это уже только для читателя.
+                     ====================================================== -->
+                <section class="mt-16 md:mt-20 mb-16 md:mb-24 fade-in" aria-labelledby="rel-heading">
+                    <div class="flex items-end justify-between gap-5 mb-6 md:mb-8">
+                        <h2 id="rel-heading"
+                            class="font-sans font-bold text-xl md:text-2xl text-black dark:text-white tracking-tight m-0">
+                            Читайте также
+                        </h2>
+                        <a href="https://dataist.ai/category/learning"
+                           class="shrink-0 inline-flex items-center gap-1.5 no-underline whitespace-nowrap text-[0.8125rem] font-semibold text-black/50 dark:text-white/50 hover:text-black dark:hover:text-white transition-colors">
+                            Всё обучение
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                    <!-- Отрицательные поля — чтобы лента доходила до края
+                         экрана и обрез последней карточки читался как
+                         «листай», а не как ошибка вёрстки. Ровно 16
+                         пикселей: столько же колонка отступает от края на
+                         телефоне (px-4 у main), и на пиксель больше — это
+                         уже горизонтальная прокрутка всей страницы.
+                         scroll-padding обязателен, иначе прилипание съедает
+                         отступ и первая карточка липнет к краю. -->
+                    <div class="rel-wrap -mx-4 md:mx-0" data-left="0" data-right="1"
+                         data-date="2026-10-09">
+                        <span class="rel-fade rel-fade-l" aria-hidden="true"></span>
+                        <span class="rel-fade rel-fade-r" aria-hidden="true"></span>
+                        <button type="button" class="rel-arrow rel-arrow-l" aria-label="Предыдущие материалы">
+                            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                        </button>
+                        <button type="button" class="rel-arrow rel-arrow-r" aria-label="Следующие материалы">
+                            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                        </button>
+                        <div class="rel-rail px-4 scroll-pl-4 md:px-0 md:scroll-pl-0" tabindex="0" role="list">
+                            <a href="https://dataist.ai/education/auto_3_9/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_3_9/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-10-20">20.10.2026</time>
+                                <span class="rel-title">Как понять, что ИИ-агент действительно стал лучше</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_3_8/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_3_8/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-10-18">18.10.2026</time>
+                                <span class="rel-title">Инженерия обвязки: что делает ИИ-агента управляемым и надёжным</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_3_7/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_3_7/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-10-16">16.10.2026</time>
+                                <span class="rel-title">Инженерия контекста: как научить ИИ-агента понимать ситуацию</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_3_6/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_3_6/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-10-13">13.10.2026</time>
+                                <span class="rel-title">Почему идеальный промт не спасает плохого агента</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_3_4/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_3_4/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-10-08">08.10.2026</time>
+                                <span class="rel-title">ИИ-операции и инструменты: как решение модели становится действием</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_3_3/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_3_3/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-10-07">07.10.2026</time>
+                                <span class="rel-title">Архитектура ИИ-агента: от LLM-функции до графа навыков</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_3_2/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_3_2/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-10-06">06.10.2026</time>
+                                <span class="rel-title">ИИ-платформа: как собрать агентов в единую систему</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_3_1/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_3_1/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-09-29">29.09.2026</time>
+                                <span class="rel-title">Где процессу нужен ИИ-агент, а где хватит правила</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_2_10/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_2_10/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-09-11">11.09.2026</time>
+                                <span class="rel-title">Что нужно, чтобы ИИ-автоматизация реально заработала</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_2_9/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_2_9/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-09-10">10.09.2026</time>
+                                <span class="rel-title">Как превратить человеческое мышление в работающего ИИ-агента</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_2_8/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_2_8/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-09-09">09.09.2026</time>
+                                <span class="rel-title">AI-First компания: какая работа остаётся человеку в мире ИИ-агентов</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_2_7/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_2_7/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-09-07">07.09.2026</time>
+                                <span class="rel-title">Как перестроить процесс под ИИ-агентов и не потерять контроль</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_2_6/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_2_6/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-09-03">03.09.2026</time>
+                                <span class="rel-title">Как найти точки автоматизации с максимальной отдачей</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_2_5/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_2_5/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-09-02">02.09.2026</time>
+                                <span class="rel-title">Как увидеть бизнес-процесс таким, какой он есть на самом деле</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_2_4/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_2_4/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-31">31.08.2026</time>
+                                <span class="rel-title">Как провести рентген бизнеса и извлечь знания экспертов</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_2_3/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_2_3/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-30">30.08.2026</time>
+                                <span class="rel-title">Как выбрать правильный процесс для автоматизации</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_2_2/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_2_2/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-28">28.08.2026</time>
+                                <span class="rel-title">От механизации до ИИ-агентов: как эволюционировала автоматизация</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_2_1/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_2_1/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-26">26.08.2026</time>
+                                <span class="rel-title">Бизнес как система процессов: как потоки данных создают ценность</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_1_9/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_1_9/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-18">18.08.2026</time>
+                                <span class="rel-title">AI-First-компания: новые роли и новая оргструктура</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_1_8/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_1_8/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-17">17.08.2026</time>
+                                <span class="rel-title">AgentOps: шесть шагов от идеи до работающего ИИ-агента</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_1_7/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_1_7/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-14">14.08.2026</time>
+                                <span class="rel-title">ИИ-стратегия: три уровня внедрения ИИ-агентов в бизнес</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_1_6/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_1_6/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-13">13.08.2026</time>
+                                <span class="rel-title">Готова ли ваша компания к ИИ-трансформации?</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_1_5/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_1_5/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-11">11.08.2026</time>
+                                <span class="rel-title">Три трансформации, которые полностью изменили бизнес</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_1_4/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_1_4/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-10">10.08.2026</time>
+                                <span class="rel-title">Где ИИ-агенты создают бизнесу максимум ценности</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_1_3/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_1_3/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-09">09.08.2026</time>
+                                <span class="rel-title">Пять уровней эволюции ИИ-агентов</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_1_2/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_1_2/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-08">08.08.2026</time>
+                                <span class="rel-title">Кто такой ИИ-агент и почему он меняет устройство компании</span>
+                            </a>
+                            <a href="https://dataist.ai/education/auto_1_1/" role="listitem">
+                                <span class="rel-thumb"><img src="https://dataist.ai/education/auto_1_1/cover.jpg" alt="" loading="lazy" decoding="async"></span>
+                                <time datetime="2026-08-06">06.08.2026</time>
+                                <span class="rel-title">Что такое AI-First-компания и как она работает</span>
+                            </a>
+                        </div>
+                    </div>
+                    <script>
+                        (function () {
+                            var root = document.currentScript.parentNode;
+                            var wrap = root.querySelector('.rel-wrap');
+                            var rail = root.querySelector('.rel-rail');
+                            var back = root.querySelector('.rel-arrow-l');
+                            var fwd  = root.querySelector('.rel-arrow-r');
+                            if (!wrap || !rail) return;
+
+                            function sync() {
+                                var max = rail.scrollWidth - rail.clientWidth;
+                                var x = rail.scrollLeft;
+                                // Восемь пикселей запаса: браузеры округляют
+                                // ширину по-разному, и без него стрелка
+                                // мигает в самом конце ленты.
+                                wrap.dataset.left = x > 8 ? '1' : '0';
+                                wrap.dataset.right = (max - x) > 8 ? '1' : '0';
+                            }
+
+                            // ЛЕНТА ВСТАЁТ НА МЕСТО ЭТОЙ СТАТЬИ, а не в
+                            // начало раздела. Влево от стартовой позиции
+                            // остаётся то, что вышло ПОСЛЕ неё, вправо — то,
+                            // что было ДО. Иначе на каждой странице раздела
+                            // лента одинаковая и начинается с самой свежей,
+                            // а соседство по времени — то, ради чего блок и
+                            // нужен, — пропадает.
+                            //
+                            // Дату страницы кладём в data-date. Сравниваем по
+                            // ней: первая карточка СТАРШЕ этой статьи и есть
+                            // «здесь». Если старше нет вовсе — статья самая
+                            // ранняя в разделе, и лента упирается в конец.
+                            function place(rows) {
+                                var mine = wrap.dataset.date || '';
+                                if (!mine) { rail.scrollLeft = 0; return; }
+                                var at = rows ? rows.length : rail.children.length;
+                                var list = rows || Array.prototype.map.call(
+                                    rail.children, function (el) {
+                                        var t = el.querySelector('time');
+                                        return { date: t ? t.getAttribute('datetime') : '' };
+                                    });
+                                for (var k = 0; k < list.length; k++) {
+                                    var d = String(list[k].published_at || list[k].date || '');
+                                    if (d.slice(0, 10) < mine.slice(0, 10)) { at = k; break; }
+                                }
+                                if (at > rail.children.length - 1) at = rail.children.length - 1;
+                                var target = rail.children[at];
+                                if (target) {
+                                    rail.scrollLeft = target.offsetLeft - rail.offsetLeft;
+                                }
+                            }
+                            function step(dir) {
+                                var delta = Math.max(rail.clientWidth - 96, 200);
+                                rail.scrollBy({ left: dir * delta, behavior: 'smooth' });
+                            }
+                            back && back.addEventListener('click', function () { step(-1); });
+                            fwd && fwd.addEventListener('click', function () { step(1); });
+                            rail.addEventListener('scroll', sync, { passive: true });
+                            window.addEventListener('resize', sync);
+                            rail.addEventListener('keydown', function (e) {
+                                if (e.key === 'ArrowRight') { e.preventDefault(); step(1); }
+                                if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); }
+                            });
+                            place(null);
+                            sync();
+
+                            function ru(iso) {
+                                var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ''));
+                                return m ? m[3] + '.' + m[2] + '.' + m[1] : '';
+                            }
+                            // Карточка строится теми же узлами, что и в
+                            // разметке, а текст ставится через textContent:
+                            // заголовки приходят из фида, и разметка из них
+                            // в страницу попадать не должна.
+                            function card(item) {
+                                var a = document.createElement('a');
+                                a.href = item.url;
+                                a.setAttribute('role', 'listitem');
+                                var thumb = document.createElement('span');
+                                thumb.className = 'rel-thumb';
+                                if (item.cover) {
+                                    var img = document.createElement('img');
+                                    img.src = item.cover;
+                                    img.alt = '';
+                                    img.loading = 'lazy';
+                                    img.decoding = 'async';
+                                    // Битая обложка оставляет пустую
+                                    // подложку, а не значок сломанной
+                                    // картинки посреди ленты.
+                                    img.addEventListener('error', function () { img.remove(); });
+                                    thumb.appendChild(img);
+                                }
+                                a.appendChild(thumb);
+                                var t = document.createElement('time');
+                                if (item.date) { t.dateTime = item.date; t.textContent = ru(item.date); }
+                                a.appendChild(t);
+                                var h = document.createElement('span');
+                                h.className = 'rel-title';
+                                h.textContent = item.title || '';
+                                a.appendChild(h);
+                                return a;
+                            }
+
+                            // Лента не устаревает вместе со страницей: список
+                            // раздела берётся из его же индекса. Раздел
+                            // маленький, поэтому в разметке лежит он весь —
+                            // запрос только подхватывает новые статьи.
+                            var SOURCES = ['/education/index.json',
+                                           'https://dataist.ai/education/index.json'];
+                            function path(href) {
+                                try { return new URL(href, location.href).pathname; }
+                                catch (e) { return ''; }
+                            }
+                            function load(i) {
+                                if (i >= SOURCES.length) return;
+                                fetch(SOURCES[i], { cache: 'no-cache' })
+                                    .then(function (r) { return r.ok ? r.json() : Promise.reject(r.status); })
+                                    .then(function (list) {
+                                        if (!Array.isArray(list) || !list.length) throw 0;
+                                        var rows = list.filter(function (x) {
+                                            return x && x.url && x.title && path(x.url) !== location.pathname;
+                                        }).sort(function (a, b) {
+                                            return String(b.published_at || b.date || '')
+                                                .localeCompare(String(a.published_at || a.date || ''));
+                                        });
+                                        if (!rows.length) throw 0;
+                                        rail.replaceChildren.apply(rail, rows.map(card));
+                                        place(rows);
+                                        sync();
+                                    })
+                                    .catch(function () { load(i + 1); });
+                            }
+                            load(0);
+                        })();
+                    </script>
+                
+                </section>
+
+                <!-- Главный вывод / Финал (Акцентная премиум-карточка) -->
+                <div class="relative bg-white dark:bg-[#1C1C1E] border border-black/10 dark:border-white/10 p-8 md:p-12 lg:p-14 rounded-[2rem] md:rounded-[3rem] shadow-[0_8px_30px_rgba(0,0,0,0.08)] dark:shadow-[0_8px_30px_rgba(255,255,255,0.03)] overflow-hidden fade-in group">
+
+                    <!-- Декоративные элементы (свет/тень в стиле хай-тек) -->
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-black dark:bg-white opacity-90"></div>
+                    <div class="absolute -top-32 -right-32 w-64 h-64 bg-black/[0.02] dark:bg-white/[0.02] rounded-full blur-3xl pointer-events-none"></div>
+
+                    <div class="relative z-10">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-12 h-12 rounded-full bg-black/5 dark:bg-white/10 flex items-center justify-center shrink-0">
+                                <i data-lucide="zap" class="w-6 h-6 text-black dark:text-white"></i>
+                            </div>
+                            <h2 class="font-sans font-bold text-2xl md:text-3xl lg:text-4xl text-black dark:text-white tracking-tight m-0">
+                                Дальше — практика
+                            </h2>
+                        </div>
+
+                        <div class="space-y-6 mb-10">
+                            <p class="font-sans text-lg md:text-xl leading-relaxed text-black/80 dark:text-white/80 font-medium">
+                                Материал основан на <a href="https://andre.technology/automation/3" target="_blank" rel="noopener" class="underline decoration-black/25 dark:decoration-white/30 underline-offset-4 hover:decoration-black dark:hover:decoration-white transition-colors">третьей лекции курса по автоматизации бизнес-процессов с ИИ-агентами</a>.
+                            </p>
+                            <p class="font-sans text-base md:text-lg leading-relaxed text-black/65 dark:text-white/65">
+                                В следующей статье — инженерия промтов: почему хороший промт — следствие спецификации агента, из чего он состоит, зачем автоматизации структурированный вывод и как промты генерируют и отбирают на тестах вместо подбора на глаз.
+                            </p>
+                        </div>
+
+                        <!-- Интегрированная CTA (Кнопка) -->
+                        <div class="pt-8 md:pt-10 border-t border-black/10 dark:border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-8">
+                            <p class="text-xl md:text-2xl font-bold text-black dark:text-white tracking-tight max-w-md">
+                                От диагностики бизнеса<br>— до работающего агента.
+                            </p>
+
+                            <a href="https://andre.technology/automation/" class="shrink-0 inline-flex items-center gap-3 px-8 py-4 bg-black dark:bg-white text-white dark:text-black rounded-full hover:scale-105 active:scale-95 transition-all shadow-xl hover:shadow-2xl group/btn">
+                                <span class="font-sans text-base md:text-lg font-semibold">Пройти курс</span>
+                                <i data-lucide="arrow-up-right" class="w-5 h-5 transition-transform group-hover/btn:translate-x-1 group-hover/btn:-translate-y-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </article>
+    </main>
+
+    <!-- Прогресс бар снизу (Черно-белый) -->
+    <div class="fixed bottom-0 left-0 w-full h-1.5 bg-transparent z-50">
+        <div id="progress-bar" class="h-full bg-black dark:bg-white w-0 transition-all duration-100 ease-out"></div>
+    </div>
+
+    <!-- Инициализация и скрипты -->
+    <script>
+        lucide.createIcons();
+
+        // Логика смены темы
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const html = document.documentElement;
+
+        function applyTheme(isDark) {
+            if (isDark) {
+                html.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            } else {
+                html.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            }
+            // Перерисовка иконок при смене темы, если требуется
+            setTimeout(() => lucide.createIcons(), 50);
+        }
+
+        // Telegram Web App
+        const tg = window.Telegram?.WebApp;
+        if (tg && tg.initData) {
+            tg.ready();
+            tg.expand();
+            if (tg.colorScheme) {
+                applyTheme(tg.colorScheme === 'dark');
+                tg.onEvent('themeChanged', function() {
+                    applyTheme(tg.colorScheme === 'dark');
+                });
+            }
+        }
+
+        // Ручное переключение
+        themeToggleBtn.addEventListener('click', () => {
+            const isCurrentlyDark = html.classList.contains('dark');
+            applyTheme(!isCurrentlyDark);
+        });
+
+        // Прогресс-бар
+        window.addEventListener('scroll', () => {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        });
+
+        // Анимация при скролле (Intersection Observer)
+        document.addEventListener("DOMContentLoaded", function() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.05
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+<script defer src="https://dataist.ai/static/js/analytics.js?v=1786668480"></script></body>
+</html>
