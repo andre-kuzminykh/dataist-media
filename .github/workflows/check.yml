@@ -1,0 +1,28 @@
+# Checks that every material builds: fields, Markdown, blocks, related links.
+# Only index.md files and the code are fetched, not pictures or video.
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/
+            /theme/
+            /data/
+            /requirements.txt
+            /content/**/index.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python tools/build.py --pages-only --out /tmp/site

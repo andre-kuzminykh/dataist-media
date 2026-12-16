@@ -1,0 +1,104 @@
+# Общие настройки сайта: адрес, рубрики в шапке, подписи интерфейса.
+# Шаблоны берут отсюда всё, что зависит от языка, а не от материала.
+site: https://dataist.ai
+
+# Рубрики в шапке страницы: [ключ, иконка lucide, подпись]
+nav:
+  en:
+    - [all, sparkles, All]
+    - [research, microscope, Research]
+    - [news, newspaper, News]
+  ru:
+    - [all, sparkles, Все]
+    - [learning, graduation-cap, Обучение]
+    - [research, microscope, Исследования]
+    - [tech, cpu, Технологии]
+    - [cases, briefcase, Кейсы]
+    - [thoughts, brain, Мысли]
+    - [news, newspaper, Новости]
+
+# Подписи авторов. В материале: author: <имя пресета> или свой словарь
+# {name, url, avatar, meta}; без поля берётся default_author языка.
+#   name   — подпись под заголовком,   url — куда ведёт подпись,
+#   avatar — картинка,                 meta — article:author для карточек приложения.
+default_author:
+  ru: dataist_live
+  en: dataist_x
+authors:
+  dataist_live:
+    name: "@dataist_live"
+    url: https://t.me/dataist_live
+    avatar: https://dataist.ai/pics/dataist_live.png
+    meta: "@dataist_live"
+  dataist_x:
+    name: Dataist
+    url: https://x.com/neuronium_ai
+    avatar: https://dataist.ai/pics/dataist_live.png
+    meta: "@neuronium_ai"
+  dataist_x_photo:
+    name: Dataist
+    url: https://x.com/neuronium_ai
+    avatar: https://dataist.ai/pics/photo_2026-02-01%2020.43.54.jpeg
+    meta: "@neuronium_ai"
+  neuronium:
+    name: "@neuronium_ai"
+    url: https://x.com/neuronium_ai
+    avatar: https://dataist.ai/pics/photo_2026-02-01%2020.43.54.jpeg
+    meta: "@neuronium_ai"
+  neuronium_gh:
+    name: "@neuronium_ai"
+    url: https://x.com/neuronium_ai
+    avatar: https://raw.githubusercontent.com/andre-kuzminykh/dataist/refs/heads/main/pics/photo_2026-02-01%2020.43.54.jpeg
+    meta: "@neuronium_ai"
+  neuronium_gh_meta:
+    name: "@neuronium_ai"
+    url: https://x.com/neuronium_ai
+    avatar: https://raw.githubusercontent.com/andre-kuzminykh/dataist/refs/heads/main/pics/photo_2026-02-01%2020.43.54.jpeg
+    img: https://dataist.ai/pics/photo_2026-02-01%2020.43.54.jpeg
+    meta: "@neuronium_ai"
+
+ui:
+  en:
+    home: /
+    other_home: /ru/
+    logo: DATAIST
+    publisher: Dataist
+    news: News
+    choose_section: Choose a section
+    sections: Sections
+    language: Language
+    toggle_theme: Toggle theme
+    channel_url: "https://x.com/neuronium_ai"
+    channel_label: X
+    cover_alt: "Cover"
+    source: Source
+    related: Read also
+    prev: Previous stories
+    next: Next stories
+    cta_head: Daily AI news
+    cta_text: "Every day we pick what actually matters in AI and explain it plainly — no hype, no filler. Subscribe if you want to follow where the industry is going."
+    cta_tagline: "Only what matters — every day"
+    cta_button: Follow on X
+    hub_label: Topics and reference
+  ru:
+    home: /ru/
+    other_home: /
+    logo: ДАТАИСТ
+    publisher: Датаист
+    news: Новости
+    choose_section: Выбрать рубрику
+    sections: Рубрики
+    language: Язык
+    toggle_theme: Сменить тему
+    channel_url: "https://t.me/dataist_live"
+    channel_label: Telegram
+    cover_alt: "Обложка"
+    source: Источник
+    related: Читайте также
+    prev: Предыдущие материалы
+    next: Следующие материалы
+    cta_head: Ежедневные новости об ИИ
+    cta_text: "Каждый день отбираем важные новости об ИИ и рассказываем главное — без хайпа и воды. Если хотите понимать, что происходит в ИИ раньше остальных, — подписывайтесь."
+    cta_tagline: "Только важное — каждый день"
+    cta_button: В Telegram
+    hub_label: Темы и справка
