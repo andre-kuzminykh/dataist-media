@@ -174,6 +174,9 @@ class _Builder(HTMLParser):
 def parse(src: str) -> Node:
     b = _Builder(src)
     b.feed(src)
+    if b.rawdata.startswith("&"):      # «…, E&Y» at the very end: Python 3.12 loses the «&»
+        b._text(b.rawdata)
+        b.rawdata = ""
     b.close()
     end = len(src)
     for n in b.stack[1:]:

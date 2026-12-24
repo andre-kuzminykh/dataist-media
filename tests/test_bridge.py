@@ -317,6 +317,8 @@ class OldPages(unittest.TestCase):
     def test_bare_ampersand(self):
         for src, md in (("S&P 500, AT&T, R&D; E&Y", "S&P 500, AT&T, R&D; E&Y"), ("a &amp; b&nbsp;c &lt;d&gt; &#8212;", "a & b\u00a0c <d> —")):
             self.assertEqual(inline.from_nodes(parse(src).children), md)
+        for tail in ("AT&T", "S&P.", "a &", "&amp", "x &#8212;", "&#38", "p <"):
+            self.assertEqual("".join(c.text for c in parse(tail).children), tail)
 
     def test_facts_see_what_a_browser_sees(self):
         a = "<p>S&P 500, p < 0.001 <b>x</b></p>"
