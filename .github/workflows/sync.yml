@@ -1,0 +1,70 @@
+# Every hour: what the generators wrote to dataist becomes materials here
+# (tools/sync.py). Pictures and video are not downloaded except the new ones.
+#
+# Red run with a commit = there is something to look at: a page that could not
+# be imported exactly ("held") or an edit on both sides. It is reported once.
+name: sync
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sync.yml', 'tools/sync.py']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /tools/
+            /theme/
+            /data/
+            /editor/
+            /migration/
+            /requirements.txt
+            /content/**/index.md
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Import from dataist
+        id: import
+        run: |
+          git clone -q --depth 1 --filter=blob:none --no-checkout https://github.com/andre-kuzminykh/dataist "$RUNNER_TEMP/dataist"
+          code=0
+          python tools/sync.py "$RUNNER_TEMP/dataist" > sync.log || code=$?
+          cat sync.log
+          title=$(head -1 sync.log); rm sync.log
+          if [ "$code" != 0 ] && [ "$code" != 2 ]; then exit "$code"; fi
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          if git diff --cached --quiet; then exit 0; fi
+          python tools/build.py --pages-only --out "$RUNNER_TEMP/site"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "sync: $title"
+          for i in 1 2 3 4 5; do
+            if git push -q origin HEAD:main; then exit 0; fi
+            sleep $((i * 5))
+            git pull -q --rebase origin main
+          done
+          echo "could not push"; exit 1
+      - name: Something to look at
+        if: steps.import.outputs.code == '2'
+        run: |
+          echo "::error::Imported, but there is a held page or an edit on both sides: see the summary"
+          exit 1

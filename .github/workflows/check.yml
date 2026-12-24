@@ -17,6 +17,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /tools/
+            /tests/
             /theme/
             /data/
             /requirements.txt
@@ -26,3 +27,4 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python tools/build.py --pages-only --out /tmp/site
+      - run: python -m unittest discover -s tests

@@ -7,8 +7,9 @@ import re
 import yaml
 
 
-class _Loader(yaml.SafeLoader):
-    """SafeLoader that keeps dates and times as plain strings."""
+class _Loader(getattr(yaml, "CSafeLoader", yaml.SafeLoader)):
+    """SafeLoader (the C one when there is one: 5 times faster) that keeps
+    dates and times as plain strings."""
 
 
 # no implicit timestamps: "2026-11-03" and "2026-11-03T20:11:27+00:00" stay text

@@ -102,46 +102,78 @@ FORMAT = {
 }
 
 
-def dump(out_dir, feed, data):
+def text(feed, data):
     fmt = dict(FORMAT[feed])
     nl = fmt.pop("newline")
+    return json.dumps(data, ensure_ascii=False, **fmt) + nl
+
+
+def dump(out_dir, feed, data):
     path = os.path.join(out_dir, feed)
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
-        f.write(json.dumps(data, ensure_ascii=False, **fmt) + nl)
+        f.write(text(feed, data))
 
 
 # ------------------------------------------------------------ migration ---
+def page_entries(feed, entries, base, exists):
+    """Old list → ({folder: entry for its `lists:` field}, entries without a
+    material). exists(rel): is there such a material?"""
+    out, missing = {}, []
+    prev_date, same_date = None, 0
+    section = feed.split("/", 1)[0] if "/" in feed else ""
+    for e in entries:
+        # the folder is named by the slug (the url may point elsewhere)
+        rel = (section + "/" + e["slug"]) if section else e.get("slug")
+        if not rel or not exists(rel):
+            missing.append(e)
+            continue
+        own_url = base + "/" + rel + "/"
+        ent = {k: v for k, v in e.items() if not (k == "slug" and v == _slug(feed, rel))
+               and not (k == "url" and v == own_url)}
+        if list(e.keys()) != [k for k in FEED_KEYS[feed] if k in e]:
+            ent["keys"] = list(e.keys())
+        # entries of the same date keep their order
+        same_date = same_date + 1 if e.get("date") == prev_date else 0
+        prev_date = e.get("date")
+        if same_date:
+            ent["order"] = -same_date
+        out[rel] = ent
+    return out, missing
+
+
+def with_index(item, entry, site):
+    """Fields of a news item whose entry in the old news/index.json is entry
+    (None: not in the list): `index:` holds what the fields do not give."""
+    fm = {k: v for k, v in item.fm.items() if k != "index"}
+    bare = type("Bare", (), {"fm": fm, "rel": item.rel, "abs_url": item.abs_url})
+    built = news_entry(bare, site)
+    if entry is None:
+        if built is not None:
+            fm["index"] = False
+    elif built is None:
+        fm["index"] = dict(entry)
+    else:
+        over = {k: v for k, v in entry.items() if built.get(k) != v}
+        if over:
+            fm["index"] = over
+    return fm
+
+
 def migrate(src, site, report):
     """Put the entries of the old lists into the fields of the materials."""
-    base = site.base
     rep = report.setdefault("lists", {})
     for feed in PAGE_FEEDS:
         with open(os.path.join(src, feed), encoding="utf-8") as f:
             entries = json.load(f)
-        missing = []
-        prev_date, same_date = None, 0
-        for pos, e in enumerate(entries):
-            # the folder is named by the slug (the url may point elsewhere)
-            section = feed.split("/", 1)[0] if "/" in feed else ""
-            rel = (section + "/" + e["slug"]) if section else e.get("slug")
-            path = os.path.join(site.content_dir, rel or "\0", "index.md")
-            if not rel or not os.path.exists(path):
-                missing.append(e)
-                continue
-            fm, body = content.read(path)
-            own_url = base + "/" + rel + "/"
-            ent = {k: v for k, v in e.items() if not (k == "slug" and v == _slug(feed, rel))
-                   and not (k == "url" and v == own_url)}
-            if list(e.keys()) != [k for k in FEED_KEYS[feed] if k in e]:
-                ent["keys"] = list(e.keys())
-            # entries of the same date keep their order
-            same_date = same_date + 1 if e.get("date") == prev_date else 0
-            prev_date = e.get("date")
-            if same_date:
-                ent["order"] = -same_date
+
+        def path(rel):
+            return os.path.join(site.content_dir, rel, "index.md")
+        found, missing = page_entries(feed, entries, site.base, lambda rel: os.path.exists(path(rel)))
+        for rel, ent in found.items():
+            fm, body = content.read(path(rel))
             fm.setdefault("lists", {})[feed] = ent
-            content.write(path, fm, body)
+            content.write(path(rel), fm, body)
         rep[feed] = {"entries": len(entries), "not_found": missing}
     # news/index.json: differences from the fields
     with open(os.path.join(src, "news/index.json"), encoding="utf-8") as f:
@@ -156,20 +188,9 @@ def migrate(src, site, report):
             continue
         slug = it.rel.split("/", 1)[1]
         e = by_slug.get(slug)
-        built = news_entry(it, site)
-        fm = dict(it.fm)
-        if e is None and built is None:
-            continue
-        if e is None:
-            fm["index"] = False
-        else:
+        if e is not None:
             seen.add(slug)
-            if built is None:
-                fm["index"] = dict(e)
-            else:
-                over = {k: v for k, v in e.items() if built.get(k) != v}
-                if over:
-                    fm["index"] = over
+        fm = with_index(it, e, site)
         if fm != it.fm:
             diffs += 1
             content.write(os.path.join(it.dir, "index.md"), fm, it.body)
