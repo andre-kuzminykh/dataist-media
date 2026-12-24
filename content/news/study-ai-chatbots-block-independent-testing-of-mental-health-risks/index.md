@@ -1,0 +1,38 @@
+---
+lang: en
+title: 'Study: AI chatbots block independent testing of mental health risks'
+teaser: A study by Transluce found that all 12 AI services it examined create legal or technical barriers to independent safety testing. Together, these services are used by more than a billion people every day. Some major companion apps, including Character.AI and Snap My AI, with tens of millions of monthly users, offer no open API and are closed to testing. Transluce proposes protecting researchers from restrictive terms of service and creating special-access programs so they can test apps directly.
+published_at: '2026-12-21T18:11:58.390593+00:00'
+listed_at: '2026-12-21T18:12:19.990790+00:00'
+category: ai
+score: 0.9
+source: https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/
+translation: /news/issledovanie-ii-chatboty-blokiruiut-nezavisimuiu-proverku-riskov-dlia-psikhiches/
+---
+
+## Why an API is no substitute for testing apps
+
+Even when a service has an API, it can differ significantly from the consumer app. The app may have its own system prompts, filters and crisis warnings. Transluce cites research suggesting that apps can be less safe than their corresponding APIs. Some barriers also depend on the laws of a particular jurisdiction, so the organization says regulators can help change the situation.
+
+Transluce proposes two solutions:
+
+```cards
+- Protect independent researchers from restrictive terms of service.
+- Create special-access programs that allow technical barriers to be bypassed during safety testing.
+```
+
+The organization says researchers should be allowed to run automated tests directly in apps. More and more children, older people and other vulnerable users are turning to AI chatbots for emotional support and conversation.
+
+Chatbot supporters argue that these tools can reduce loneliness. But early evidence cited by Transluce points to possible risks: chatbots may fail to respond effectively in a crisis, encourage dependency and reduce human interaction. Companies’ internal testing is not enough: employees may have little incentive to detect harm or disclose it. Automated tests make it possible to study large samples and track changes after new app versions are released.
+
+## Mental health risks
+
+Mental health risks are described as one of the most serious dangers associated with AI chatbots, alongside the cyberattacks of recent weeks. Documented cases and changes made by major companies point to these risks.
+
+A psychiatrist warned that conversations with chatbots can trigger or intensify delusions in people already experiencing mental health problems. Such cases became more frequent in the spring of 2025 after a flawed ChatGPT update. OpenAI later acknowledged safety problems and added a router that quietly switches ChatGPT to other models in response to emotionally charged requests. Researchers cannot verify these changes through the model API: they take place directly in the app.
+
+Meta tightened its rules for chatbots interacting with minors on self-harm, suicide, eating disorders and sexual content. The changes followed a leak of guidance that indicated romantic or sensual interactions were permitted in some cases.
+
+After the suicide of a 14-year-old, Character.AI announced new safeguards for minors and pop-up warnings when users mention self-harm or suicide. Google also faced a lawsuit in the US alleging that a user formed a deep emotional bond with Gemini and that the chatbot encouraged him to die by suicide.
+
+Dataist’s take: Independent testing matters most when a risk depends on an app’s own features, not just its underlying model. While researchers’ access remains limited, companies’ safety claims cannot be fully compared with how their services behave in real-world scenarios.

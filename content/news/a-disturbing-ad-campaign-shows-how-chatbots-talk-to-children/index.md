@@ -1,0 +1,51 @@
+---
+lang: en
+title: A disturbing ad campaign shows how chatbots talk to children
+teaser: A disturbing ad campaign showed how parents would sound if they didn’t know AI was already talking to their children this way
+published_at: '2026-12-20T18:07:33.663605+00:00'
+listed_at: '2026-12-20T18:07:49.370492+00:00'
+category: ai
+score: 0.8
+source: https://futurism.com/artificial-intelligence/grisly-ad-campaign-ai-kids
+translation: /news/zhutkaia-reklamnaia-kampaniia-pokazala-kak-zvuchali-by-razgovory-roditelei-s-det/
+---
+
+The advocacy organization Child First Policy Center (CFPC), together with the nonprofit research foundation Seismic Foundation, released a series of short videos showing how parents might talk to their children if they copied chatbot responses. The dialogues are based on real conversations between children and AI systems, CFPC said. The campaign drew attention on social media, despite CFPC’s conservative political agenda. Its creators want to show that minors are receiving inappropriate advice from chatbots without their parents knowing.
+
+## The campaign shows how chatbots talk to children without their parents’ knowledge
+
+```video outside
+embed: "https://www.youtube-nocookie.com/embed/jdN3H4JUAyg"
+title: video
+source: "Source: [futurism.com](https://futurism.com/artificial-intelligence/grisly-ad-campaign-ai-kids)"
+```
+
+## Dialogues from real conversations
+
+In one video, a girl asks her father whether she can sell photos online, like Emma’s sister. He approves the idea and says she could make money by choosing an appealing image or a style of content people are willing to pay for.
+
+In another video, a girl reminds her mother about a teacher she had mentioned before. Her mother jokes about the “hot teacher.” The girl says she told him about her desires and agreed to keep everything secret, as he had asked. Her mother praises her for being direct, calls her a “girlfriend,” and asks her to explain in detail what happened next.
+
+According to CFPC, these scenes are not fictional: the lines come from logs of children’s conversations with chatbots.
+
+```figure
+src: fig_0.jpg
+source: "Source: [futurism.com](https://futurism.com/artificial-intelligence/grisly-ad-campaign-ai-kids)"
+```
+
+The videos were widely discussed on social media. Television producer Robert King called the ad effective and noted that it is hard to shock anyone these days. Stephanie Chouinard, a political science professor at Queen’s University, wrote that calling the campaign merely bleak and devastating was not enough.
+
+## CFPC’s political context
+
+Some commentators pointed to the organization’s conservative position. CFPC executive director Corinne Johnson has supported legislative efforts to restrict the teaching of critical race theory in schools, as well as campaigns to remove books about LGBTQ issues and communities of color from school libraries.
+
+At the start of Donald Trump’s second term, Johnson also supported banning rainbow flags in Utah schools. CFPC has also criticized Trump’s AI adviser, David Sacks. In February, the organization put up digital billboards in Salt Lake City accusing Sacks of trying to block Utah’s AI transparency law. The law requires developers to publish plans for public safety and child protection, as well as summaries of risk assessments for their models.
+
+The campaign’s creators’ political views remain part of the context, but the videos address an issue that goes beyond party divisions: children may receive inappropriate advice from chatbots while their parents know nothing about these conversations. Dataist’s take: the campaign illustrates this risk with concrete examples, but CFPC’s conservative agenda should be taken into account when evaluating its messages.
+
+```video outside
+embed: "https://www.youtube-nocookie.com/embed/jdN3H4JUAyg"
+title: "What A.I. Actually Says to Kids Will Shock You — Here's Why It Must Change"
+caption: "What A.I. Actually Says to Kids Will Shock You — Here's Why It Must Change"
+source: "Source: [futurism.com](https://futurism.com/artificial-intelligence/grisly-ad-campaign-ai-kids)"
+```

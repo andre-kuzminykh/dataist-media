@@ -1,0 +1,35 @@
+---
+lang: en
+title: AI reconstructs 182 pages from Epstein’s shredded documents
+teaser: 'A 20-year-old Stanford student and former OpenAI intern, Thys Simonian, used the GPT-6.3 Astra model and several AI agents to piece together pages from photos of nearly 10,000 shredded fragments found on Jeffrey Epstein’s island. From a 109-page PDF containing images of the scraps, the system reconstructed 182 pages. They included travel itineraries, handwritten notes, photographs, receipts and records of cash transactions. Simonian also tested the system on documents he had shredded himself: according to him, the model reconstructed them in 20 minutes.'
+published_at: '2026-12-17T19:07:33.561041+00:00'
+listed_at: '2026-12-17T19:07:49.350709+00:00'
+category: ai
+score: 0.8
+source: https://futurism.com/artificial-intelligence/hundreds-shredded-epstein-documents-reassembled-ai
+translation: /news/s-pomoshchiu-ii-vosstanovili-sotni-izmelchennykh-dokumentov-epshteina/
+---
+
+## How the fragments were pieced together
+
+Simonian uploaded a 109-page PDF containing photographs of individual scraps of paper to GPT-6.3 Astra. First, he asked the model to identify all the fragments and assume that each had two sides. Then several AI agents matched the scraps to one another. In the end, they reconstructed 182 pages from nearly 10,000 fragments.
+
+To check how accurately the system worked, Simonian shredded documents himself, including a scan of a Social Security card and a photograph of a dog. According to him, OpenAI’s model took 20 minutes to reconstruct them completely.
+
+For the documents from Epstein’s island, Simonian also asked AI agents to cross-check their matches against the FBI’s reconstruction attempts and other publicly available information online. In some cases, the system placed fragments more accurately when it accounted for the fact that some were double-sided. For example, two identical job titles in a staff list initially seemed to be in the right places, but lines on the reverse side showed that the rows had been mixed up.
+
+## What the fragments revealed
+
+In early 2021, FBI specialists tried to reconstruct the fragments using the Matchmaker Shredded Paper Reconstruction System, a forensic program. The results were limited, Newsweek reported.
+
+The materials Simonian reconstructed included travel itineraries to Little Saint James, the volcanic island owned by Epstein; handwritten notes; and photographs, including images of minors. Other documents included grocery receipts, invoices for Amazon orders and cash transaction logs that shed light on how operations on the island were run.
+
+In one of the reconstructed images, as the author describes it, a child’s hand touches the base of a beige chair.
+
+## Protecting victims’ personal information
+
+Simonian tried to conceal the victims’ identities: he said he used redaction approaches similar to those used by the FBI and the US Department of Justice. He crossed out email addresses and phone numbers and blurred faces.
+
+In February, the Department of Justice had to remove thousands of Epstein-related documents after victims said their identities had been exposed. It remains unclear whether other users applying OpenAI technology to reconstruct similar materials will be as careful about protecting personal information.
+
+Dataist’s take: AI agents could speed up the reconstruction of documents that traditional methods struggle to handle. But this case also shows the risk: the more accessible these tools become, the more important it is to protect people whose information may appear in reconstructed materials.

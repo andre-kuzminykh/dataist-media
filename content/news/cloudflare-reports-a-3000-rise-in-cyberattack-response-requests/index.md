@@ -1,0 +1,33 @@
+---
+lang: en
+title: Cloudflare reports a 3,000% rise in cyberattack response requests
+teaser: Since December 1, the number of requests to Cloudflare’s cyberattack response team has surged by 3,000%. The company links the increase to attackers—including state-backed groups—increasingly using autonomous AI tools to target government organizations. According to Cloudflare, these tools speed up campaigns and help criminals find weaknesses in security.
+published_at: '2026-12-23T17:12:26.378989+00:00'
+listed_at: '2026-12-23T17:12:39.991489+00:00'
+category: ai
+score: 0.8
+source: https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/
+translation: /news/cloudflare-v-dekabre-chislo-obrashchenii-po-kiberatakam-podskochilo-na-3-000-na/
+---
+
+The company reported the increase in a blog post describing a rise in requests to its REACT Incident Response Unit. Launched in October 2025, the unit helps organizations respond to attacks and data breaches. It brings in experienced cybersecurity specialists to support decision-making and plan responses.
+
+## New targets for attacks
+
+Cloudflare says the scale of the threat explains the need for such a team: in the second quarter of 2025, its infrastructure blocked an average of 190 billion cyber threats per day. That figure counts not individual attacks, but network requests identified as suspicious or potentially malicious.
+
+Other cybersecurity companies are also under pressure. Reuters recently reported that the rise in AI-enabled attacks has forced some specialists to turn away organizations seeking help after an incident.
+
+Cloudflare says frameworks for automated AI-enabled attacks—agentic offensive frameworks, or AOFs—allow attackers to accelerate campaigns significantly. The choice of targets is changing too: attackers are increasingly probing the least protected areas first, including staging, development, testing and quality assurance environments.
+
+These environments typically have weaker monitoring, software updates and access controls than production systems. Cloudflare says they should be brought up to production-level security or have access to their resources restricted behind identity checks.
+
+## How to protect systems
+
+Cloudflare’s blog also describes an anonymized real-world attack. It shows how AI-powered hacking tools can cycle through different methods and test large lists of credentials until one works.
+
+To protect data and systems, Cloudflare recommends compiling a complete inventory of domains, subdomains and API endpoints. The inventory should also include unofficial IT environments, outdated domains and new resources that may be accessible from the public internet.
+
+Cloudflare was asked for more detailed data on the rise in cyberattacks but did not respond immediately. The company has millions of free and paid customers, but does not disclose how many use the REACT team’s services.
+
+Dataist’s take: Automation expands attackers’ capabilities, while poorly protected testing and auxiliary environments are becoming early targets. Cloudflare has not disclosed detailed attack statistics or the number of REACT customers, so the published data do not make it possible to assess the team’s workload.

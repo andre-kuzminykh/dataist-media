@@ -1,0 +1,42 @@
+---
+lang: en
+title: Google Creative Lab open-sources eight skills for music AI agents
+teaser: Google Creative Lab has open-sourced eight skills that teach AI agents music theory and browser-based audio
+published_at: '2026-12-23T16:14:51.352965+00:00'
+listed_at: '2026-12-23T16:15:02.005149+00:00'
+category: ai
+score: 0.8
+source: https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/
+translation: /news/google-creative-lab-otkryla-iskhodnyi-kod-vosmi-navykov-obuchaiushchikh-ii-agent/
+---
+
+Google Creative Lab has published GemJam on GitHub, a free collection of eight open skills for developers building browser-based music apps with AI agents. The skills can be combined to help agents work with music theory and notation, play audio through Web Audio, analyze harmony, and use MIDI for control and evaluation. The collection also includes five example apps built with Next.js. GemJam is designed for developers, not end users.
+
+## Google Creative Lab releases eight skills for music AI agents
+
+## How GemJam works
+
+The skills contain structured instructions, reference materials, and helper scripts that enable AI agents to tackle music-related tasks using language models. Developers could use them, for example, to build a digital music tutor that creates exercises and evaluates a user’s keyboard playing in real time.
+
+The GitHub project includes five example apps built with Next.js. They can be run locally with Node.js and npm. Local features and templates work without additional setup, but requests to Gemini require an API key with sufficient quota or billing enabled.
+
+The team showcased several demos:
+
+```cards
+- a three-dimensional choir that users can conduct;
+- a music app for conversation;
+- a space for experimenting with a synthesizer;
+- an interactive jazz trio.
+```
+
+## License and music rights
+
+GemJam is not an official Google product. The Apache 2.0 license covers only the code and documentation. Google warns that users are responsible for obtaining all necessary rights and permissions for music they use, create, or distribute.
+
+Dataist’s take: GemJam gives developers ready-made skills and examples for building music apps with AI agents, but does not remove their responsibility for music rights. The project’s license covers the code and documentation, not the music.
+
+```video outside
+embed: "https://www.youtube-nocookie.com/embed/53M1MRb08bw"
+title: video
+source: "Source: [the-decoder.com](https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/)"
+```

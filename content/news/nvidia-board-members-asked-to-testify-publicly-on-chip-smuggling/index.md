@@ -1,0 +1,38 @@
+---
+lang: en
+title: Nvidia board members asked to testify publicly on chip smuggling
+teaser: Nvidia board members have been asked to testify publicly next year about chip smuggling allegations.
+published_at: '2026-12-18T03:09:05.697775+00:00'
+listed_at: '2026-12-18T03:09:23.728061+00:00'
+category: ai
+score: 0.8
+source: https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/
+translation: /news/sovet-direktorov-nvidia-potrebovali-publichno-dat-pokazaniia-o-kontrabande-chipo/
+---
+
+Nvidia board chair Harvey Jones has been asked to testify at a public hearing in January over allegations that the company’s advanced AI chips were illegally shipped to China. Senate Banking Committee chair Tim Scott and the committee’s senior Democrat, Elizabeth Warren, sent Nvidia’s lawyer a letter demanding that Jones and three members of the board’s national security committee be called to testify. If they refuse, the senators threatened to issue subpoenas requiring them to appear. Democrats will take control of the chamber by the time of the hearing, with Warren set to chair the committee; Scott’s involvement points to bipartisan support for the investigation.
+
+## US senators demand public testimony from Nvidia leadership
+
+## Who will be called to testify
+
+Alongside Jones, the Senate committee wants to hear publicly from Suzanne Johnson, chair of Nvidia’s board committee on national security and export controls, as well as two other members, John Dabiri and Stephen Neal.
+
+The other board members — Tench Coxe, Dawn Hudson, Melissa Lora, Brooke Seawell, Aarti Shah and Mark Stevens — have been invited to give testimony in transcribed interviews.
+
+The committee is also calling two other witnesses:
+
+```cards
+- Tim Teter, Nvidia’s general counsel. His earlier testimony to House members differed in several important respects from Nvidia CEO Jensen Huang’s public account.
+- Jeffrey Kessler, US deputy secretary of commerce. He played an important role in negotiations between Nvidia and the agencies responsible for export controls.
+```
+
+## Allegations of evading export restrictions
+
+The Senate Banking Committee monitors exports of technologies important to national security. The US has tried to slow the development of advanced AI models in China by restricting shipments of the most powerful chips, but these measures have largely failed to prevent Chinese companies from gaining access to them.
+
+Exports of advanced AI chips to China are generally prohibited. But new evidence is emerging that Nvidia customers redirected chips officially intended for permitted markets. Huang’s ties to the head of Megaspeed, a company implicated in such shipments, have complicated Nvidia’s efforts to distance itself from allegations of violating export controls.
+
+Nvidia’s board initially accepted Huang’s resignation, but reinstated him a week later. Before that, Trump administration officials assured the board that Huang posed no national security threat. It remains unclear whether officials investigated his possible role in the alleged smuggling before informally approving his return.
+
+Dataist’s take: the upcoming hearings should clarify how Nvidia and government agencies assessed possible chip diversions and the role of the company’s leadership. It is still unclear whether the Trump administration reviewed Huang’s actions before supporting his return to the helm.

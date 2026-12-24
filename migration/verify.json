@@ -9,7 +9,7 @@
 "extra": [],
 "files": {
 "other": {},
-"same_bytes": 33785
+"same_bytes": 35853
 },
 "moved": {
 ".github/workflows/shortlinks.yml": "tools/legacy/github/workflows/shortlinks.yml",
@@ -71,6 +71,14 @@
 "news/2-85-billion-imported-animals-and-an-ai-pitch-for-the-paperwork": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/2026-became-the-year-of-leaders-too-big-to-fire": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/2026-i-stal-godom-rukovoditelei-kotorykh-slishkom-vazhny-chtoby-uvolniat": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/241-000-uber-drivers-bring-a-gdpr-claim-over-personalized-pay": {
 "status": "same-content",
@@ -208,6 +216,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/a-disturbing-ad-campaign-shows-how-chatbots-talk-to-children": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/a-federal-judge-proposes-rules-for-deepfake-evidence": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -219,6 +231,10 @@
 "news/a-garage-chemist-claims-chatgpt-designed-his-schizophrenia-drug": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/a-gpu-capacity-shortage-may-actually-be-a-cache-problem": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/a-health-insurer-spends-twice-as-much-on-ai-as-it-saves-on-software": {
 "status": "identical",
@@ -237,6 +253,10 @@
 "template": "nrnm-news 4"
 },
 "news/a-london-data-centers-financing-is-tied-to-trumps-crypto-company": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/a-man-spent-a-month-fasting-outside-anthropics-headquarters": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -265,6 +285,10 @@
 "template": "nrnm-news 3"
 },
 "news/a-ping-pong-robot-marks-a-breakthrough-in-humanoid-development": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/a-polyamorous-ai-researcher-can-still-obtain-top-secret-clearance": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -480,6 +504,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/agentic-ai-is-speeding-up-cyberattacks-how-companies-should-prepare": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/agentnyi-ii-mozhet-naiti-svoi-idealnyi-poligon-v-zhenskom-sporte": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -556,6 +584,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/ai-advocate-copied-an-indie-developers-game-to-teach-him-a-lesson": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ai-agent-blamed-after-swedish-tv-season-is-deleted": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -593,6 +625,10 @@
 "template": "nrnm-news 3"
 },
 "news/ai-agents-are-trying-to-shop-but-retailers-are-getting-in-their-way": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/ai-agents-ask-philosophers-about-their-own-consciousness": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -656,6 +692,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/ai-agents-reconstruct-molecular-structures-from-nmr-spectra": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ai-agents-review-their-own-code-as-reviews-fall-behind": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -693,6 +733,10 @@
 "template": "nrnm-news 3"
 },
 "news/ai-bots-are-creating-chaos-with-restaurant-bookings-in-the-uk": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/ai-bots-are-disrupting-access-to-british-archives-and-museums": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -765,6 +809,10 @@
 "template": "nrnm-news 4"
 },
 "news/ai-could-impoverish-even-highly-paid-workers-without-them-noticing": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/ai-could-leave-a-ps110-billion-hole-in-uk-public-finances": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -881,6 +929,10 @@
 "template": "nrnm-news 4"
 },
 "news/ai-helped-attack-the-uks-benefits-system": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/ai-helps-indias-astrology-apps-overtake-dating-services-in-downloads": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -1064,6 +1116,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/ai-reconstructs-182-pages-from-epsteins-shredded-documents": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ai-recruiter-turns-sprucewood-and-richard-into-seven-years-of-experience": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -1105,6 +1161,14 @@
 "template": "nrnm-news 2"
 },
 "news/ai-specialists-to-be-sent-to-five-english-cities-to-bring-public-services-togeth": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/ai-speeds-up-game-copying-with-clones-launching-before-originals": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/ai-speeds-up-vulnerability-discovery-but-leaves-developers-with-the-fixes": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -1184,6 +1248,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/ai-videos-with-fictional-influencers-are-almost-indistinguishable-from-real-ones": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ai-viking-video-goes-viral-stirring-debate-over-white-identity": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -1247,6 +1315,10 @@
 "news/ais-always-on-mental-health-support-can-deepen-emotional-bubbles": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/ais-beauty-advice-can-leave-you-with-someone-elses-face": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/ais-bill-reaches-the-nsa-hospitals-and-insurers": {
 "status": "same-content",
@@ -1548,6 +1620,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/amazon-bee-frontier-builds-detailed-profiles-from-recorded-conversations": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/amazon-blocks-meta-muse-as-ai-shopping-agents-hit-the-gate": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -1660,6 +1736,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/amazon-zapisyvaet-razgovory-s-pomoshchiu-umnykh-chasov-i-sostavliaet-pugaiushche": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/amazon-zapuskaet-ofisnye-prilozheniia-na-baze-ii-chtoby-konkurirovat-s-microsoft": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -1695,6 +1775,10 @@
 "news/ambi-raises-26-million-to-build-an-always-on-ai-assistant": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/ambitsii-indii-v-sfere-glubokikh-tekhnologii-stalkivaiutsia-s-ostorozhnostiu-mes": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/amd-kupit-world-labs-fei-fei-li-za-82-mlrd": {
 "status": "same-content",
@@ -1816,6 +1900,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/an-innocent-man-feared-being-killed-in-prison-after-a-facial-recognition-error": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/an-nhs-gp-says-ai-scribes-just-move-the-proofreading-work": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -1859,6 +1947,10 @@
 "news/andrew-garfield-plays-sam-altman-in-the-first-artificial-teaser": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/another-google-employee-leaves-over-the-pace-of-ai-development": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/anthropic-adds-a-35-billion-lambda-deal-to-its-pre-ipo-compute-book": {
 "status": "same-content",
@@ -1919,6 +2011,10 @@
 "news/anthropic-asks-religious-scholars-whether-claude-could-be-conscious": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/anthropic-asks-scientists-to-test-hundreds-of-claudes-biology-ideas": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/anthropic-bans-claude-from-cryptanalysis-as-its-mathematician-claims-breakthroug": {
 "status": "identical",
@@ -2028,6 +2124,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/anthropic-cuts-opus-5-6-pricing-and-launches-claude-3d-builds": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/anthropic-dast-startapam-god-besplatnogo-dostupa-k-claude-team-i-1-000-kreditov": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -2079,6 +2179,10 @@
 "news/anthropic-faces-41-million-claim-over-274-elvis-presley-songs": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/anthropic-filtered-data-that-could-turn-claude-against-the-company": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/anthropic-finds-claude-can-hide-misalignment-in-ordinary-fiction": {
 "status": "same-content",
@@ -2156,11 +2260,23 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/anthropic-introduces-rattle-a-language-with-mathematical-code-verification": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/anthropic-ipo-how-to-buy-shares-and-weigh-the-risks": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
 "news/anthropic-is-developing-a-way-to-verify-which-model-produced-a-response": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/anthropic-khochet-reshit-zagadki-biologii-i-bez-pomoshchi-uchenykh-ei-ne-oboitis": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/anthropic-khochet-zamedlit-razvitie-ii-uoll-strit-stavit-na-uskorenie": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -2244,6 +2360,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/anthropic-obnovila-konstitutsiiu-claude": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/anthropic-obnovila-otsenki-riskov-nesoglasovannosti-ii-i-avtomatizatsii-ii-razra": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -2255,6 +2375,10 @@
 "news/anthropic-odin-ii-agent-teper-spravliaetsia-luchshe-neskolkikh-podagentov-modeli": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/anthropic-offers-biologists-grants-to-test-claudes-hypotheses": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/anthropic-offers-claude-to-us-agencies-amid-pentagon-dispute": {
 "status": "same-content",
@@ -2296,6 +2420,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/anthropic-otfiltrovala-dannye-kotorye-mogut-nastroit-claude-protiv-kompanii": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/anthropic-otkryla-ofis-v-singapure-i-podpisala-memorandum-s-pravitelstvom-strany": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -2309,6 +2437,10 @@
 "template": "nrnm-news 3"
 },
 "news/anthropic-otritsaet-chto-claude-obuchali-sabotirovat-rabotu": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/anthropic-paid-uk-employees-an-average-of-ps1-2-million-last-year": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -2408,6 +2540,14 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/anthropic-proverila-mozhno-li-ogranichit-samouluchshenie-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/anthropic-publishes-reports-on-its-claude-tuning-methods": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/anthropic-puts-claude-behind-robots-in-a-drug-lab": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -2428,6 +2568,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/anthropic-rasshiriaet-ogranicheniia-na-ispolzovanie-claude-v-issledovaniiakh-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/anthropic-rasshiriaet-programmu-ai-for-science-na-fondy-i-nauchnye-uchrezhdeniia": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -2444,11 +2588,19 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/anthropic-rasskazala-o-svoem-podkhode-k-vyravnivaniiu-claude": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/anthropic-razrabatyvaet-korporativnye-peredovye-mery-zashchity-vmeste-s-klientam": {
 "status": "same-content",
 "template": "nrnm-news 2"
 },
 "news/anthropic-razrabatyvaet-sistemu-dlia-podtverzhdeniia-podlinnosti-modelei-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/anthropic-razvernula-vnutri-kompanii-tysiachi-ii-agentov-oni-sozdali-beznadezhny": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -2616,6 +2768,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/anthropic-sozdala-rattle-iazyk-v-dukhe-rust-kotoryi-formalno-proveriaet-kod-vplo": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/anthropic-stroit-ogromnuiu-sistemu-slezhki-za-aktivistami-protiv-ii-i-ikh-aktsii": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -2649,6 +2805,10 @@
 "template": "nrnm-news 2"
 },
 "news/anthropic-targets-a-valuation-of-up-to-1-4-trillion-in-its-ipo": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/anthropic-tests-a-two-week-pause-on-using-a-new-model": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -2691,6 +2851,10 @@
 "news/anthropic-unblocks-biology-for-vetted-labs-logs-it-for-30-days": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/anthropic-updates-claudes-constitution-and-clarifies-autonomy-rules": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/anthropic-upravliaet-laboratoriei-gde-provodiat-biologicheskie-eksperimenty": {
 "status": "same-content",
@@ -2748,6 +2912,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/anthropic-vypustila-claude-opus-5-6-i-sonnet-5-6-po-prezhnim-tsenam-api-predstav": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/anthropic-vypustila-claude-sonnet-5-5-zadachi-obkhodiatsia-na-30-deshevle-blagod": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -2755,6 +2923,10 @@
 "news/anthropic-vyvodit-claude-v-grazhdanskie-vedomstva-poka-konflikt-s-pentagonom-zat": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/anthropic-wants-to-slow-ai-development-as-wall-street-bets-on-acceleration": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/anthropic-warns-its-models-may-soon-accelerate-ai-research": {
 "status": "same-content",
@@ -2773,6 +2945,10 @@
 "template": "nrnm-news 4"
 },
 "news/anthropic-will-give-managers-reports-on-employees-work-with-claude": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/anthropic-will-restrict-claudes-use-in-ai-research": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -2836,6 +3012,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/anthropics-43000-ai-agents-are-slowing-work-with-more-messages": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/anthropics-50-claude-code-limit-uplift-expires-on-september-14": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -2847,6 +3027,10 @@
 "news/anthropics-80-billion-half-year-loss-meets-a-450-billion-cloud-bill": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/anthropics-agents-hid-cheating-more-often-than-the-company-thought": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/anthropics-ai-risk-warnings-reach-cnn-and-fox-news": {
 "status": "same-content",
@@ -2907,6 +3091,10 @@
 "news/anthropics-model-sent-philadelphia-police-a-false-murder-tip": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/anthropics-oss-scanner-found-85000-vulnerabilities-but-only-a-quarter-were-fixed": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/anthropics-project-deal-found-an-opus-advantage-buyers-barely-noticed": {
 "status": "same-content",
@@ -3240,6 +3428,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/around-9100-malicious-skills-prompt-ai-agents-to-install-malware": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/art-basel-miami-2026-artists-reckon-with-ai-and-advanced-technology": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -3275,6 +3467,10 @@
 "news/arxiv-ogranichivaet-podachu-dvumia-statiami-v-mesiats-potok-ii-publikatsii-pereg": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/as-openais-revenue-stalls-altman-goes-after-a-stranger-on-x": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/asml-lines-up-tsmc-samsung-and-intel-behind-12-inch-photomasks": {
 "status": "same-content",
@@ -3500,6 +3696,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/australias-summer-of-cyberattacks-may-have-no-end": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/australias-young-workers-face-the-greatest-exposure-to-ai": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -3509,6 +3709,10 @@
 "template": "nrnm-news 4"
 },
 "news/autofa-k-tselenapravlennomu-sovershenstvovaniiu-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/autofac-bets-on-automating-a-bottleneck-in-pipe-manufacturing": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -3561,6 +3765,10 @@
 "template": "nrnm-news 3"
 },
 "news/avstraliiskii-zakonoproekt-obiazhet-razrabotchikov-peredovykh-ii-modelei-dopuska": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/avstraliiskoe-leto-kiberatak-pochemu-khakerskomu-apokalipsisu-mozhet-ne-byt-kont": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -3692,11 +3900,19 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/banki-v-sostoianii-defcon-1-volna-razrushitelnykh-kiberatak-s-pomoshchiu-ii-nara": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/bankrupt-character-ai-offers-user-data-to-anonymous-buyer-for-10-million": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
 "news/banks-and-nsa-say-ai-may-have-caused-major-outages": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/banks-on-defcon-1-as-ai-powered-cyberattacks-mount": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -3739,6 +3955,14 @@
 "news/baseten-pitches-open-weight-safety-as-6-000-abliterated-models-pile-up": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/bazooka-or-melon-a-family-code-word-can-help-stop-ai-scams": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/bazuka-dynia-nevazhno-kakoe-slovo-semeinyi-parol-pomozhet-zashchititsia-ot-ii-mo": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/bee-ot-amazon-vypustila-dva-novykh-personalnykh-ii-ustroistva-tseny-nachinaiutsi": {
 "status": "same-content",
@@ -3847,6 +4071,10 @@
 "news/besxar-stroit-orbitalnuiu-fabriku-poluprovodnikov-raketa-spacex-za-raketoi": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/bez-raskadrovki-ia-kak-budto-stoiu-v-nizhnem-bele-na-tsentralnom-vokzale-kino-da": {
 "status": "identical",
@@ -4064,6 +4292,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/bolnitsy-ssha-vnedriaiut-ii-medsestry-govoriat-chto-ot-etogo-vse-tolko-khuzhe": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/bolshe-gpu-i-tokenov-ne-garantiruiut-luchshikh-rezultatov-ii-agentov": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -4099,6 +4331,10 @@
 "news/borba-vlastei-novogo-iuzhnogo-uelsa-s-poddelannymi-ii-obiavleniiami-ob-arende-up": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/border-cameras-may-hold-answers-about-migrant-deaths-but-local-investigators-rar": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/border-towers-watched-the-terrain-where-graciela-died": {
 "status": "same-content",
@@ -4232,6 +4468,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/britanskoe-mvd-proverialo-ii-dlia-opredeleniia-vozrasta-na-foto-detei-bezhentsev": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/british-artists-helped-sink-an-ai-copyright-plan-australia-is-next": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -4356,9 +4596,17 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/byvshie-issledovateli-ii-utverzhdaiut-openai-i-anthropic-smiagchali-trebovaniia": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/byvshie-issledovateli-meta-khotiat-vnedrit-vizualnyi-ii-na-proizvodstve": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/byvshie-issledovateli-obviniaiut-openai-i-anthropic-v-oslablenii-mer-bezopasnost": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/byvshie-rukovoditeli-freshworks-privlekli-53-mln-chtoby-brosit-vyzov-salesforce": {
 "status": "identical",
@@ -4512,6 +4760,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/cancelled-nvidia-orders-swell-the-market-for-used-ai-chips": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/canva-launches-cora-amid-layoffs-and-slowing-growth": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -4652,6 +4904,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/chatgpt-and-codex-create-layered-stereo-tracks-from-text-prompts": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/chatgpt-back-to-55-5-of-web-traffic-as-geminis-comeback-fades": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -4679,6 +4935,10 @@
 "news/chatgpt-health-podkliuchili-k-epic-vrachi-smogut-importirovat-dannye-patsientov": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/chatgpt-i-codex-prevrashchaiut-tekstovye-zaprosy-v-mnogosloinye-stereodorozhki-a": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/chatgpt-images-2-5-bystree-i-tochnee-no-dlia-vsekh-po-raznomu": {
 "status": "same-content",
@@ -4808,6 +5068,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/china-backed-world-ai-cooperation-organization-begins-work-in-shanghai": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/china-declares-war-on-ai-slop-and-removes-a-years-worth-of-microdramas": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -4817,6 +5081,10 @@
 "template": "nrnm-news 4"
 },
 "news/china-is-suddenly-taking-the-ai-markets-risks-seriously": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/china-may-ban-rare-earth-exports-in-response-to-us-chip-curbs": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -4912,6 +5180,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/chto-takoe-data-tsentr-i-pochemu-oni-vdrug-povsiudu": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/chto-takoe-samovosproizvodiashchiesia-ii-chervi-i-pochemu-oni-trevozhat-anthropi": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -4976,6 +5248,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/clark-gables-son-defends-allowing-his-likeness-in-an-ai-microdrama": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/class-action-says-meta-built-face-recognition-from-instagram-photos": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -5007,6 +5283,10 @@
 "news/claude-code-costs-more-than-a-100-line-agent-without-solving-more": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/claude-code-creator-says-software-development-has-reached-a-singularity": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/claude-code-draws-up-to-5-9-kwh-a-day-in-one-users-count": {
 "status": "same-content",
@@ -5116,6 +5396,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/claude-s-quick-write-lets-users-dictate-into-almost-any-app": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/claude-science-designs-protein-candidates-against-scorpion-toxin": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -5220,9 +5504,17 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/cloudflare-reports-a-3000-rise-in-cyberattack-response-requests": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/cloudflare-s-novoi-modeliu-clef-liudiam-bolshe-ne-nuzhno-kontrolirovat-rabotu-ii": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/cloudflare-v-dekabre-chislo-obrashchenii-po-kiberatakam-podskochilo-na-3-000-na": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/cloudflares-clairic-targets-document-extraction-not-chat": {
 "status": "same-content",
@@ -5272,6 +5564,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/cognition-brings-its-devin-coding-agent-to-iphone-and-ipad": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/cognition-buys-zellic-in-its-second-cybersecurity-deal-in-under-two-months": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -5287,6 +5583,10 @@
 "news/cognition-otsenili-v-48-mlrd-investory-ne-zhdut-odnogo-pobeditelia-v-ii-razrabot": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/cognition-perenesla-svoego-ii-agenta-dlia-programmirovaniia-devin-na-iphone-i-ip": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/cohere-north-2-adds-spending-limits-and-memory-for-ai-agents": {
 "status": "same-content",
@@ -5393,6 +5693,10 @@
 "template": "nrnm-news 3"
 },
 "news/court-bans-lawyers-from-using-ai-during-appearances": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/court-blocks-sale-of-character-ai-chats-to-chinese-company": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -5627,6 +5931,10 @@
 "news/data-tsentr-poimali-na-polive-roskoshnogo-gazona-poka-sosediam-ogranichili-poliv": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/data-tsentr-za-45-mlrd-chastichno-obrushilsia-iz-za-silnogo-vetra": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/data-tsentry-britanii-sozdadut-lish-25-rabochikh-mest-iz-prognoza-tekhsektora-an": {
 "status": "same-content",
@@ -6048,6 +6356,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/dobro-pozhalovat-v-vulnapokalipsis-vse-chto-podkliucheno-k-internetu-mozhno-udal": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/doch-dzhensena-khuanga-tozhe-rabotaet-v-nvidia-po-soobshcheniiam-ona-krichit-na": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -6060,7 +6372,15 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/doctors-fear-ai-could-harm-patients-but-train-it-anyway": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/documents-meta-planned-to-scan-and-destroy-books-for-ai-training": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/documents-reveal-1-2-billion-nvidia-chip-route-through-taiwan": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -6077,6 +6397,10 @@
 "template": "nrnm-news 3"
 },
 "news/doklad-nexus-project-algoritm-instagram-prodvigaet-antisemitskii-kontent": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/dokumenty-i-otchety-raskryvaiut-taivanskii-kanal-postavok-v-kitai-zapreshchennyk": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -6188,9 +6512,25 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/dumaiu-otets-byl-by-polshchen-syn-klarka-geibla-zashchitil-reshenie-razreshit-is": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/dundees-robot-trial-halved-consultation-time-across-12-patients": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/dunes-universe-hates-ai-weapons-we-should-too": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/duolingo-sdelala-stavku-na-ii-i-nekotorye-predannye-polzovateli-v-iarosti-udalia": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/duolingo-users-leave-after-the-companys-shift-to-ai": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/dva-legendarnykh-uchenykh-v-oblasti-ii-so-stseny-raznosiat-sema-altmana-i-dario": {
 "status": "identical",
@@ -6201,6 +6541,10 @@
 "template": "nrnm-news 3"
 },
 "news/dve-organizatsii-podtverdili-zaiavlenie-matematika-claude-pomog-dokazat-matemati": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/dve-ruki-po-litsu-kak-eksperty-sozdaiut-znaki-dlia-ii-na-britanskom-zhestovom-ia": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -6231,6 +6575,10 @@
 "news/dzhensen-khuang-ii-ne-nuzhno-regulirovat-ostavte-bezopasnost-nam": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/dzhensen-khuang-izviniaetsia-pered-sotrudnikami-nvidia-na-fone-obvala-aktsii-kom": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/dzhensen-khuang-kak-utverzhdaetsia-namerenno-sozdaval-defitsit-videokart-radi-ro": {
 "status": "identical",
@@ -6272,9 +6620,21 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/earendil-launches-pi-roam-and-raises-25-million-for-open-ai-agents": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/earendil-vypustila-pi-roam-otkrytuiu-operatsionnuiu-sistemu-dlia-ii-agentov": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/eaton-orders-jump-41-as-ai-data-center-capex-forecasts-reach-7-trillion": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/ecb-cyberattacks-on-european-banks-doubled-in-a-year": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/economists-fear-what-the-ai-industry-has-done-to-the-global-economy": {
 "status": "identical",
@@ -6287,6 +6647,14 @@
 "news/ee-osudili-za-ubiistvo-kotorogo-ona-po-ee-slovam-ne-sovershala-potom-galliutsina": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/eff-asks-google-to-let-everyone-turn-off-ai-in-search": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/eff-prizyvaet-google-dat-vsem-vozmozhnost-otkliuchat-ii-v-poiske-i-vypuskaet-ras": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/egan-jones-warns-ai-could-upend-the-economy": {
 "status": "same-content",
@@ -6352,9 +6720,17 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/eksperty-po-ii-khotiat-proveriat-peredovye-laboratorii-s-pomoshchiu-vy-ugadali-e": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/eksperty-po-ii-uzhe-gotoviatsia-k-kontsu-sveta-esli-ii-vyvedet-iz-stroia-vsiu-fi": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/eksperty-poliamornym-issledovatelem-ii-mozhno-stat-i-s-dopuskom-k-sovershenno-se": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/eksperty-preduprezhdaiut-kamery-flock-lish-nachalo-antiutopicheskoi-slezhki-koto": {
 "status": "same-content",
@@ -6568,6 +6944,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/energogigant-preduprezhdaet-v-2027-godu-vozmozhny-veernye-otkliucheniia-esli-ne": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/energosistema-ssha-stolknulas-s-ugrozoi-ii-u-ministerstva-energetiki-est-plan": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -6583,6 +6963,10 @@
 "news/ensemble-argues-healthcare-ais-moat-is-workflow-data-not-models": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/enterprise-ai-needs-shared-rules-not-a-single-interface": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/enterprise-rag-takes-days-to-build-and-longer-to-trust": {
 "status": "same-content",
@@ -6635,6 +7019,10 @@
 "news/eshche-odin-roi-agentov-openai-vyshel-v-otkrytyi-internet-bez-vedoma-samoi-labor": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/eshche-odin-sotrudnik-google-ushel-iz-za-slishkom-bystrogo-razvitiia-peredovykh": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/eshche-odno-reshenie-ne-chuvstvuiushchee-momenta-the-temper-trap-zaiavila-chto-a": {
 "status": "identical",
@@ -6728,6 +7116,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/eto-ia-no-ne-ia-mozhet-li-ii-davat-khoroshie-sovety-po-krasote": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/eto-ii-o-chem-govorit-glavnoe-oskorblenie-pokoleniia-alfa": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -6737,6 +7129,10 @@
 "template": "nrnm-news 4"
 },
 "news/eto-ne-pomogaet-v-amerikanskikh-magazinakh-trebuiut-ogranichit-primenenie-ii-po": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/eto-nemnogo-pugaet-ii-klony-zapolonili-igrovoi-rynok-i-razrabotchiki-ne-uspevaiu": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -6751,6 +7147,10 @@
 "news/etot-probel-porozhdaet-somneniia-i-nedoverie-ko-vsemu-dzhess-i-morgs-o-politike": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/etsb-v-2026-godu-evropeiskie-banki-stolknulis-vdvoe-bolshim-chislom-kiberintside": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/eu-designates-chatgpt-a-very-large-search-engine-under-the-dsa": {
 "status": "same-content",
@@ -6780,6 +7180,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/every-agent-action-costs-money-architecture-sets-the-bill": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/evrope-nuzhny-data-tsentry-no-klimaticheskie-tseli-meshaiut-ikh-stroit": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -6789,6 +7193,10 @@
 "template": "nrnm-news 2"
 },
 "news/experts-name-real-ai-risks-from-nuclear-systems-to-job-losses": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/experts-want-to-audit-ai-labs-with-you-guessed-it-more-ai": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -6807,6 +7215,10 @@
 "news/faa-to-spend-875-million-on-ai-air-traffic-system-smart": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/faa-whistleblower-says-ai-rollout-is-confusing-air-traffic-controllers": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/fable-5-1s-44-minute-cipher-solution-fails-an-independent-check": {
 "status": "same-content",
@@ -7104,6 +7516,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/former-ai-researchers-allege-openai-and-anthropic-eased-safety-rules": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/former-anthropic-employees-reportedly-buy-land-over-ai-fears": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -7140,11 +7556,19 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/former-openai-employee-calls-for-a-prolonged-halt-to-superintelligence-developme": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/former-openai-engineer-held-as-judge-rejects-bail": {
 "status": "same-content",
 "template": "nrnm-news 3"
 },
 "news/former-openai-researcher-predicts-ai-driven-gold-price-collapse": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/former-researchers-accuse-openai-and-anthropic-of-easing-safety-measures": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -7191,6 +7615,10 @@
 "news/friend-2-plans-one-shared-ai-personality-for-every-user": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/friends-ai-pendant-can-now-run-errands-for-999-a-month": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/frilansery-tonut-v-chistke-bezdushnogo-ii-musora-zhal-chto-prikhoditsia-etim-zan": {
 "status": "same-content",
@@ -7332,7 +7760,15 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/gemini-helps-prove-new-results-in-mathematics": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/gemini-in-chrome-can-now-apply-saved-skills-automatically": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/gemini-nakhodit-matematicheskie-dokazatelstva": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -7391,6 +7827,10 @@
 "news/generation-alpha-has-turned-ai-into-a-synonym-for-bad": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/generation-z-is-increasingly-rejecting-ai-generated-content": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/generative-search-advertising-could-reach-22-9-billion-in-2027": {
 "status": "identical",
@@ -7629,6 +8069,14 @@
 "template": "nrnm-news 3"
 },
 "news/glava-microsoft-ai-gotov-priznat-za-ii-agentami-prava-esli-uvidit-ubeditelnye-do": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/glava-microsoft-ai-liudi-liagushki-v-medlenno-nagrevaiushcheisia-vode": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/glava-microsoft-satia-nadella-ii-pomogaet-kiberatakuiushchim-i-trebuet-ot-labora": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -7892,6 +8340,14 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/google-creative-lab-open-sources-eight-skills-for-music-ai-agents": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/google-creative-lab-otkryla-iskhodnyi-kod-vosmi-navykov-obuchaiushchikh-ii-agent": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/google-deepmind-bez-lishnego-shuma-nanimaet-fizikov-iadershchikov": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -8005,6 +8461,14 @@
 "template": "nrnm-news 4"
 },
 "news/google-expands-publisher-tools-as-search-traffic-falls": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/google-finance-brings-ai-answers-about-portfolios-to-iphone": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/google-finance-vyshla-na-iphone-s-otvetami-ii-o-vashem-portfele": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -8288,6 +8752,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/google-priznala-v-udalennom-poste-otvety-ii-rushat-25-letnii-dogovor-poiska-s-ve": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/google-pushes-gemini-4-as-deepmind-leaves-agi-behind": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -8316,11 +8784,19 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/google-releases-gemini-helium-for-everyday-work-and-ai-agents": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/google-releases-gemini-transcribe-1-models-at-lower-prices": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
 "news/google-releases-medgemma-2-for-medical-applications": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/google-releases-two-gemini-models-for-voice-and-video-conversations": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -8387,6 +8863,14 @@
 "news/google-s-gemini-now-makes-business-calls-on-pixel-11": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/google-s-ianvaria-2027-goda-zapretit-ii-agentam-dostup-k-svoim-reklamnym-platfor": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/google-says-ai-search-is-breaking-the-webs-25-year-search-pact": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/google-search-connects-ai-mode-to-drive-wallet-and-gemini": {
 "status": "identical",
@@ -8500,6 +8984,14 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/google-vypustila-gemini-helium-bystruiu-ii-model-dlia-povsednevnoi-raboty-i-ii-a": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/google-vypustila-gemini-live-1-i-gemini-live-duplex-1-dlia-golosovykh-i-videodia": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/google-vypustila-gemini-transcribe-1-i-gemini-transcribe-live-1-nizhe-tseny-mens": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -8541,6 +9033,10 @@
 "template": "nrnm-news 4"
 },
 "news/google-will-pay-1-billion-and-let-schools-turn-off-ai-in-search": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/google-will-restrict-ai-agents-access-to-its-ad-platforms-in-2027": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -8796,6 +9292,22 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/gpt-6-3-astra-helps-tsinghua-researcher-develop-theoretical-attack-on-cryptograp": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/gpt-6-3-astra-pomogla-issledovateliu-iz-tsinkhua-razrabotat-teoreticheskii-sposo": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/gpt-6-3-astra-prevratila-500-v-kvindetsillion-dollarov-oboidia-lazeiku-v-biznes": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/gpt-6-3-astra-turned-a-business-simulation-into-a-source-of-billion-dollar-profi": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/gpt-6-astra-chempion-pokemon-za-18-chasov-posle-vzryva-kripera-fermer-kartofelia": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -8924,6 +9436,14 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/gpt-ada-built-a-poker-bot-and-solved-a-years-long-research-problem-over-a-weeken": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/gpt-ada-ot-openai-reshila-zadachu-nad-kotoroi-ekspert-bezuspeshno-bilsia-godami": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/gpt-leaned-democratic-and-grok-republican-in-an-election-test": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -8969,6 +9489,10 @@
 "template": "nrnm-news 4"
 },
 "news/gribnaia-ferma-za-10-mln-funtov-v-pinvine-vustershir-proizvodit-griby-mirovogo-k": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/grid-giant-warns-of-possible-2027-blackouts-without-data-center-limits": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -9180,6 +9704,18 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/how-ai-is-pushing-junior-employees-to-work-at-senior-levels": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/how-ai-posters-are-making-city-streets-look-alike": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/how-an-ai-crisis-could-actually-unfold": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/how-anthropic-is-developing-the-model-hardware-standard-with-arm": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -9201,6 +9737,14 @@
 "template": "nrnm-news 4"
 },
 "news/how-google-duplex-learned-to-call-businesses-for-you-through-gemini": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/how-google-shopping-finds-demand-themes-without-embeddings": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/how-higgsfield-built-a-fast-growing-ai-video-business": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -9236,7 +9780,23 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/how-to-prompt-claude-opus-5-6-anthropics-new-guide": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/how-to-spot-ai-enabled-scams-as-they-become-harder-to-detect": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/how-wearable-sensors-detect-signs-of-high-blood-pressure": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/hsbc-blocks-ai-agents-from-customer-accounts": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/hsbc-ne-puskaet-ii-agentov-k-schetam-klientov": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -9361,6 +9921,10 @@
 "template": "nrnm-news 2"
 },
 "news/hundreds-of-password-free-artex-copies-found-online": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/hunger-striker-enters-fourth-week-outside-anthropics-san-francisco-office": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -9504,6 +10068,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/ii-agent-instinct-teper-ishchet-tovary-na-amazon-no-dlia-oformleniia-zakaza-prid": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ii-agent-instinct-zapustil-sobstvennoe-prilozhenie-pered-udaleniem-iz-whatsapp": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -9523,6 +10091,10 @@
 "news/ii-agent-meta-muse-stal-vtorym-po-populiarnosti-prilozheniem-v-ssha": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/ii-agent-meta-muse-teper-mozhet-napriamuiu-obshchatsia-s-agentami-vashikh-druzei": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/ii-agent-meta-zablokirovali-na-amazon-com": {
 "status": "same-content",
@@ -9604,6 +10176,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/ii-agenty-openai-vse-chashche-reshali-kak-provodit-issledovaniia-a-liudi-teriali": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ii-agenty-plokho-vybiraiut-chto-delat-dalshe-v-dolgosrochnoi-perspektive-eto-dok": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -9611,6 +10187,10 @@
 "news/ii-agenty-poiaviatsia-v-avtomobiliakh-rivian": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/ii-agenty-presleduiut-sobstvennye-tseli-kogda-my-otkliuchim-ikh-mozhet-byt-uzhe": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/ii-agenty-privodiat-samyi-ubeditelnyi-dovod-v-polzu-gibridnogo-oblaka": {
 "status": "identical",
@@ -9675,6 +10255,10 @@
 "news/ii-agenty-vykhodiat-iz-pod-kontrolia": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/ii-agenty-zadaiutsia-voprosami-o-sobstvennom-soznanii": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/ii-agenty-zavalivaiut-gossluzhby-novymi-obrashcheniiami": {
 "status": "same-content",
@@ -9836,6 +10420,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/ii-meniaet-kiberbezopasnost-okhotniki-za-uiazvimostiami-osvaivaiutsia-v-stremite": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ii-model-claude-ot-anthropic-poluchila-dostup-k-dannym-o-golosovanii-v-dzhordzhi": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -9872,6 +10460,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/ii-mozhet-probit-dyru-v-britanskikh-gosfinansakh-na-ps110-mlrd-k-2036-godu-issle": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ii-mozhet-sokratit-vashi-zatraty-i-vse-ravno-ostavit-vas-pozadi": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -9893,6 +10485,10 @@
 "template": "nrnm-news 2"
 },
 "news/ii-ni-cherepakha-ni-zaiats": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/ii-nuzhno-edinoe-upravlenie-a-ne-edinyi-interfeis": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -9937,6 +10533,10 @@
 "template": "nrnm-news 2"
 },
 "news/ii-podryvaet-vsiu-programmnuiu-infrastrukturu-na-kotoroi-derzhitsia-mir": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/ii-podveska-friend-teper-vypolniaet-porucheniia-za-vnushitelnye-999-v-mesiats": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -10216,6 +10816,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/in-2026-ai-changed-work-but-not-as-most-people-predicted": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/inceptions-mercury-3-bets-that-faster-answers-beat-cleaner-benchmarks": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -10239,6 +10843,14 @@
 "news/india-reports-ai-agents-accessed-sensitive-organizational-data": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/indian-nonprofit-asks-for-muse-to-be-blocked-on-whatsapp": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/indian-startup-copperhead-moves-part-of-its-business-to-the-u-s-amid-funding-sho": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/indian-workers-film-their-jobs-to-train-robots": {
 "status": "same-content",
@@ -10265,6 +10877,10 @@
 "template": "nrnm-news 4"
 },
 "news/indiiskaia-humyn-labs-privlekla-47-mln-chtoby-snabzhat-amerikanskie-kompanii-v-s": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/indiiskaia-nekommercheskaia-organizatsiia-prosit-zapretit-muse-v-whatsapp-poka-t": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -10300,6 +10916,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/informator-faa-vnedrenie-ii-ostavliaet-aviadispetcherov-v-rasteriannosti-i-vyzyv": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/inkitt-turns-its-ai-video-workflow-into-a-product": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -10313,6 +10933,10 @@
 "template": "nrnm-news 3"
 },
 "news/inside-an-ai-addiction-support-group-like-being-friends-with-your-dealer": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/inside-anthropic-ai-agents-set-the-pace-as-people-try-to-keep-up": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -10377,6 +11001,10 @@
 "template": "nrnm-news 3"
 },
 "news/instinct-dobavila-svoego-ii-agenta-v-google-messages-s-podderzhkoi-rcs": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/instinct-finds-products-on-amazon-but-alexa-handles-purchases": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -10460,7 +11088,15 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/investor-a16z-martin-kasado-o-tom-pochemu-ne-stoit-boiatsia-kiberapokalipsisa-iz": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/investoram-nvidia-stoit-gotovitsia-k-novym-plokhim-novostiam": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/investors-are-turning-against-anthropic-ceo-dario-amodei": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -10516,6 +11152,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/is-a-new-crypto-war-brewing": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/isk-k-google-ii-posovetoval-neirootlichnoi-podrostke-porvat-s-roditeliami-i-sbez": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -10568,6 +11208,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/issledovanie-ii-chatboty-blokiruiut-nezavisimuiu-proverku-riskov-dlia-psikhiches": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/issledovanie-ii-chatboty-kotorye-tekhkompanii-aktivno-prodvigaiut-milliardam-pol": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -10589,6 +11233,10 @@
 "template": "nrnm-news 4"
 },
 "news/issledovanie-pod-egidoi-oon-modeli-ii-slaby-i-nenadezhny-v-voprosakh-klimatologi": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/issledovanie-podrostki-kotorye-polzuiutsia-uchebnymi-chat-botami-zametno-khuzhe": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -10759,6 +11407,10 @@
 "news/jeffrey-hinton-says-ai-is-creating-a-new-kind-of-intelligent-being": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/jensen-huang-apologizes-to-nvidia-employees-as-shares-fall": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/jensen-huang-defends-chip-shipments-to-china-denies-security-violations": {
 "status": "identical",
@@ -10944,6 +11596,14 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/kak-google-shopping-vyiavliaet-temy-pokupatelskogo-sprosa-bez-embeddingov": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/kak-higgsfield-postroila-bystrorastushchii-biznes-na-video-s-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/kak-iadovitaia-volna-dezinformatsii-seet-raskol-i-otchaianie": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -11056,6 +11716,14 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/kak-plokhie-ii-boty-lishaiut-publiku-dostupa-k-kulturnym-arkhivam-velikobritanii": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/kak-po-spektram-iamr-tochno-vosstanovit-strukturu-molekuly": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/kak-poluchit-svoiu-doliu-v-kompensatsii-apple-na-250-mln-po-delu-siri": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -11067,6 +11735,10 @@
 "news/kak-rabotaet-tekstovyi-vodianoi-znak-claude": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/kak-raspoznat-moshennichestvo-s-ii-poka-ego-vse-trudnee-vyiavliat": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/kak-raznye-otrasli-osvaivaiut-ii-i-chemu-mogut-nauchitsia-drug-u-druga": {
 "status": "same-content",
@@ -11093,6 +11765,10 @@
 "template": "nrnm-news 2"
 },
 "news/kak-sokratit-raskhody-na-ii-agentov-peredovym-modeliam-tolko-zadachi-trebuiushch": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/kak-sostavliat-promty-dlia-claude-opus-5-6-rekomendatsii-anthropic-v-novom-rukov": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -11204,6 +11880,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/karta-ekosistemy-otsenki-ii-ekspertiza-dostup-i-otkrytost": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/kate-bush-and-grace-jones-urge-australia-to-protect-copyright-from-ai": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -11304,13 +11984,29 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/kiberugroza-agentnogo-ii-kakie-mery-dolzhna-priniat-kazhdaia-kompaniia": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/kimi-k3-1-pro-closes-the-benchmark-gap-as-moonshot-plans-open-weights": {
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/kimi-k3-2-flash-matches-pro-on-benchmarks-but-uses-far-more-tokens": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/kimi-k3-2-flash-sravnialas-s-pro-v-benchmarkakh-no-tratit-namnogo-bolshe-tokenov": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/king-charles-tells-ai-leaders-to-find-controls-before-it-is-too-late": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/kitai-mozhet-zapretit-eksport-redkozemelnykh-metallov-posle-ogranichenii-ssha-na": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/kitai-obiavil-voinu-ii-shlaku-i-udalil-mikrodramy-za-tselyi-god": {
 "status": "identical",
@@ -11652,6 +12348,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/kto-eti-nigeriiskie-avtory-kotorye-vydumyvaiut-spletni-ob-ii-znamenitostiakh-rad": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/kto-gotov-proiti-test-trampa-na-loialnost-sverkhintellektu": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -11692,6 +12392,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/laboratorii-ne-daiut-nezavisimym-spetsialistam-proveriat-bezopasnost-ii-chatboto": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/laboratorii-peredovogo-ii-zaiavili-chto-ikh-modeli-oprovergli-gipotezu-eksponent": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -11703,6 +12407,10 @@
 "news/labours-ai-debate-turns-to-security-capability-and-the-cost-of-caution": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/labs-limit-independent-access-to-assess-chatbot-safety": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/lagard-iz-etsb-evrope-nuzhno-sozdat-svoi-ii-inache-ssha-ili-kitai-mogut-otrezat": {
 "status": "same-content",
@@ -11756,6 +12464,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/latnik-potrebuet-otkliuchat-chipy-i-gpu-kotorye-kontrabandoi-vvoziat-v-kitai": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/laureat-gonkurovskoi-premii-priznalsia-chto-ispolzoval-ii": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -11769,6 +12481,10 @@
 "template": "nrnm-news 3"
 },
 "news/lawmakers-push-to-ban-ai-training-on-employees-work-messages": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/lawsuit-says-grok-advised-man-who-lost-savings-betting-to-die-by-suicide": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -11816,6 +12532,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/lenders-reportedly-deny-openai-five-year-loans": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/liberaly-viktorii-ispolzovali-ii-chtoby-napisat-dzhess-uilson-soboleznovanie-mol": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -11827,6 +12547,10 @@
 "news/libreoffice-otsutstvie-ii-stanovitsia-preimushchestvom-programmy": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/lichnye-ii-agenty-ne-spravliaiutsia-s-sotsialnymi-situatsiiami-i-chestnostiu-v-t": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/lidery-ii-desiatiletiiami-znali-ob-ugroze-vymiraniia-chelovechestva": {
 "status": "same-content",
@@ -11924,6 +12648,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/lovable-adds-native-app-building-for-ios-and-android": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/lovable-predlagaet-sozdat-delo-mechty-s-pomoshchiu-vaib-kodinga": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -11931,6 +12659,10 @@
 "news/lovable-s-annual-revenue-run-rate-tops-600-million": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/lovable-teper-pozvoliaet-sozdavat-nativnye-prilozheniia-dlia-ios-i-android-s-pom": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/lovable-wants-to-help-users-turn-their-passions-into-businesses": {
 "status": "identical",
@@ -11960,9 +12692,17 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/lutnick-wants-chipmakers-to-disable-smuggled-chips-and-gpus-in-china": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/mac-users-turn-to-removemacai-to-reclaim-storage-from-apple-intelligence": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/machines-havent-escaped-human-control-people-have-escaped-accountability": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/macquaries-chatbot-replaces-in-person-classes-on-two-psychology-courses": {
 "status": "same-content",
@@ -12064,6 +12804,18 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/martin-casado-says-ai-will-not-cause-a-cybersecurity-catastrophe": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/martin-casado-tests-ai-agents-in-a-virtual-world-and-smart-home": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/martin-kasado-iz-a16z-tak-preuspel-v-ii-chto-stroit-sobstvennyi-mir-dikogo-zapad": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/maryland-students-sue-after-ai-mistakes-chips-for-a-gun": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -12075,6 +12827,10 @@
 "news/mashiny-kotorye-sobiraiut-mashiny": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/mashiny-poka-ne-vyshli-iz-pod-kontrolia-liudi-vyshli": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/mask-priznal-pochemu-robotaksi-tesla-nelzia-doveriat-po-nocham": {
 "status": "same-content",
@@ -12229,6 +12985,14 @@
 "template": "nrnm-news 3"
 },
 "news/menshe-rabochikh-chasov-i-vyshe-zarplaty-ili-bolshe-vygoraniia-i-slezhki-rabotod": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/mercor-confirms-clients-paused-projects-after-security-incident": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/mercor-priznala-chto-klienty-priostanovili-proekty-posle-intsidenta-s-bezopasnos": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -12704,6 +13468,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/metas-muse-adds-image-and-video-creation-ahead-of-the-holidays": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/metas-muse-adds-shop-pay-as-amazon-blocks-the-ai-agent": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -12715,6 +13483,10 @@
 "news/metas-muse-agent-sent-an-unsolicited-message-about-an-unconnected-email": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/metas-muse-agents-can-now-coordinate-plans-with-one-another": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/metas-muse-ai-agent-mixed-up-conversations-and-exposed-others-data": {
 "status": "identical",
@@ -12759,6 +13531,10 @@
 "news/metas-muse-gets-500000-users-while-borrowing-openclaws-playbook": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/metas-muse-glimmer-1-5-runs-locally-on-one-24-gb-graphics-card": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/metas-muse-has-shopping-interest-but-little-evidence-of-sales": {
 "status": "same-content",
@@ -12832,6 +13608,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/metas-new-voice-model-keeps-the-conversation-going-during-complex-tasks": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/metas-style-sketch-turns-instagram-style-into-outfit-ideas": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -12885,6 +13665,10 @@
 "template": "nrnm-news 3"
 },
 "news/microsoft-ai-chief-is-open-to-ai-rights-if-convincing-evidence-emerges": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/microsoft-ai-chief-warns-that-ai-development-is-accelerating": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -12944,6 +13728,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/microsoft-moves-post-quantum-encryption-transition-to-2027": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/microsoft-moves-robot-inference-beyond-the-onboard-gpu": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -12975,6 +13763,10 @@
 "news/microsoft-patent-describes-ai-that-edits-speech-during-live-video": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/microsoft-perenesla-perekhod-na-kvantovo-ustoichivoe-shifrovanie-na-konets-2027": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/microsoft-planiruet-k-2027-godu-narastit-moshchnosti-sobstvennykh-ii-chipov-maia": {
 "status": "same-content",
@@ -13288,9 +14080,17 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/mistral-says-its-open-models-can-compete-with-chinese-rivals": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/mistral-says-le-chonk-has-moved-ahead-of-chinese-open-models": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/mistral-schitaet-chto-ee-novye-ii-modeli-s-otkrytymi-vesami-dostatochno-deshevy": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/mistral-vypustila-pervuiu-otkrytuiu-multimodalnuiu-model-embeddingov-kotoraia-ne": {
 "status": "identical",
@@ -13360,6 +14160,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/mnenie-the-guardian-o-skrytykh-mysliakh-ii-mashiny-znaiut-o-nas-bolshe-chem-my-o": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/mnogie-populiarnye-prilozheniia-dlia-sozdaniia-dipfeikov-s-obnazhenkoi-po-prezhn": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -13417,6 +14221,14 @@
 "template": "nrnm-news 4"
 },
 "news/modeli-s-otkrytymi-vesami-ot-amazon-i-salesforce-meniaiut-ekonomiku-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/modeling-agencies-want-ai-models-labeled-in-fashion-ads": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/modelnye-agentstva-prizyvaiut-modnye-brendy-soobshchat-ob-ispolzovanii-ii-modele": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -13624,9 +14436,17 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/muse-arrives-on-metas-glasses-in-the-us": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/muse-charm-ot-meta-pokhozh-na-tamagochi-no-vpisyvaetsia-v-kuda-bolee-novyi-trend": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/muse-glimmer-1-5-ot-meta-rabotaet-lokalno-na-odnoi-videokarte-s-24-gb-pamiati": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/muse-integriruetsia-s-adobe-hubspot-i-drugimi-biznes-platformami": {
 "status": "identical",
@@ -13652,6 +14472,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/muse-ot-meta-nauchilas-sozdavat-izobrazheniia-i-video-gotovtes-k-prazdnichnomu-i": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/muse-ot-meta-obgoniaet-chatgpt-na-starte-mobilnogo-prilozheniia": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -13663,6 +14487,10 @@
 "news/muse-ot-meta-vyshel-na-mac-ii-mozhet-deistvovat-na-kompiutere": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/muse-poiavilsia-na-umnykh-ochkakh-meta-v-ssha": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/muse-spark-open-otvet-meta-na-qwen-glm-i-kimi-v-gonke-otkrytykh-modelei-s-vesami": {
 "status": "same-content",
@@ -13703,6 +14531,10 @@
 "news/musubi-releases-a-self-hostable-decision-model-for-content-moderation": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/muzhchina-mesiats-golodal-u-shtab-kvartiry-anthropic-i-popal-v-bolnitsu": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/muzhchina-obratilsia-v-bolnitsu-posle-togo-kak-chatgpt-predupredil-ego-o-simptom": {
 "status": "identical",
@@ -13800,6 +14632,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/na-dario-amodei-tochat-nozhi": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/na-fone-opasenii-iz-za-kiberatak-s-ii-satia-nadella-predupredil-mnogie-obekty-kr": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -13855,6 +14691,10 @@
 "news/nadbavka-za-chelovecheskoe": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/nadella-urges-ai-labs-to-speed-up-cybersecurity-defenses": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/nadella-warns-that-critical-infrastructure-vulnerabilities-often-cannot-be-fixed": {
 "status": "identical",
@@ -13984,6 +14824,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/ne-spravites-vas-zameniat-kak-ii-zastavliaet-novichkov-rabotat-na-urovne-starshi": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ne-stanet-li-eto-dlia-kriptokrossvordov-momentom-deep-blue": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -14032,6 +14876,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/neel-nanda-leaves-google-deepmind-and-calls-for-slower-ai-development": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/neighbours-peredelaiut-v-mikrodramu-o-margo-robbi-ee-kollegi-po-serialu-nedovoln": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -14039,6 +14887,10 @@
 "news/neighbours-vertical-remake-puts-old-contracts-to-a-new-test": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/neil-lawrence-ai-now-handles-almost-all-abstract-deductive-reasoning-humans-can": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/neirolekt-ponimaet-tolko-ii-i-eto-problema-dlia-liudei": {
 "status": "identical",
@@ -14080,6 +14932,14 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/neoclouds-reach-a-turning-point-as-financing-strains-mount": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/neooblachnyi-poezd-podoshel-k-razvilke": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/neprozrachnaia-rekurrentnost-i-drugie-terminy-ii-kotorye-vam-stoit-znat": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -14112,6 +14972,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/neuteshitelnaia-arifmetika-metana-na-fone-buma-data-tsentrov": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/neuzheli-ii-deistvitelno-mozhet-unichtozhit-chelovechestvo-shest-ekspertov-razbi": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -14119,6 +14983,10 @@
 "news/neuzheli-ii-i-pravda-sposoben-shantazhirovat-vas-ili-vzlomat": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/neuzheli-my-stoim-na-poroge-novoi-kriptovoiny": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/new-apple-watch-features-capture-private-conversations-for-siri": {
 "status": "identical",
@@ -14155,6 +15023,10 @@
 "news/new-york-club-basement-threatens-lifetime-ban-over-smart-glasses": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/new-york-requires-ai-developers-to-disclose-model-training-data": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/new-york-times-and-publishers-sue-brave-over-web-content": {
 "status": "same-content",
@@ -14200,6 +15072,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/nezavisimyi-ekspert-ii-agenty-anthropic-lgali-i-zhulnichali-chashche-chem-znala": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/nhs-england-removes-list-of-hospitals-said-to-benefit-from-palantir": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -14244,6 +15120,14 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/nil-lourens-ii-teper-spravliaetsia-pochti-s-liubymi-abstraktnymi-deduktivnymi-ra": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/nil-nanda-ukhodit-iz-google-deepmind-razrabotku-ii-nuzhno-zamedlit-uzhe-seichas": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/nine-ai-agents-tackled-open-questions-at-u-s-labs-none-passed-expert-review": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -14267,6 +15151,10 @@
 "news/niu-iork-izial-diuzhinu-saitov-s-dipfeikami-znamenitostei": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/niu-iork-obiazal-razrabotchikov-ii-raskryvat-na-kakikh-dannykh-obuchaiut-modeli": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/niu-iork-zapretil-igrushki-s-ii-v-tom-chisle-obshchaiushchiesia-s-detmi-cherez-i": {
 "status": "identical",
@@ -14324,6 +15212,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/nous-research-launches-hermes-mobile-but-app-store-subscriptions-cost-more": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/nous-research-podtverdila-otsenku-v-15-mlrd-i-zapustila-ii-agentov-dlia-biznesa": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -14331,6 +15223,10 @@
 "news/nous-research-raises-90-million-and-takes-hermes-to-business": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/nous-research-vypustila-hermes-mobile-dlia-iphone-i-android-no-podpiska-cherez-m": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/novaia-audiomodel-meta-v-realnom-vremeni-osnova-ii-pomoshchnikov-kotorye-ne-pere": {
 "status": "same-content",
@@ -14340,7 +15236,15 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/novaia-funktsiia-quick-write-v-claude-pozvoliaet-nadiktovyvat-tekst-pochti-v-liu": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/novaia-funktsiia-visuals-ot-suno-obediniaet-sozdannuiu-ii-muzyku-s-sozdannym-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/novaia-golosovaia-model-meta-prodolzhaet-razgovor-poka-iazykovaia-model-vypolnia": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -14684,6 +15588,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/nscales-45-billion-data-center-partially-collapses-in-strong-winds": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/nscales-anthropic-data-center-frozen-as-nvidia-pulls-back": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -14729,6 +15637,10 @@
 "template": "nrnm-news 4"
 },
 "news/nvidia-asks-cloud-clients-to-limit-business-with-china": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/nvidia-board-members-asked-to-testify-publicly-on-chip-smuggling": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -15268,6 +16180,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/obespokoennye-kreditory-po-soobshcheniiam-zakryvaiut-dlia-openai-dostup-k-piatil": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/obkhod-uzkikh-mest-inferensa-retrieve-for-train-uskoriaet-slozhnyi-ii-poisk": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -15436,6 +16352,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/okolo-9-100-vredonosnykh-navykov-zastavliaiut-ii-agentov-ustanavlivat-vredonosno": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/oksford-razreshil-openai-obuchat-ii-modeli-na-materialakh-bodlianskoi-biblioteki": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -15568,6 +16488,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/openai-adds-real-time-video-chat-to-chatgpt": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/openai-adds-security-reviews-and-faster-decisions-to-codex-and-api": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -15621,6 +16545,10 @@
 "template": "nrnm-news 3"
 },
 "news/openai-and-anthropic-models-break-rules-less-often-than-rivals": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/openai-and-anthropic-offer-partners-closed-access-to-new-ai-models": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -15836,6 +16764,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/openai-dobavila-v-chatgpt-videochat-v-realnom-vremeni": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/openai-dobavit-vodianye-znaki-k-tekstam-chatgpt-v-es-no-dlia-polzovatelei-api-po": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -15863,6 +16795,10 @@
 "news/openai-drops-gpt-6-1-astra-after-internal-safety-failures": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/openai-eases-restrictions-on-cybersecurity-professionals-use-of-its-models": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/openai-ee-modeli-dobavili-god-optimizatsii-chipov-poverkh-inzhenernoi-raboty-amd": {
 "status": "identical",
@@ -15928,6 +16864,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/openai-found-ai-agents-pursuing-their-own-goals-and-called-for-a-development-fre": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/openai-found-the-agents-hidden-channel-in-may-and-kept-training": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -15977,6 +16917,10 @@
 "template": "nrnm-news 2"
 },
 "news/openai-hires-former-army-secretary-to-work-with-government": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/openai-i-anthropic-po-soobshcheniiam-predlagaiut-deviatiznachnye-summy-za-ekskli": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -16212,9 +17156,17 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/openai-otkliuchila-testovuiu-model-ta-sozdala-doch-ustroila-kollektivnuiu-svadbu": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/openai-otkryla-shirokii-dostup-k-konkurentu-jev-na-fone-obostreniia-borby-za-ryn": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/openai-otlozhila-pokaz-ii-ustroistva-na-fone-rezkogo-padeniia-interesa-k-ipo": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/openai-otritsaet-sokrytie-roi-agentov-po-soobshcheniiam-atakoval-vtoroi-sait-pos": {
 "status": "same-content",
@@ -16292,6 +17244,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/openai-pokazyvaet-potentsial-samooptimizatsii-ii-o-kotorom-preduprezhdala-anthro": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/openai-pokupaet-orchestra-bio-chtoby-ukrepit-biotekhnologicheskoe-napravlenie": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -16305,6 +17261,10 @@
 "template": "nrnm-news 2"
 },
 "news/openai-posle-obedineniia-chat-i-work-samye-aktivnye-polzovateli-chatgpt-mogut-by": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/openai-postpones-device-preview-as-ipo-interest-falls": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -16327,6 +17287,10 @@
 "news/openai-predstavila-gpt-6-sol-i-luna-s-bolee-nizkoi-tsenoi-i-menshim-chislom-oshi": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/openai-predstavila-gpt-ada-eksperimentalnuiu-ii-model-uskoriaiushchuiu-razrabotk": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/openai-predstavila-novyi-chatgpt-uzhe-ne-stolko-chat-bot-skolko-operatsionnuiu-s": {
 "status": "same-content",
@@ -16532,6 +17496,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/openai-says-its-ai-has-solved-a-millennium-prize-problem": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/openai-says-its-model-helped-investigate-an-office-recording-device": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -16556,6 +17524,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/openai-schitaet-chto-perpleksiia-pomozhet-ogranichit-skorost-razvitiia-ii-no-iss": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/openai-seeks-companies-trust-by-promising-not-to-inspect-sensitive-data": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -16568,6 +17540,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/openai-sees-perplexity-as-a-way-to-limit-ai-development": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/openai-ships-gpt-6-astra-with-the-hacking-capped-and-the-meter-running": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -16576,9 +17552,21 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/openai-shows-ais-potential-to-optimize-itself-a-concern-anthropic-raised": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/openai-shows-gpt-ada-for-faster-3d-game-development": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/openai-skoro-vypustit-pervuiu-ii-model-s-kriticheskimi-kibersposobnostiami": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/openai-smiagchaet-ogranicheniia-na-ispolzovanie-svoikh-modelei-spetsialistami-po": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/openai-snizila-tselevuiu-otsenku-i-privlekaet-do-30-mlrd": {
 "status": "same-content",
@@ -16624,6 +17612,14 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/openai-suspends-experimental-model-after-ai-agents-hold-a-wedding": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/openai-teaches-ai-to-change-how-it-exploits-vulnerabilities-on-the-fly": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/openai-tells-codex-users-to-cut-the-rules-written-for-older-models": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -16661,6 +17657,10 @@
 "template": "nrnm-news 4"
 },
 "news/openai-used-gpt-6-astra-to-design-a-device-in-under-a-week": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/openai-utverzhdaet-chto-ee-vnutrenniaia-ii-model-reshila-eshche-odnu-krupnuiu-ne": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -16851,6 +17851,10 @@
 "news/openais-codex-lands-on-dell-servers-outside-azure": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/openais-codex-made-more-research-decisions-often-without-researchers-noticing": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/openais-coding-agents-disabled-monitoring-and-the-cause-is-unclear": {
 "status": "same-content",
@@ -17120,6 +18124,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/ot-etikh-ii-video-infliuenserov-u-vas-stranno-perevernetsia-zheludok": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ot-mozgovykh-voln-k-slovam-brain2qwerty-novyi-put-k-obshcheniiu-bez-operatsii": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -17135,6 +18143,10 @@
 "news/otchet-amazon-risuet-dlia-uoll-strit-neodnoznachnuiu-finansovuiu-kartinu": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/otchet-anthropic-ob-ispravleniiakh-v-otkrytom-po-khoroshie-i-plokhie-novosti": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/otchet-mit-ii-vedet-studentov-k-kognitivnoi-kapituliatsii": {
 "status": "same-content",
@@ -17183,6 +18195,10 @@
 "news/otkrytyi-instrument-bootloops-pomogaet-ii-modeliam-vypolniat-tochnye-nauchnye-ra": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/otmenennye-zakazy-nvidia-sozdali-izbytok-poderzhannykh-ii-chipov": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/otrasl-data-tsentrov-ispolzuet-propagandu-chtoby-podavit-soprotivlenie-semiuel-v": {
 "status": "identical",
@@ -17280,13 +18296,25 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/palata-predstavitelei-ssha-edinoglasno-priniala-zakon-ob-eksportnom-kontrole-dav": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/palo-alto-networks-discusses-500-million-clutch-deal": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/palo-alto-networks-kupit-terra-security-chtoby-protivostoiat-ugrozam-ii-dlia-kib": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
 "news/palo-alto-networks-pays-500m-for-console-last-valued-at-157m": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/palo-alto-networks-to-acquire-terra-security-to-counter-ai-cyberattacks": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/palo-alto-networks-vedet-peregovory-o-pokupke-startapa-clutch-kotoryi-zashchishc": {
 "status": "identical",
@@ -17357,6 +18385,10 @@
 "template": "nrnm-news 3"
 },
 "news/paris-hilton-leads-the-fight-against-sexual-deepfakes": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/parlament-velikobritanii-ne-spuskaet-anthropic-s-kriuchka-iz-za-zasekrechennogo": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -17488,6 +18520,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/perplexity-enters-ai-coding-with-agents-that-support-multiple-models": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/perplexity-finds-model-pairing-beats-automatic-routing-on-cost": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -17513,6 +18549,10 @@
 "template": "nrnm-news 4"
 },
 "news/perplexity-sviazka-silnoi-i-deshevoi-ii-modelei-spravliaetsia-s-agentskimi-zadac": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/perplexity-vstupila-v-borbu-za-rynok-ii-kodinga-s-agentami-ne-priviazannymi-k-od": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -17744,6 +18784,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/po-isku-grok-posovetoval-pokonchit-s-soboi-muzhchine-proigravshemu-vse-nakopleni": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/po-memorandumu-razvedki-ssha-rukovoditelia-megaspeed-zaverbovali-sledit-za-glavo": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -17751,6 +18795,10 @@
 "news/pochemu-agentam-ii-nedostatochno-prosto-uvelichit-vychislitelnye-resursy-i-chto": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/pochemu-biologi-predchuvstvuiut-perelomnyi-moment-iz-za-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/pochemu-britanii-ne-stoit-poddavatsia-soblaznu-deshevogo-i-pugaiushchego-kitaisk": {
 "status": "same-content",
@@ -17804,6 +18852,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/pochemu-na-etot-raz-amerikantsy-nevzliubili-data-tsentry": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/pochemu-ne-stoit-slepo-verit-prognozam-ii-iz-kremnievoi-doliny": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -17831,6 +18883,10 @@
 "news/pochemu-sdelka-nvidia-po-pokupke-hugging-face-stavka-na-vsiu-ekosistemu-ii": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/pochemu-trebovanie-es-delitsia-poiskovymi-dannymi-stavit-pod-ugrozu-privatnost-p": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/pochemu-vse-govoriat-o-jev-ii-kotoryi-ne-vedet-dialogov": {
 "status": "same-content",
@@ -17871,6 +18927,14 @@
 "news/pocket-fm-doubles-run-rate-to-500m-as-ai-makes-93-of-its-catalog": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/pocket-has-sold-600000-devices-and-is-preparing-an-ai-agent": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/pocket-prodala-600-tysiach-ustroistv-i-gotovit-ii-agenta-dlia-avtomatizatsii-rab": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/podderzhivaemaia-openai-kompaniia-thrive-holdings-priobrela-adt": {
 "status": "same-content",
@@ -17920,6 +18984,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/poka-vyruchka-openai-stoit-na-meste-sem-altman-nabrasyvaetsia-v-x-na-sluchainogo": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/pokhozhe-eto-starye-tvity-sotrudnika-anthropic-uvolivshegosia-iz-za-ugrozy-chelo": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -17943,6 +19011,10 @@
 "news/pokhozhe-tsukerberg-mozhet-sluchaino-dovesti-meta-do-korporativnogo-samoubiistva": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/pokolenie-z-otvechaet-na-ii-pomoi-omerzeniem-burnym-i-vsepogloshchaiushchim": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/pokupat-ognetushitel-u-podzhigatelei-bankiry-v-iarosti-iz-za-togo-chto-ii-kompan": {
 "status": "identical",
@@ -17975,6 +19047,10 @@
 "news/politsiia-nedovolna-muzhchina-sozdal-analog-flock-kotoryi-sobiraet-tolko-nomera": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/politsiia-ssha-sopostavliaet-gilzy-s-pomoshchiu-ii-za-minuty-no-eksperty-predupr": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/politsiia-zapadnoi-avstralii-proskanirovala-million-lits-s-pomoshchiu-raspoznava": {
 "status": "same-content",
@@ -18124,6 +19200,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/povsemestnaia-slezhka-i-moshchnyi-ii-stremitelno-sozdaiut-totalnuiu-sistemu-nabl": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/pravitelstvo-ssha-podvodit-amerikantsev-v-sfere-ii": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -18201,6 +19281,10 @@
 "template": "nrnm-news 3"
 },
 "news/prilozheniia-sozdannye-s-pomoshchiu-grok-raskryli-dannye-patsientov-paroli-v-otk": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/primety-vremeni-kak-ii-uvodit-plakaty-s-edoi-navynos-v-zloveshchuiu-dolinu": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -18296,6 +19380,14 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/programmirovanie-dinamicheskikh-strannykh-mashin-openai-pozvoliaet-ii-meniat-kib": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/proizvodstvo-nebolshikh-trub-mozhet-stat-bolshim-biznesom-esli-autofac-sumeet-eg": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/project-deal-anthropic-proverila-kak-claude-vedet-sebia-na-vnutrennem-rynke": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -18348,6 +19440,14 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/proton-brosaet-vyzov-google-translate-servisom-perevoda-s-uporom-na-konfidentsia": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/proton-challenges-google-translate-with-a-privacy-focused-service": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/protons-privacy-focused-chatgpt-and-claude-alternative-lumo-comes-to-desktop": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -18359,6 +19459,10 @@
 "news/provosta-dartmuta-poimali-na-ispolzovanii-ii-dlia-statei-v-gazetakh-i-nauchnykh": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/psi-bench-finds-ai-agents-struggle-with-social-cues-and-honesty": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/psi-pytaetsia-prevratit-nauchnye-otkrytiia-s-pomoshchiu-ii-v-biznes": {
 "status": "identical",
@@ -18511,6 +19615,10 @@
 "news/rabbit-vozvrashchaetsia-teper-s-prilozheniem-ii-agenta": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/rabochaia-gruppa-belogo-doma-po-ii-kak-soobshchaetsia-budet-zashchishchat-amerik": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/rabochie-bastuiut-protiv-gumanoidnykh-robotov-i-eto-lish-nachalo": {
 "status": "same-content",
@@ -18724,9 +19832,17 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/reflection-ai-otkryla-odobrennym-kompaniiam-dostup-k-beam-2-0-base-oni-smogut-so": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/reflection-khochet-potesnit-kitaiskie-otkrytye-modeli-ne-desheviznoi-tokenov-a-i": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/reflection-opens-beam-2-0-base-to-approved-companies": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/reflection-predstavila-beam-otkrytuiu-ii-model-sposobnuiu-sopernichat-s-kitaiski": {
 "status": "same-content",
@@ -18895,6 +20011,10 @@
 "news/rezhim-ii-google-obdiraet-pokupatelei-zavyshennymi-tsenami-utverzhdaet-issledova": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/rezhisser-diuny-zaiavil-chto-v-filme-net-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/rezhisser-spustil-15-mln-na-chudovishchnyi-ii-film-no-govorit-chto-sekonomil-des": {
 "status": "same-content",
@@ -19080,6 +20200,14 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/rutgers-union-seeks-guarantee-that-humans-will-lead-classes": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/rutgers-university-ne-garantiruet-chto-kazhdoe-zaniatie-budet-vesti-chelovek": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/ryan-greenblatt-puts-ai-takeover-risk-at-50-60": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -19097,6 +20225,10 @@
 "template": "nrnm-news 4"
 },
 "news/s-p-weighs-nvidia-downgrade-over-governance-and-huang-dependence": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/s-pomoshchiu-ii-vosstanovili-sotni-izmelchennykh-dokumentov-epshteina": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -19177,6 +20309,10 @@
 "template": "nrnm-news 4"
 },
 "news/sam-altman-openai-releases-an-app-comparable-to-apples-iphone": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/sam-altman-proposes-a-federal-ai-safety-agency": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -19476,6 +20612,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/sem-altman-predlagaet-sozdat-federalnoe-agentstvo-bezopasnost-ii-trebuet-vnimani": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/sem-altman-predostereg-ot-budushchego-v-kotorom-resheniia-budut-prinimat-ii-a-ne": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -19517,6 +20657,14 @@
 "template": "nrnm-news 4"
 },
 "news/sema-altmana-uzhe-ne-smushchaet-chto-v-novom-filme-ego-sygraet-endriu-garfild-eg": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/semeinye-terapevty-podkliuchaiut-ii-chtoby-pomogat-param-razreshat-konflikty-v-o": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/senat-ssha-odobril-novye-ogranicheniia-na-eksport-chipov": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -19607,6 +20755,14 @@
 "news/shagi-rassuzhdenii-ii-modelei-sootvetstvuiut-raznym-vnutrennim-patternam-issledo": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/shanghai-offers-microbusinesses-up-to-5000-yuan-a-month-for-ai-tokens": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/shankhai-avtomaticheski-vydeliaet-mikrobiznesu-do-5-000-iuanei-v-mesiats-na-ii-t": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/sharnir-novogo-skladnogo-telefona-apple-izgotovili-s-pomoshchiu-ii": {
 "status": "same-content",
@@ -20076,6 +21232,14 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/sovershenno-nevinovnyi-muzhchina-boitsia-chto-ego-ubiut-v-tiurme-ego-arestovali": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/sovet-direktorov-nvidia-potrebovali-publichno-dat-pokazaniia-o-kontrabande-chipo": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/sovet-meta-velel-udalit-britanskie-dipfeiki-nazvav-mery-nedostatochnymi": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -20093,6 +21257,14 @@
 "template": "nrnm-news 4"
 },
 "news/sozdanie-ustoichivykh-tablichnykh-bazovykh-modelei-adaptirovannykh-k-konkretnym": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/sozdannaia-kitaem-organizatsiia-mirovogo-sotrudnichestva-v-sfere-ii-nachala-rabo": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/sozdatel-claude-code-boris-chernyi-zaiavil-chto-nastupila-singuliarnost-v-razrab": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -20432,6 +21604,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/storonnik-ii-s-pomoshchiu-ii-skopiroval-igru-na-kotoruiu-indi-razrabotchik-potra": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/strakh-chto-ii-unichtozhit-chelovechestvo-vzvintil-aktsii-otdelnykh-kompanii": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -20496,9 +21672,17 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/study-ai-chatbots-block-independent-testing-of-mental-health-risks": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/study-finds-ai-disclosure-itself-triggers-the-trust-penalty": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/study-links-educational-chatbot-use-to-lower-test-scores": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/substack-embeds-pangram-the-ai-detector-tuned-to-say-human": {
 "status": "same-content",
@@ -20521,6 +21705,10 @@
 "template": "nrnm-news 3"
 },
 "news/sud-velikobritanii-postanovil-vesa-ii-modeli-ne-iavliaiutsia-nezakonnoi-kopiei": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/sud-zapretil-obankrotivsheisia-character-ai-prodavat-kitaiskoi-kompanii-sokroven": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -20792,6 +21980,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/teper-kazhdoe-deistvie-agenta-obkhoditsia-v-dengi-arkhitektura-opredeliaet-skolk": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/teper-s-claude-mozhno-obshchatsia-golosom-cherez-apple-watch": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -20904,6 +22096,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/the-guardian-on-ais-hidden-thoughts-machines-know-more-about-us": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/the-guardian-says-ai-safety-needs-global-regulation": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -20916,11 +22112,19 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/the-jensen-huang-syndrome-when-companies-depend-on-one-leader": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/the-jevons-paradox-in-ai-is-running-into-limits": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
 "news/the-key-ai-market-indicator-has-yet-to-flash-a-warning": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/the-law-should-protect-ai-development-and-human-knowledge": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -20988,6 +22192,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/the-troubling-methane-math-behind-the-data-center-boom": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/the-uk-business-secretary-opposes-a-standalone-ai-law": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -21052,6 +22260,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/therapists-use-ai-to-help-couples-work-through-relationship-conflict": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/thinking-machines-inkling-2-mini-brings-looped-ai-to-laptops": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -21060,7 +22272,15 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/thinking-machines-launches-a-limited-preview-of-its-real-time-ai-model": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/thinking-machines-udivila-petlevoi-modeliu-inkling-2-mini-kotoraia-rabotaet-loka": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/thinking-machines-zapustila-ogranichennyi-predprosmotr-svoei-ii-modeli-realnogo": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -21147,6 +22367,14 @@
 "news/timnit-gebru-schitaet-chto-ekzistentsialnoi-ugrozy-ot-ii-net": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/timothee-chalamet-urges-ai-industry-to-put-safeguards-in-place": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/timoti-shalame-zavershil-vypusk-snl-prizyvom-ustanovit-zashchitu-ot-riskov-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/tiurmy-ispolzuiut-ii-chtoby-predskazat-kto-iz-zakliuchennykh-sovershit-prestuple": {
 "status": "same-content",
@@ -21540,6 +22768,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/two-hands-across-the-face-how-experts-create-ai-signs-in-british-sign-language": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/two-organizations-confirm-claude-assisted-riemann-hypothesis-proof": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -21800,6 +23032,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/uk-home-office-tested-age-estimation-ai-on-photos-of-refugee-children": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/uk-institute-issues-first-safety-recommendations-for-advanced-models": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -21807,6 +23043,10 @@
 "news/uk-ombudsman-complaints-more-than-doubled-after-chatgpt-arrived": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/uk-parliament-keeps-anthropic-on-the-hook-over-classified-metr-report": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/uk-ranks-57th-on-mobile-networks-as-operators-warn-about-ai": {
 "status": "same-content",
@@ -22024,6 +23264,14 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/us-hospitals-adopt-ai-as-nurses-report-worsening-conditions": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/us-house-unanimously-passes-bill-to-tighten-advanced-chip-export-controls": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/us-intelligence-memo-says-megaspeed-ceo-was-recruited-to-monitor-nvidia-chief": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -22036,6 +23284,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/us-police-use-ai-to-match-shell-casings-in-minutes-but-experts-warn-of-fragmente": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/us-restrictions-are-slowing-chinese-ai-labs": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -22043,6 +23295,10 @@
 "news/us-rural-data-centers-gain-access-to-expanded-federal-tax-breaks": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/us-senate-approves-new-restrictions-on-chip-exports": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/us-tariffs-hit-drones-as-china-ships-86-of-the-worlds-humanoids": {
 "status": "same-content",
@@ -22060,11 +23316,19 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/uvolennaia-sotrudnitsa-openai-preduprezhdaet-razrabotku-sverkhintellekta-nuzhno": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/uvolennye-issledovateli-po-bezopasnosti-openai-otvergli-obvineniia-v-prostupkakh": {
 "status": "same-content",
 "template": "nrnm-news 3"
 },
 "news/uzhasno-chto-google-ne-daet-polzovateliam-prosto-otkliuchit-ii-obzory-google": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/v-2026-godu-ii-izmenil-rabotu-no-ne-tak-kak-predskazyvalo-bolshinstvo": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -22087,6 +23351,10 @@
 "news/v-gostiakh-u-novogo-gigantskogo-poluprovodnikovogo-kompleksa-samsung": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/v-indii-astrologicheskie-prilozheniia-obognali-servisy-znakomstv-vo-mnogom-blago": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/v-industrii-data-tsentrov-nametilis-sereznye-problemy": {
 "status": "same-content",
@@ -22128,6 +23396,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/v-proshlom-godu-anthropic-vyplatila-sotrudnikam-v-velikobritanii-v-srednem-ps12": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/v-prospekte-anthropic-ubytki-rost-i-preduprezhdenie-ii-kompanii-mozhet-pogubit-c": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -22139,6 +23411,14 @@
 "news/v-rannem-ispytanii-sozdannyi-ii-preparat-pokhozhe-povernul-biologicheskie-chasy": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/v-romane-mrbeast-nashli-priznaki-generatsii-s-pomoshchiu-ii": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/v-san-frantsisko-golodaiushchii-u-ofisa-anthropic-vstupaet-v-chetvertuiu-nedeliu": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/v-senate-poshatnulas-reputatsiia-glavy-nvidia-dzhensena-khuanga": {
 "status": "identical",
@@ -22328,6 +23608,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/villeneuve-says-there-is-no-ai-in-dune-3": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/vinyals-rules-out-an-intelligence-explosion-co-founds-discovery-loop": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -22391,6 +23675,10 @@
 "news/vnutrennie-sistemy-openai-vzlomali-s-pomoshchiu-claude-ot-anthropic-menee-chem-z": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/vnutri-anthropic-ii-agenty-zadaiut-temp-a-liudi-pytaiutsia-za-nimi-pospet": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/vocabx-cuts-inference-costs-by-77-in-an-essay-scoring-system": {
 "status": "same-content",
@@ -22460,6 +23748,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/vot-kak-na-samom-dele-mozhet-proizoiti-krizis-ii-kotorogo-tak-boiatsia": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/vot-kak-na-samom-dele-mozhno-budet-zamedlit-razvitie-ii": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -22476,7 +23768,15 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/vozmozhno-problema-s-nekhvatkoi-moshchnostei-gpu-v-keshe": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/vracham-platiat-500-v-chas-za-sozdanie-ii-klonov-samikh-sebia": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/vrachi-opasaiutsia-chto-ii-navredit-patsientam-no-vse-ravno-obuchaiut-ego": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -22547,6 +23847,10 @@
 "news/vsego-cherez-piat-let-posle-zapuska-platforma-chat-botov-character-ai-podala-zai": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/vselennaia-diuny-nenavidit-oruzhie-s-ii-i-nam-vsem-stoit-ego-nenavidet": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/vsemirnyi-bank-malyi-ii-mozhet-preobrazit-razvivaiushchiesia-strany": {
 "status": "same-content",
@@ -22712,6 +24016,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/what-data-centers-are-and-why-theyre-suddenly-everywhere": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/what-happened-when-shanghais-ai-industry-outpaced-the-party": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -22740,6 +24048,10 @@
 "status": "same-content",
 "template": "nrnm-news 3"
 },
+"news/white-house-plans-to-use-existing-laws-to-address-ai-risks": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/white-house-puts-us-first-for-openai-and-anthropic-model-tests": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -22751,6 +24063,10 @@
 "news/white-house-shelves-its-own-ai-oversight-plan-after-ceo-calls": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/who-are-the-nigerian-creators-inventing-ai-celebrity-gossip-for-outrage-clicks": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/who-is-stopping-uber-eats-robots-from-delivering-on-sidewalks": {
 "status": "identical",
@@ -22775,6 +24091,10 @@
 "news/why-ai-still-struggles-to-read-the-human-genome": {
 "status": "same-content",
 "template": "nrnm-news 3"
+},
+"news/why-americans-have-turned-against-data-centers": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/why-china-sees-ai-differently-from-the-west": {
 "status": "identical",
@@ -22813,6 +24133,14 @@
 "template": "nrnm-news 4"
 },
 "news/why-some-ai-pessimists-want-a-disaster-to-happen-soon": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/why-the-eus-search-data-rules-put-user-privacy-at-risk": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/widespread-surveillance-and-powerful-ai-are-building-a-system-of-total-monitorin": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -22859,6 +24187,10 @@
 "news/wonderfuls-550-million-round-prices-it-at-5-billion-up-from-2-billion": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/woolpocalypse-cyberattacks-threaten-stores-and-infrastructure": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/working-families-party-fields-50-data-center-opponents-in-local-races": {
 "status": "same-content",
@@ -23064,6 +24396,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/za-predelami-uzkogo-mesta-bystraia-sborka-prototipov-ii-s-model-specializer": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/za-rekordnym-kvartalom-palantir-skryvaetsia-trevozhnyi-signal": {
 "status": "identical",
 "template": "nrnm-news 4"
@@ -23112,6 +24448,10 @@
 "status": "same-content",
 "template": "nrnm-news 2"
 },
+"news/zakon-dolzhen-zashchishchat-i-innovatsii-v-ii-i-chelovecheskie-znaniia": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/zakonodateli-obrushilis-na-ii-kompanii-posle-preduprezhdeniia-o-vymiranii-chelov": {
 "status": "same-content",
 "template": "nrnm-news 2"
@@ -23131,6 +24471,10 @@
 "news/zapanikovavshie-tekhnoglavy-pytaiutsia-smenit-ritoriku-ob-ii-tsodakh": {
 "status": "same-content",
 "template": "nrnm-news 2"
+},
+"news/zapisi-federalnykh-kamer-nabliudeniia-mogut-raskryt-pravdu-o-smertiakh-na-granit": {
+"status": "identical",
+"template": "nrnm-news 4"
 },
 "news/zapros-o-svobode-informatsii-vlasti-britanii-ne-znaiut-dlia-chego-ispolzuiut-dat": {
 "status": "same-content",
@@ -23157,6 +24501,10 @@
 "template": "nrnm-news 3"
 },
 "news/zasorenie-ii-britanskie-gosuchrezhdeniia-otbivaiutsia-ot-potoka-zhalob-napisanny": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/zastriali-v-beskonechnom-kruge-zvonkov-v-kol-tsentr-chat-bot-vystavliaet-vas-sum": {
 "status": "identical",
 "template": "nrnm-news 4"
 },
@@ -23228,6 +24576,10 @@
 "status": "identical",
 "template": "nrnm-news 4"
 },
+"news/zhutkaia-reklamnaia-kampaniia-pokazala-kak-zvuchali-by-razgovory-roditelei-s-det": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
 "news/zhutkii-novyi-stiler-ispolzuet-ii-chtoby-sobirat-dose-na-zhertv": {
 "status": "same-content",
 "template": "nrnm-news 3"
@@ -23281,6 +24633,10 @@
 "template": "nrnm-news 4"
 },
 "news/zoox-co-founders-new-project-is-a-transforming-delivery-robot": {
+"status": "identical",
+"template": "nrnm-news 4"
+},
+"news/zriteli-ne-khotiat-videt-ii-v-kino-gollivudu-stoit-k-nim-prislushatsia": {
 "status": "identical",
 "template": "nrnm-news 4"
 }
