@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.forbes.com/sites/josipamajic/2026/09/24/the-music-is-still-playing-in-venture-capital-here-is-where-the-chairs-are/?ss=ai
 author: neuronium
 translation: /news/muzyka-na-venchurnom-rynke-vse-eshche-igraet-vot-gde-ostalis-stulia/
+robots: max-image-preview:large
 ---
 
 ## When valuation becomes the signal

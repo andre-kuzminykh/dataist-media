@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/24/construction-largest-
 has_cover: true
 cover_ref: 17066345642858166589
 translation: /news/nscales-uk-ai-supercomputer-hits-a-power-bottleneck/
+robots: max-image-preview:large
 related:
 - /news/anthropic-zakliuchila-s-akamai-oblachnuiu-sdelku-na-116-mlrd-raskhody-na-vychisl/
 - /news/pentagon-khochet-poluchit-30-mln-na-sozdanie-detektora-lzhi-s-ii/

@@ -8,6 +8,7 @@ category: ai
 score: 0.9
 source: https://venturebeat.com/technology/microsoft-releases-new-ai-playbook-for-enterprises-based-on-its-own-learnings-and-it-reveals-a-surprising-moat-your-biz-may-already-have
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 The advice is unusually self-interested: Microsoft sells much of the infrastructure required for this transformation, and its internal results have not been independently verified. But the architectural argument is broader than the product pitch. An agent added to a broken process may simply automate the breakdown.

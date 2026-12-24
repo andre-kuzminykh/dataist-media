@@ -7,13 +7,9 @@ published_at: '2026-09-09T15:08:03.301167+00:00'
 cover: /news/aws-privlekaet-qualcomm-dlia-ii-inferensa-a-qualcomm-proektiruet-chipy-v-aws-bed/cover.jpg
 author: neuronium_gh
 translation: /news/aws-privlekaet-qualcomm-dlia-ii-inferensa-a-qualcomm-proektiruet-chipy-v-aws-bed/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Qualcomm is designing custom silicon for AWS across several product generations, aimed at AI inference, and it is designing that silicon on AWS, using Amazon Bedrock among other services to speed its own chip development. The two companies are also building optical interconnects rated at up to 1.6 terabits to move the data volumes piling up inside AI infrastructure. With that, Amazon becomes Qualcomm's third large data-center customer since June.

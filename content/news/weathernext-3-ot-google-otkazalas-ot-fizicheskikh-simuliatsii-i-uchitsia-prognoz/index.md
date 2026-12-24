@@ -10,6 +10,9 @@ source: https://the-decoder.com/googles-weathernext-3-ditches-physics-simulation
 has_cover: true
 cover_ref: 2183562575407179060
 translation: /news/googles-weathernext-3-trades-physics-simulations-for-satellite-feeds/
+robots: max-image-preview:large
+topics:
+- world-models
 related:
 - /news/milliardery-vlivaiut-dengi-v-reklamu-o-tom-chto-data-tsentry-dlia-ii-polezny/
 - /news/pochemu-kitai-strashilka-s-kotoroi-poklonniki-data-tsentrov-nikak-ne-rasstanutsi/

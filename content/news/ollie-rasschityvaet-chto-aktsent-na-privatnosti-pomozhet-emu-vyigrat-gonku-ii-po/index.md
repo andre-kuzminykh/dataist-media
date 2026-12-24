@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/03/ollie-is-betting-privacy-can-win-the-a
 has_cover: true
 cover_ref: 8610667039208451903
 translation: /news/ollie-bets-a-soc-2-audit-against-instincts-350-million/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/rubezh-konnektomiki-sostavlena-polnaia-karta-mozga-samtsa-plodovoi-mushki/
 - /news/ii-sistemy-obrashchaiutsia-k-filosofam-i-uchenym-s-voprosami-o-sobstvennom-sozna/

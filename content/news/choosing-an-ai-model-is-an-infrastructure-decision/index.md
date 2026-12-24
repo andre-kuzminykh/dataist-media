@@ -59,13 +59,13 @@ about 1.5 TB | memory across eight GPUs
 512K | context window size
 ```
 
-## The AT&T; example
+## The AT&T example
 
-AT&T;’s OTel2.0 initiative, focused on the telecommunications industry, used managed compute in Foundry to process large volumes of industry data and apply different open models at different stages of the work.
+AT&T’s OTel2.0 initiative, focused on the telecommunications industry, used managed compute in Foundry to process large volumes of industry data and apply different open models at different stages of the work.
 
-According to Mark Austin, AT&T;’s vice president of data science and AI, Managed Compute in Foundry gave teams access to GPU capacity at the scale they needed and let them focus on developing OTel2.0 rather than managing infrastructure.
+According to Mark Austin, AT&T’s vice president of data science and AI, Managed Compute in Foundry gave teams access to GPU capacity at the scale they needed and let them focus on developing OTel2.0 rather than managing infrastructure.
 
-AT&T; did not move all its AI workloads to one model or a single infrastructure configuration. The company used several open models and GPU architectures—530 accelerators in total, about 430 of them AMD Instinct MI300X. With managed compute, it processed about 1 trillion tokens on those accelerators and created synthetic training data. AT&T; said it saved tens of millions of dollars by using open models to generate data instead of frontier models.
+AT&T did not move all its AI workloads to one model or a single infrastructure configuration. The company used several open models and GPU architectures—530 accelerators in total, about 430 of them AMD Instinct MI300X. With managed compute, it processed about 1 trillion tokens on those accelerators and created synthetic training data. AT&T said it saved tens of millions of dollars by using open models to generate data instead of frontier models.
 
 The example shows that different parts of a workload may need different models and GPU architectures. CIOs have to find a combination of model, infrastructure and capacity that delivers the required performance at an appropriate cost.
 
@@ -82,4 +82,4 @@ As enterprise AI moves into production, companies need to choose a combination o
 
 For open-model inference on dedicated capacity, managed compute in Foundry combines access to that capacity with customer control over workload settings. AMD Instinct MI300X offers a high-memory infrastructure option for demanding models and tasks, including optimized configurations with Z.ai GLM 5.3 Flash. This approach gives CIOs a basis for controlling infrastructure costs, planning capacity, and assessing total cost of ownership and return on investment as AI use grows.
 
-Dataist’s take: the Foundry and AT&T; examples show why enterprise AI infrastructure needs to be planned around specific workloads, not just the price of a model or token. The economic outcome also depends on GPU utilization and the amount of work completed, while AT&T;’s reported savings apply to its own case.
+Dataist’s take: the Foundry and AT&T examples show why enterprise AI infrastructure needs to be planned around specific workloads, not just the price of a model or token. The economic outcome also depends on GPU utilization and the amount of work completed, while AT&T’s reported savings apply to its own case.

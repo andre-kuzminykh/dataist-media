@@ -10,6 +10,10 @@ source: https://www.wired.com/story/why-the-hottest-new-wearables-want-to-be-ign
 has_cover: true
 cover_ref: 4188966003765845148
 translation: /news/fitbit-air-whoop-and-garmin-bet-against-the-wrist-screen/
+robots: max-image-preview:large
+topics:
+- medicine
+- devices
 related:
 - /news/nastroeniia-vokrug-ii-portiatsia-otzyvy-rabotnikov-pokazyvaiut-rastushchee-nedov/
 - /news/mit-preduprezhdaet-ii-uzhe-vypolniaet-pochti-liubye-zadaniia-bakalavriata-vuz-ob/

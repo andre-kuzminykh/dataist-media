@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.forbes.com/sites/robertszczerba/2026/09/17/america-leads-in-ai-china-builds-the-robots/?ss=ai
 has_cover: true
 cover_ref: 1831634768311254138
+robots: max-image-preview:large
 related:
 - /news/kto-na-samom-dele-upravliaet-vashim-ii-i-dannymi-pochemu-eto-vazhno-kazhdomu-biz/
 - /news/obuchenie-s-podkrepleniem-dlia-kalibrovannykh-reshenii-v-zagolovkakh-ob-ii-no-be/

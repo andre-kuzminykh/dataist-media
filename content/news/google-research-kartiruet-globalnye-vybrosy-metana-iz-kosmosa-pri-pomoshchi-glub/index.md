@@ -10,6 +10,9 @@ source: https://research.google/blog/mapping-global-methane-emissions-from-space
 has_cover: true
 cover_ref: 7686563095605266084
 translation: /news/google-and-nasa-jpl-map-global-methane-plumes-with-a-vision-transformer/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/chatgpt-health-podkliuchili-k-epic-vrachi-smogut-importirovat-dannye-patsientov/
 - /news/otvet-google-canva-ii-instrument-gde-vmesto-dizaina-zadaiut-zaprosy/

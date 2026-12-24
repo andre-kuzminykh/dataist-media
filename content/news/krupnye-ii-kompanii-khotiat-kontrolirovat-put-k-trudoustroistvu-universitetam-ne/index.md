@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/17/big-ai-work-universit
 has_cover: true
 cover_ref: 9769030216679164301
 translation: /news/openai-is-stitching-learning-certification-and-hiring-together/
+robots: max-image-preview:large
 related:
 - /news/el-gor-realnyi-risk-ii-ne-data-tsentry/
 - /news/openai-raskryla-sluchai-trevozhnogo-povedeniia-ii-i-obeshchala-novyi-plan-raskry/

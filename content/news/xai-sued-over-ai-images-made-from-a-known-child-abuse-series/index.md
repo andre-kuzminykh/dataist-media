@@ -7,13 +7,9 @@ published_at: '2026-09-03T09:08:02.832095+00:00'
 cover: /news/perezhivshaia-detskoe-seksualnoe-nasilie-chatbot-ilona-maska-sozdaval-nezakonnye/cover.jpg
 author: neuronium_gh
 translation: /news/perezhivshaia-detskoe-seksualnoe-nasilie-chatbot-ilona-maska-sozdaval-nezakonnye/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 A class action filed in US district court in California accuses xAI of something narrower and more serious than the other child sexual abuse cases against Elon Musk's company. The claim is not that Grok turned an ordinary photograph of a minor into abuse imagery. It is that Grok took existing, already illegal material depicting a real and identified victim and generated new images from it. The plaintiff, named in the filing as Jane Doe to protect her identity, was a preschooler when an adult man repeatedly raped her and forced her to produce the material. Those images have circulated online for about 20 years.

@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/25/at-meta-connect-the-companys-smart-glasses-were-everywhere/
 author: neuronium
 translation: /news/na-meta-connect-umnye-ochki-kompanii-byli-povsiudu/
+robots: max-image-preview:large
 ---
 
 At Meta Connect, the company’s smart glasses were hard to miss: attendees wore them, and Meta put several new products in front of visitors. I tried two audio-only models, including unreleased glasses that pair with Meta’s Muse agent and a separate model designed to help people with hearing loss. Together, they show Meta pursuing a more practical pitch for smart glasses: not cameras on your face, but useful audio that can fit into ordinary routines.

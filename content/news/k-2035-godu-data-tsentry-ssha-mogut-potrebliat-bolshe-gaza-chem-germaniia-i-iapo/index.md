@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/15/us-data-centers-could-consume-more-nat
 has_cover: true
 cover_ref: 2421198906355144129
 translation: /news/bloombergnef-nearly-doubles-us-data-center-gas-forecast-to-18-bcf-a-day/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/dzhensen-khuang-ii-ne-nuzhno-regulirovat-ostavte-bezopasnost-nam/
 - /news/aeo-startap-profound-stal-edinorogom-i-privlek-180-mln-v-series-d-cherez-7-mesia/

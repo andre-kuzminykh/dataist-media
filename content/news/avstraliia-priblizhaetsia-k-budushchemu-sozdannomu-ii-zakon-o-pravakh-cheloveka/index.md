@@ -10,6 +10,8 @@ source: https://www.theguardian.com/law/commentisfree/2026/sep/13/as-australia-f
 has_cover: true
 cover_ref: 13730512887077669263
 translation: /news/australia-automates-aged-care-without-a-human-rights-act/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/zakony-shtatov-o-chatakh-ii-o-psikhicheskom-zdorove-vedut-k-trevozhnomu-iurisdik/
 - /news/chto-proiskhodit-kogda-vashi-ii-sotrudniki-vykhodiat-iz-pod-kontrolia/

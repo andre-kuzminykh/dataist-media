@@ -10,6 +10,8 @@ source: https://www.wired.com/story/meta-sued-over-training-data-for-its-ai-and-
 has_cover: true
 cover_ref: 800811277132273805
 translation: /news/lawsuit-says-meta-built-nametag-and-emu-on-users-own-photos/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/pioner-glubokogo-obucheniia-ioshua-benzhio-utverzhdaet-sam-protsess-obucheniia-d/
 - /news/verkhovnyi-narodnyi-sud-kitaia-uzhestochil-pravila-borby-s-ii-dipfeikami/

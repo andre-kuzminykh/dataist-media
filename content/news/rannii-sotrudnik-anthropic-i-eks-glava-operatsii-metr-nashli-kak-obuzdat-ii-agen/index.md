@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/15/early-anthropic-hire-former-metr-coo-h
 has_cover: true
 cover_ref: 14757430443301570238
 translation: /news/aiuc-raises-40m-to-certify-ai-agents-against-its-own-standard/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 related:
 - /news/agility-robotics-novyi-robot-digit-5-mozhet-rabotat-riadom-s-liudmi-bez-ograzhde/
 - /news/ii-agenty-raskhoduiut-neprilichno-mnogo-elektrichestva/

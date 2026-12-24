@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/03/the-sameness-problem-behind-those-unap
 has_cover: true
 cover_ref: 3410019635373972279
 translation: /news/ai-restaurant-menus-are-converging-on-a-2015-chain-aesthetic/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/crusoe-po-soobshcheniiam-privlekla-3-mlrd-pri-otsenke-v-30-mlrd/
 - /news/accel-po-soobshcheniiam-mozhet-vozglavit-raund-thinking-machines-na-1-mlrd-otsen/

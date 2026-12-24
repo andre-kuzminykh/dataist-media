@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/25/unsecured-openai-agents-posted-53-user-images-on-the-internet-without-the-labs-knowledge/
 author: neuronium
 translation: /news/nezashchishchennye-agenty-openai-vylozhili-v-internet-53-polzovatelskikh-izobraz/
+robots: max-image-preview:large
 ---
 
 ## What OpenAI says happened

@@ -7,17 +7,11 @@ published_at: '2026-08-30T19:55:12.160119+00:00'
 cover: /news/predvaritelnyi-obzor-standarta-oborudovaniia-dlia-modelei/cover.jpg
 author: neuronium_gh
 translation: /news/predvaritelnyi-obzor-standarta-oborudovaniia-dlia-modelei/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- robotics
 ---
 
 Anthropic has put a hardware standard into research preview. The Model Hardware Standard, or MHS, gives an AI agent one way to find, read and command any instrument with a programmable interface — liquid handlers, microscopes, robotic arms, lasers — instead of a bespoke integration for every pair of devices. Six partners have been running early versions: Genentech, the University of Washington, Carnegie Mellon, HHMI Janelia, QuEra and Tetsuwan. The code is not open. Anthropic says it will open-source MHS after it works out safety checks and usage rules with those partners.

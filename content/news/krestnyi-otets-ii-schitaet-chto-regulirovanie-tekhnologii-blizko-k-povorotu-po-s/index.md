@@ -10,6 +10,11 @@ source: https://www.theguardian.com/technology/2026/sep/16/ai-tech-regulation-go
 has_cover: true
 cover_ref: 11518194472863460833
 translation: /news/canada-and-germany-put-c-300m-behind-bengios-ai-watchdog/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 related:
 - /news/novyi-assistent-mozilla-smart-window-rabotaet-na-modeliakh-mistral/
 - /news/ii-i-pravda-vykashivaet-vakansii-dlia-nachinaiushchikh-spetsialistov-pokazyvaiut/

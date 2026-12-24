@@ -7,6 +7,7 @@ published_at: '2026-09-17T15:13:46.296840+00:00'
 cover: /news/khudozhniki-boikotirovali-konkurs-portretov-iz-za-rabot-ii-teper-vernulis-im-pro/cover.jpg
 author: neuronium_gh_meta
 translation: /news/khudozhniki-boikotirovali-konkurs-portretov-iz-za-rabot-ii-teper-vernulis-im-pro/
+robots: max-image-preview:large
 ---
 
 Two years after artists and photographers boycotted the Brisbane Portrait Prize for admitting work made with AI, several of the boycotters have entered it instead. The prize opens to the public on Saturday, with winners announced Friday evening. Of the 49 works in the main competition, exactly one declares the use of generative AI. The boycott achieved what a boycott rarely does — it made the thing it opposed marginal — and then the people who called it decided that staying away was the worse strategy.

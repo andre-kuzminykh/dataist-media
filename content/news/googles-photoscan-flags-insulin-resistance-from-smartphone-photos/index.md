@@ -7,11 +7,8 @@ published_at: '2026-08-31T09:15:04.267895+00:00'
 cover: /news/za-predelami-imt-otsenka-kardiometabolicheskogo-riska-po-foto-so-smartfona/cover.jpg
 author: neuronium_gh
 translation: /news/za-predelami-imt-otsenka-kardiometabolicheskogo-riska-po-foto-so-smartfona/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Google Research has built a deep-learning system that reads three-dimensional body composition out of ordinary two-dimensional smartphone photographs, and then uses those readings to flag insulin resistance with accuracy close to a clinical DXA scan. PhotoScan, described by research scientist Cassie Zhou and senior research scientist Ahmed Metwally, was pre-trained on records from more than 35,000 UK Biobank participants and fine-tuned on a separate, diverse cohort of 677 adults. In validation it estimated body fat percentage more accurately than the bioimpedance sensors built into smartwatches, and produced two regional fat ratios those sensors cannot measure at all.

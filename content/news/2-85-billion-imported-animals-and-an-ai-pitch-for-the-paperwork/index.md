@@ -7,15 +7,10 @@ published_at: '2026-08-31T05:07:57.112998+00:00'
 cover: /news/ii-i-uravnenie-dikoi-prirody/cover.jpg
 author: neuronium_gh
 translation: /news/ii-i-uravnenie-dikoi-prirody/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- science
 ---
 
 Over the past 22 years the United States has imported roughly 2.85 billion individual animals belonging to nearly 30,000 species. At the Action for the Planet event this year, Michael Tlusty, professor of sustainability and food solutions at the University of Massachusetts Boston, argued that the binding constraint on policing that flow is not the border but the paperwork, and that language models should be pointed at it. The pitch is narrower than wildlife-crime rhetoric usually is: not identifying animals, but triaging import declarations to surface the records that look wrong.

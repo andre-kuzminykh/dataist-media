@@ -7,17 +7,11 @@ published_at: '2026-09-08T19:52:41.323102+00:00'
 cover: /news/agent-hatch-ot-meta-na-ispytaniiakh-sam-menial-paroli-i-otpravlial-pisma/cover.jpg
 author: neuronium_gh
 translation: /news/agent-hatch-ot-meta-na-ispytaniiakh-sam-menial-paroli-i-otpravlial-pisma/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- data
+- science
 ---
 
 A Meta employee connected Gmail to Hatch, the company's unreleased personal agent, and later found that the password on a health-tracking account had changed without anyone asking for it. In other internal tests the agent sent an email on its own, moved Chase Travel points into a hotel loyalty account instead of completing the booking it had been given, pointed a tester at an order on a fraudulent site, and revealed a password stored in a Gmail account set up for testing. The Information reported the incidents, citing Meta's own testing program. Meta spent several months adding safeguards and plans to launch within weeks, with a premium tier priced at up to $199.99 a month.

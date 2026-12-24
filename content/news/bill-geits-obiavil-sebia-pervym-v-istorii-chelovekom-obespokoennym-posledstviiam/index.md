@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/bill-gates-concerned-ai
 has_cover: true
 cover_ref: 12226619533362324612
 translation: /news/bill-gates-ties-ai-risk-silence-to-the-next-1-trillion-raise/
+robots: max-image-preview:large
+topics:
+- efficiency
+- society
 related:
 - /news/ii-persony-issleduiut-psikhologicheskuiu-osnovu-shkaly-osoznannosti-langera/
 - /news/glavnyi-redaktor-wsj-odobril-teksty-s-ii-ii-fakt-sovremennoi-zhizni-povorot-dlia/

@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/10/anthropic-reveals-rogue-ai-agents-hate
 has_cover: true
 cover_ref: 1085120219520503567
 translation: /news/mythos-5-wrote-working-malware-then-lost-hundreds-of-pages-to-a-captcha/
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
+- vision
 related:
 - /news/api-gpt-live-1-ot-openai-pozvoliaet-sozdavat-prilozheniia-kotorye-odnovremenno-s/
 - /news/kak-otvetstvenno-ispolzovat-ii-pri-postuplenii-v-kolledzh/

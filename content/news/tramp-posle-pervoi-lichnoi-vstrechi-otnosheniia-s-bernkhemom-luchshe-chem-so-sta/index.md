@@ -10,6 +10,7 @@ source: https://www.theguardian.com/us-news/2026/sep/22/trump-says-relations-bet
 has_cover: true
 cover_ref: 2445917685987822473
 translation: /news/trumps-warm-meeting-with-burnham-masks-fights-over-ai-and-iran/
+robots: max-image-preview:large
 related:
 - /news/gpt-6-sol-i-luna-ot-openai-vdvoe-deshevle-no-pochti-ne-pribavili-v-proizvoditeln/
 - /news/openai-predstavila-gpt-6-sol-i-luna-s-bolee-nizkoi-tsenoi-i-menshim-chislom-oshi/

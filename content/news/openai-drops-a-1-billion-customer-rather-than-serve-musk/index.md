@@ -7,15 +7,10 @@ published_at: '2026-09-03T17:08:02.206816+00:00'
 cover: /news/openai-otkazalas-ot-klienta-na-milliard-dollarov-chtoby-ne-sviazyvatsia-s-ilonom/cover.jpg
 author: neuronium_gh
 translation: /news/openai-otkazalas-ot-klienta-na-milliard-dollarov-chtoby-ne-sviazyvatsia-s-ilonom/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- society
 ---
 
 OpenAI has stopped selling its models to Cursor, a customer it internally projected at more than $1 billion in potential annual revenue. Sources told WIRED that Cursor ranked among OpenAI's five largest customers by revenue, and that the billion-dollar figure came from the partnership's performance at the time. In its own post, OpenAI said it was not confident that SpaceX, which now owns Cursor, would use its technology within the terms of service, and pointed to its experience with Musk's companies and their contract breaches. OpenAI declined to comment. SpaceX and Cursor did not respond promptly to WIRED.

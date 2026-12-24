@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.forbes.com/sites/ronschmelzer/2026/09/19/why-forward-deployed-engineers-are-suddenly-in-high-demand/?ss=ai
 has_cover: true
 cover_ref: 14540659300533588882
+robots: max-image-preview:large
 related:
 - /news/ii-mozhet-sokratit-vashi-zatraty-i-vse-ravno-ostavit-vas-pozadi/
 - /news/google-teper-prosit-polzovatelei-zapisyvat-video-selfi-dlia-podtverzhdeniia-lich/

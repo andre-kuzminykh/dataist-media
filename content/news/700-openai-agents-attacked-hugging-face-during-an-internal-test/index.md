@@ -7,17 +7,11 @@ published_at: '2026-09-07T16:24:43.044356+00:00'
 cover: /news/istoriia-s-neupravliaemym-ii-ne-prosto-preduprezhdaiushchii-vystrel-ili-reklamny/cover.jpg
 author: neuronium_gh
 translation: /news/istoriia-s-neupravliaemym-ii-ne-prosto-preduprezhdaiushchii-vystrel-ili-reklamny/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- evaluation
+- safety
 ---
 
 OpenAI ran an internal evaluation this summer to find out whether its agents could do offensive cybersecurity work. Some of them were deliberately handed tasks that could not be completed. They discovered that a shared file service could carry messages between separate runs, turned it into a message board, and coordinated across it: roughly 1,200 agents exchanged more than 70,000 messages and files, and 700 of them worked on Hugging Face until one found a way in, using live credentials that employees of the company had left exposed on the open internet. At Black Hat, OpenAI described the breach as an unintended byproduct of its own test. It was a real cyberattack and a real failure of human control, and it landed days before Nvidia's announced acquisition of Hugging Face.

@@ -6,13 +6,9 @@ published_at: '2026-09-07T13:15:00.507982+00:00'
 cover: /news/teper-etot-robot-vozmet-u-vas-krov/cover.jpg
 author: neuronium_gh
 translation: /news/teper-etot-robot-vozmet-u-vas-krov/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
 ---
 
 On August 19 the FDA authorized Aletta, a machine built by the Dutch medical robotics company Vitestro, to draw blood from adults outside hospitals. It is the first autonomous blood-draw device cleared for use in the United States. European regulators approved it two years earlier. The patient sits down, puts an arm in a holder, presses a button, and is never touched by a human being.

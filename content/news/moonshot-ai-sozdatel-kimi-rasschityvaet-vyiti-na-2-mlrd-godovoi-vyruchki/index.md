@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/11/kimi-maker-moonshot-ai-targets-2-billi
 has_cover: true
 cover_ref: 6953946404065846368
 translation: /news/moonshot-ai-targets-2-billion-a-year-while-giving-its-weights-away/
+robots: max-image-preview:large
+topics:
+- efficiency
+- science
 related:
 - /news/the-guardian-o-kontrole-nad-ii-chelovechestvo-ne-mozhet-otdavat-vyzhivanie-na-ot/
 - /news/protiv-meta-podali-isk-iz-za-dannykh-dlia-obucheniia-ii-i-sistem-raspoznavaniia/

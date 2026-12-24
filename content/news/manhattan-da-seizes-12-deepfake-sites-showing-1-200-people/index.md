@@ -7,11 +7,8 @@ published_at: '2026-09-14T17:09:22.947408+00:00'
 cover: /news/niu-iork-izial-diuzhinu-saitov-s-dipfeikami-znamenitostei/cover.jpg
 author: neuronium_gh
 translation: /news/niu-iork-izial-diuzhinu-saitov-s-dipfeikami-znamenitostei/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 The Manhattan District Attorney's office announced on Monday that it had seized 12 domains used to distribute, publish and sell sexual deepfakes of celebrities. About 1,200 people, the overwhelming majority of them women, were depicted on those sites in sexual images and videos made without their consent: social media creators, actors, activists, athletes, musicians and politicians. The seizure was carried out under New York state criminal procedure law, which means a county prosecutor, not a federal agency, took an entire cluster of sites off the internet.

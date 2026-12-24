@@ -7,13 +7,9 @@ published_at: '2026-09-10T16:08:12.336928+00:00'
 cover: /news/u-claude-fable-5-1-menshe-nesushchikh-konstruktsii-chem-u-predshestvennika/cover.jpg
 author: neuronium_gh
 translation: /news/u-claude-fable-5-1-menshe-nesushchikh-konstruktsii-chem-u-predshestvennika/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
 ---
 
 Claude Fable 5.1 leans on fewer verbal props than the model it replaces, and the gap has been counted. Stock phrasing such as "pivotal" shows up 20% less often per 1,000 words. Hedges like "possibly" and "arguably" are down 36%. Praise and agreement with the user's stated position appear in 1.98% of responses, against 3.17% in the previous version. The share of long content words fell from 42.6% to 38.6%, and abstract nouns dropped by a quarter, from 4.39 per 100 words to 3.28.

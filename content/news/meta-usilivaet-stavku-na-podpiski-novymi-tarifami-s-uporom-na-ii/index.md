@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/15/meta-expands-subscription-push-with-ne
 has_cover: true
 cover_ref: 2767158838028784035
 translation: /news/meta-adds-six-ai-subscription-tiers-up-to-499-a-month/
+robots: max-image-preview:large
+topics:
+- vision
+- business
 related:
 - /news/openai-anthropic-i-google-uzhe-neskolko-nedel-obsuzhdaiut-bezopasnost-ii/
 - /news/kollektivnyi-isk-meta-stroit-universalnuiu-sistemu-raspoznavaniia-lits-na-foto-p/

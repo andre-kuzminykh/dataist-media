@@ -7,11 +7,8 @@ published_at: '2026-09-03T17:37:56.809627+00:00'
 cover: /news/sotni-chelovek-u-kholiruda-potrebovali-priostanovit-bum-data-tsentrov-v-shotland/cover.jpg
 author: neuronium_gh
 translation: /news/sotni-chelovek-u-kholiruda-potrebovali-priostanovit-bum-data-tsentrov-v-shotland/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Hundreds of people gathered at the foot of Arthur's Seat beside Holyrood to demand that the Scottish government pause data centre construction until it produces an environmental impact assessment for the sector and defines what a "green" data centre actually is. Journalists covering it called the rally the largest of the campaign so far. It came after John Swinney's government set out a strategic approach to data centres in its programme for government — requirements covering environmental sustainability, resource use and benefit to local communities — while the First Minister declined to impose a moratorium. At least 20 facilities are already planned, and the number of potential projects may be higher.

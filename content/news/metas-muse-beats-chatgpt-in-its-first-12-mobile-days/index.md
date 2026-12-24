@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/21/metas-muse-is-outpacing-chatgpts-early-mobile-launch/
 author: neuronium
 translation: /news/muse-ot-meta-obgoniaet-chatgpt-na-starte-mobilnogo-prilozheniia/
+robots: max-image-preview:large
 ---
 
 ## The opening numbers

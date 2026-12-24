@@ -7,13 +7,9 @@ published_at: '2026-09-10T14:07:53.094423+00:00'
 cover: /news/mat-v-uzhase-ii-instagram-vyiskivaet-v-sotssetiakh-lichnye-dannye-o-ee-malenkikh/cover.jpg
 author: neuronium_gh
 translation: /news/mat-v-uzhase-ii-instagram-vyiskivaet-v-sotssetiakh-lichnye-dannye-o-ee-malenkikh/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 Meta AI, the assistant built into Instagram, named two young children who were never named in the post it was looking at, then kept going — ages, one daughter's birth weight, a likely school grade, favourite beaches and hiking trails — by joining together years of posts scattered across Meta's platforms, many of them written not by the mother but by grandparents and other relatives. Kalie Robins, the mother, recorded the sequence in an Instagram video that went viral and described it to Futurism. Meta confirmed that its assistant can search a user's own material and publicly available information online, conceded that in this case the search feature "fell short", and said it has already fixed the problem.

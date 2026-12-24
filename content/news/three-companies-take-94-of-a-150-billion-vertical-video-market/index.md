@@ -7,13 +7,9 @@ published_at: '2026-08-31T01:08:02.103985+00:00'
 cover: /news/meta-bytedance-i-youtube-kontroliruiut-94-rynka-vertikalnogo-video-obemom-150-ml/cover.jpg
 author: neuronium_gh
 translation: /news/meta-bytedance-i-youtube-kontroliruiut-94-rynka-vertikalnogo-video-obemom-150-ml/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 Owl & Co published its first report on the vertical video economy this month. The headline figure is $150 billion in revenue outside China in 2026, up 42% in a year. The composition is more interesting than the size. Meta, ByteDance and YouTube take 94% of it. Advertising accounts for $131 billion, user payments for $10 billion and commerce commissions for $9 billion. The micro-drama apps most people picture when they hear "vertical video" — ReelShort and the nearly 2,000 others competing for audiences worldwide and region by region — are worth about $4 billion, under 3% of the market.

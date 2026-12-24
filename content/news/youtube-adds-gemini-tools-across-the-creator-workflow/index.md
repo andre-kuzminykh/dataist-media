@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/youtube-adds-ai-tools-to-creator-studio-with-script-coaching-smart-thumbnails-and-gemini-editing/
 author: neuronium
 translation: /news/youtube-dobavila-v-creator-studio-ii-dlia-stsenariev-umnykh-oblozhek-i-montazha/
+robots: max-image-preview:large
 ---
 
 ## What YouTube is adding

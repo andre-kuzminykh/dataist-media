@@ -10,6 +10,9 @@ source: https://the-decoder.com/sam-altman-calls-for-pacing-ai-development-but-p
 has_cover: true
 cover_ref: 7525770396044931224
 translation: /news/altman-backs-a-slower-ai-race-while-promising-fast-progress/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/mne-nravitsia-moia-bolshaia-zhena-krysa-kto-pishet-personalnye-istorii-s-chat-bo/
 - /news/aktsii-ii-kompanii-padaiut-investorov-trevozhit-prizyv-zamedlit-razrabotku-bizne/

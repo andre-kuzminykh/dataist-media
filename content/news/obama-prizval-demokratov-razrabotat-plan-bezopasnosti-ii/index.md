@@ -10,6 +10,9 @@ source: https://www.theguardian.com/us-news/2026/sep/13/obama-democrats-ai-safet
 has_cover: true
 cover_ref: 7595841855956874545
 translation: /news/obama-presses-democrats-to-write-their-own-ai-safety-plan/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/kongress-rassleduet-vzlom-hugging-face-roem-modelei-openai/
 - /news/elevenlabs-music-v2-5-dostupna-v-prilozhenii-i-cherez-api-est-besplatnyi-i-pro-t/

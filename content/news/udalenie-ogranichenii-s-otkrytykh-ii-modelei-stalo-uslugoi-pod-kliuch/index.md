@@ -10,6 +10,10 @@ source: https://the-decoder.com/stripping-safety-guardrails-from-open-weight-ai-
 has_cover: true
 cover_ref: 7382080609026231595
 translation: /news/abliteration-ai-sells-refusal-free-glm-5-3-with-no-logs-no-id-check/
+robots: max-image-preview:large
+topics:
+- evaluation
+- safety
 related:
 - /news/the-seattle-times-i-newsday-stali-poslednimi-smi-podavshimi-v-sud-na-openai-i-mi/
 - /news/otkliuchit-algoritmy-nedostatochno-tekhnogigantam-nuzhna-obiazannost-zabotitsia/

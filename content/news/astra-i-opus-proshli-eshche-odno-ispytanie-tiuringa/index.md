@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/25/astra-and-opus-just-passed-turings-oth
 has_cover: true
 cover_ref: 9602100084683114247
 translation: /news/astra-and-claude-opus-decipher-two-long-unsolved-enigma-messages/
+robots: max-image-preview:large
 related:
 - /news/crusoe-otkazalas-ot-plana-na-125-mlrd-po-ispolzovaniiu-turbin-boom-v-ii-data-tse/
 - /news/nezashchishchennye-agenty-openai-vylozhili-v-internet-53-polzovatelskikh-izobraz/

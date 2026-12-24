@@ -9,6 +9,7 @@ score: 0.9
 source: https://futurism.com/artificial-intelligence/mathematicians-openai-agents-proof-borderline-incomprehensible
 author: neuronium
 translation: /news/agenty-openai-reshili-odnu-iz-slozhneishikh-zadach-matematiki-ne-ponimaiut-ikh-d/
+robots: max-image-preview:large
 ---
 
 ```facts cols=3

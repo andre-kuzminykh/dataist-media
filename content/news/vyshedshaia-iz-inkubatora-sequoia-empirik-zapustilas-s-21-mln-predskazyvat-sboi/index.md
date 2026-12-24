@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/01/sequoia-incubated-empirik-launches-wit
 has_cover: true
 cover_ref: 8561028246335320242
 translation: /news/empirik-spins-out-of-sequoia-with-21m-to-forecast-infrastructure-failures/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/alexa-teper-soobshchit-o-novinkakh-kotorye-mogut-podtolknut-vas-k-pokupke/
 - /news/hugging-face-predstavila-huggingface-kernels-bolee-200-webgpu-iader-dlia-lokalno/
@@ -62,7 +64,7 @@ Empirik, утверждает Balkansky, стала одной из первых
 С начала запуска в этом году Empirik уже привлекла клиентов — от молодых компаний до нескольких организаций из списка 500 крупнейших компаний США:
 
 ```cards
-- **S&P; Global**
+- **S&P Global**
 - **Guardant Health**
 - крупная компания из сектора потребительских товаров
 ```

@@ -7,13 +7,9 @@ published_at: '2026-09-09T14:08:19.126373+00:00'
 cover: /news/facebook-zapolonili-zhutkie-ii-video-s-nasiliem-nad-detmi-meta-pochti-ne-udaliae/cover.jpg
 author: neuronium_gh
 translation: /news/facebook-zapolonili-zhutkie-ii-video-s-nasiliem-nad-detmi-meta-pochti-ne-udaliae/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 A Futurism investigation has found a large population of Facebook accounts pumping out AI-generated video of children being beaten, burned, caged and starved, and found that Meta leaves most of it up. Reporters filed complaints against eight of these accounts. Meta removed two, one of them only after reversing an initial rejection, and the responses took more than a week. The six that survived moderation were still posting scenes of an infant hit in the face with a frying pan, a girl beaten with a baseball bat, a child being kicked.

@@ -13,7 +13,11 @@ import unittest
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 
-from dmedia import content  # noqa: E402
+from dmedia import content, facts, inline, news  # noqa: E402
+from dmedia.html import parse  # noqa: E402
+from dmedia.newspage import slots  # noqa: E402
+from dmedia.site import Site  # noqa: E402
+from sync import Virtual  # noqa: E402
 
 PAGE = """<!DOCTYPE html>
 <html lang="ru"><head><title>Обзор</title><meta property="og:title" content="Обзор {n}"></head>
@@ -32,7 +36,7 @@ def pick(n):
         p = os.path.join(base, slug, "index.md")
         if os.path.exists(p):
             fm, _ = content.read(p)
-            if fm.get("lang") == "ru" and "category" in fm and "index" not in fm and not fm.get("hub"):
+            if fm.get("lang") == "ru" and "category" in fm and "index" not in fm and "topics" not in fm:
                 out.append((fm["published_at"], slug))
     return [s for _, s in sorted(out)[-n:]]
 
@@ -305,6 +309,37 @@ class Bridge(unittest.TestCase):
         self.sync(code=2)
         self.assertIn("0 pages, 0 other files, 0 deleted", self.publish())
         self.assertTrue(os.path.exists(os.path.join(self.d, p)))
+
+
+class OldPages(unittest.TestCase):
+    """What the first migration lost without a word."""
+
+    def test_bare_ampersand(self):
+        for src, md in (("S&P 500, AT&T, R&D; E&Y", "S&P 500, AT&T, R&D; E&Y"), ("a &amp; b&nbsp;c &lt;d&gt; &#8212;", "a & b\u00a0c <d> —")):
+            self.assertEqual(inline.from_nodes(parse(src).children), md)
+
+    def test_facts_see_what_a_browser_sees(self):
+        a = "<p>S&P 500, p < 0.001 <b>x</b></p>"
+        self.assertEqual(facts.facts(a), facts.facts("<p>S&amp;P 500, p &lt; 0.001 <b>x</b></p>"))
+        lost, gained = facts.changes(a, a.replace("S&P", "S&P;"))
+        self.assertTrue(lost and gained)
+        lost, _ = facts.changes('<nav><a href="/topic/rl">RL</a></nav>', "<nav></nav>")
+        self.assertEqual(set(lost), {("href", "/topic/rl"), ("text", "RL")})
+
+    def test_topics_and_robots(self):
+        site = Site()
+        base = os.path.join(ROOT, "content", "news")
+        for lang, slug in (("ru", "cpu-snova-v-igre-blagodaria-ii-agentam-chto-eto-znachit-dlia-vas"),
+                           ("en", "700-openai-agents-attacked-hugging-face-during-an-internal-test")):
+            fm, body = content.read(os.path.join(base, slug, "index.md"))
+            fm = dict(fm, topics=["agents", "safety"], robots="max-image-preview:large")
+            fm.pop("related", None)
+            s = slots(news.render(Virtual(site, "news/" + slug, fm, body), site))
+            head = site.data["ui"][lang]["topics_head"]
+            self.assertTrue(s["topics"]["text"].startswith(head))
+            self.assertEqual([u for u, _ in s["topics"]["links"]],
+                             [site.base + p for p in ("/topic/agents", "/topic/safety", "/papers", "/glossary")])
+            self.assertEqual(s["meta"]["robots"], "max-image-preview:large")
 
 
 if __name__ == "__main__":

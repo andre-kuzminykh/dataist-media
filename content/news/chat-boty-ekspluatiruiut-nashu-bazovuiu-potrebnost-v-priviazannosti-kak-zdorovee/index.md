@@ -10,6 +10,11 @@ source: https://www.theguardian.com/commentisfree/2026/sep/14/how-to-have-health
 has_cover: true
 cover_ref: 3896205602720984895
 translation: /news/chatbots-monetize-attachment-not-just-attention/
+robots: max-image-preview:large
+topics:
+- memory
+- safety
+- society
 related:
 - /news/slishkom-malo-slishkom-pozdno-kritiki-nedoumevaiut-i-podozrevaiut-liderov-ii-pri/
 - /news/amazon-vnedriaet-ii-podstraivaiushchii-guby-akterov-pod-ozvuchku/

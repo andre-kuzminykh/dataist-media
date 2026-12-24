@@ -10,6 +10,11 @@ source: https://www.bbc.com/news/articles/cp3k4zej318o
 has_cover: true
 cover_ref: 14757394706396892302
 translation: /news/liverpools-20m-robot-lab-bets-on-lab-grown-organs-over-animals/
+robots: max-image-preview:large
+topics:
+- efficiency
+- robotics
+- science
 related:
 - /news/benchmarki-sporiat-o-gpt-6-astra-no-arc-agi-3-sdvigaet-prognoz-sholle-po-agi/
 - /news/gpt-6-astra-pervaia-model-s-kotoroi-openai-gotova-obiavit-eru-agi/

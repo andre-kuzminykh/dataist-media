@@ -7,11 +7,8 @@ published_at: '2026-09-12T19:24:32.359047+00:00'
 cover: /news/kak-sotsseti-vyiavliaiut-i-markiruiut-kontent-sozdannyi-ii/cover.jpg
 author: neuronium_gh
 translation: /news/kak-sotsseti-vyiavliaiut-i-markiruiut-kontent-sozdannyi-ii/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 According to Pangram, LinkedIn accounted for 62% of all the AI-generated content it identified across LinkedIn, X/Twitter, Reddit and Substack — more than the other three platforms put together. The responses now on offer diverge sharply. Meta, TikTok and X/Twitter attach labels to the content. Pinterest gives users a dial to see less of it. LinkedIn has built a button that lets readers tell an author his post looks machine-made, and then leaves the post up.

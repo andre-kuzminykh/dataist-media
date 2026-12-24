@@ -10,6 +10,9 @@ source: https://www.technologyreview.com/2026/09/04/1143452/drone-data-wild-west
 has_cover: true
 cover_ref: 8961101384057823488
 translation: /news/ukraine-opened-its-drone-data-to-more-than-100-companies/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/nvidia-khochet-prevratit-domashniuiu-set-v-mini-tsod-dlia-lokalnogo-ii/
 - /news/za-neappetitnymi-meniu-sozdannymi-ii-problema-odinakovosti/

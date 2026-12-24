@@ -7,13 +7,9 @@ published_at: '2026-09-16T21:09:54.547540+00:00'
 cover: /news/vashington-poka-ne-budet-regulirovat-ii/cover.jpg
 author: neuronium_gh_meta
 translation: /news/vashington-poka-ne-budet-regulirovat-ii/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 The White House drafted a plan to let the leading AI labs police their own frontier development, and the industry killed it anyway. In August, after several technology executives learned what Treasury and the Office of Science and Technology Policy had been sketching, they called President Trump one at a time to object — among them Meta CEO Mark Zuckerberg and David Sacks, the administration's former AI lead. The proposal has been shelved indefinitely, nothing has replaced it, and with no days left on the House calendar before the midterms and no consensus behind any competing bill, there is currently no path to federal AI regulation in the United States.

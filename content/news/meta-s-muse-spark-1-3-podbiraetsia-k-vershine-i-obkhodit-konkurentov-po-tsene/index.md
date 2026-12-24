@@ -10,6 +10,10 @@ source: https://the-decoder.com/meta-closes-in-on-the-top-with-muse-spark-1-3-an
 has_cover: true
 cover_ref: 9241492145991344256
 translation: /news/metas-muse-spark-1-3-leads-one-test-and-only-in-preview/
+robots: max-image-preview:large
+topics:
+- agents
+- efficiency
 related:
 - /news/glava-openai-sem-altman-bum-vychislitelnykh-moshchnostei-neustoichivaia-nelepost/
 - /news/uvlechenie-billa-simmonsa-chatgpt-predaet-tvorcheskii-dukh-ego-saita/

@@ -9,6 +9,9 @@ source: https://www.forbes.com/sites/jonmarkman/2026/08/27/nvidia-strikes-129-bi
 has_cover: true
 cover_ref: 3968580804490180150
 translation: /news/nvidias-reported-12-9-billion-hugging-face-deal-buys-distribution/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

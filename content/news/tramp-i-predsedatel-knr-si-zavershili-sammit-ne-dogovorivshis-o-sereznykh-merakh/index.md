@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/25/trump-xi-ai-arms-race
 has_cover: true
 cover_ref: 5303948749841435401
 translation: /news/trump-and-xi-end-summit-without-meaningful-ai-commitments/
+robots: max-image-preview:large
 related:
 - /news/soosnovateli-anthropic-dobivaiutsia-prava-kontrolirovat-golosovanie-pered-ipo/
 - /news/vory-ugnali-treilery-s-logotipom-nvidia-a-nashli-20-tonn-peska/

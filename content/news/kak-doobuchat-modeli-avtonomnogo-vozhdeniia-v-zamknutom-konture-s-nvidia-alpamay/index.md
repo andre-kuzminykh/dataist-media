@@ -10,6 +10,10 @@ source: https://developer.nvidia.com/blog/how-to-post-train-autonomous-vehicle-m
 has_cover: true
 cover_ref: 16692495155164912699
 translation: /news/nvidia-releases-alpagym-closed-loop-rl-for-driving-policies/
+robots: max-image-preview:large
+topics:
+- rl
+- world-models
 related:
 - /news/kakie-navyki-raboty-s-ii-rabotodateli-deistvitelno-ishchut-v-2026-godu/
 - /news/samyi-modnyi-klub-niu-iorka-ob-umnykh-ochkakh-pronesete-pozhiznennyi-ban/

@@ -9,6 +9,7 @@ score: 0.85
 source: https://futurism.com/advanced-transport/faa-ai-air-traffic-control
 has_cover: true
 cover_ref: 4673774362030068058
+robots: max-image-preview:large
 related:
 - /news/vals-pri-podderzhke-andreessen-horowitz-metit-v-zolotoi-standart-testirovaniia-i/
 - /news/otchet-mit-ii-vedet-studentov-k-kognitivnoi-kapituliatsii/

@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/johnwerner/2026/08/30/ai-and-the-wildlife-e
 has_cover: true
 cover_ref: 15693519832469001460
 translation: /news/2-85-billion-imported-animals-and-an-ai-pitch-for-the-paperwork/
+robots: max-image-preview:large
+topics:
+- safety
+- science
 related:
 - /news/snachala-nemnogo-stranno-robot-pomogaet-provodit-medosmotry-v-nhs/
 - /news/predobucheny-voobrazhat-doobucheny-deistvovat-rastsvet-modelei-mira-i-deistvii/

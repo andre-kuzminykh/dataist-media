@@ -10,6 +10,11 @@ source: https://www.theguardian.com/commentisfree/2026/sep/11/risky-ai-research-
 has_cover: true
 cover_ref: 1085119223491661711
 translation: /news/an-anthropic-resignation-becomes-the-case-for-an-ai-pause-treaty/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- science
 related:
 - /news/kollektivnyi-isk-anthropic-obviniaiut-v-zavyshenii-podpisochnykh-limitov-claude/
 - /news/knizhnoe-soglashenie-anthropic-na-15-mlrd-tonet-v-khaose-avtory-i-izdateli-spori/

@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/chuckbrooks/2026/09/13/humanoid-robots-and-
 has_cover: true
 cover_ref: 876983204983965347
 translation: /news/china-shipped-95-of-humanoid-robots-in-a-13-318-unit-market/
+robots: max-image-preview:large
+topics:
+- reasoning
+- robotics
+- science
 related:
 - /news/superhuman-kupila-podderzhannyi-y-combinator-servis-fathom-na-fone-gonki-za-ii-a/
 - /news/gumanoidnye-roboty-uzhe-na-podkhode-chto-nuzhno-znat-kazhdomu/

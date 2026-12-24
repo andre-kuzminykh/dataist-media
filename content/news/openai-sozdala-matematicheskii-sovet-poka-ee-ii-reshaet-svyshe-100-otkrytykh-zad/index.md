@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/21/openai-forms-math-advisory-group-as-it
 has_cover: true
 cover_ref: 1931695479342297800
 translation: /news/openai-forms-math-council-after-model-solves-more-than-100-problems/
+robots: max-image-preview:large
 related:
 - /news/bristolskie-issledovateli-meditsina-uzhe-umeet-rabotat-s-chernymi-iashchikami-ii/
 - /news/sotni-reisov-vstali-na-vostochnom-poberezhe-vlasti-zapuskaiut-ii-dlia-aviadispet/

@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/labor-union-support-gallup-
 has_cover: true
 cover_ref: 1768588255321151516
 translation: /news/union-approval-hits-71-while-coverage-sits-at-one-in-ten/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/dannye-britanii-ii-mozhet-ukhudshat-perspektivy-vypusknikov-kompiuternykh-nauk/
 - /news/chuvstvuiut-li-chat-boty-ili-dazhe-vidiat-sny-vot-kto-boretsia-za-prava-ii/

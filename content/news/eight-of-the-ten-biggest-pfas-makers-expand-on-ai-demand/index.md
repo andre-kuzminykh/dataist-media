@@ -7,13 +7,9 @@ published_at: '2026-09-14T06:07:54.994811+00:00'
 cover: /news/tsunami-pfas-zapuskaiut-dlia-ii-industrii-preduprezhdaiut-aktivisty/cover.jpg
 author: neuronium_gh
 translation: /news/tsunami-pfas-zapuskaiut-dlia-ii-industrii-preduprezhdaiut-aktivisty/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 All but two of the world's ten largest PFAS producers plan to expand output, and most of them name the same reason: AI. A review by the campaign group ChemSec found expansion plans at plants in Europe, Asia and North America, tied to two uses — cooling the next generation of data centers and manufacturing semiconductors. The plans land while Europe, the UK and several US states are trying to restrict the same class of chemicals, which do not break down in nature and have been detected in the blood of more than 99% of people worldwide.

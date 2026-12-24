@@ -7,17 +7,11 @@ published_at: '2026-09-02T04:07:47.925790+00:00'
 cover: /news/razrabotchik-strategii-britanskogo-pravitelstva-v-sfere-ii-perekhodit-v-anthropi/cover.jpg
 author: neuronium_gh
 translation: /news/razrabotchik-strategii-britanskogo-pravitelstva-v-sfere-ii-perekhodit-v-anthropi/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- business
 ---
 
 Matt Clifford, the 41-year-old British investor who drew up the UK government's AI action plan and then served as Keir Starmer's adviser on AI opportunities, has joined Anthropic as managing director for international affairs, working with governments outside the United States: the UK, Europe, the Asia-Pacific and India. He is keeping two other posts — chair of Aria, the British government-backed Advanced Research and Invention Agency, and chair of Entrepreneurs First, the investment firm he co-founded. Anthropic, the maker of Claude, is preparing to go public at a valuation that could reach $2 trillion (£1.5 trillion).

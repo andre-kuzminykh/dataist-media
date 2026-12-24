@@ -10,6 +10,7 @@ source: https://the-decoder.com/metas-muse-agent-gives-every-user-a-full-cloud-c
 has_cover: true
 cover_ref: 14316521002380164
 translation: /news/meta-gives-every-muse-user-a-cloud-computer/
+robots: max-image-preview:large
 related:
 - /news/glava-nvidia-dzhensen-khuang-on-gotov-zaplatit-za-ii-umami-nashikh-detei/
 - /news/komiki-prevrashchaiut-trevogu-ob-ii-v-shutki-on-tak-khorosh-chto-izmenit-realnos/

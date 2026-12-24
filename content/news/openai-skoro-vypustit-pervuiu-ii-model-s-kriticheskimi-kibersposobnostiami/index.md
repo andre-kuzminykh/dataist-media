@@ -10,6 +10,10 @@ source: https://www.wired.com/story/openai-astra-first-ai-model-with-critical-cy
 has_cover: true
 cover_ref: 5570273851919912298
 translation: /news/openai-will-release-astra-after-rating-its-cyber-skills-critical/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/anthropic-predstavila-novuiu-fable-deshevle-s-menshim-chislom-ogranichenii/
 - /news/kuriruiushchii-voennyi-ii-chinovnik-pentagona-prodal-aktsii-ii-kompanii-na-milli/

@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/18/a-startup-that-builds-other-startups-raised-100m-and-is-all-in-on-physical-ai/
 has_cover: true
 cover_ref: 9204956951242054508
+robots: max-image-preview:large
 related:
 - /news/spor-o-tempakh-razvitiia-ii-vykhodit-v-meinstrim-o-chem-dogovorilis-lidery/
 - /news/kompanii-sozdaiushchie-modeli-mira-khraniat-nemalo-sekretov/

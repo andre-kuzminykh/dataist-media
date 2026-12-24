@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/19/petlibros-new-ai-powered-feeder-is-a-game-changer-for-multi-cat-homes/
 has_cover: true
 cover_ref: 2277053114276932723
+robots: max-image-preview:large
 related:
 - /news/unity-vypustila-plaginy-dlia-claude-code-i-openai-codex-chtoby-ii-agenty-ne-bral/
 - /news/direktor-microsoft-priznal-ii-kradet-kontent-smi-sozdavaia-petliu-gibeli-i-delai/

@@ -7,17 +7,11 @@ published_at: '2026-09-09T10:07:25.788905+00:00'
 cover: /news/sotrudniki-trevozhatsia-chto-ii-zamenit-ikh-dazhe-kogda-ikh-mesta-ne-pod-ugrozoi/cover.jpg
 author: neuronium_gh
 translation: /news/sotrudniki-trevozhatsia-chto-ii-zamenit-ikh-dazhe-kogda-ikh-mesta-ne-pod-ugrozoi/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- business
+- society
 ---
 
 Workers can acquire a fear of being replaced by AI without anything in their own job changing. That is the finding of "Understanding AI anxiety in the workplace: a multi-method study using fear acquisition theory and the technology acceptance model," by Jarosław Grobelny, Mateusz Klakus, Kacper Szymański and Teresa Chirkowska-Smolak, posted to arXiv on 7 July 2026. Across two experiments, the belief that AI operates autonomously was itself a strong threat signal — enough to produce anxiety in people facing no actual risk of losing their post. The effect showed up across companies of different sizes and profiles.

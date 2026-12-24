@@ -7,15 +7,10 @@ published_at: '2026-09-14T18:07:53.779760+00:00'
 cover: /news/berni-sanders-predlagaet-zapretit-sverkhrazumnyi-ii-i-sazhat-razrabotchikov-na-2/cover.jpg
 author: neuronium_gh
 translation: /news/berni-sanders-predlagaet-zapretit-sverkhrazumnyi-ii-i-sazhat-razrabotchikov-na-2/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- safety
 ---
 
 Bernie Sanders wants building superintelligent AI to carry roughly the prison term that building a nuclear weapon illegally carries now. The Ban Artificial Superintelligence Act, which the Vermont senator announced this month, would suspend AI development until a federal regulator establishes safety rules, and would add penalties for getting around them: up to 20 years for a developer who tries to build superintelligence anyway. That is approximately what current law provides for illegal nuclear weapons development.

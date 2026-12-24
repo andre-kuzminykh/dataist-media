@@ -10,6 +10,8 @@ source: https://www.forbes.com/sites/sandycarter/2026/09/05/c-suite-lessons-from
 has_cover: true
 cover_ref: 14811818227256790694
 translation: /news/chatgpt-claude-and-grok-went-down-together-for-five-hours/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/doverie-k-ii-zavoevyvaiut-ili-teriaiut-v-zavisimosti-ot-nedoveriia-k-ego-sozdate/
 - /news/prospekt-ipo-anthropic-proverit-predpolozheniia-na-kotorykh-derzhitsia-bum-ii/

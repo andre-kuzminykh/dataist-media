@@ -10,6 +10,9 @@ source: https://the-decoder.com/openai-developer-claims-astra-boosted-productivi
 has_cover: true
 cover_ref: 9822434682185732096
 translation: /news/openai-developer-says-astra-pulled-plans-forward-six-months/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/zhutko-i-neappetitno-appetit-propadaet-kogda-ii-zapolniaet-meniu/
 - /news/novaia-audiomodel-meta-v-realnom-vremeni-osnova-ii-pomoshchnikov-kotorye-ne-pere/

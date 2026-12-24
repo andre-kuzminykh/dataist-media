@@ -10,6 +10,7 @@ source: https://www.theguardian.com/australia-news/commentisfree/2026/sep/23/how
 has_cover: true
 cover_ref: 6110484006773016909
 translation: /news/toby-walsh-s-five-routes-from-ai-progress-to-human-extinction/
+robots: max-image-preview:large
 related:
 - /news/nik-klegg-mozhet-zarabotat-ps30-mln-na-vykhode-startapa-data-tsentrov-nscale-na/
 - /news/snorkel-ai-utroila-otsenku-do-35-mlrd-na-fone-buma-sprosa-na-dannye-dlia-obuchen/

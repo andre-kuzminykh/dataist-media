@@ -7,13 +7,9 @@ published_at: '2026-09-14T10:07:54.562104+00:00'
 cover: /news/sem-altman-prizval-sbavit-temp-razvitiia-ii-no-poobeshchal-bystryi-progress/cover.jpg
 author: neuronium_gh
 translation: /news/sem-altman-prizval-sbavit-temp-razvitiia-ii-no-poobeshchal-bystryi-progress/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Sam Altman has asked the AI industry to slow down. The OpenAI chief executive said the cost of a more cautious pace of development is worth paying, and that competitive pressure inside the United States must not become a reason for recklessness, or allow AI capabilities to run ahead of their alignment with human goals and of the systems built to monitor them. He promised fast progress anyway. Over the weekend the same position was backed by Anthropic chief executive Dario Amodei, former DeepMind head Demis Hassabis, Microsoft chief executive Satya Nadella and Elon Musk.

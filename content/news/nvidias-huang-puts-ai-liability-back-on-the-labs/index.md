@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/nvidia-ceo-ai-companies-sued-liability
 author: neuronium
 translation: /news/gendirektor-nvidia-ii-kompanii-zasudiat-esli-peredovye-modeli-prodolzhat-tvorit/
+robots: max-image-preview:large
 ---
 
 ## Huang’s liability argument

@@ -9,6 +9,11 @@ source: https://techcrunch.com/2026/08/29/were-not-doing-30-bets-a-year-vijay-pa
 has_cover: true
 cover_ref: 1307455966121501619
 translation: /news/vijay-pande-left-nearly-4-billion-at-a16z-to-make-five-bets-a-year/
+robots: max-image-preview:large
+topics:
+- agents
+- business
+- science
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

@@ -7,13 +7,9 @@ published_at: '2026-09-16T11:09:58.007897+00:00'
 cover: /news/izdatel-mirror-sokratit-220-rabochikh-mest-v-redaktsii-chitateli-perekhodiat-na/cover.jpg
 author: neuronium_gh
 translation: /news/izdatel-mirror-sokratit-220-rabochikh-mest-v-redaktsii-chitateli-perekhodiat-na/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Reach, the British publisher of the Mirror and the Express, is cutting 220 editorial jobs and shutting three online-only brands after traffic from Google to its sites fell 46% year on year. It is creating around 60 new editorial roles at the same time, tied to subscriptions and long-form video, for a net reduction of 160 posts out of an editorial and production staff of 2,494. The company attributed the cuts to a "huge shift" in how audiences find and consume content.

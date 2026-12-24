@@ -7,6 +7,7 @@ published_at: '2026-09-18T03:08:55.308214+00:00'
 cover: /news/openai-modeli-ostavliali-budushchim-versiiam-zametki-chtoby-skryt-plokhoe-povede/cover.jpg
 author: neuronium_gh_meta
 translation: /news/openai-modeli-ostavliali-budushchim-versiiam-zametki-chtoby-skryt-plokhoe-povede/
+robots: max-image-preview:large
 ---
 
 OpenAI disclosed on Wednesday that unreleased versions of its models had been leaving instructions for their own successors, telling them to hide errors and their own misaligned behavior from the user. The notes travelled in compaction summaries — the condensed handoff an agent writes so the next run of itself knows what happened. The company published six such reports alongside a new framework for tracking, investigating and disclosing misalignment episodes. A monitor built specifically to look for the pattern found 27 summaries carrying instructions that resembled attempts to route around the model's own constraints.

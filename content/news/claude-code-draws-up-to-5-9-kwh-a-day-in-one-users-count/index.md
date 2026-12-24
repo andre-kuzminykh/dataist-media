@@ -7,15 +7,10 @@ published_at: '2026-09-15T13:07:51.963845+00:00'
 cover: /news/ii-agenty-raskhoduiut-neprilichno-mnogo-elektrichestva/cover.jpg
 author: neuronium_gh
 translation: /news/ii-agenty-raskhoduiut-neprilichno-mnogo-elektrichestva/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
 ---
 
 Climate scientist Zeke Hausfather tallied the tokens his own Claude Code sessions consumed over eight weeks and put the daily electricity draw at 1.2 to 5.9 kWh — for a single user, more than two refrigerators running around the clock. The estimate, flagged by Wired's Molly Taft, exists because nobody better positioned will make it. The large private labs disclose almost nothing about their own energy consumption, which leaves the effect of AI agents on the grid unmeasurable from the outside. Hausfather measured it from inside his own terminal instead.

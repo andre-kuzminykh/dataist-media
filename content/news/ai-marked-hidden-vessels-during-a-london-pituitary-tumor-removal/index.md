@@ -7,17 +7,11 @@ published_at: '2026-08-31T02:45:51.975423+00:00'
 cover: /news/vrachi-vpervye-proveli-operatsiiu-na-mozge-s-pomoshchiu-ii/cover.jpg
 author: neuronium_gh
 translation: /news/vrachi-vpervye-proveli-operatsiiu-na-mozge-s-pomoshchiu-ii/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- safety
+- society
 ---
 
 Surgeons in London removed a pituitary tumor while an AI system watched the operation live and marked where hidden blood vessels and nerves were most likely to lie. A camera passed through the patient's nose to the base of the skull fed video to the tool, which tracked the surgical instruments in real time and shaded the areas where the tumor could be cut away more safely. The surgeons kept full control of the procedure throughout. The patient, Hibbert, said afterwards that his sight had come back far enough for him to see the whole room clearly.

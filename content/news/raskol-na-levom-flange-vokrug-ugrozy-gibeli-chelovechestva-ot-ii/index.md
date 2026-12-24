@@ -10,6 +10,7 @@ source: https://www.wired.com/story/inside-the-surprising-leftist-split-over-ai-
 has_cover: true
 cover_ref: 4051888584042298805
 translation: /news/bernie-sanders-and-new-york-dsa-split-over-ai-doom-talk/
+robots: max-image-preview:large
 related:
 - /news/napster-vozvrashchaetsia-i-khochet-sozdavat-tsifrovykh-dvoinikov-uchitelei/
 - /news/prizrak-biologicheskogo-oruzhiia-s-pomoshchiu-ii-trevozhnyi-zvonok-dlia-biotekhn/

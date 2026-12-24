@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/ai-chatbots-chatgpt-claude-
 has_cover: true
 cover_ref: 6010983105352532160
 translation: /news/chatgpt-claude-and-grok-go-down-in-the-same-window/
+robots: max-image-preview:large
+topics:
+- vision
+- society
 related:
 - /news/ollie-rasschityvaet-chto-aktsent-na-privatnosti-pomozhet-emu-vyigrat-gonku-ii-po/
 - /news/rubezh-konnektomiki-sostavlena-polnaia-karta-mozga-samtsa-plodovoi-mushki/

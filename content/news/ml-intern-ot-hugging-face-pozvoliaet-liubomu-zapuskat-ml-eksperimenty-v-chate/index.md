@@ -10,6 +10,9 @@ source: https://the-decoder.com/hugging-faces-new-ml-intern-lets-anyone-run-mach
 has_cover: true
 cover_ref: 3156122653355201579
 translation: /news/hugging-faces-ml-intern-ran-a-six-hour-job-for-under-0-50/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/sotrudniki-trevozhatsia-chto-ii-zamenit-ikh-dazhe-kogda-ikh-mesta-ne-pod-ugrozoi/
 - /news/ii-podrugi-dobiraiutsia-do-detei-pora-obsudit-chto-eto-mozhet-znachit-dlia-malch/

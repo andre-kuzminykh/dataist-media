@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/us-federal-register-chinese-ai-qwen-search-interface
 author: neuronium
 translation: /news/federalnyi-reestr-ssha-ulichili-v-ispolzovanii-kitaiskoi-ii-modeli-dlia-poiska-d/
+robots: max-image-preview:large
 ---
 
 ## The model in the search menu

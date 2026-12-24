@@ -10,6 +10,8 @@ source: https://www.wired.com/story/bot-vs-bot-job-interview-ai/
 has_cover: true
 cover_ref: 1452527333174678032
 translation: /news/a-job-seeker-sent-chatgpt-to-his-ai-interview-and-nobody-followed-up/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/polezno-znat-ii-amazon-dlia-pokupok-teper-opredeliaet-moshennicheskoe-li-soobshc/
 - /news/niu-iork-zapretit-uchenikam-gosshkol-polzovatsia-ii-do-starshei-shkoly/

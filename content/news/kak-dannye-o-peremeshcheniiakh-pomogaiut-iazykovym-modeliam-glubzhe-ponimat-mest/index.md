@@ -10,6 +10,8 @@ source: https://research.google/blog/how-mobility-gives-language-models-a-deeper
 has_cover: true
 cover_ref: 11069063811147835753
 translation: /news/googles-me-pois-folds-movement-data-into-place-embeddings/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/realnost-rushit-khaip-vokrug-gumanoidnykh-robotov/
 - /news/vzglianite-na-top-100-zhurnala-time-v-sfere-ii/

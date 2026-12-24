@@ -7,11 +7,8 @@ published_at: '2026-09-09T17:13:10.240999+00:00'
 cover: /news/besxar-stroit-orbitalnuiu-fabriku-poluprovodnikov-raketa-spacex-za-raketoi/cover.jpg
 author: neuronium_gh
 translation: /news/besxar-stroit-orbitalnuiu-fabriku-poluprovodnikov-raketa-spacex-za-raketoi/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Besxar, a startup that wants to make the input materials for advanced semiconductors in the vacuum of space, flew its first two hardware units on a SpaceX Falcon 9 Starlink mission in July. The company says the wafers came back cleaner, with fewer particles on them, than matching samples that never left the ground. Besxar has raised almost $14 million, including a $9 million seed round led by Dauntless Ventures and Overture VC, and plans another two years of test flights before it attempts anything that resembles a factory.

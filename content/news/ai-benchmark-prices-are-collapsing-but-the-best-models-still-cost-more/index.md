@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/ai-performance-costs-are-falling-faster-than-those-of-any-previous-technology/
 author: neuronium
 translation: /news/stoimost-dostizheniia-rezultata-v-ii-padaet-bystree-chem-u-liuboi-prezhnei-tekhn/
+robots: max-image-preview:large
 ---
 
 ## The same score, at 1/725 of the price

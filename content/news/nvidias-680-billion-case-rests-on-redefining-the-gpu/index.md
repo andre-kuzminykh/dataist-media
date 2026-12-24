@@ -7,15 +7,10 @@ published_at: '2026-09-10T22:12:12.443634+00:00'
 cover: /news/dzhensen-khuang-obiasnil-pochemu-nvidia-vyrastet-na-oshelomitelnye-70-v-sleduius/cover.jpg
 author: neuronium_gh
 translation: /news/dzhensen-khuang-obiasnil-pochemu-nvidia-vyrastet-na-oshelomitelnye-70-v-sleduius/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
+- science
 ---
 
 Jensen Huang has a new definition of a GPU: a system that costs $8.5 million, contains 2 million parts, draws 250,000 kilowatts and is stitched together over NVLink. Nvidia ships those by the thousands. The redefinition is the load-bearing part of the forecast he repeated — that Nvidia can grow revenue 70% year over year. Analysts expect the current fiscal year to close near $400 billion, which puts next year around $680 billion. Huang first said the 70% number out loud last month, alongside another record quarter, and he says the company is confident in it.

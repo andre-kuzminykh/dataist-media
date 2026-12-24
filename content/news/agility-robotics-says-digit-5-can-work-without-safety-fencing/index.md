@@ -7,15 +7,10 @@ published_at: '2026-09-15T13:09:12.502864+00:00'
 cover: /news/agility-robotics-novyi-robot-digit-5-mozhet-rabotat-riadom-s-liudmi-bez-ograzhde/cover.jpg
 author: neuronium_gh
 translation: /news/agility-robotics-novyi-robot-digit-5-mozhet-rabotat-riadom-s-liudmi-bez-ograzhde/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- robotics
 ---
 
 Agility Robotics introduced Digit 5, the next version of its humanoid for warehouses and manufacturing plants, and the headline capability is not strength or speed but permission: the company says the robot can work alongside people without safety fencing. Digit 5 detects people using AI and sensors and, according to Agility, stops or steps aside, warning anyone nearby with light and sound signals. First deliveries begin in early 2027, including to the European Union.

@@ -8,6 +8,7 @@ category: ai
 score: 0.8
 source: https://techcrunch.com/2026/09/19/trump-suggests-rebranding-ai-with-a-new-name-says-hes-also-creating-an-ai-force/
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 Donald Trump has proposed replacing “Artificial Intelligence” with one of three grander names—Superior Intelligence, Extreme Intelligence or Supreme Intelligence—and announced plans for an AI force modeled on the Space Force. He also said he would soon appoint an “AI czar.” The proposals arrive as Trump attacks efforts to restrict AI and data centers, while the industry is facing a separate argument over whether its most serious risks are existential or already visible.

@@ -10,6 +10,7 @@ source: https://the-decoder.com/bristol-researchers-say-medicine-already-knows-h
 has_cover: true
 cover_ref: 7515538067953733235
 translation: /news/bristol-researchers-propose-a-safety-label-for-medical-ai/
+robots: max-image-preview:large
 related:
 - /news/sotni-reisov-vstali-na-vostochnom-poberezhe-vlasti-zapuskaiut-ii-dlia-aviadispet/
 - /news/ii-poshliny-i-redkie-mineraly-chego-zhdat-ot-sammita-trampa-i-si-tszinpina/

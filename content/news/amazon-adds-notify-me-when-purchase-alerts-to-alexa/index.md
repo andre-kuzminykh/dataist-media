@@ -7,13 +7,9 @@ published_at: '2026-09-01T16:07:39.996450+00:00'
 cover: /news/alexa-teper-soobshchit-o-novinkakh-kotorye-mogut-podtolknut-vas-k-pokupke/cover.jpg
 author: neuronium_gh
 translation: /news/alexa-teper-soobshchit-o-novinkakh-kotorye-mogut-podtolknut-vas-k-pokupke/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Amazon has given Alexa a new job: spotting the moment that turns a person into a buyer. A feature called Notify me when lets a user register an event worth watching — a new product from a brand they follow, a new season of a show, a tour announcement, a new book from an author they like, a new device from a tech company — and the assistant reports back when it happens. Amazon says it may later create such alerts automatically, or offer them while a customer is browsing products. The mechanic is simple. The change in posture is not: Alexa has stopped waiting to be asked.

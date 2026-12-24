@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/24/nick-clegg-plays-down
 has_cover: true
 cover_ref: 11233597990354937293
 translation: /news/nick-clegg-rejects-godlike-ai-fears-backs-transparency/
+robots: max-image-preview:large
 related:
 - /news/etot-probel-porozhdaet-somneniia-i-nedoverie-ko-vsemu-dzhess-i-morgs-o-politike/
 - /news/eto-ii-o-chem-govorit-glavnoe-oskorblenie-pokoleniia-alfa/

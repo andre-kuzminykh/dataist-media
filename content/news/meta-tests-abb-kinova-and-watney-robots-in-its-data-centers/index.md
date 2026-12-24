@@ -7,15 +7,10 @@ published_at: '2026-09-05T10:09:45.259031+00:00'
 cover: /news/kak-budto-ostavalis-somneniia-meta-poruchaet-robotam-obsluzhivanie-data-tsentrov/cover.jpg
 author: neuronium_gh
 translation: /news/kak-budto-ostavalis-somneniia-meta-poruchaet-robotam-obsluzhivanie-data-tsentrov/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
+- business
 ---
 
 Meta is testing robots to take over the maintenance work inside its data centers, Ars Technica reports. The program is at an early stage: the company is trialling hardware from several robotics firms, among them Kinova, ABB and Watney Robotics. The target is the work that remains once a data center is finished — the small crews that inspect equipment by hand, patrol the halls and carry out maintenance. Those crews are the permanent jobs on the site, and job creation has been one of the main arguments for putting these buildings next to residential neighborhoods.

@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/johnkoetsier/2026/09/08/heres-a-32-million-
 has_cover: true
 cover_ref: 18227988177113248502
 translation: /news/antioch-raises-32m-to-argue-against-figures-1b-data-bet/
+robots: max-image-preview:large
+topics:
+- vision
+- efficiency
+- robotics
 related:
 - /news/karernaia-stabilnost-v-epokhu-ii-predprinimatelstva-i-franchaizinga/
 - /news/openai-ogranichila-khakerskie-vozmozhnosti-astra-tsenu-vzveshivaiut-top-menedzhe/

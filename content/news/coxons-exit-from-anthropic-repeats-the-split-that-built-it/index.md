@@ -7,17 +7,11 @@ published_at: '2026-09-15T14:11:48.028536+00:00'
 cover: /news/pochemu-za-desiat-let-preduprezhdeniia-o-kontse-sveta-ne-zamedlili-gonku-ii/cover.jpg
 author: neuronium_gh
 translation: /news/pochemu-za-desiat-let-preduprezhdeniia-o-kontse-sveta-ne-zamedlili-gonku-ii/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- business
+- society
 ---
 
 On September 9 Jake Coxon, a safety researcher at Anthropic, resigned with a post saying Anthropic and OpenAI are "racing straight toward self-improving superintelligence and betting our lives on it." It went viral, and dozens of staff at Anthropic, OpenAI and other companies said they shared his fears — no previous episode of this kind has drawn as much response from inside the industry. Days later, executives at the leading US AI companies answered Anthropic chief executive Dario Amodei's call to slow down what he termed a reckless approach to building AI. None of the individual moves here is new. That is the part worth examining.

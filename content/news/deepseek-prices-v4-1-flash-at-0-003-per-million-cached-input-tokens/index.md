@@ -7,15 +7,10 @@ published_at: '2026-09-11T00:13:55.418944+00:00'
 cover: /news/deepseek-v4-1-flash-vyshla-0003-za-1-mln-keshirovannykh-vkhodnykh-tokenov-vne-pi/cover.jpg
 author: neuronium_gh
 translation: /news/deepseek-v4-1-flash-vyshla-0003-za-1-mln-keshirovannykh-vkhodnykh-tokenov-vne-pi/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- vision
 ---
 
 DeepSeek released V4.1-Flash last night at a price that makes the rest of the frontier API market look mispriced: $0.003 per million cached input tokens off-peak, against $0.40 for GPT-5.6 Sol and $0.50 for Claude Opus 5. The model is a 552-billion-parameter mixture of experts with built-in image support and a one-million-token context window, and DeepSeek's own table puts it at 74.2 on DeepSWE v1.1, just ahead of Claude Opus 5 at 74.0 and GPT-5.6 Sol at 73.0. For anyone building agents, the first number matters more than the last.

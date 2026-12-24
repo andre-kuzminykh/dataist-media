@@ -10,6 +10,10 @@ source: https://the-decoder.com/ex-deepmind-vp-vinyals-says-ai-self-improvement-
 has_cover: true
 cover_ref: 2061114314791500370
 translation: /news/vinyals-rules-out-an-intelligence-explosion-co-founds-discovery-loop/
+robots: max-image-preview:large
+topics:
+- code
+- science
 related:
 - /news/nscale-dobavila-eks-rukovoditelnitsu-openai-fidzhi-simo-v-sovet-pered-vozmozhnym/
 - /news/ledeniashchie-preduprezhdeniia-deputaty-britanii-prizvali-endi-bernema-zapretit/

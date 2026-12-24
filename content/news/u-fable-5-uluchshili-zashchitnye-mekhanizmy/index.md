@@ -10,6 +10,10 @@ source: https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards
 has_cover: true
 cover_ref: 5528848492583755864
 translation: /news/anthropic-eases-fable-5-biology-blocks-model-switching-down-67/
+robots: max-image-preview:large
+topics:
+- science
+- medicine
 related:
 - /news/kak-otsenivat-universalnye-politiki-robotov-pered-primeneniem-v-realnom-mire/
 - /news/anthropic-priobrela-sdk-konveier-ot-kotorogo-zavisiat-openai-i-gemini/

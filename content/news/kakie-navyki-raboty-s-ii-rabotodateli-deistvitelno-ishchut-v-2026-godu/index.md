@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/bernardmarr/2026/08/31/the-ai-skills-employ
 has_cover: true
 cover_ref: 948336801073015563
 translation: /news/ai-agent-postings-jumped-from-151-to-16-541-in-a-single-year/
+robots: max-image-preview:large
+topics:
+- agents
+- business
+- data
 related:
 - /news/samyi-modnyi-klub-niu-iorka-ob-umnykh-ochkakh-pronesete-pozhiznennyi-ban/
 - /news/ii-i-uravnenie-dikoi-prirody/

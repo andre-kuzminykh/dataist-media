@@ -7,15 +7,10 @@ published_at: '2026-09-04T08:37:44.695878+00:00'
 cover: /news/nvidia-khochet-prevratit-domashniuiu-set-v-mini-tsod-dlia-lokalnogo-ii/cover.jpg
 author: neuronium_gh
 translation: /news/nvidia-khochet-prevratit-domashniuiu-set-v-mini-tsod-dlia-lokalnogo-ii/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- vision
 ---
 
 Nvidia has put out a beta of PAIR, a tool that scans a local network for compatible machines and links them into a single pool for running AI models at home. Devices are discovered automatically, and traffic between them is encrypted with mTLS. The beta runs on Windows, macOS and Linux. The supported hardware is where the announcement gets interesting: GeForce RTX 20-series and newer, RTX Pro workstations, DGX Spark, and Apple silicon machines from the M4 onward.

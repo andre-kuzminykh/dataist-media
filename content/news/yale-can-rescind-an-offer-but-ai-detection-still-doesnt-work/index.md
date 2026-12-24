@@ -7,11 +7,8 @@ published_at: '2026-09-10T17:41:26.999021+00:00'
 cover: /news/kak-otvetstvenno-ispolzovat-ii-pri-postuplenii-v-kolledzh/cover.jpg
 author: neuronium_gh
 translation: /news/kak-otvetstvenno-ispolzovat-ii-pri-postuplenii-v-kolledzh/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Caltech tells applicants to ask a simple question before using AI: could a trusted adult help you with this task? Yale's admissions office is blunter, stating that breaking its AI policy can lead to an admission decision being revoked or a student being expelled. Between the heuristic and the threat sits a number that makes both of them awkward: 84% of high schoolers had used AI by the middle of 2025, and more than 85% of students use it for schoolwork. The rules governing AI in college applications are written school by school, verified by almost nobody, and already being tested by nearly everyone applying.

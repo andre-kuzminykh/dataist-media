@@ -7,17 +7,11 @@ published_at: '2026-09-01T13:37:46.715681+00:00'
 cover: /news/solaris-ot-runway-ii-sistema-generiruiushchaia-interfeisy-programm-v-realnom-vre/cover.jpg
 author: neuronium_gh
 translation: /news/solaris-ot-runway-ii-sistema-generiruiushchaia-interfeisy-programm-v-realnom-vre/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- vision
+- world-models
 ---
 
 Runway has introduced Solaris, a research system that generates a program's interface in real time instead of running one. A language model decides how the screen should change; a world model draws each new frame. Underneath there is no application — no layout, no components, no code. Solaris is built on Gen-4.5, Runway's video model, and continues the direction the company opened with GWM-1. It is not a product. Runway is looking for launch partners and handing out early access through a form.

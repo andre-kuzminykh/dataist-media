@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/anthropic-says-claude-discovered-a-new-enzyme-system-but-crispr-researchers-call-it-routine-genome-mining/
 author: neuronium
 translation: /news/anthropic-claude-nashla-fermentnuiu-sistemu-no-crispr-schitaet-eto-rutinnym-geno/
+robots: max-image-preview:large
 ---
 
 ## What Anthropic reported

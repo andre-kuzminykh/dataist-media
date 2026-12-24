@@ -7,15 +7,10 @@ published_at: '2026-09-06T17:08:37.240036+00:00'
 cover: /news/startap-trevisa-kalanika-atoms-mozhet-vyiti-na-rynok-robotaksi/cover.jpg
 author: neuronium_gh
 translation: /news/startap-trevisa-kalanika-atoms-mozhet-vyiti-na-rynok-robotaksi/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
+- business
 ---
 
 Atoms, the startup Travis Kalanick has kept deliberately vague since raising a large round, is moving toward autonomous vehicles. The Financial Times reports that the company is preparing to expand its headcount and to buy other projects, a combination that could make it a significant player in the autonomous vehicle market. Atoms says robotaxis are only part of the plan. The most concrete part of that plan is an acquisition: Pronto, a startup building autonomous machinery for the mining industry, run by Anthony Levandowski, the former head of Uber's self-driving car unit.

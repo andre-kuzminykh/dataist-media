@@ -10,6 +10,9 @@ source: https://www.wired.com/story/why-china-is-still-the-bogeyman-for-data-cen
 has_cover: true
 cover_ref: 8301423128808147302
 translation: /news/the-china-theory-behind-us-data-center-backlash-runs-on-200-accounts/
+robots: max-image-preview:large
+topics:
+- data
 related:
 - /news/google-dobavila-v-prilozhenie-gemini-generatsiiu-muzyki-s-ii-na-novoi-modeli-lyr/
 - /news/udalenie-ogranichenii-s-otkrytykh-ii-modelei-stalo-uslugoi-pod-kliuch/

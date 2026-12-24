@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/anthropic-is-setting-up-a-biology-lab-where-claude-guides-robots-through-drug-experiments/
 author: neuronium
 translation: /news/anthropic-sozdaet-biolaboratoriiu-gde-claude-upravliaet-robotami-v-eksperimentak/
+robots: max-image-preview:large
 ---
 
 ## What Anthropic is building

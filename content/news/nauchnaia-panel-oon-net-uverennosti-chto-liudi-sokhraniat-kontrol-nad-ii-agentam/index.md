@@ -10,6 +10,7 @@ source: https://the-decoder.com/un-science-panel-says-there-is-no-assurance-huma
 has_cover: true
 cover_ref: 3012016226878934067
 translation: /news/un-ai-panel-says-control-of-ai-agents-is-not-assured/
+robots: max-image-preview:large
 related:
 - /news/priznaki-krizisa-v-flock-sotrudnikam-predlagaiut-vyplaty-za-ukhod/
 - /news/s-tabby-byvshii-bukhgalter-s-pomoshchiu-ii-delaet-bukhgalterov-nenuzhnymi/

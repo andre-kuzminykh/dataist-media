@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.wired.com/story/heres-how-an-ai-slowdown-could-actually-work/
 has_cover: true
 cover_ref: 4438740619010533741
+robots: max-image-preview:large
 related:
 - /news/vse-izvestnye-izdaniia-brown-brothers-media-kompanii-prevrashchaiushchei-kuplenn/
 - /news/anthropic-i-accenture-obediniaiutsia-dlia-nezavisimoi-otsenki-ii-modelei/

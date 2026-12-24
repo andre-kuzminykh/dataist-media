@@ -10,6 +10,7 @@ source: https://www.wired.com/story/a-us-china-ai-hotline-wont-be-ready-for-a-wh
 has_cover: true
 cover_ref: 2534166947066097961
 translation: /news/us-china-ai-hotline-faces-weeks-of-unresolved-bargaining/
+robots: max-image-preview:large
 related:
 - /news/novye-modeli-flash-tts-ot-google-sozdaiut-ii-golosa-s-nulia-po-opisaniiu/
 - /news/obnovlenie-po-prevrashchaet-kholodilniki-s-ii-samsung-v-bespoleznye-kirpichi/

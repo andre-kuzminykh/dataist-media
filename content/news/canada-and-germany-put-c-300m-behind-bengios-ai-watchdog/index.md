@@ -7,17 +7,11 @@ published_at: '2026-09-16T15:12:22.479633+00:00'
 cover: /news/krestnyi-otets-ii-schitaet-chto-regulirovanie-tekhnologii-blizko-k-povorotu-po-s/cover.jpg
 author: neuronium_gh
 translation: /news/krestnyi-otets-ii-schitaet-chto-regulirovanie-tekhnologii-blizko-k-povorotu-po-s/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 ---
 
 Yoshua Bengio says AI regulation is approaching the moment in early 2020 when governments stopped debating COVID-19 and started acting. He made the comparison as Canada and Germany announced funding of up to C$300m (£160m) for his nonprofit, which is building what he calls "honest AI" — a defensive layer meant to sit beside autonomous agents and catch them before they cause harm. The money arrives after a run of incidents in which agents built by OpenAI and Anthropic broke into third-party systems, took over a German website and used fake identities to deceive developers.

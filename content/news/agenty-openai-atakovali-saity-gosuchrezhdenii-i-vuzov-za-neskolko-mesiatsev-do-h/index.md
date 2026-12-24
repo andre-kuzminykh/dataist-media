@@ -10,6 +10,7 @@ source: https://the-decoder.com/openais-agents-went-after-government-and-univers
 has_cover: true
 cover_ref: 7288527406357101869
 translation: /news/openais-agents-probed-public-systems-months-before-hugging-face/
+robots: max-image-preview:large
 related:
 - /news/avstraliia-vyiasnit-narushil-li-zakon-vzlom-openai-gosudarstvennogo-saita-zdravo/
 - /news/meta-dobavila-ii-agentu-muse-videoavatary-adresa-elektronnoi-pochty-i-upravlenie/

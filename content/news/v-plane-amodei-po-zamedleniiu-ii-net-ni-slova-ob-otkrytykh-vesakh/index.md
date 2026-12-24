@@ -10,6 +10,11 @@ source: https://venturebeat.com/technology/amodeis-ai-slowdown-plan-never-says-o
 has_cover: true
 cover_ref: 868670871175899979
 translation: /news/amodeis-plan-to-slow-ai-never-says-the-words-open-weights/
+robots: max-image-preview:large
+topics:
+- evaluation
+- business
+- science
 related:
 - /news/kitai-otvergaet-zapugivanie-ii-a-glava-gosbezopasnosti-preduprezhdaet-ob-ugroze/
 - /news/openai-prizvala-zakonodatelei-britanii-sderzhat-tekhnologii-na-fone-rastushchikh/

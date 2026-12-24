@@ -10,6 +10,7 @@ source: https://the-decoder.com/another-google-deepmind-researcher-quits-says-bu
 has_cover: true
 cover_ref: 3571016769026690609
 translation: /news/google-deepmind-researcher-quits-over-near-term-superintelligence/
+robots: max-image-preview:large
 related:
 - /news/nekotorye-klienty-supabase-otkryli-v-internete-dannye-tysiach-liudei/
 - /news/apelliatsionnyi-sud-razreshil-pentagonu-priznat-anthropic-riskom-dlia-tsepochki/

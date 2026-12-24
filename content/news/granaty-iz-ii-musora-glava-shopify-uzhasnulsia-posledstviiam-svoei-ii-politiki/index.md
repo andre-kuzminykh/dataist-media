@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/shopify-ceo-ai-workplace-staff-horrified-backfire
 has_cover: true
 cover_ref: 5682589030527146715
+robots: max-image-preview:large
 related:
 - /news/voennye-ssha-edva-ne-vziali-kitaiskoe-sudno-na-abordazh-iz-za-galliutsinatsii-ii/
 - /news/departament-iustitsii-tasmanii-nachal-proverku-posle-resheniia-ob-udo-s-ii-i-fik/

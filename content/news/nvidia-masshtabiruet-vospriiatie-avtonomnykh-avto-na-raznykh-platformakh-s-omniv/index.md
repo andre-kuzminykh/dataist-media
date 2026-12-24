@@ -10,6 +10,9 @@ source: https://developer.nvidia.com/blog/scale-av-perception-across-vehicle-pla
 has_cover: true
 cover_ref: 16650753354736321420
 translation: /news/nvidia-re-renders-old-drive-data-for-cameras-a-car-doesnt-have/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/sverkhchelovecheskii-ii-instrument-vyiavliaet-bolezni-serdtsa-menee-chem-za-2-se/
 - /news/kitaiskaia-cxmt-vpervye-vypustila-chipy-hbm3e-sokrashchaia-otstavanie-v-ii-pamia/

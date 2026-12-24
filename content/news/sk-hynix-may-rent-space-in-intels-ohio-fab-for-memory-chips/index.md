@@ -7,15 +7,10 @@ published_at: '2026-09-16T16:15:46.124848+00:00'
 cover: /news/sk-hynix-po-soobshcheniiam-obsuzhdaet-s-intel-proizvodstvo-chipov-pamiati-v-ssha/cover.jpg
 author: neuronium_gh
 translation: /news/sk-hynix-po-soobshcheniiam-obsuzhdaet-s-intel-proizvodstvo-chipov-pamiati-v-ssha/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
+- business
 ---
 
 SK Hynix is reportedly in talks with Intel about manufacturing memory chips in the United States. One scenario under discussion has the South Korean company leasing space inside Intel's planned Ohio fab and producing memory there. Another is a joint venture that could include cloud providers as participants. SK Hynix told TechCrunch on Wednesday that nothing has been approved: it is studying various ways to strengthen its global competitiveness, it said, but there are no concrete plans or agreements, and no decisions have been made on either of the two scenarios described.

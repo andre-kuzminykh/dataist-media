@@ -7,6 +7,7 @@ published_at: '2026-09-17T15:16:37.961386+00:00'
 cover: /news/google-nvidia-i-anthropic-khotiat-chtoby-emerald-ai-nashla-mesto-v-seti-dlia-nov/cover.jpg
 author: neuronium_gh_meta
 translation: /news/google-nvidia-i-anthropic-khotiat-chtoby-emerald-ai-nashla-mesto-v-seti-dlia-nov/
+robots: max-image-preview:large
 ---
 
 Google, Nvidia and Anthropic are behind AEMA, an alliance that wants electricity demand management written into how data centers are planned and built, and the startup at its center, Emerald AI, has just raised $150 million in a Series A led by Energize Capital and DCVC. Emerald AI's software sits between the utility and the data center: when the grid needs load taken off, a site pauses non-critical jobs or moves the computation to another data center that still has headroom. Three of the largest buyers of AI compute are funding a company whose product is making AI compute stop.

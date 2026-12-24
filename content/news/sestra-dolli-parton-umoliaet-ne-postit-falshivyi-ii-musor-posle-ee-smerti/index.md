@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/dolly-parton-sister-slop
 has_cover: true
 cover_ref: 3896232784647632169
 translation: /news/stella-parton-asks-fans-to-stop-posting-ai-tributes-to-dolly-parton/
+robots: max-image-preview:large
+topics:
+- memory
+- vision
+- multimodal
 related:
 - /news/google-cloud-speshit-dognat-konkurentov-v-gonke-za-vnedrenie-ii-sdelka-s-accentu/
 - /news/zaiavlenie-dzhensena-khuanga-ob-agi-biznes-argument-a-ne-ustanovlennyi-fakt/

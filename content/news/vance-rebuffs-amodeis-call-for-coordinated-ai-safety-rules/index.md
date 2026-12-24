@@ -7,6 +7,7 @@ published_at: '2026-09-17T17:09:36.834739+00:00'
 cover: /news/stroite-frankenshteina-ostanovites-dzhei-di-vens-otverg-prizyvy-regulirovat-ii/cover.jpg
 author: neuronium_gh_meta
 translation: /news/stroite-frankenshteina-ostanovites-dzhei-di-vens-otverg-prizyvy-regulirovat-ii/
+robots: max-image-preview:large
 ---
 
 US Vice President JD Vance rejected calls for coordinated international regulation of AI safety risks, telling technology executives that a company building a "Frankenstein" should stop rather than ask Washington to step in. He was answering Dario Amodei, Anthropic's co-founder, who had urged the US government to coordinate control of AI systems, including with China. Vance said he suspects the leaders of AI companies of using risk warnings as a "Trojan horse."

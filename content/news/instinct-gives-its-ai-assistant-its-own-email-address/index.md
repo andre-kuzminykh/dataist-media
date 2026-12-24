@@ -7,13 +7,9 @@ published_at: '2026-09-10T05:10:39.633564+00:00'
 cover: /news/populiarnyi-ii-assistent-instinct-poluchil-sobstvennyi-adres-elektronnoi-pochty/cover.jpg
 author: neuronium_gh
 translation: /news/populiarnyi-ii-assistent-instinct-poluchil-sobstvennyi-adres-elektronnoi-pochty/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
 ---
 
 Instinct, the AI assistant, now comes with an email address of its own. The point is not correspondence. An address is what the assistant needs to register on services, open and hold accounts, and chase companies over unresolved issues without the user logging in for it or handing over credentials. Early users have addresses reserved; everyone else can claim one at mail.instinct.com. According to Shinn, giving the assistant its own address is the first step toward it owning accounts and running them itself.

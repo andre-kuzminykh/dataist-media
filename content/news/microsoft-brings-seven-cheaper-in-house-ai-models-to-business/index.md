@@ -103,7 +103,7 @@ source: "Source: [the-decoder.com](https://the-decoder.com/microsoft-is-replacin
 
 With MAI Licensed Weights, companies will be able to fine-tune MAI models on their own data and run them in their Azure environment. The data and settings will remain with the customer. Microsoft says it will use them to train its own models only with explicit consent.
 
-The company contrasts this offering with open-weight models, arguing that organizations have difficulty verifying their provenance and behavior. Microsoft cites U.S. carrier AT&T; as an example. According to available information, a customized model for analyzing 5G network performance outperformed GPT-6.1 Sol on standard tasks and cost about fifty times less. Microsoft has not announced a launch date or pricing. The offering is expected to arrive “soon” as part of the Frontier Company program; interested companies are invited to contact Microsoft representatives.
+The company contrasts this offering with open-weight models, arguing that organizations have difficulty verifying their provenance and behavior. Microsoft cites U.S. carrier AT&T as an example. According to available information, a customized model for analyzing 5G network performance outperformed GPT-6.1 Sol on standard tasks and cost about fifty times less. Microsoft has not announced a launch date or pricing. The offering is expected to arrive “soon” as part of the Frontier Company program; interested companies are invited to contact Microsoft representatives.
 
 MAI Code 2 and Code 2 Flash are available in GitHub Copilot. Code 2 Flash can also be tested in a limited preview in Foundry. The models are expected to become available on OpenRouter, Vercel, Hermes, Open Code, and Kilo later.
 

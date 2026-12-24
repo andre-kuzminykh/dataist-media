@@ -10,6 +10,9 @@ source: https://the-decoder.com/asml-locks-in-tsmc-samsung-and-intel-while-huawe
 has_cover: true
 cover_ref: 11094842613103720927
 translation: /news/asml-lines-up-tsmc-samsung-and-intel-behind-12-inch-photomasks/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/kto-to-sgeneriroval-polnostiu-falshivuiu-pesniu-eminema-i-ona-zavirusilas-na-you/
 - /news/patagoniia-daet-ii-data-tsentram-vse-nuzhnoe-poka-bez-soprotivleniia/

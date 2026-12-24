@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/24/twenty-minutes-with-the-ceo-of-elevenl
 has_cover: true
 cover_ref: 1809634707011057326
 translation: /news/elevenlabs-reaches-600-million-arr-while-margins-take-a-back-seat/
+robots: max-image-preview:large
 related:
 - /news/prismml-perenosit-svoi-kompaktnye-iazykovye-modeli-na-umnye-ochki-s-chipami-qual/
 - /news/muse-charm-ot-meta-pokhozh-na-tamagochi-no-vpisyvaetsia-v-kuda-bolee-novyi-trend/

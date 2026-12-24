@@ -7,11 +7,8 @@ published_at: '2026-09-16T20:09:45.265638+00:00'
 cover: /news/anthropic-obediniaet-claude-chat-cowork-i-drugie-servisy-v-odnom-produkte/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-obediniaet-claude-chat-cowork-i-drugie-servisy-v-odnom-produkte/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Anthropic is collapsing Claude Chat, Cowork and its other services into a single product. The choice that used to belong to the user — which environment to open for a given piece of work — now belongs to the model: Claude reads the demands of the task and picks the mode itself. The rollout has started with Pro and Max subscribers, with Team and Free to follow. Enterprise administrators get at least 30 days' notice before the change reaches them.

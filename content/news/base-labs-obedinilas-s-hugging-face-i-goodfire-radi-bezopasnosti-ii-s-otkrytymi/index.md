@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/base-labs-launches-an-open-weight-ai-s
 has_cover: true
 cover_ref: 10395783755422971934
 translation: /news/baseten-pitches-open-weight-safety-as-6-000-abliterated-models-pile-up/
+robots: max-image-preview:large
 related:
 - /news/the-spin-robotam-eshche-daleko-do-idealnoi-dusry-no-ii-uzhe-meniaet-kriket/
 - /news/anthropic-predstavila-programmu-life-sciences-verification-program/

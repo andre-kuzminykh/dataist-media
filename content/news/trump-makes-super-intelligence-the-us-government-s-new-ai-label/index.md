@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/donald-trump-un-super-intelligence
 author: neuronium
 translation: /news/tramp-v-oon-ssha-teper-nazyvaiut-ii-sverkhintellektom-vo-vsekh-ofitsialnykh-doku/
+robots: max-image-preview:large
 ---
 
 ## What changed

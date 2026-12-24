@@ -10,6 +10,11 @@ source: https://www.wired.com/story/russian-startup-mostik-ai-models-communicati
 has_cover: true
 cover_ref: 1835711929405233450
 translation: /news/mostik-links-a-753b-and-a-4b-model-without-passing-text/
+robots: max-image-preview:large
+topics:
+- evaluation
+- efficiency
+- science
 related:
 - /news/vlasti-ssha-podderzhali-openai-obuchenie-ii-na-zashchishchennykh-avtorskim-pravo/
 - /news/gemini-3-8-flash-tretia-biudzhetnaia-model-google-za-shest-nedel-a-peredovye-vse/

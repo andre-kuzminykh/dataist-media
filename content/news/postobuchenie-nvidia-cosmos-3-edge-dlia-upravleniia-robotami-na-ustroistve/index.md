@@ -9,6 +9,11 @@ source: https://developer.nvidia.com/blog/post-train-nvidia-cosmos-3-edge-for-on
 has_cover: true
 cover_ref: 14973287108334468148
 translation: /news/nvidias-cosmos-3-edge-scores-22-9-and-never-leaves-the-robot/
+robots: max-image-preview:large
+topics:
+- code
+- reasoning
+- robotics
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

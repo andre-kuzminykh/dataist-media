@@ -8,6 +8,7 @@ category: ai
 score: 0.9
 source: https://venturebeat.com/technology/anthropic-is-killing-off-cowork-and-folding-it-into-claude-launching-claude-docs-and-claude-slides
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 ## What shipped

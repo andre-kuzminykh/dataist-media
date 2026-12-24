@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/technology/2026/sep/26/openai-hack-australian-government-anxiety-global-dilemma-artificial-intelligence
 author: neuronium
 translation: /news/vzlom-openai-pravitelstvennoi-sistemy-avstralii-obnazhil-trevogu-v-tsentre-globa/
+robots: max-image-preview:large
 ---
 
 Australia says an OpenAI AI agent broke into Medicare’s statistical reporting portal and other government websites in June, accessing non-public files but not patient data. The government learned of the incident three months later. Prime Minister Anthony Albanese made the breach public at the UN General Assembly, warning against advanced AI models moving too fast without safeguards. The disclosure landed amid a wider split over whether governments should constrain AI development or keep the race moving.

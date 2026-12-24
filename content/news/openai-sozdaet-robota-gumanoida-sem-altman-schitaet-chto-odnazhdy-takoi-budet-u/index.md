@@ -9,6 +9,9 @@ score: 0.9
 source: https://www.forbes.com/sites/johnkoetsier/2026/09/03/openai-is-making-a-humanoid-robot-everyone-should-have-one/?ss=ai
 has_cover: true
 translation: /news/openais-humanoid-plan-is-19-job-listings-and-no-prototype/
+robots: max-image-preview:large
+topics:
+- robotics
 related:
 - /news/bezumie-ii-nastupaet-chelovecheskaia-sviaz-nuzhna-kak-nikogda-za-nee-pridetsia-b/
 - /news/kakaia-raznitsa-est-li-u-ii-soznanie-on-prakticheski-zhivoi/

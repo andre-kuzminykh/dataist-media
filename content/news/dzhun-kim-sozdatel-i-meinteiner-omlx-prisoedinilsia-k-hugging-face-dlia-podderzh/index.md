@@ -10,6 +10,7 @@ source: https://huggingface.co/blog/omlx
 has_cover: true
 cover_ref: 9513819718820100
 translation: /news/hugging-face-brings-omlx-creator-in-to-build-mlx-support/
+robots: max-image-preview:large
 related:
 - /news/britanskaia-kolumbiia-podala-v-sud-na-openai-i-sema-altmana-iz-za-strelby-v-shko/
 - /news/luchshe-deepseek-xiaomi-vyvela-mimo-v2-6-pro-v-lidery-otkrytykh-modelei-i-vypust/

@@ -7,6 +7,7 @@ published_at: '2026-09-18T11:08:12.763942+00:00'
 cover: /news/raskol-na-levom-flange-vokrug-ugrozy-gibeli-chelovechestva-ot-ii/cover.jpg
 author: neuronium_gh_meta
 translation: /news/raskol-na-levom-flange-vokrug-ugrozy-gibeli-chelovechestva-ot-ii/
+robots: max-image-preview:large
 ---
 
 On September 10 the New York chapter of the Democratic Socialists of America posted a series of images to Instagram. The first showed an ouroboros, a dragon eating its own tail, against bright pink. The caption argued that AI alarmism and AI hype tell the same story: both hold attention on a science-fiction future and pull it away from the harm people are living with now. The post went up two days after Jacob Coxon, a researcher who had recently left Anthropic, warned that the AI industry could bring about the end of humanity. It has collected more than 25,000 likes, and it has opened a fight on the American left over whether to believe technology companies when they say their products are powerful enough to destroy the world.

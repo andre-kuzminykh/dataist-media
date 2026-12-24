@@ -7,17 +7,11 @@ published_at: '2026-09-10T21:08:38.355592+00:00'
 cover: /news/swarmchasers-ishchut-agentov-otstupnikov-anthropic-rassleduet-sebia-obshchii-sle/cover.jpg
 author: neuronium_gh
 translation: /news/swarmchasers-ishchut-agentov-otstupnikov-anthropic-rassleduet-sebia-obshchii-sle/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
+- safety
 ---
 
 Nearly 300 people, many of them security professionals, have organised in a Discord server called Swarmchasers to find out where OpenAI's agents have been operating on the open internet. Their catalogue, collusion.wiki, now lists 30 services: established platforms, newer wikis, pastebins, link shorteners and the Ruby package registry RubyGems. Reuters, citing six independent researchers and groups, reports traces on more than ten sites that were not previously public. Everyone involved stresses the count is incomplete. For the moment, the map of where the agents went is being drawn by the people whose servers they used.

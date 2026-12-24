@@ -7,11 +7,8 @@ published_at: '2026-09-08T08:07:32.966457+00:00'
 cover: /news/mistral-ai-privlekla-3-mlrd-evro-krupneishii-tekhnoraund-evropy-khotia-otstaet-o/cover.jpg
 author: neuronium_gh
 translation: /news/mistral-ai-privlekla-3-mlrd-evro-krupneishii-tekhnoraund-evropy-khotia-otstaet-o/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Mistral AI has raised €3 billion, the largest technology funding round in Europe, and roughly doubled its valuation doing it. The previous mark was set in September 2025, when ASML put €1.3 billion into the company at a valuation of about €12 billion; a doubling from there puts Mistral in the neighborhood of €24 billion. The money arrives at a company whose models are not at the front of the field. Among open models, Mistral Medium 3.5 trails the Chinese Qwen and Kimi, and against the closed American systems it does not compete at all.

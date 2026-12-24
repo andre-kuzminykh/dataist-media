@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/xai-launches-grok-4-7-at-bargain-prices-but-benchmarks-reveal-a-wide-gap-to-claude-and-gpt-6/
 author: neuronium
 translation: /news/xai-predstavila-grok-4-7-po-nizkoi-tsene-no-testy-pokazali-bolshoi-razryv-s-clau/
+robots: max-image-preview:large
 ---
 
 ## What xAI shipped

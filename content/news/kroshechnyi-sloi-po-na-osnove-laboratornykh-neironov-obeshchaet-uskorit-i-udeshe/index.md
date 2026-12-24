@@ -10,6 +10,7 @@ source: https://the-decoder.com/a-tiny-software-layer-from-lab-grown-neurons-pro
 has_cover: true
 cover_ref: 9209728261725881955
 translation: /news/tbc-claims-fivefold-faster-ai-video-with-a-tiny-neural-adapter/
+robots: max-image-preview:large
 related:
 - /news/novyi-ii-agent-meta-muse-mozhet-stat-samym-zhutkim-iz-kogda-libo-vypushchennykh/
 - /news/barbara-matstsolai-khochet-sozdat-novoe-napravlenie-v-robototekhnike/

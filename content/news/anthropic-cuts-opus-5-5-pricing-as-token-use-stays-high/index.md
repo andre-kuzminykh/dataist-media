@@ -9,6 +9,7 @@ score: 0.95
 source: https://the-decoder.com/claude-opus-5-5-matches-fable-5-1-at-40-percent-lower-cost-as-anthropic-promises-to-fix-claudish-writing/
 author: neuronium
 translation: /news/claude-opus-5-5-ne-ustupaet-fable-5-1-deshevle-i-obeshchaet-menshe-klaudovskogo/
+robots: max-image-preview:large
 ---
 
 ## What shipped

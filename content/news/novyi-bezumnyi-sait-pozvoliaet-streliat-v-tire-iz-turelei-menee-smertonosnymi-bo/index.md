@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/website-shoot-gun-turrets-f
 has_cover: true
 cover_ref: 2251349460518664763
 translation: /news/shov-puts-browser-users-behind-12-less-lethal-turrets/
+robots: max-image-preview:large
 related:
 - /news/ii-i-razgovory-s-zhivotnymi-nam-umnee-a-im-chto/
 - /news/novyi-instrument-nashel-vredonos-kotorym-rukovodit-kollektivnyi-razum-ii-bez-liu/

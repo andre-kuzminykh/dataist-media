@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/anthropic-engineer-explains-why-claudes-writing-got-worse-although-the-model-got-smarter/
 author: neuronium
 translation: /news/inzhener-anthropic-obiasnil-pochemu-claude-stal-khuzhe-pisat-khotia-poumnel/
+robots: max-image-preview:large
 ---
 
 ## What Claude learned to write for

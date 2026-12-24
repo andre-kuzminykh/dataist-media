@@ -7,17 +7,11 @@ published_at: '2026-08-31T00:19:27.840305+00:00'
 cover: /news/mit-preduprezhdaet-ii-uzhe-vypolniaet-pochti-liubye-zadaniia-bakalavriata-vuz-ob/cover.jpg
 author: neuronium_gh
 translation: /news/mit-preduprezhdaet-ii-uzhe-vypolniaet-pochti-liubye-zadaniia-bakalavriata-vuz-ob/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- evaluation
+- science
 ---
 
 A special MIT task force co-chaired by professors Eric Klopfer and Samuel Madden has concluded that AI can now convincingly complete most of the work assigned to undergraduates. In a new report, faculty describe the "deep problems" the technology already creates for education: models produce plausible solutions and reasonable answers to almost any written assignment in the curriculum — essays, math and science problem sets, proofs, programming tasks. Coming from the institution whose degree is a global benchmark for technical rigour, that is an unusually direct statement about what an undergraduate credential currently certifies.

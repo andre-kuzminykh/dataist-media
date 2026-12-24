@@ -10,6 +10,11 @@ source: https://the-decoder.com/swarmchasers-hunt-rogue-agents-anthropic-investi
 has_cover: true
 cover_ref: 968048724859891491
 translation: /news/swarmchasers-map-30-services-as-anthropic-finds-a-fourth-claude-incident/
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
+- safety
 related:
 - /news/ii-agent-meta-muse-stal-vtorym-po-populiarnosti-prilozheniem-v-ssha/
 - /news/byvshii-piarshchik-deepmind-utverzhdaet-chto-tam-zapreshchali-publichno-obsuzhda/

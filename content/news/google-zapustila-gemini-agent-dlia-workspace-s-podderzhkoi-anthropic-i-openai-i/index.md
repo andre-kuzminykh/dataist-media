@@ -85,7 +85,7 @@ Google запустила отдельную консоль администра
 
 Google также расширила партнёрство с Salesforce. Gemini для бизнеса получит двусторонние интеграции с Salesforce Data 360, Slack и Tableau. Кроме того, компания объявила о более чем 20 проверенных Google плагинах партнёров с открытым протоколом Model Context Protocol (MCP).
 
-В объявлении о запуске перечислены 25 партнёров: Adobe, Airtable, Atlassian, Box, Datadog, Dun & Bradstreet, GitHub, HubSpot, Linear, Lovable, monday.com, MongoDB, Neo4j, Oracle, Pendo, Quantum Metric, S&P; Global, ServiceNow, Slack, Smartsheet, Stripe, Supermetrics, Workday, Zendesk и ZoomInfo.
+В объявлении о запуске перечислены 25 партнёров: Adobe, Airtable, Atlassian, Box, Datadog, Dun & Bradstreet, GitHub, HubSpot, Linear, Lovable, monday.com, MongoDB, Neo4j, Oracle, Pendo, Quantum Metric, S&P Global, ServiceNow, Slack, Smartsheet, Stripe, Supermetrics, Workday, Zendesk и ZoomInfo.
 
 ## Тарифы и сроки запуска
 

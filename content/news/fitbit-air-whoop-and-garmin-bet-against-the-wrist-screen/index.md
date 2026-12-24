@@ -7,15 +7,10 @@ published_at: '2026-08-31T00:23:56.918248+00:00'
 cover: /news/pochemu-samye-goriachie-novinki-sredi-nosimykh-ustroistv-khotiat-chtoby-ikh-igno/cover.jpg
 author: neuronium_gh
 translation: /news/pochemu-samye-goriachie-novinki-sredi-nosimykh-ustroistv-khotiat-chtoby-ikh-igno/
-hub:
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/topic/devices
-  - Devices and interfaces
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- medicine
+- devices
 ---
 
 Garmin's Cirqa, Google's Fitbit Air, Polar's Loop and Amazfit's Helio Strap now share a category defined by what they remove: the display. They collect health metrics day and night and ask the wearer to look at nothing until the battery runs low; the data waits in an app until there is time for it. Whoop, which has shipped screenless bands since its first full release in 2015, was the category's first notable member and is suddenly surrounded. Bloomberg reports that Apple — whose watch is the device that most reliably demands attention back — is considering a version of its own.

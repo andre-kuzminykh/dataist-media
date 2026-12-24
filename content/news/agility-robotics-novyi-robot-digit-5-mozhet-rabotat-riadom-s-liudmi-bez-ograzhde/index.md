@@ -10,6 +10,10 @@ source: https://the-decoder.com/agility-robotics-says-its-new-digit-5-robot-can-
 has_cover: true
 cover_ref: 1662728982492558111
 translation: /news/agility-robotics-says-digit-5-can-work-without-safety-fencing/
+robots: max-image-preview:large
+topics:
+- safety
+- robotics
 related:
 - /news/ii-agenty-raskhoduiut-neprilichno-mnogo-elektrichestva/
 - /news/novaia-model-rassuzhdeniia-salesforce-i-nvidia-vse-chego-ii-laboratoriiam-stoit/

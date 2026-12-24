@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.technologyreview.com/2026/09/23/1144953/smart-glasses-havoc-india/
 author: neuronium
 translation: /news/umnye-ochki-meta-uzhe-seiut-khaos-v-indii/
+robots: max-image-preview:large
 ---
 
 ## What the glasses make possible

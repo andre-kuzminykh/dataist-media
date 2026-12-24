@@ -10,6 +10,11 @@ source: https://www.technologyreview.com/2026/09/15/1144129/ai-models-need-more-
 has_cover: true
 cover_ref: 5407868858842417456
 translation: /news/openai-foundation-funds-a-hunt-for-dead-biotechs-drug-files/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
+- science
 related:
 - /news/chatgpt-priamo-pytaetsia-ubedit-polzovatelia-chto-tot-neprav-khotia-sam-oshibsia/
 - /news/rannii-sotrudnik-anthropic-i-eks-glava-operatsii-metr-nashli-kak-obuzdat-ii-agen/

@@ -10,6 +10,11 @@ source: https://www.wired.com/story/flock-ai-search-user-interface/
 has_cover: true
 cover_ref: 4269717020108743987
 translation: /news/flocks-ai-blocks-race-searches-but-only-warns-on-political-speech/
+robots: max-image-preview:large
+topics:
+- code
+- vision
+- business
 related:
 - /news/perezhivshaia-detskoe-seksualnoe-nasilie-chatbot-ilona-maska-sozdaval-nezakonnye/
 - /news/anthropic-narashchivaet-infrastrukturu-claude-sdelka-s-lambda-na-35-mlrd/

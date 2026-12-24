@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/25/astra-and-opus-just-passed-turings-other-test/
 author: neuronium
 translation: /news/astra-i-opus-proshli-eshche-odno-ispytanie-tiuringa/
+robots: max-image-preview:large
 ---
 
 ## Astra’s route through the archive

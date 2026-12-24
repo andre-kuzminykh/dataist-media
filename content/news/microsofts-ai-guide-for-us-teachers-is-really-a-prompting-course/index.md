@@ -7,13 +7,9 @@ published_at: '2026-09-10T18:41:05.488673+00:00'
 cover: /news/microsoft-vypustila-obrazovatelnye-rukovodstva-po-ii-dlia-uchitelei/cover.jpg
 author: neuronium_gh
 translation: /news/microsoft-vypustila-obrazovatelnye-rukovodstva-po-ii-dlia-uchitelei/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Microsoft has put out a set of AI resources for American teachers, produced with Cyberlite and aimed squarely at the people who write curricula and are trying to fit the technology into lesson plans. The centerpiece is a video in which Cyberlite's Nina Bual walks through using generative AI for lesson outlines, quizzes and the rest of a teacher's daily paperwork, alongside exercises teachers can run on their own before trying anything in a classroom. The package is less about AI in the abstract than about one skill, prompting, and the limits Bual argues should come attached to it.

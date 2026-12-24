@@ -10,6 +10,10 @@ source: https://the-decoder.com/metas-new-real-time-audio-model-is-the-foundatio
 has_cover: true
 cover_ref: 3014841271162689065
 translation: /news/meta-prices-real-time-transcription-at-3-per-1-000-minutes/
+robots: max-image-preview:large
+topics:
+- efficiency
+- multimodal
 related:
 - /news/chat-boty-sozdali-ekho-kameru-dlia-odnogo-psikhiatriia-reshaet-sushchestvuet-li/
 - /news/ia-otets-troikh-detei-izuchaiushchii-vliianie-ii-chto-roditeliam-nuzhno-znat/

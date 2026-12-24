@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/10/ai-agents-are-flooding-public-services
 has_cover: true
 cover_ref: 877152265617238384
 translation: /news/uk-ombudsman-complaints-more-than-doubled-after-chatgpt-arrived/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/salesforce-enterprise-ai-harness-sviazhet-modeli-agentov-i-zadachi-obshchim-kont/
 - /news/muse-mozhet-pokupat-pisat-pisma-i-torgovatsia-za-polzovatelei-vse-cherez-whatsap/

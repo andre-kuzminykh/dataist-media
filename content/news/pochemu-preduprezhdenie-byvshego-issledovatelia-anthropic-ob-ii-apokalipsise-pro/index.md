@@ -10,6 +10,11 @@ source: https://www.theguardian.com/global/2026/sep/15/ai-doomsday-warning-jacob
 has_cover: true
 cover_ref: 7616063718323002257
 translation: /news/coxons-anthropic-exit-warning-reaches-171-million-views/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- safety
 related:
 - /news/shotlandiia-vvodit-obiazatelnuiu-ekologicheskuiu-otsenku-dlia-novykh-data-tsentr/
 - /news/amazon-zapustila-v-indii-alexa-s-podderzhkoi-khindi/

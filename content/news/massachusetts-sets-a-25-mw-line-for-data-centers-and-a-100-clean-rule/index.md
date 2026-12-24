@@ -7,15 +7,10 @@ published_at: '2026-09-09T22:10:56.872861+00:00'
 cover: /news/massachusets-vvodit-novye-pravila-chistogo-energosnabzheniia-data-tsentrov/cover.jpg
 author: neuronium_gh
 translation: /news/massachusets-vvodit-novye-pravila-chistogo-energosnabzheniia-data-tsentrov/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- society
 ---
 
 Massachusetts Governor Maura Healey has ordered that any data center drawing more than 25 MW at peak supply its own electricity and show that the power meets the state's clean energy requirements. Her office later clarified how strict that is: 100% of a data center's demand must be covered by clean generation. The state's existing clean energy standard asks the industry at large for at least 40% by 2030. Healey also suspended applications for the data center sales tax exemption, a benefit that took effect one month ago. Massachusetts is the third state in three months to put conditions on data center construction.

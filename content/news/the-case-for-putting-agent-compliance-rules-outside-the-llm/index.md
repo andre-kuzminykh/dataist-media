@@ -7,13 +7,9 @@ published_at: '2026-09-13T18:12:14.239191+00:00'
 cover: /news/dolgozhivushchie-ii-agenty-molcha-zabyvaiut-pravila-komplaensa-kontekst-ne-spase/cover.jpg
 author: neuronium_gh
 translation: /news/dolgozhivushchie-ii-agenty-molcha-zabyvaiut-pravila-komplaensa-kontekst-ne-spase/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 An AI agent that runs for weeks can quietly stop obeying the compliance rules it was given on day one, and the CI/CD pipelines and QA cycles enterprises count on will not catch it. That is the argument Ankit Anand, a managing consultant and enterprise data governance architect, makes about agents that carry work across many sessions. His fix is not a larger context window or a better retrieval pipeline. It is to take the rules out of the language model entirely and put them somewhere the model cannot reach.

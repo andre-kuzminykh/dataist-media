@@ -10,6 +10,8 @@ source: https://www.theguardian.com/uk-news/2026/sep/02/uk-datacentres-ai-boom-f
 has_cover: true
 cover_ref: 16208719906851343677
 translation: /news/uk-department-could-not-say-who-uses-its-largest-data-centres/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/zhestkii-isk-ii-ochki-meta-narushili-soglasie-millionov-prokhozhikh/
 - /news/world-labs-predstavila-atlas-edinuiu-ii-model-dlia-generatsii-vosstanovleniia-i/

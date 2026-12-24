@@ -9,6 +9,10 @@ source: https://www.theguardian.com/technology/2026/aug/29/sharp-rise-in-inciden
 has_cover: true
 cover_ref: 2536143628371077029
 translation: /news/uk-funded-register-logged-more-than-1-600-ai-loss-of-control-cases/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

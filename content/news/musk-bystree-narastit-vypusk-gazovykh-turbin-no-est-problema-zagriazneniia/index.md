@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/08/30/musks-faster-path-to-more-gas-turbines
 has_cover: true
 cover_ref: 4830967430381111552
 translation: /news/musk-says-a-spacex-blade-foundry-can-cut-18-months-off-new-turbines/
+robots: max-image-preview:large
+topics:
+- multimodal
+- society
+- medicine
 related:
 - /news/meta-bytedance-i-youtube-kontroliruiut-94-rynka-vertikalnogo-video-obemom-150-ml/
 - /news/samye-strashnye-katastrofy-ii-nagrianut-bez-preduprezhdeniia/

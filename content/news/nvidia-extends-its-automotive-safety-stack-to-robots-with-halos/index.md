@@ -7,17 +7,11 @@ published_at: '2026-08-31T04:11:46.097959+00:00'
 cover: /news/nvidia-halos-dlia-robototekhniki-polnyi-stek-funktsionalnoi-bezopasnosti-fiziche/cover.jpg
 author: neuronium_gh
 translation: /news/nvidia-halos-dlia-robototekhniki-polnyi-stek-funktsionalnoi-bezopasnosti-fiziche/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- safety
+- robotics
 ---
 
 Nvidia has taken the functional safety stack it built for self-driving cars and repackaged it for robots. Halos OS for robotics, running on the IGX Thor compute module, is a full-stack safety system aimed at industrial robots, humanoids and autonomous mobile robots; together the two form the Halos platform. Agility, maker of the Digit humanoid, is the first named adopter, folding IGX Thor and Halos OS into its own human-detection system. The argument underneath is that robotics does not need to build a safety foundation from scratch — it can inherit one written for cars.

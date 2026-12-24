@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/the-faas-plan-to-fix-air-traffic-875-m
 has_cover: true
 cover_ref: 13384473714389884153
 translation: /news/faa-to-spend-875-million-on-ai-air-traffic-system-smart/
+robots: max-image-preview:large
 related:
 - /news/debaty-o-bezopasnosti-ii-o-bezopasnosti-ili-o-kontrole/
 - /news/openai-modeli-ostavliali-budushchim-versiiam-zametki-chtoby-skryt-plokhoe-povede/

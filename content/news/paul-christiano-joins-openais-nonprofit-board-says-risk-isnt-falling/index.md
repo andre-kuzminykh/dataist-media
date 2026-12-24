@@ -7,17 +7,11 @@ published_at: '2026-09-10T13:10:40.087708+00:00'
 cover: /news/openai-ne-dvizhetsia-k-snizheniiu-riska-katastroficheskoi-poteri-kontrolia-chlen/cover.jpg
 author: neuronium_gh
 translation: /news/openai-ne-dvizhetsia-k-snizheniiu-riska-katastroficheskoi-poteri-kontrolia-chlen/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- business
+- society
 ---
 
 Paul Christiano joined the board of OpenAI's nonprofit foundation on Wednesday and used the occasion to say that the organization he now helps govern is not doing enough. Christiano, a technology adviser to the US government who previously ran alignment work at OpenAI, said the rapid acceleration of AI development could soon produce a catastrophic and irreversible loss of control, and that the AI industry as a whole, OpenAI included, is not currently moving to reduce that risk to an acceptable level.

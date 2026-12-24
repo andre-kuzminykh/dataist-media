@@ -7,13 +7,9 @@ published_at: '2026-09-09T10:03:38.428332+00:00'
 cover: /news/ii-podrugi-dobiraiutsia-do-detei-pora-obsudit-chto-eto-mozhet-znachit-dlia-malch/cover.jpg
 author: neuronium_gh
 translation: /news/ii-podrugi-dobiraiutsia-do-detei-pora-obsudit-chto-eto-mozhet-znachit-dlia-malch/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 At least ten commercial AI girlfriend services are a search away from any child with a browser: AI Girlfriends, Candi AI, GirlfriendGPT, GoLove AI, Romantic AI, MAGI AI, Secrets AI, Nectar AI, FlirtCam AI and HeyGF. They flirt, express attachment and remember earlier conversations; on some of them they also take part in explicitly sexualised exchanges and generate adult images. Most say they are for adults. On several, that claim rests entirely on a button asking the user to confirm being over 18. The US Federal Trade Commission has opened an inquiry into AI companion chatbots, examining how the companies make money from engagement and what the products do to children and teenagers.

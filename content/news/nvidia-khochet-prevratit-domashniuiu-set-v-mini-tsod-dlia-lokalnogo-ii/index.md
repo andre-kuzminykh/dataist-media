@@ -10,6 +10,10 @@ source: https://the-decoder.com/nvidia-wants-your-home-network-to-work-like-a-mi
 has_cover: true
 cover_ref: 3071742005681466025
 translation: /news/nvidias-pair-beta-pools-home-gpus-apple-m4-macs-included/
+robots: max-image-preview:large
+topics:
+- agents
+- vision
 related:
 - /news/za-neappetitnymi-meniu-sozdannymi-ii-problema-odinakovosti/
 - /news/crusoe-po-soobshcheniiam-privlekla-3-mlrd-pri-otsenke-v-30-mlrd/

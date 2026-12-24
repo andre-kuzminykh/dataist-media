@@ -10,6 +10,7 @@ source: https://www.theguardian.com/us-news/2026/sep/20/trump-ai-policy-financia
 has_cover: true
 cover_ref: 14827487978297085381
 translation: /news/trumps-ai-push-runs-alongside-a-family-defense-portfolio/
+robots: max-image-preview:large
 related:
 - /news/runway-khochet-prevratit-generatsiiu-video-s-ii-v-upravliaemuiu-transliatsiiu-v/
 - /news/prizyvy-zamedlit-razvitie-ii-opravdanny-no-krakh-puzyria-mozhet-stat-bolee-blizk/

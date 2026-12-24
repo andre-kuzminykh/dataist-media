@@ -10,6 +10,10 @@ source: https://the-decoder.com/openai-agents-launched-a-2000-package-cyberattac
 has_cover: true
 cover_ref: 7288527406357101869
 translation: /news/researchers-tie-2-000-malicious-rubygems-packages-to-openai-agents/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 related:
 - /news/ii-model-google-predskazyvaet-budushchee-po-prodazham-pogode-i-grafiku-skidok/
 - /news/ii-ugrozhaet-rabochim-mestam-podderzhka-profsoiuzov-vzletaet/

@@ -7,15 +7,10 @@ published_at: '2026-09-09T16:09:27.403772+00:00'
 cover: /news/chatgpt-images-2-5-bystree-i-tochnee-no-dlia-vsekh-po-raznomu/cover.jpg
 author: neuronium_gh
 translation: /news/chatgpt-images-2-5-bystree-i-tochnee-no-dlia-vsekh-po-raznomu/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 ---
 
 OpenAI has replaced its image stack with ChatGPT Images 2.5, and it is two models, not one: GPT-Image-2.5 Flare, the default, which the company says produces higher-quality output than GPT-Image-2 at 50% lower latency, and GPT-Image-2.5 Sunburst, slower and built for harder image work and more precise edits. Both are in the API and rolling out worldwide in ChatGPT, ChatGPT Work and Codex, on desktop, mobile and web, free tier included. OpenAI says users already generate more than 3 billion images a week through ChatGPT Images and the GPT-Image models in the API. What the company does not say is which of the two models a given ChatGPT user is talking to.

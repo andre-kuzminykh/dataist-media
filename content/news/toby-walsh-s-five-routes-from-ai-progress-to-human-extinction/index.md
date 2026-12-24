@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/australia-news/commentisfree/2026/sep/23/how-would-ai-actually-kill-all-humans-here-are-the-top-five-most-likely-scenarios
 author: neuronium
 translation: /news/kak-ii-voobshche-mozhet-ubit-vsekh-liudei-piat-samykh-veroiatnykh-stsenariev/
+robots: max-image-preview:large
 ---
 
 ## Five routes to catastrophe

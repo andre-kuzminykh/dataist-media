@@ -9,6 +9,10 @@ source: https://futurism.com/artificial-intelligence/scientist-horrified-vibe-co
 has_cover: true
 cover_ref: 16968208160662169387
 translation: /news/paul-sutter-presented-ai-written-code-that-got-the-boundaries-wrong/
+robots: max-image-preview:large
+topics:
+- science
+- society
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

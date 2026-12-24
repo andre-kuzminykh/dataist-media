@@ -7,13 +7,9 @@ published_at: '2026-09-07T16:31:31.680436+00:00'
 cover: /news/gpt-6-stala-dostupna-v-pesochnitse-openai/cover.jpg
 author: neuronium_gh
 translation: /news/gpt-6-stala-dostupna-v-pesochnitse-openai/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 OpenAI has put GPT-6 Astra into a closed sandbox instead of a general launch, and chose not to open all of its capabilities at once. From Thursday the model goes to security specialists approved for the company's Daybreak program; paid ChatGPT subscribers and API customers are due to follow within a few days. The stated reason is concern that capable new models can be turned on systems and used to get past network defences, and OpenAI says it examined Astra closely for cybersecurity weaknesses first. The release lands while the company sits on a short list of firms the White House appears prepared to trust, under a pre-release review that nobody outside that list has seen.

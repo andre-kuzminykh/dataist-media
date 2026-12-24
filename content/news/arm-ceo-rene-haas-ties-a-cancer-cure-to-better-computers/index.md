@@ -7,15 +7,10 @@ published_at: '2026-09-08T12:09:53.713034+00:00'
 cover: /news/glava-arm-holdings-ii-pomozhet-naiti-lekarstvo-ot-raka-pri-nashei-zhizni/cover.jpg
 author: neuronium_gh
 translation: /news/glava-arm-holdings-ii-pomozhet-naiti-lekarstvo-ot-raka-pri-nashei-zhizni/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- robotics
 ---
 
 Rene Haas, chief executive of Arm Holdings, told the BBC that AI will help find a way to treat cancer within the lifetime of the current generation — something he says people today could not achieve on their own. The task he named is a narrow one: modelling how cancer affects a DNA marker. Haas left the board of the pharmaceutical company AstraZeneca in April, and makes the prediction from the chip side, as head of a company valued at $269 billion (£199 billion).

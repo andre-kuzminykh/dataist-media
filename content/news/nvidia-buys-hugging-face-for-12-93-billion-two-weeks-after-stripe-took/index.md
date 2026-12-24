@@ -7,13 +7,9 @@ published_at: '2026-09-04T21:10:33.020723+00:00'
 cover: /news/nvidia-pokupaet-hugging-face-posle-sdelki-stripe-po-openrouter-chto-delat-razrab/cover.jpg
 author: neuronium_gh
 translation: /news/nvidia-pokupaet-hugging-face-posle-sdelki-stripe-po-openrouter-chto-delat-razrab/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 Nvidia has agreed to buy Hugging Face for $12.93 billion, taking control of the platform where developers find, evaluate and deploy open and open-weight models. The deal lands two weeks after Stripe agreed to acquire OpenRouter, the model gateway that Reuters valued at just over $8 billion. That is roughly $21 billion in a matter of weeks, paid for companies that own no frontier model at all. What they own is position: the layer between the people who build models and the people who run them.

@@ -7,13 +7,9 @@ published_at: '2026-09-01T19:10:26.563623+00:00'
 cover: /news/google-research-kartiruet-globalnye-vybrosy-metana-iz-kosmosa-pri-pomoshchi-glub/cover.jpg
 author: neuronium_gh
 translation: /news/google-research-kartiruet-globalnye-vybrosy-metana-iz-kosmosa-pri-pomoshchi-glub/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Google Research and NASA's Jet Propulsion Laboratory have published MAPL-EMIT in the Proceedings of the National Academy of Sciences: a deep learning system that detects methane plumes worldwide, estimates their signal enhancement, and locates their sources. It reads hyperspectral imagery from EMIT, an instrument on the International Space Station that was built to map the mineral composition of arid regions. Against expert-labeled plumes the model reaches 84% recall with a better signal-to-noise ratio than existing matched-filter enhancement methods. The trained model, the synthetic training data, a global plume database and an inference library have all been released.

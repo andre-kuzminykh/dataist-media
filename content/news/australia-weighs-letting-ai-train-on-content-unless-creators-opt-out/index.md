@@ -7,11 +7,8 @@ published_at: '2026-09-16T00:08:08.020782+00:00'
 cover: /news/leiboristov-obvinili-v-tom-chto-oni-brosaiut-tvortsov-pod-avtobus-oslabliaia-zas/cover.jpg
 author: neuronium_gh
 translation: /news/leiboristov-obvinili-v-tom-chto-oni-brosaiut-tvortsov-pod-avtobus-oslabliaia-zas/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Senator David Pocock presented a document in the Australian Senate on Tuesday that he described as screenshots of government consultation material, titled "AI on Australian Terms". It sets out ways for AI companies to train on Australian content without asking each creator, including an option under which rightsholders would have to "digitally protect" their work to keep it out of training sets. The proposals became known after representatives of OpenAI, the maker of ChatGPT, met Labor ministers. A day before the document surfaced, Labor industry minister Tim Ayres said Australia's future AI rules would "in no way" mean weaker copyright protection.

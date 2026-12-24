@@ -10,6 +10,9 @@ source: https://www.technologyreview.com/2026/09/10/1141421/healthcare-ais-next-
 has_cover: true
 cover_ref: 14938386668872729347
 translation: /news/ensemble-argues-healthcare-ais-moat-is-workflow-data-not-models/
+robots: max-image-preview:large
+topics:
+- medicine
 related:
 - /news/openai-gpt-6-astra-daet-matematikam-peredyshku-tak-zadumano/
 - /news/mat-v-uzhase-ii-instagram-vyiskivaet-v-sotssetiakh-lichnye-dannye-o-ee-malenkikh/

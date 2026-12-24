@@ -10,6 +10,10 @@ source: https://venturebeat.com/technology/deepseek-v4-1-flash-debuts-with-0-003
 has_cover: true
 cover_ref: 16853658803588900755
 translation: /news/deepseek-prices-v4-1-flash-at-0-003-per-million-cached-input-tokens/
+robots: max-image-preview:large
+topics:
+- reasoning
+- vision
 related:
 - /news/openai-khochet-vyiasnit-budet-li-voobshche-zakonnym-zamedlenie-razvitiia-ii-otra/
 - /news/anthropic-raskryla-kampanii-po-distilliatsii-alibaba-moonshot-ai-i-deepseek/

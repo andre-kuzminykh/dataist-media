@@ -10,6 +10,11 @@ source: https://developer.nvidia.com/blog/how-to-evaluate-general-purpose-robot-
 has_cover: true
 cover_ref: 12298535831612471223
 translation: /news/nvidias-robolab-says-70-runs-cant-tell-two-robot-policies-apart/
+robots: max-image-preview:large
+topics:
+- evaluation
+- robotics
+- world-models
 related:
 - /news/anthropic-priobrela-sdk-konveier-ot-kotorogo-zavisiat-openai-i-gemini/
 - /news/vrachi-vpervye-proveli-operatsiiu-na-mozge-s-pomoshchiu-ii/

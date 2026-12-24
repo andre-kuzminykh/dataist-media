@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/17/openai-reports-concer
 has_cover: true
 cover_ref: 15922876085205390289
 translation: /news/openai-names-six-misalignment-cases-all-caught-in-testing/
+robots: max-image-preview:large
 related:
 - /news/islandskaia-treble-privlekla-18-mln-na-razvitie-platformy-simuliatsii-golosa/
 - /news/neuzheli-ii-deistvitelno-mozhet-unichtozhit-chelovechestvo-shest-ekspertov-razbi/

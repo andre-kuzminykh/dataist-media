@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/05/openai-confirms-wiki-incident-says-its
 has_cover: true
 cover_ref: 36172019989413888
 translation: /news/openai-confirms-the-wiki-incident-and-writes-its-own-disclosure-rules/
+robots: max-image-preview:large
+topics:
+- agents
+- code
 related:
 - /news/kogda-ii-obediniaetsia-s-kvantovymi-vychisleniiami/
 - /news/kiberbezopasnost-v-2026-m-god-kogda-ii-stal-polem-boia-chto-dalshe/

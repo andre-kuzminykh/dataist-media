@@ -10,6 +10,7 @@ source: https://www.bbc.com/news/articles/cmwyz83xgn9jo
 has_cover: true
 cover_ref: 11140406391226131683
 translation: /news/folkestone-students-selected-for-2026-global-robotics-contest/
+robots: max-image-preview:large
 related:
 - /news/otkrytyi-envharness-ot-google-ii-agenty-obuchaiutsia-v-sredakh-meniaiushchikhsia/
 - /news/cherez-40-let-v-avstralii-smertei-budet-bolshe-chem-rozhdenii-rost-zamedlitsia/

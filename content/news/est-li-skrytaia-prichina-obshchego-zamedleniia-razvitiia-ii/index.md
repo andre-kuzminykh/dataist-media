@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/secret-reason-ai-slowdown
 has_cover: true
 cover_ref: 13021195789205661310
 translation: /news/why-ai-leaders-are-asking-for-a-slowdown-now/
+robots: max-image-preview:large
 related:
 - /news/novyi-chat-bot-khochet-raskryt-tainy-vetkhikh-drevnegrecheskikh-tekstov/
 - /news/kroshechnyi-sloi-po-na-osnove-laboratornykh-neironov-obeshchaet-uskorit-i-udeshe/

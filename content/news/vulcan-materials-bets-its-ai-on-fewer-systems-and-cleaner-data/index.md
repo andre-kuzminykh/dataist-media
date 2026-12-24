@@ -7,13 +7,9 @@ published_at: '2026-08-31T13:38:08.678366+00:00'
 cover: /news/iznutri-tsifrovoi-transformatsii-vulcan-materials-dannye-i-ii/cover.jpg
 author: neuronium_gh
 translation: /news/iznutri-tsifrovoi-transformatsii-vulcan-materials-dannye-i-ii/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Vulcan Materials booked $7.8 billion in revenue in 2025, runs more than 400 sites across 24 states, and shipped over 220 million tons of aggregates last year. Its AI program is built on the least exciting premise available: that the work worth doing first is cutting the number of systems the company runs and fixing the data inside them. Krzysztof Soltan, chief information officer since 2021, describes the product as something that is probably in almost every building, road and bridge, and in structures made of concrete and asphalt. He describes his own job in similar terms — plumbing that everything else rests on.

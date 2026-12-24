@@ -10,6 +10,8 @@ source: https://the-decoder.com/googles-election-ai-overviews-are-opaque-rely-on
 has_cover: true
 cover_ref: 1307786932630262541
 translation: /news/google-showed-ai-overviews-on-39-1-of-german-election-queries/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/nadbavka-za-chelovecheskoe/
 - /news/pochemu-sdelka-nvidia-po-pokupke-hugging-face-stavka-na-vsiu-ekosistemu-ii/

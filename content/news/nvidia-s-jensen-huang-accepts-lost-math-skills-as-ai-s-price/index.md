@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/health-medicine/nvidia-jensen-huang-children-cognitive-minds-ai-harms
 author: neuronium
 translation: /news/glava-nvidia-dzhensen-khuang-on-gotov-zaplatit-za-ii-umami-nashikh-detei/
+robots: max-image-preview:large
 ---
 
 ## The evidence behind the exchange

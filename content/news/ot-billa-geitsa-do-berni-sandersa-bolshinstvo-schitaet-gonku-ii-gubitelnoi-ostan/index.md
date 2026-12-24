@@ -10,6 +10,9 @@ source: https://www.theguardian.com/commentisfree/2026/sep/01/from-bill-gates-to
 has_cover: true
 cover_ref: 15589547873109609871
 translation: /news/guardian-europe-column-names-asml-as-the-lever-to-halt-ai/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/apple-predstavila-shokiruiushchie-dokazatelstva-protiv-eks-sotrudnika-iz-za-kraz/
 - /news/u-pentagona-poiavilis-sobstvennye-versii-chatgpt-i-grok/

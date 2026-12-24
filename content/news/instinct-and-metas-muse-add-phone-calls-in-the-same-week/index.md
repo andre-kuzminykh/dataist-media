@@ -7,6 +7,7 @@ published_at: '2026-09-17T17:12:35.316231+00:00'
 cover: /news/konkuriruiushchie-ii-agenty-instinct-i-muse-ot-meta-poluchili-vozmozhnost-zvonit/cover.jpg
 author: neuronium_gh_meta
 translation: /news/konkuriruiushchie-ii-agenty-instinct-i-muse-ot-meta-poluchili-vozmozhnost-zvonit/
+robots: max-image-preview:large
 ---
 
 Instinct's assistant can now pick up the phone on a user's behalf — book a restaurant that takes no online reservations, get someone onto a dentist's cancellation list, argue with a cable company about a bill. Meta's Muse added outbound calling to US businesses at the same time. Instinct, based in San Francisco, is reported to be in talks to raise $1 billion at a $10 billion valuation. The capability meant to justify that number was matched by a rival within days of shipping.

@@ -10,6 +10,8 @@ source: https://the-decoder.com/chatgpt-claws-back-web-traffic-share-to-55-5-per
 has_cover: true
 cover_ref: 227875036438016192
 translation: /news/chatgpt-back-to-55-5-of-web-traffic-as-geminis-comeback-fades/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/gpt-6-stala-dostupna-v-pesochnitse-openai/
 - /news/istoriia-s-neupravliaemym-ii-ne-prosto-preduprezhdaiushchii-vystrel-ili-reklamny/

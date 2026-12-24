@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/09/shipt-becomes-the-latest-delivery-app-
 has_cover: true
 cover_ref: 5280872074438339949
 translation: /news/shipt-launches-ask-shipt-the-same-day-as-instacarts-clementine/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/instacart-zapustila-ii-pomoshchnika-dlia-pokupok-produktov-clementine/
 - /news/zakonodateli-obrushilis-na-ii-kompanii-posle-preduprezhdeniia-o-vymiranii-chelov/

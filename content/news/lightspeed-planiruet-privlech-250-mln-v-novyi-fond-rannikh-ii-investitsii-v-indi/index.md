@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/24/lightspeed-targets-250m-for-new-india-
 has_cover: true
 cover_ref: 10328850831730617629
 translation: /news/lightspeed-targets-a-250-million-ai-fund-in-india/
+robots: max-image-preview:large
 related:
 - /news/glava-elevenlabs-o-marzhe-srokakh-ipo-i-priznanii-klientam-oni-govoriat-s-botom/
 - /news/prismml-perenosit-svoi-kompaktnye-iazykovye-modeli-na-umnye-ochki-s-chipami-qual/

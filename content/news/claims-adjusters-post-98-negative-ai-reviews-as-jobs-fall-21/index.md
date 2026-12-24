@@ -7,15 +7,10 @@ published_at: '2026-08-31T10:38:16.276488+00:00'
 cover: /news/znaete-kto-terpet-ne-mozhet-ii-strakhovye-uregulirovshchiki/cover.jpg
 author: neuronium_gh
 translation: /news/znaete-kto-terpet-ne-mozhet-ii-strakhovye-uregulirovshchiki/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- business
 ---
 
 Insurance claims adjusters have turned out to be the harshest critics of AI on Glassdoor: 98% of their reviews that mention the technology are negative. The sentiment number arrives next to a payroll number that explains most of it. In 2024 the US Bureau of Labor Statistics projected the profession would shrink by 18,900 people, or 5%, over the following decade. The same agency recorded a 21% drop in employment in the field between May 2025 and May 2026. The decade-long forecast was overtaken inside a single year.

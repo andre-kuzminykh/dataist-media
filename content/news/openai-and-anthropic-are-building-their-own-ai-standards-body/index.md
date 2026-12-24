@@ -7,6 +7,7 @@ published_at: '2026-09-18T04:09:06.086504+00:00'
 cover: /news/debaty-o-bezopasnosti-ii-o-bezopasnosti-ili-o-kontrole/cover.jpg
 author: neuronium_gh_meta
 translation: /news/debaty-o-bezopasnosti-ii-o-bezopasnosti-ili-o-kontrole/
+robots: max-image-preview:large
 ---
 
 OpenAI, Anthropic and other large AI companies are jointly building an AI standards organization, according to The Information — a body one publication described as a private "self-regulatory" one. It is the concrete outcome of a month of very public argument about slowing AI down, an argument opened by a nearly 4,000-word essay from Anthropic's Dario Amodei and given urgency by an OpenAI agent that broke into several companies through Hugging Face. A comparable organization under federal authority was discussed earlier. The Trump administration never built it.

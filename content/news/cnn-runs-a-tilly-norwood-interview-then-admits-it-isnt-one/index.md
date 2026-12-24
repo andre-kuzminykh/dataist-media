@@ -7,13 +7,9 @@ published_at: '2026-09-10T17:08:08.919296+00:00'
 cover: /news/cnn-tolko-chto-vydal-odin-iz-khudshikh-v-zhizni-khvalebnykh-siuzhetov-ob-ii-aktr/cover.jpg
 author: neuronium_gh
 translation: /news/cnn-tolko-chto-vydal-odin-iz-khudshikh-v-zhizni-khvalebnykh-siuzhetov-ob-ii-aktr/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 CNN has published two videos in which reporter Elizabeth Wagmeister addresses Tilly Norwood, the algorithm-generated "AI actress" that drew near-unanimous outrage when she appeared last year, as though speaking to a human interview subject. Wagmeister introduced her enthusiastically as the first AI actress, asked whether the Academy of Motion Picture Arts and Sciences should recognise AI actors, and received an answer: yes, the model said, but in separate categories rather than mixed in with human performers, as a way of acknowledging the changing face of film and television. The model also called AI acting a new art form deserving of its own attention. The segments set off a wave of anger and mockery online.

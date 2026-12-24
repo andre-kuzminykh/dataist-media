@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.wired.com/story/metas-muse-is-better-at-surveilling-than-helping-me/
 author: neuronium_gh_meta
 translation: /news/muse-ot-meta-luchshe-sledit-za-mnoi-chem-pomogaet/
+robots: max-image-preview:large
 ---
 
 ```figure

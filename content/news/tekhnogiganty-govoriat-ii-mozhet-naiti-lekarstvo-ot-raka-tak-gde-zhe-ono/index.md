@@ -10,6 +10,7 @@ source: https://www.theguardian.com/science/ng-interactive/2026/sep/23/big-tech-
 has_cover: true
 cover_ref: 7776677875827471313
 translation: /news/ai-may-find-cancer-earlier-but-cures-still-need-people/
+robots: max-image-preview:large
 related:
 - /news/ii-modeli-na-osnove-mozga-krys-stali-blizhe-k-realnosti/
 - /news/est-li-skrytaia-prichina-obshchego-zamedleniia-razvitiia-ii/

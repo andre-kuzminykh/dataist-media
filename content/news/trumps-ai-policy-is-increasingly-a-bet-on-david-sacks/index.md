@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/us-news/2026/sep/20/david-sacks-trump-ai-czar
 author: neuronium_gh
 translation: /news/krupneishii-proschet-trampa-kak-odin-sovetnik-napravil-grandioznuiu-paniku-vokru/
+robots: max-image-preview:large
 ---
 
 ## The policy follows the adviser

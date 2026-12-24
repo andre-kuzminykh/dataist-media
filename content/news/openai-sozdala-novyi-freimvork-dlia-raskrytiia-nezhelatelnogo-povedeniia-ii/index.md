@@ -10,6 +10,7 @@ source: https://www.wired.com/story/openai-releases-new-policy-for-reporting-inc
 has_cover: true
 cover_ref: 2562422323145381950
 translation: /news/openai-writes-its-own-rules-for-disclosing-model-misalignment/
+robots: max-image-preview:large
 related:
 - /news/ii-startap-byvshego-glavy-infosys-privlek-eshche-53-mln/
 - /news/vashington-poka-ne-budet-regulirovat-ii/

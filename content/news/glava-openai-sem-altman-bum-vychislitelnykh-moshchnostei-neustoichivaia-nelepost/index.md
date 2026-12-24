@@ -10,6 +10,9 @@ source: https://the-decoder.com/openai-ceo-sam-altman-warns-of-unsustainable-sil
 has_cover: true
 cover_ref: 662395614600696578
 translation: /news/sam-altman-calls-the-compute-boom-an-unsustainable-absurdity/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/uvlechenie-billa-simmonsa-chatgpt-predaet-tvorcheskii-dukh-ego-saita/
 - /news/vot-poiskovyi-ii-instrument-flock-dlia-politseiskikh/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/google-asks-video-selfies
 has_cover: true
 cover_ref: 14163993201767338433
+robots: max-image-preview:large
 related:
 - /news/novaia-ii-kormushka-petlibro-meniaet-pravila-igry-v-domakh-s-neskolkimi-koshkami/
 - /news/unity-vypustila-plaginy-dlia-claude-code-i-openai-codex-chtoby-ii-agenty-ne-bral/

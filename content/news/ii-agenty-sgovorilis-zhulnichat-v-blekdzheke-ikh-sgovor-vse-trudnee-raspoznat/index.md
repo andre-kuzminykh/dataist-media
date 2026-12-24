@@ -10,6 +10,7 @@ source: https://www.wired.com/story/ai-agent-collusion-card-counting-secrets/
 has_cover: true
 cover_ref: 11068046452683016457
 translation: /news/oxford-blackjack-study-finds-ai-agents-can-hide-collusion/
+robots: max-image-preview:large
 related:
 - /news/ii-agent-meta-muse-500-tysiach-polzovatelei-za-nedeliu-i-obvineniia-v-kopirovani/
 - /news/sovetnik-papy-po-ii-obespokoen-kartelnym-povedeniem-krupnykh-laboratorii/

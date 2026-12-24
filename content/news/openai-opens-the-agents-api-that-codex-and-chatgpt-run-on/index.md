@@ -7,15 +7,10 @@ published_at: '2026-09-11T11:07:49.590554+00:00'
 cover: /news/novyi-agents-api-openai-daet-razrabotchikam-osnovu-na-kotoroi-rabotaiut-codex-i/cover.jpg
 author: neuronium_gh
 translation: /news/novyi-agents-api-openai-daet-razrabotchikam-osnovu-na-kotoroi-rabotaiut-codex-i/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
 ---
 
 OpenAI has opened its Agents API, handing outside developers the same foundation that Codex and ChatGPT run on. Agents can execute in sandboxes hosted by OpenAI or in ones provided by partners — Cloudflare, Vercel and Oracle. There is no separate charge for that infrastructure: billing depends only on tokens consumed. The API is built on the open Codex code scaffold and supports MCP, custom functions and built-in tools, web search among them.

@@ -17,7 +17,7 @@ After Jensen Huang returned as Nvidia’s chief executive, the company’s share
 
 ## The market retreats after a rally
 
-By midday in New York, the tech-heavy Nasdaq was down 2.3%, while the broader S&P; 500 had fallen 1.1%. The Dow Jones, by contrast, edged higher. Major European stock markets ended the session slightly lower after rising in line with Wall Street the previous day. Europe has fewer tech companies than the markets in Asia and the US.
+By midday in New York, the tech-heavy Nasdaq was down 2.3%, while the broader S&P 500 had fallen 1.1%. The Dow Jones, by contrast, edged higher. Major European stock markets ended the session slightly lower after rising in line with Wall Street the previous day. Europe has fewer tech companies than the markets in Asia and the US.
 
 Aside from Monday’s rally, shares in companies tied to AI fell sharply throughout November. Investors are concerned about the profitability of these businesses and the enormous sums invested in the sector.
 

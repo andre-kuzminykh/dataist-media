@@ -10,6 +10,9 @@ source: https://the-decoder.com/ai-models-written-reasoning-steps-correspond-to-
 has_cover: true
 cover_ref: 4341392827049849905
 translation: /news/kaist-and-naver-find-reasoning-steps-encoded-in-middle-layers/
+robots: max-image-preview:large
+topics:
+- reasoning
 related:
 - /news/glava-anthropic-amodei-khochet-ogranichit-skorost-ii-poka-samouluchshenie-ne-ope/
 - /news/studenty-kolledzhei-dokhodiat-do-absurda-chtoby-spisyvat-s-ii-i-ne-popastsia/

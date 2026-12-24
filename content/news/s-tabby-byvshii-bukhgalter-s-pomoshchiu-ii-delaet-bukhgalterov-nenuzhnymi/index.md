@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/21/with-tabby-a-former-accountant-is-usin
 has_cover: true
 cover_ref: 11450057141419521072
 translation: /news/tabby-has-5500-users-and-about-100000-in-recurring-revenue/
+robots: max-image-preview:large
 related:
 - /news/postavshchikov-uslug-v-velikobritanii-prizvali-perestat-polagatsia-na-chat-botov/
 - /news/ona-umerla-u-granitsy-san-diego-kamera-nabliudeniia-byla-u-vsekh-na-vidu/

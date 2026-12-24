@@ -10,6 +10,10 @@ source: https://www.wired.com/story/meta-releases-muse-a-personal-ai-agent-with-
 has_cover: true
 cover_ref: 2526974155439577754
 translation: /news/meta-offers-300-000-for-muse-bugs-defers-its-stronger-privacy-mode/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 related:
 - /news/meta-predstavila-ii-agenta-muse-doveriat-li-emu-polzovateli/
 - /news/emili-oberg-ii-fotosemka-provalilas-emu-nikogda-ne-obresti-chelovecheskii-vkus/

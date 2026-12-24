@@ -7,17 +7,11 @@ published_at: '2026-09-01T12:38:24.432228+00:00'
 cover: /news/nadbavka-za-chelovecheskoe/cover.jpg
 author: neuronium_gh
 translation: /news/nadbavka-za-chelovecheskoe/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- vision
+- society
 ---
 
 The argument is now a genre: as AI makes competent work available to anyone in seconds, what becomes scarce is everything a model cannot supply — judgement, taste, lived context, the nerve to make an unpopular call. Four people from unrelated fields were asked to test it: Stephen Cave, who directs a Cambridge research centre on the future of intelligence; Geoff Mulgan, professor of collective intelligence at UCL; Sougwen Chung, who paints alongside robot arms; and Viktoria Modesta, a bionic artist. They broadly agree. They also take the comforting version of the claim apart, and the most damaging evidence comes from one of the four.

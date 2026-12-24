@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/16/ai-companies-collude-
 has_cover: true
 cover_ref: 5984736949989690313
 translation: /news/amodei-asks-for-an-antitrust-carve-out-to-slow-the-ai-race/
+robots: max-image-preview:large
 related:
 - /news/model-openai-vstraivala-prompt-inektsii-v-svoi-zametki-issledovateli-ne-znaiut-p/
 - /news/oshelomliaiushchii-grafik-tokenov-openrouter-spor-o-puzyre-ii-v-odnom-izobrazhen/

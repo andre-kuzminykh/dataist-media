@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.wired.com/story/ai-tariffs-rare-minerals-what-to-expect-from-trumps-upcoming-summit-with-xi-jinping/
 author: neuronium
 translation: /news/ii-poshliny-i-redkie-mineraly-chego-zhdat-ot-sammita-trampa-i-si-tszinpina/
+robots: max-image-preview:large
 ---
 
 ## What is on the table

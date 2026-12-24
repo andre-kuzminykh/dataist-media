@@ -10,6 +10,8 @@ source: https://research.google/blog/glucofm-foundation-model-for-continuous-glu
 has_cover: true
 cover_ref: 13166179649320040114
 translation: /news/glucofm-two-stream-pretraining-lifts-cgm-prediction-by-4-1-points/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/pixel-11-pro-xl-video-boost-nezametno-urezaet-4k60-do-30-kadrov-s/
 - /news/vstraivaite-fizicheskii-ii-v-sushchestvuiushchie-prilozheniia-biblioteki-nvidia/
@@ -177,6 +179,6 @@ GlucoFM извлекала повторно используемые закон�
 
 В работе участвовали Zechen Li, Keerthana Natarajan, Weizhi Zhang, Simon A. Lee, Yuwei Zhang, Maxwell A Xu, Menglian Zhou, Zeinab Esmaeilpour, Flora D. Salim из University of New South Wales, Mark Malhotra, Lindsey Sunden, Shwetak Patel, Yuzhe Yang и Ahmed A. Metwally.
 
-Bobak J. Mortazavi и Ricardo Gutierrez-Osuna из Texas A&M; University предоставили набор данных CGMacros.
+Bobak J. Mortazavi и Ricardo Gutierrez-Osuna из Texas A&M University предоставили набор данных CGMacros.
 
 Два исследования Wear-CGM получили одобрение Advarra: номера IRB Pro00059582 и Pro00069880. Участники письменно согласились на обезличенное вторичное исследование и разработку алгоритмов. Опубликованные наборы данных собирались в соответствии с собственными этическими разрешениями и процедурами получения согласия.

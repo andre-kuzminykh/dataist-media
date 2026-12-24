@@ -10,6 +10,7 @@ source: https://www.wired.com/story/viture-vonder-glasses-are-meant-to-map-your-
 has_cover: true
 cover_ref: 18446462596341104640
 translation: /news/viture-s-299-vonder-glasses-build-a-memory-graph-without-cameras/
+robots: max-image-preview:large
 related:
 - /news/openai-vnutrenniaia-model-za-mesiats-obucheniia-reshila-bolee-100-davnikh-matema/
 - /news/novyi-bezumnyi-sait-pozvoliaet-streliat-v-tire-iz-turelei-menee-smertonosnymi-bo/

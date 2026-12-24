@@ -10,6 +10,7 @@ source: https://the-decoder.com/nvidia-backed-nscale-keeps-its-biggest-customer-
 has_cover: true
 cover_ref: 7234037152097396769
 translation: /news/nscale-ipo-filing-leaves-bytedance-out-of-its-customer-picture/
+robots: max-image-preview:large
 related:
 - /news/youtube-dobavila-v-studio-novye-ii-funktsii-dlia-avtorov/
 - /news/moi-neprostye-otnosheniia-s-ii-chasto-soblazniaiut-poroi-razdrazhaiut-i-vsegda-t/

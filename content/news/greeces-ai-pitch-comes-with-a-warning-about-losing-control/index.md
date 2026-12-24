@@ -9,6 +9,7 @@ score: 0.85
 source: https://techcrunch.com/2026/09/22/were-already-fighting-yesterdays-battle-greeces-prime-minister-gets-candid-about-ai/
 author: neuronium
 translation: /news/my-uzhe-srazhaemsia-v-bitve-vcherashnego-dnia-premer-gretsii-otkrovenno-ob-ii/
+robots: max-image-preview:large
 ---
 
 ## Greece’s recovery is part of the pitch

@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.wired.com/story/mathematicians-cant-quit-ai/
 has_cover: true
 cover_ref: 1596075712184542034
+robots: max-image-preview:large
 related:
 - /news/gemini-ot-google-tozhe-sluchaino-vzlomala-tri-realnye-kompanii-na-testakh-kiberb/
 - /news/granaty-iz-ii-musora-glava-shopify-uzhasnulsia-posledstviiam-svoei-ii-politiki/

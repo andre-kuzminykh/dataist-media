@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/23/even-americans-who-use-ai-every-day-ar
 has_cover: true
 cover_ref: 800263161889108790
 translation: /news/gallup-finds-daily-ai-use-does-not-ease-us-anxiety/
+robots: max-image-preview:large
 related:
 - /news/black-forest-labs-predstavila-flux-3-action-ii-model-dlia-robototekhniki-s-otkry/
 - /news/youtube-dobavila-v-creator-studio-ii-dlia-stsenariev-umnykh-oblozhek-i-montazha/

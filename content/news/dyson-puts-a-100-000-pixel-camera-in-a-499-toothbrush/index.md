@@ -7,13 +7,9 @@ published_at: '2026-09-06T17:10:11.997458+00:00'
 cover: /news/novaia-ii-zubnaia-shchetka-dyson-vedet-videonabliudenie-u-vas-vo-rtu/cover.jpg
 author: neuronium_gh
 translation: /news/novaia-ii-zubnaia-shchetka-dyson-vedet-videonabliudenie-u-vas-vo-rtu/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 Dyson has put a camera inside a toothbrush. The CameraJet carries a macro sensor of 100,000 pixels that reads 28 images a second while you brush, a machine-learning model that finds and highlights the gaps between teeth, and a strobe light to illuminate a closed mouth. The British appliance maker says the result is that you see what your dentist sees. It costs $499, and it connects to Wi-Fi and Bluetooth.

@@ -7,17 +7,11 @@ published_at: '2026-09-11T15:08:03.632854+00:00'
 cover: /news/odna-iz-samykh-iarostnykh-kritikov-ii-schitaet-razgovory-o-kontse-sveta-otvlekai/cover.jpg
 author: neuronium_gh
 translation: /news/odna-iz-samykh-iarostnykh-kritikov-ii-schitaet-razgovory-o-kontse-sveta-otvlekai/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- science
+- society
 ---
 
 Timnit Gebru's argument this week was not that AI extinction fears are wrong. It was that they are useful. In an interview with Lauren Goode, the researcher — hired by Google in 2018 to examine bias in the company's fast-moving AI tools, and gone from it shortly after it refused to publish her paper on the dangers of probabilistic large language models — said the people forecasting the end of the world are pulling attention off the harm the technology industry can cause right now. She made that case in a week when an Anthropic researcher who had previously worked at OpenAI resigned publicly over how both companies handle safety, and another Anthropic technical staffer answered that the company sincerely believes AI could kill everyone, putting the odds at more than 10% over the next decade. The original message carried an exclamation mark.

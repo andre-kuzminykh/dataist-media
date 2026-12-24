@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.microsoft.com/en-us/research/blog/offloaded-inference-for-real-world-physical-ai-robotics/
 author: neuronium
 translation: /news/perenos-inferensa-dlia-fizicheskikh-ii-robotov-v-realnom-mire/
+robots: max-image-preview:large
 ---
 
 ## Why move compute

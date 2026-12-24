@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/25/anthropics-founders-seek-voting-contro
 has_cover: true
 cover_ref: 1671736177354926244
 translation: /news/anthropic-founders-seek-shared-voting-control-ahead-of-an-ipo/
+robots: max-image-preview:large
 related:
 - /news/vory-ugnali-treilery-s-logotipom-nvidia-a-nashli-20-tonn-peska/
 - /news/meta-otkryla-rannii-dostup-k-novym-funktsiiam-muse/

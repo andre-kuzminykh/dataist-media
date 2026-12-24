@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/sandycarter/2026/09/08/openai-fenced-astras
 has_cover: true
 cover_ref: 8090870989921899721
 translation: /news/openai-ships-gpt-6-astra-with-the-hacking-capped-and-the-meter-running/
+robots: max-image-preview:large
+topics:
+- agents
+- efficiency
+- safety
 related:
 - /news/raskryty-mnogochislennye-grani-psikhologicheskogo-doveriia-k-ii/
 - /news/chrome-teper-vypuskaet-obnovleniia-raz-v-dve-nedeli-ii-meniaet-podkhod-k-bezopas/

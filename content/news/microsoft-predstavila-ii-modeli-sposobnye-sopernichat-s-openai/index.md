@@ -10,6 +10,9 @@ source: https://venturebeat.com/technology/microsoft-launches-3-new-ai-models-in
 has_cover: true
 cover_ref: 10823041673180951307
 translation: /news/microsofts-mai-models-run-on-half-the-gpus-and-undercut-aws-on-price/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/moia-pervaia-istoriia-dlia-venturebeat-vudstok-ii-posledniaia-nvidia-pokupaet-hu/
 - /news/meta-muse-spark-1-3-peredovoi-uroven-no-luchshaia-versiia-poka-nedostupna-razrab/

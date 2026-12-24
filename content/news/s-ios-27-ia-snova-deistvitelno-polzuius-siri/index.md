@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/14/with-ios-27-im-actually-using-siri-aga
 has_cover: true
 cover_ref: 1094226427137318741
 translation: /news/apple-ships-its-delayed-siri-running-on-googles-gemini-models/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/niu-iork-izial-diuzhinu-saitov-s-dipfeikami-znamenitostei/
 - /news/anthropic-metit-na-nasdaq-vtoroi-pribylnyi-kvartal-kozyr-dlia-investorov-pered-m/

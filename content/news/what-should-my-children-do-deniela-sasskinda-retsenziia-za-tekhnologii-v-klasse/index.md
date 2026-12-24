@@ -10,6 +10,9 @@ source: https://www.theguardian.com/books/2026/sep/09/what-should-my-children-do
 has_cover: true
 cover_ref: 5065364083026021805
 translation: /news/daniel-susskinds-ai-parenting-book-leans-on-a-1979-calculator-report/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/ii-shkola-podkliuchaet-detei-k-kardiomonitoru-pered-klassom-poka-zvuchit-kritika/
 - /news/cognition-otsenili-v-48-mlrd-investory-ne-zhdut-odnogo-pobeditelia-v-ii-razrabot/

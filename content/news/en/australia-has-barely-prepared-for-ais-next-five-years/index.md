@@ -8,6 +8,7 @@ category: ai
 score: 0.8
 source: https://www.theguardian.com/commentisfree/2026/sep/20/australia-has-done-precious-little-to-prepare-for-the-dangers-of-ai-where-is-brilliant-leadership-when-you-need-it
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 The existential risk from AI has been discussed for years. It lands differently now that the technology is becoming a mass-market tool: three Anthropic researchers have predicted that AI could “kill everyone” within the next decade.
@@ -48,7 +49,7 @@ Canadian Prime Minister Mark Carney has called for closer alliances among middle
 
 In Washington this week, US President Donald Trump will meet Chinese President Xi Jinping. Trump says the United States is ahead of China in AI and wants to stay there: in his words, whoever wins AI wins everything.
 
-The economic stakes are concentrated too. More than 30% of the Standard and Poor’s 500 index is held by several technology companies, with Nvidia alone accounting for 8% of the S&P.; OpenAI and Anthropic are preparing to list on Nasdaq.
+The economic stakes are concentrated too. More than 30% of the Standard and Poor’s 500 index is held by several technology companies, with Nvidia alone accounting for 8% of the S&P. OpenAI and Anthropic are preparing to list on Nasdaq.
 
 The more troubling feature of this landscape is not that Australia lacks a perfect AI policy. No country has one. It is that the country appears to be approaching a system-wide risk with the tempo of an ordinary regulatory exercise, even as other powers treat AI as a strategic contest and companies prepare to enter public markets.
 

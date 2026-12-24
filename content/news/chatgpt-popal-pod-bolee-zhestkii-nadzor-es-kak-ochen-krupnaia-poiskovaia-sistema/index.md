@@ -10,6 +10,8 @@ source: https://the-decoder.com/chatgpt-now-faces-stricter-eu-oversight-as-a-ver
 has_cover: true
 cover_ref: 1246426939966754323
 translation: /news/eu-designates-chatgpt-a-very-large-search-engine-under-the-dsa/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/iznutri-tsifrovoi-transformatsii-vulcan-materials-dannye-i-ii/
 - /news/ii-spam-s-vaifu-zakhvatil-profili-legendarnykh-dzhazovykh-muzykantov-v-spotify-i/

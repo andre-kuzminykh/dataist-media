@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/16/former-infosys-chiefs-ai-startup-adds-
 has_cover: true
 cover_ref: 3901867915002276971
 translation: /news/vishal-sikkas-hang-ten-raises-53m-against-the-integrators/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/vashington-poka-ne-budet-regulirovat-ii/
 - /news/apple-po-soobshcheniiam-razrabatyvaet-korporativnyi-ii-server-na-sobstvennykh-ch/

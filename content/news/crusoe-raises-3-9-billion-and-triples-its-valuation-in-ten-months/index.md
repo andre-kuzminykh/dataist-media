@@ -7,6 +7,7 @@ published_at: '2026-09-18T00:10:53.382479+00:00'
 cover: /news/crusoe-privlekla-39-mlrd-na-ogromnye-data-tsentry-i-malye-modulnye-fabriki-ii/cover.jpg
 author: neuronium_gh_meta
 translation: /news/crusoe-privlekla-39-mlrd-na-ogromnye-data-tsentry-i-malye-modulnye-fabriki-ii/
+robots: max-image-preview:large
 ---
 
 Crusoe has raised $3.9 billion in a Series F at a $30.9 billion valuation, ten months after raising $1.38 billion at $10 billion. The eight-year-old company will put the money into projects already running, including the large Abilene, Texas site that OpenAI uses, and into small modular "AI factories" that travel by truck and connect to heavy power almost anywhere. It also added three directors: Cloudflare finance chief Thomas Seifert, Primary Digital Infrastructure partner and chief investment officer Bill Stein, and Redwood Materials founder and CEO JB Straubel, who also sits on Tesla's board.

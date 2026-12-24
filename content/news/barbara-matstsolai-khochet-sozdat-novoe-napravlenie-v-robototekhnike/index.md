@@ -10,6 +10,7 @@ source: https://spectrum.ieee.org/sustainability-robotics-barbara-mazzolai
 has_cover: true
 cover_ref: 7309732972701168689
 translation: /news/barbara-mazzolai-wants-robotics-to-account-for-its-footprint/
+robots: max-image-preview:large
 related:
 - /news/u-kazhdogo-naidetsia-prichina-ne-liubit-stroitelstvo-data-tsentrov/
 - /news/ochki-vonder-ot-viture-prizvany-sostavit-kartu-vashego-soznaniia/

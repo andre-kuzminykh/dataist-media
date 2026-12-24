@@ -10,6 +10,7 @@ source: https://venturebeat.com/technology/openai-releases-gpt-6-sol-and-luna-mo
 has_cover: true
 cover_ref: 6438275808295729419
 translation: /news/openai-prices-gpt-6-sol-and-luna-for-an-agentic-split/
+robots: max-image-preview:large
 related:
 - /news/tramp-posle-pervoi-lichnoi-vstrechi-otnosheniia-s-bernkhemom-luchshe-chem-so-sta/
 - /news/gpt-6-sol-i-luna-ot-openai-vdvoe-deshevle-no-pochti-ne-pribavili-v-proizvoditeln/

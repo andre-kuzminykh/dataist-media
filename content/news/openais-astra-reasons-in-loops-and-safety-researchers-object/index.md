@@ -7,15 +7,10 @@ published_at: '2026-09-02T20:37:52.030609+00:00'
 cover: /news/novaia-tekhnika-rassuzhdeniia-openai-vstrevozhila-ekspertov-po-bezopasnosti-ii/cover.jpg
 author: neuronium_gh
 translation: /news/novaia-tekhnika-rassuzhdeniia-openai-vstrevozhila-ekspertov-po-bezopasnosti-ii/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- safety
 ---
 
 OpenAI has built a technique known as opaque recursion into Astra: instead of writing out its steps, the model runs a single query through a loop several times, leaving fewer readable traces and largely bypassing the chain-of-thought record that safety teams depend on. Buck Shlegeris, CEO of Redwood, wrote that he is extremely concerned about it. Ryan Greenblatt, chief scientist at Redwood Research, said opaque reasoning can scale considerably faster than ordinary chain of thought, and that the whole reasoning process could end up outside visible channels. OpenAI says the technique's use in Astra is limited and the model's reasoning should stay legible to observers.

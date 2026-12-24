@@ -7,17 +7,11 @@ published_at: '2026-09-07T20:10:42.590259+00:00'
 cover: /news/neprozrachnaia-rekurrentnost-i-drugie-terminy-ii-kotorye-vam-stoit-znat/cover.jpg
 author: neuronium_gh
 translation: /news/neprozrachnaia-rekurrentnost-i-drugie-terminy-ii-kotorye-vam-stoit-znat/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
+- memory
 ---
 
 The working vocabulary of AI gained a new center of gravity this year, and it is not a capability. OpenAI's Astra, released in September 2026, is known for early use of opaque recurrence: a method in which a model pushes the same prompt through its own internal layers over and over instead of reasoning step by step in language a person can read. OpenAI says Astra preserves a legible chain of thought, and rejects comparisons to neuralese — the hypothetical worst case in which a model reasons entirely in internal numeric representations, its reasoning a fully closed mechanism. Safety researchers call Astra's use of the technique the first real step in that direction. Since the launch was reported, the term has been in constant circulation.

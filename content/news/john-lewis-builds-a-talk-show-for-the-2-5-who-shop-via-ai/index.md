@@ -7,11 +7,8 @@ published_at: '2026-09-03T13:10:42.779020+00:00'
 cover: /news/john-lewis-zapustit-na-youtube-tok-shou-chtoby-chashche-popadat-v-poisk-ii/cover.jpg
 author: neuronium_gh
 translation: /news/john-lewis-zapustit-na-youtube-tok-shou-chtoby-chashche-popadat-v-poisk-ii/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 John Lewis is making a YouTube talk show. Gift List will run six episodes before Christmas, with guests discussing the best and worst presents they have given or received, clips cut for other platforms, and more episodes if the response is good. The audience the British retailer is chasing is not only human. Outgoing managing director Peter Ruis says the share of John Lewis customers who search for products through large language models such as ChatGPT has gone from 0.3% a year ago to 2.5% now, and those models tend to favour third-party advice and fresh material when they assemble an answer. The show is built to be the kind of source they quote.

@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/meta-gives-its-muse-ai-agent-video-avatars-email-addresses-and-mac-control/
 author: neuronium
 translation: /news/meta-dobavila-ii-agentu-muse-videoavatary-adresa-elektronnoi-pochty-i-upravlenie/
+robots: max-image-preview:large
 ---
 
 ## What Muse can do

@@ -10,6 +10,7 @@ source: https://www.theguardian.com/world/2026/sep/23/unga-sam-altman-dario-amod
 has_cover: true
 cover_ref: 898107727317310417
 translation: /news/openai-and-anthropic-take-ai-safety-to-the-un-security-council/
+robots: max-image-preview:large
 related:
 - /news/goriachaia-liniia-ssha-i-kitaia-po-ii-budet-gotova-eshche-neskoro/
 - /news/novye-modeli-flash-tts-ot-google-sozdaiut-ii-golosa-s-nulia-po-opisaniiu/

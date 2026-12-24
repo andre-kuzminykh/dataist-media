@@ -7,13 +7,9 @@ published_at: '2026-09-03T19:38:05.147395+00:00'
 cover: /news/accel-po-soobshcheniiam-mozhet-vozglavit-raund-thinking-machines-na-1-mlrd-otsen/cover.jpg
 author: neuronium_gh
 translation: /news/accel-po-soobshcheniiam-mozhet-vozglavit-raund-thinking-machines-na-1-mlrd-otsen/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 Accel may lead a $1 billion round in Thinking Machines at a $40 billion valuation, according to reports. That is more than three times the $12 billion the company was worth at its previous raise. Annualized revenue runs above $100 million, a source familiar with the company's financials said — which puts the proposed price at roughly 400 times revenue. Accel and Thinking Machines did not respond to requests for comment.

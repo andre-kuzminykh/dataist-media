@@ -7,11 +7,8 @@ published_at: '2026-09-02T16:13:00.139641+00:00'
 cover: /news/wonderful-menee-chem-za-6-mesiatsev-bolee-chem-vdvoe-uvelichila-otsenku-do-5-mlr/cover.jpg
 author: neuronium_gh
 translation: /news/wonderful-menee-chem-za-6-mesiatsev-bolee-chem-vdvoe-uvelichila-otsenku-do-5-mlr/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Wonderful has raised $550 million in a Series C at a $5 billion valuation, up from $2 billion six months ago. Insight Partners led again; Salesforce wrote its first check into the company. Wonderful is less than two years old, says it works in more than 35 countries, and now sells what it calls the Wonderful operating system for AI. Part of the money goes to product, part to meeting demand, and part to hiring more engineers who work inside customers' offices.

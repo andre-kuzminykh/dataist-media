@@ -10,6 +10,7 @@ source: https://www.wired.com/story/how-to-use-ai-with-your-privacy-intact/
 has_cover: true
 cover_ref: 5506820879717828876
 translation: /news/confer-shows-what-stricter-ai-privacy-costs/
+robots: max-image-preview:large
 related:
 - /news/dzhun-kim-sozdatel-i-meinteiner-omlx-prisoedinilsia-k-hugging-face-dlia-podderzh/
 - /news/britanskaia-kolumbiia-podala-v-sud-na-openai-i-sema-altmana-iz-za-strelby-v-shko/

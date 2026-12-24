@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.anthropic.com/news/claude-discovers-novel-enzyme-system
 author: neuronium
 translation: /news/claude-obnaruzhil-ranee-neizvestnuiu-fermentnuiu-sistemu-s-crispr-podobnymi-povt/
+robots: max-image-preview:large
 ---
 
 ## What Claude found

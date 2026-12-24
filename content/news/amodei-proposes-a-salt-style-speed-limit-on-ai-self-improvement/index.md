@@ -7,17 +7,11 @@ published_at: '2026-09-12T15:09:28.931131+00:00'
 cover: /news/glava-anthropic-amodei-khochet-ogranichit-skorost-ii-poka-samouluchshenie-ne-ope/cover.jpg
 author: neuronium_gh
 translation: /news/glava-anthropic-amodei-khochet-ogranichit-skorost-ii-poka-samouluchshenie-ne-ope/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- safety
 ---
 
 Dario Amodei has published a blog post arguing for a deliberate slowdown in AI development, and attached a deadline to it: he estimates that such systems could pose a threat to the entire internet within 6 to 12 months. His stated reason is recursive self-improvement. Since roughly the summer, he writes, progress has accelerated sharply, mainly because AI systems are getting better at building the next generation of AI — a dynamic running across the whole industry, and one that may outpace developers' ability to understand and control what they build. Similar discussions about slowing the pace are reportedly under way at OpenAI.

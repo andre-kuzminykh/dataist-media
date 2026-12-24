@@ -9,6 +9,7 @@ score: 0.85
 source: https://techcrunch.com/2026/09/18/manus-seeks-4b-valuation-in-new-500m-fundraise-as-it-resumes-independent-ops/
 has_cover: true
 cover_ref: 6377980234321068931
+robots: max-image-preview:large
 related:
 - /news/press-tur-tilli-norvud-idet-rovno-tak-kak-i-sledovalo-ozhidat-ot-ii/
 - /news/indiia-obiazala-prilozheniia-dlia-opredeleniia-nomerov-peredavat-operatoram-zhal/

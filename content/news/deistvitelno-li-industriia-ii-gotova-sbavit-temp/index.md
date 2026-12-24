@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/20/is-the-ai-industry-really-ready-to-slo
 has_cover: true
 cover_ref: 1085243312905178832
 translation: /news/nvidia-resists-an-ai-slowdown-as-labs-call-for-coordination/
+robots: max-image-preview:large
 related:
 - /news/scrolled-khochet-prevratit-uchebniki-v-tiktok/
 - /news/the-guardian-liudi-po-prezhnemu-neobkhodimy-matematike-no-tekhnokompanii-etogo-n/

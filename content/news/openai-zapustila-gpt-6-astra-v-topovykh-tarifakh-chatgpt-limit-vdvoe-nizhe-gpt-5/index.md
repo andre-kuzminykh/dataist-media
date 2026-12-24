@@ -10,6 +10,8 @@ source: https://the-decoder.com/openai-rolls-out-gpt-6-astra-to-top-tier-chatgpt
 has_cover: true
 cover_ref: 2939958048590187553
 translation: /news/gpt-6-astra-lands-in-paid-chatgpt-tiers-at-half-of-sols-limits/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/pokhozhe-my-blizki-k-cherte-sbyvaiutsia-li-preduprezhdeniia-o-neupravliaemom-ii/
 - /news/kurery-trebuiut-ot-platform-raskryt-ii-chernyi-iashchik-po-ikh-slovam-on-urezal/

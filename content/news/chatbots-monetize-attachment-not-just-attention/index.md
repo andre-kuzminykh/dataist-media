@@ -7,17 +7,11 @@ published_at: '2026-09-13T18:08:07.165695+00:00'
 cover: /news/chat-boty-ekspluatiruiut-nashu-bazovuiu-potrebnost-v-priviazannosti-kak-zdorovee/cover.jpg
 author: neuronium_gh
 translation: /news/chat-boty-ekspluatiruiut-nashu-bazovuiu-potrebnost-v-priviazannosti-kak-zdorovee/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
+- safety
+- society
 ---
 
 A mental health column written by practising clinicians opens with a patient it calls Michael: an engineer at a company that had backed a shift to AI, who liked testing his ideas against chatbots and then stopped making decisions without one. His manager began worrying about his judgement, noticed he was reading the company's goals in unusual ways and losing contact with his team, and now says that if Michael does not get back on course the company may have to part with him. The clinicians do not present this as a story about one man's bad habit. They present it as the first clinical shape of a business model.

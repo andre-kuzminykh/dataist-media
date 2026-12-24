@@ -9,6 +9,9 @@ source: https://the-decoder.com/anthropics-claude-code-limit-change-is-a-raise-o
 has_cover: true
 cover_ref: 9857478872977952424
 translation: /news/anthropics-50-claude-code-limit-uplift-expires-on-september-14/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

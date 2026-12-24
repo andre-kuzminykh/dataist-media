@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/johnwerner/2026/09/20/mit-optical-project-gives-robot-dexterity-a-shot-in-the-arm/
 author: neuronium
 translation: /news/opticheskii-proekt-mit-podstegivaet-lovkost-robotov/
+robots: max-image-preview:large
 ---
 
 ## What the lab actually automates

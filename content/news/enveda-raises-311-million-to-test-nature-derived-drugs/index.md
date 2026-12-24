@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/23/enveda-secures-311m-to-bring-more-nature-derived-ai-drugs-into-clinical-trials/
 author: neuronium
 translation: /news/enveda-privlekla-311-mln-dlia-ispytanii-preparatov-naidennykh-ii-v-prirode/
+robots: max-image-preview:large
 ---
 
 ## What Enveda is testing

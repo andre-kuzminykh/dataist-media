@@ -10,6 +10,7 @@ source: https://www.theguardian.com/australia-news/2026/sep/21/jim-chalmers-inte
 has_cover: true
 cover_ref: 14833509197713657677
 translation: /news/australias-deaths-will-outnumber-births-in-the-2060s/
+robots: max-image-preview:large
 related:
 - /news/tramp-i-si-smogut-li-oni-provesti-chelovechestvo-cherez-revoliutsiiu-ii-ot-etogo/
 - /news/kompanii-sozdaiushchie-modeli-mira-mnogoe-derzhat-v-sekrete/

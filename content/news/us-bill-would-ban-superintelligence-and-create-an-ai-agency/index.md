@@ -9,6 +9,7 @@ score: 0.85
 source: https://the-decoder.com/u-s-bill-proposes-permanent-ban-on-artificial-superintelligence-and-creation-of-new-federal-ai-agency/
 author: neuronium
 translation: /news/ssha-zakonoproekt-predlagaet-navsegda-zapretit-sverkhintellekt-i-sozdat-federaln/
+robots: max-image-preview:large
 ---
 
 ## What the bill would do

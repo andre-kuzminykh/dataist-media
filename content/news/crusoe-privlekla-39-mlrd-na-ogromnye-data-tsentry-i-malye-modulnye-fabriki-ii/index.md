@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/crusoe-raises-3-9b-to-build-massive-da
 has_cover: true
 cover_ref: 940141369542457902
 translation: /news/crusoe-raises-3-9-billion-and-triples-its-valuation-in-ten-months/
+robots: max-image-preview:large
 related:
 - /news/virtualnye-miry-gde-obuchaiut-robotov/
 - /news/prismml-nadeetsia-chto-ee-kroshechnaia-llm-izmenit-nashe-obrashchenie-s-ii/

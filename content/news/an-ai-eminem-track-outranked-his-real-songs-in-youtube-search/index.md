@@ -7,11 +7,8 @@ published_at: '2026-09-08T16:11:33.984967+00:00'
 cover: /news/kto-to-sgeneriroval-polnostiu-falshivuiu-pesniu-eminema-i-ona-zavirusilas-na-you/cover.jpg
 author: neuronium_gh
 translation: /news/kto-to-sgeneriroval-polnostiu-falshivuiu-pesniu-eminema-i-ona-zavirusilas-na-you/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 A nearly 12-minute track credited to Marshall "Eminem" Mathers, generated with AI and uploaded without his permission, climbed YouTube's search results for the query "Eminem" and ranked above the rapper's actual songs — "Superman", "Shake That" and the real "I'm Back", which is 26 years old. It passed well over 100,000 views in its first week. The video's title says nothing about being unofficial, and YouTube has not applied its AI label to it. Commenters congratulated Eminem on the comeback.

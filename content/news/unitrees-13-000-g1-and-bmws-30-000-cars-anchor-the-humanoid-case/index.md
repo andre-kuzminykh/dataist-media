@@ -7,15 +7,10 @@ published_at: '2026-09-14T16:12:38.634548+00:00'
 cover: /news/gumanoidnye-roboty-uzhe-na-podkhode-chto-nuzhno-znat-kazhdomu/cover.jpg
 author: neuronium_gh
 translation: /news/gumanoidnye-roboty-uzhe-na-podkhode-chto-nuzhno-znat-kazhdomu/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- robotics
 ---
 
 The case for humanoid robots now rests on two numbers instead of a promise. BMW's Spartanburg plant has, by available accounts, already built 30,000 cars with humanoid robots involved in the work, and Unitree sells its G1 for roughly $13,000 — cheap enough that the machine is no longer the expensive part of the idea. Against those sits the figure the field keeps repeating: a billion humanoid robots by 2050. The distance between a few industrial pilots and a billion units is where every question that matters lives.

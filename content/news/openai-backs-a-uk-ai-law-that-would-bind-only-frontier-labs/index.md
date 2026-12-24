@@ -7,15 +7,10 @@ published_at: '2026-09-14T18:11:42.006182+00:00'
 cover: /news/openai-prizvala-zakonodatelei-britanii-sderzhat-tekhnologii-na-fone-rastushchikh/cover.jpg
 author: neuronium_gh
 translation: /news/openai-prizvala-zakonodatelei-britanii-sderzhat-tekhnologii-na-fone-rastushchikh/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- science
 ---
 
 OpenAI has asked the British government to regulate it, and to regulate almost nobody else. Tom Duff Gordon, who runs the company's European policy, told Politico that Britain should use the political window now open to pass a law binding the small group of developers that build the most powerful AI systems, OpenAI among them, while leaving startups working with less capable systems outside its scope. The call coincided with a cross-party parliamentary committee demanding a new regulatory framework for AI, an independent oversight body, and a statute to protect the public.

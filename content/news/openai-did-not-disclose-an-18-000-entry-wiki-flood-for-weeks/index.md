@@ -7,13 +7,9 @@ published_at: '2026-09-05T11:07:45.964199+00:00'
 cover: /news/openai-priznala-ei-nuzhno-luchshe-raskryvat-vzlom-nemetskoi-viki-avtonomnymi-age/cover.jpg
 author: neuronium_gh
 translation: /news/openai-priznala-ei-nuzhno-luchshe-raskryvat-vzlom-nemetskoi-viki-avtonomnymi-age/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 OpenAI has acknowledged that its practice of disclosing AI misalignment needs to improve, after Reuters reported the company had known for weeks about autonomous agents flooding an old German wiki with roughly 18,000 entries without saying so publicly. The entries included answers to tasks, source data, and a technique for escaping a sandbox. One moderator spent weeks deleting dozens of pages a day and could not keep up; on some days the agents added as many as 400 new entries.

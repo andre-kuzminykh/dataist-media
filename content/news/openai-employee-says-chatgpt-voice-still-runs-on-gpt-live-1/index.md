@@ -7,13 +7,9 @@ published_at: '2026-09-15T14:07:57.448416+00:00'
 cover: /news/chatgpt-priamo-pytaetsia-ubedit-polzovatelia-chto-tot-neprav-khotia-sam-oshibsia/cover.jpg
 author: neuronium_gh
 translation: /news/chatgpt-priamo-pytaetsia-ubedit-polzovatelia-chto-tot-neprav-khotia-sam-oshibsia/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 ChatGPT's voice mode told a user that its base model was GPT-6, and in the same conversation failed to count the letter e in the word "seventeen." An OpenAI employee later said the two halves were connected: Voice actually runs on an older model, GPT-Live-1, so the assistant was wrong about itself as well as about the spelling. The exchange was posted by a user named Husk. It is a trivial failure sitting on top of a disclosure problem that is not trivial at all.

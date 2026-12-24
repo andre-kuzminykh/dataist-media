@@ -9,6 +9,7 @@ score: 0.85
 source: https://the-decoder.com/intelligence-doesnt-come-cheap-as-ai-drives-up-costs-for-the-nsa-hospitals-and-insurers/
 author: neuronium
 translation: /news/um-obkhoditsia-nedeshevo-ii-povyshaet-raskhody-anb-bolnits-i-strakhovshchikov/
+robots: max-image-preview:large
 ---
 
 ## The bill for advanced models

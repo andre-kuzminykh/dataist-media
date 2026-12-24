@@ -7,11 +7,8 @@ published_at: '2026-09-15T11:07:50.492971+00:00'
 cover: /news/apple-predstavila-polnostiu-obnovlennuiu-siri-na-baze-google-gemini-no-ne-v-es/cover.jpg
 author: neuronium_gh
 translation: /news/apple-predstavila-polnostiu-obnovlennuiu-siri-na-baze-google-gemini-no-ne-v-es/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Apple has released the rebuilt Siri as a beta, and the assistant it spent years promising now runs on Google's Gemini models. Processing is split between the device and Apple's Private Cloud Compute servers. The new Siri reads what is on screen, draws on personal context from messages, email and photos, and carries out multi-step tasks across apps. It ships in English only. It does not ship at all in the European Union or China.

@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/nvidia-ceo-ai-companies-sue
 has_cover: true
 cover_ref: 1085243880008357454
 translation: /news/nvidias-huang-puts-ai-liability-back-on-the-labs/
+robots: max-image-preview:large
 related:
 - /news/papa-lev-predupredil-ob-ugroze-ii-chelovechestvu-v-nachale-trekhdnevnogo-vizita/
 - /news/ii-proekt-stargate-trampa-v-sereznoi-bede-data-tsentr-za-18-mlrd-katitsia-k-zabv/

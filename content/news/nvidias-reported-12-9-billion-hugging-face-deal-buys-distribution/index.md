@@ -7,13 +7,9 @@ published_at: '2026-08-30T21:18:38.206501+00:00'
 cover: /news/nvidia-namerena-kupit-hugging-face-chtoby-formirovat-uroven-rasprostraneniia-mod/cover.jpg
 author: neuronium_gh
 translation: /news/nvidia-namerena-kupit-hugging-face-chtoby-formirovat-uroven-rasprostraneniia-mod/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 Nvidia is reported to be paying $12.9 billion for Hugging Face, the site where developers go to decide which model to run. Neither company has confirmed it. If the figure holds, Nvidia is buying the layer that sits between free model weights and the hardware that executes them, and the hardware belonging to the overwhelming majority of developers speaks CUDA. The choice made on that page is what steers where the next wave of compute demand lands.

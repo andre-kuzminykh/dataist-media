@@ -7,13 +7,9 @@ published_at: '2026-09-13T09:07:57.195529+00:00'
 cover: /news/altman-mask-i-khassabis-podderzhali-prizyv-amodei-vvesti-nezavisimyi-nadzor/cover.jpg
 author: neuronium_gh
 translation: /news/altman-mask-i-khassabis-podderzhali-prizyv-amodei-vvesti-nezavisimyi-nadzor/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 Sam Altman, Elon Musk and Demis Hassabis have all backed Dario Amodei's call for independent oversight of AI labs. Rivals who agree on almost nothing else have now lined up behind the same proposition: that the companies building frontier models should be evaluated by someone other than themselves. Agreement at this level is rare, and it is also the cheapest possible position to hold, because nothing in the endorsements says who the independent evaluator would be or what follows when a lab fails an assessment.

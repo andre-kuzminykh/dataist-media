@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.microsoft.com/en-us/research/blog/improving-synthesis-prediction-of-small-molecules-at-scale-with-retrochimera/
 author: neuronium
 translation: /news/kak-retrochimera-uluchshaet-prognozirovanie-sinteza-malykh-molekul-v-bolshikh-ma/
+robots: max-image-preview:large
 ---
 
 ## Why retrosynthesis remains difficult

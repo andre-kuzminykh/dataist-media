@@ -9,6 +9,11 @@ source: https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/
 has_cover: true
 cover_ref: 4051694885878303061
 translation: /news/meta-opens-muse-spark-1-1-to-developers-through-a-new-model-api/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- reasoning
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

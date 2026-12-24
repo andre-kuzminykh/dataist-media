@@ -7,6 +7,7 @@ published_at: '2026-09-17T10:09:10.982368+00:00'
 cover: /news/gpt-6-astra-ot-openai-rasshifrovala-natsistskoe-radiosoobshchenie-za-10-chasov-s/cover.jpg
 author: neuronium_gh_meta
 translation: /news/gpt-6-astra-ot-openai-rasshifrovala-natsistskoe-radiosoobshchenie-za-10-chasov-s/
+robots: max-image-preview:large
 ---
 
 On 10 July 1941 a German soldier transmitted 82 characters of Enigma ciphertext: he was in the town of Rosenau, he needed instructions for his march route, and he wanted an answer by radio immediately. For 83 years nobody could read it. Carter Leffen, of Bloomberg LP in New York, broke it using OpenAI's GPT-6 Astra — the Astra Extra High variant worked the problem for roughly ten hours — and published the code, the search data and a working three-dimensional Enigma simulator so the result can be replayed.

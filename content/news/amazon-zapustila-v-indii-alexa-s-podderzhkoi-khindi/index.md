@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/16/amazon-launches-alexa-in-india-with-hi
 has_cover: true
 cover_ref: 1012762419733073422
 translation: /news/amazon-prices-alexa-in-india-at-2-000-a-month-outside-prime/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/izdatel-mirror-sokratit-220-rabochikh-mest-v-redaktsii-chitateli-perekhodiat-na/
 - /news/pochti-kazhdyi-piatyi-issledovatel-ii-uzhe-v-2024-m-dopuskal-vymiranie-iz-za-ii/

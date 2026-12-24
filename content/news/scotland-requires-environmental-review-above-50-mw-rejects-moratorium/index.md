@@ -7,11 +7,8 @@ published_at: '2026-09-16T12:07:58.250024+00:00'
 cover: /news/shotlandiia-vvodit-obiazatelnuiu-ekologicheskuiu-otsenku-dlia-novykh-data-tsentr/cover.jpg
 author: neuronium_gh
 translation: /news/shotlandiia-vvodit-obiazatelnuiu-ekologicheskuiu-otsenku-dlia-novykh-data-tsentr/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Scotland will require every data center project above 50 MW to complete an environmental assessment before it can receive planning permission. The Scottish Government announced the rule ahead of Wednesday's vote in the Scottish Parliament on a moratorium, which it declined to support. More than 20 large facilities have already been proposed in the country, including a project at Auchtertool in Fife described as the second largest data center in the world. The new requirement changes what developers must file. It does not change what they can build.

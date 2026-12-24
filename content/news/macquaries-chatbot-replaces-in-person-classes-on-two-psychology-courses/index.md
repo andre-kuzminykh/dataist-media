@@ -7,11 +7,8 @@ published_at: '2026-09-01T15:09:59.854136+00:00'
 cover: /news/universitet-makkuori-zamenil-ochnye-zaniatiia-po-psikhologii-ii-chat-botom-na-dv/cover.jpg
 author: neuronium_gh
 translation: /news/universitet-makkuori-zamenil-ochnye-zaniatiia-po-psikhologii-ii-chat-botom-na-dv/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Macquarie University has taken face-to-face teaching out of two compulsory psychology courses and put a chatbot into the weekly routine instead. The tool, called Virtual Peer, asks students questions and walks them through scenario-based exercises. Macquarie says the AI tasks are optional and only supplement the online materials, tests and videos that carry the course. Both courses ran in person in the first semester of this year. The university says it will bring the in-person format back in 2027, in every second semester, so students can choose according to their circumstances.

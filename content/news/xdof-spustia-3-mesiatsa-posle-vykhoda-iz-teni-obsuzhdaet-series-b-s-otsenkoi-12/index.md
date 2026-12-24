@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/04/xdof-just-three-months-out-of-stealth-
 has_cover: true
 cover_ref: 11285049017494115223
 translation: /news/xdof-nears-a-1-2-billion-valuation-three-months-out-of-stealth/
+robots: max-image-preview:large
+topics:
+- robotics
 related:
 - /news/gpt-5-i-gemini-3-vspominaiut-zabytye-fakty-blagodaria-rassuzhdeniiu/
 - /news/meta-muse-voice-transcribe-018-ch-za-diarizatsiiu-20-govoriashchikh-vygodno-li-b/

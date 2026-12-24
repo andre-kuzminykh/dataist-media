@@ -7,17 +7,11 @@ published_at: '2026-09-12T18:09:44.500079+00:00'
 cover: /news/gpt-6-astra-pokhozhe-demonstriruet-skachok-v-prostranstvennom-rassuzhdenii-ranni/cover.jpg
 author: neuronium_gh
 translation: /news/gpt-6-astra-pokhozhe-demonstriruet-skachok-v-prostranstvennom-rassuzhdenii-ranni/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- evaluation
+- robotics
 ---
 
 OpenAI's GPT-6 Astra fully completed 7 out of 100 tasks on StationeryBench, a new robotics benchmark built around five desk-level manipulations: pulling the cap off a marker, pouring out paper clips, handing a ruler from one robot arm to the other. Ai2's MolmoAct2, driving identical bimanual YAM robots across the same run of 200 trials, completed none. The median progress score was 46 out of 100 for Astra and 12 for MolmoAct2. Results, videos and source code are published on GitHub.

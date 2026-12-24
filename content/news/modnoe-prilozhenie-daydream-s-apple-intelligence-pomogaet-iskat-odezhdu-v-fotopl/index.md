@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/14/fashion-discovery-app-daydream-uses-ap
 has_cover: true
 cover_ref: 1946689215535880300
 translation: /news/daydream-plugs-fashion-search-into-apples-photos-and-siri/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/gubernator-tekhasa-prigrozil-shtrafami-data-tsentram-za-narushenie-vodnogo-zakon/
 - /news/glava-nvidia-dzhensen-khuang-trampu-my-ne-dadim-razvitiiu-ii-zatormozit/

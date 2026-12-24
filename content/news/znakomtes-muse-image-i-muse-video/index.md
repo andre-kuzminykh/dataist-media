@@ -10,6 +10,9 @@ source: https://ai.meta.com/blog/introducing-muse-image-muse-video-msl/
 has_cover: true
 cover_ref: 15407119605665943242
 translation: /news/metas-muse-image-lands-second-in-arena-muse-video-third/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/kitaiskie-avtoproizvoditeli-vsled-za-tesla-staviat-na-robotov-kak-na-novyi-istoc/
 - /news/musk-bystree-narastit-vypusk-gazovykh-turbin-no-est-problema-zagriazneniia/

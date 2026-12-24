@@ -10,6 +10,7 @@ source: https://the-decoder.com/amazon-blocks-metas-ai-agent-muse-from-online-sh
 has_cover: true
 cover_ref: 17352616517494753280
 translation: /news/amazon-blocks-meta-muse-as-ai-shopping-agents-hit-the-gate/
+robots: max-image-preview:large
 related:
 - /news/ii-agent-meta-zablokirovali-na-amazon-com/
 - /news/nauchnaia-panel-oon-net-uverennosti-chto-liudi-sokhraniat-kontrol-nad-ii-agentam/

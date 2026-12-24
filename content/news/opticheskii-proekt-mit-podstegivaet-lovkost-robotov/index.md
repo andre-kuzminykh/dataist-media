@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/johnwerner/2026/09/20/mit-optical-project-g
 has_cover: true
 cover_ref: 39689893642240
 translation: /news/mit-builds-a-robotic-lab-for-reconfigurable-optical-experiments/
+robots: max-image-preview:large
 related:
 - /news/ne-daite-blesku-generativnogo-ii-zaslonit-legkie-pobedy-predskazatelnogo-ii/
 - /news/ot-dashbordov-k-resheniiam-ii-meniaet-pravila-igry-v-saas/

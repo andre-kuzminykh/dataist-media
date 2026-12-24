@@ -7,11 +7,8 @@ published_at: '2026-09-01T15:12:54.748505+00:00'
 cover: /news/fambot-predstavila-semeinogo-ii-koordinatora/cover.jpg
 author: neuronium_gh
 translation: /news/fambot-predstavila-semeinogo-ii-koordinatora/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Fambot, a startup selling what it calls a family AI coordinator, has opened a free beta on iOS, Android and the web with $3.5 million in pre-seed funding co-led by NextView Ventures and Baukunst. The app connects to a household's email, calendar and WhatsApp groups and returns a daily task list plus a view of what is coming. Its founders are betting that the next assistant market is not the desk but the pile of school notices: Greg Karlin, a former Instagram engineer, is CTO; David Reich, former president of UnitedMasters and an ex-Uber product lead who last ran the 250-person Uber Transit team, is CEO.

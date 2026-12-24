@@ -7,15 +7,10 @@ published_at: '2026-08-31T15:37:34.237918+00:00'
 cover: /news/openai-reklamnyi-biznes-chatgpt-dostig-godovogo-tempa-vyruchki-v-1-mlrd/cover.jpg
 author: neuronium_gh
 translation: /news/openai-reklamnyi-biznes-chatgpt-dostig-godovogo-tempa-vyruchki-v-1-mlrd/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- society
 ---
 
 OpenAI says its advertising business, roughly 200 days old, is now running at an annualized $1 billion. The company presents the figure as confirmation that its model rests on several revenue sources rather than one. Ads are shown to free ChatGPT users and to subscribers on the Go tier. OpenAI says advertising must not influence the chatbot's answers, that ads will always be separated from them by visible labelling, and that advertisers are given no access to users' private conversations.

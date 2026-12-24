@@ -10,6 +10,7 @@ source: https://the-decoder.com/xai-launches-grok-4-7-at-bargain-prices-but-benc
 has_cover: true
 cover_ref: 5942033301891896373
 translation: /news/xai-launches-grok-4-7-at-2-per-million-input-tokens/
+robots: max-image-preview:large
 related:
 - /news/pochemu-ia-ne-boius-chto-ii-nas-vsekh-ubet-i-vam-tozhe-ne-stoit/
 - /news/ssha-potratili-milliardy-na-nabliudenie-za-granitsei-pochemu-liudei-ne-nakhodiat/

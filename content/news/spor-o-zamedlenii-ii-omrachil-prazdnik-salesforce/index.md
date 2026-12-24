@@ -10,6 +10,7 @@ source: https://www.wired.com/story/are-rogue-ai-agents-really-just-a-cybersecur
 has_cover: true
 cover_ref: 5568038682978587280
 translation: /news/amodei-and-huang-split-on-ai-rules-minutes-apart-at-dreamforce/
+robots: max-image-preview:large
 related:
 - /news/openai-po-soobshcheniiam-blizka-k-resheniiu-vtoroi-zadachi-tysiacheletiia-gipote/
 - /news/base-labs-obedinilas-s-hugging-face-i-goodfire-radi-bezopasnosti-ii-s-otkrytymi/

@@ -10,6 +10,8 @@ source: https://the-decoder.com/google-brings-ai-music-generation-directly-into-
 has_cover: true
 cover_ref: 10396998225019669520
 translation: /news/google-ships-lyria-3-5-music-in-gemini-without-naming-its-training-data/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/udalenie-ogranichenii-s-otkrytykh-ii-modelei-stalo-uslugoi-pod-kliuch/
 - /news/the-seattle-times-i-newsday-stali-poslednimi-smi-podavshimi-v-sud-na-openai-i-mi/

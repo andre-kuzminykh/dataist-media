@@ -10,6 +10,7 @@ source: https://www.anthropic.com/news/claude-discovers-novel-enzyme-system
 has_cover: true
 cover_ref: 216497307246753129
 translation: /news/anthropic-says-claude-found-a-new-crispr-like-enzyme-system/
+robots: max-image-preview:large
 related:
 - /news/dazhe-amerikantsy-kotorye-ezhednevno-polzuiutsia-ii-bespokoiatsia-o-nem/
 - /news/black-forest-labs-predstavila-flux-3-action-ii-model-dlia-robototekhniki-s-otkry/

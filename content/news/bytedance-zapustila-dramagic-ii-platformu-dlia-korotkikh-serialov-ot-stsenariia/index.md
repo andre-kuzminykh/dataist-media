@@ -10,6 +10,7 @@ source: https://the-decoder.com/bytedance-launches-dramagic-a-full-pipeline-ai-p
 has_cover: true
 cover_ref: 1718081320029624711
 translation: /news/bytedance-launches-dramagic-as-ai-short-series-demand-surges/
+robots: max-image-preview:large
 related:
 - /news/kak-retrochimera-uluchshaet-prognozirovanie-sinteza-malykh-molekul-v-bolshikh-ma/
 - /news/4-sposoba-ustranit-vyiavlennye-nami-sboi-u-virtualnoi-steny-na-granitse-ssha/

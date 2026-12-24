@@ -10,6 +10,9 @@ source: https://www.wired.com/story/my-brief-summer-fling-with-siri-ai/
 has_cover: true
 cover_ref: 2286106559896112228
 translation: /news/apples-ai-siri-got-better-and-one-beta-tester-stopped-caring/
+robots: max-image-preview:large
+topics:
+- society
 related:
 - /news/weathernext-3-ot-google-otkazalas-ot-fizicheskikh-simuliatsii-i-uchitsia-prognoz/
 - /news/milliardery-vlivaiut-dengi-v-reklamu-o-tom-chto-data-tsentry-dlia-ii-polezny/

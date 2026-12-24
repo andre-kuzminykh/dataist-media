@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/white-house-tells-openai-and-anthropic-to-let-u-s-review-new-models-before-sharing-them-with-british-testers/
 author: neuronium
 translation: /news/belyi-dom-trebuet-novye-modeli-openai-i-anthropic-snachala-ssha-potom-britantsam/
+robots: max-image-preview:large
 ---
 
 ## AISI still has early access

@@ -7,17 +7,11 @@ published_at: '2026-08-31T02:10:28.459748+00:00'
 cover: /news/razrabotka-meditsinskoi-robototekhniki-s-gpu-nativnoi-simuliatsiei-fiziki/cover.jpg
 author: neuronium_gh
 translation: /news/razrabotka-meditsinskoi-robototekhniki-s-gpu-nativnoi-simuliatsiei-fiziki/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/rl
-  - Reinforcement learning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- efficiency
+- rl
 ---
 
 Nvidia has released Medical Physics Simulation, an open-source GPU-accelerated platform inside Nvidia Isaac for Healthcare for building digital twins of anatomy, simulating how devices interact with the body, and training reinforcement-learning policies on the result. The endoluminal module — long flexible instruments moving inside body cavities — is now generally available; a surgical module is in early access. Everything runs inside Nvidia Isaac Sim and Nvidia Isaac Lab, with simulation and training on the same GPU, and Nvidia is shipping generative world models alongside the classical solvers.

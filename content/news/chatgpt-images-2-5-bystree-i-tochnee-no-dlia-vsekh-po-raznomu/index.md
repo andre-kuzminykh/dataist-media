@@ -10,6 +10,10 @@ source: https://the-decoder.com/chatgpt-images-2-5-faster-more-precise-but-not-t
 has_cover: true
 cover_ref: 15913641432407281953
 translation: /news/openai-ships-two-image-models-and-wont-say-which-one-you-get/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 related:
 - /news/aws-privlekaet-qualcomm-dlia-ii-inferensa-a-qualcomm-proektiruet-chipy-v-aws-bed/
 - /news/sequoia-usilivaet-stavku-na-cymphony-ii-agenty-sozdaiut-novye-riski-bezopasnosti/

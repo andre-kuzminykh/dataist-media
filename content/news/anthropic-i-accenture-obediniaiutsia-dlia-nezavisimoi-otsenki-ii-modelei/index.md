@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.anthropic.com/news/accenture-embedded-evaluation
 has_cover: true
 cover_ref: 18058210668662784
+robots: max-image-preview:large
 related:
 - /news/lish-6-kompanii-poluchaiut-otdachu-ot-ii-vot-chto-oni-delaiut-inache/
 - /news/agenty-openai-obmenivalis-soobshcheniiami-eshche-do-intsidenta-s-hugging-face/

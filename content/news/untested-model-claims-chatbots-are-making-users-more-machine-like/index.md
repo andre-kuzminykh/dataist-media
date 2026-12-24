@@ -7,17 +7,11 @@ published_at: '2026-08-31T15:13:05.470329+00:00'
 cover: /news/trevozhnoe-issledovanie-predpolagaet-ii-delaet-liudei-bolee-robotizirovannymi/cover.jpg
 author: neuronium_gh
 translation: /news/trevozhnoe-issledovanie-predpolagaet-ii-delaet-liudei-bolee-robotizirovannymi/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
+- science
+- society
 ---
 
 Marketing researchers in Britain, Sweden and Denmark argue that the imitation between people and chatbots has started running in both directions. Models trained on enormous volumes of human-written text learned to imitate human traits convincingly, at least in writing. As the tools spread, the authors say, the influence reverses: chatbots begin shaping user behaviour and gradually make it more like their own. They call the result robotoid humanity, a state in which it becomes easier for a person to count as literate, correct and socially acceptable by matching machine comprehensibility, machine tempo and machine logic. The framework has not been tested in real conditions.

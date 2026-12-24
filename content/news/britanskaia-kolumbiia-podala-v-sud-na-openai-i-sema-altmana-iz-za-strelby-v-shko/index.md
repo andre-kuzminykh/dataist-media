@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/22/british-columbia-sues
 has_cover: true
 cover_ref: 16494086083939547945
 translation: /news/british-columbia-sues-openai-over-tumbler-ridge-shooting/
+robots: max-image-preview:large
 related:
 - /news/luchshe-deepseek-xiaomi-vyvela-mimo-v2-6-pro-v-lidery-otkrytykh-modelei-i-vypust/
 - /news/sozdatel-magazinov-apple-ne-verit-v-stavku-kremnievoi-doliny-na-shoping-s-ii/

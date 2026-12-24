@@ -7,13 +7,9 @@ published_at: '2026-09-05T17:43:06.914692+00:00'
 cover: /news/kogda-ii-obediniaetsia-s-kvantovymi-vychisleniiami/cover.jpg
 author: neuronium_gh
 translation: /news/kogda-ii-obediniaetsia-s-kvantovymi-vychisleniiami/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 Diraq, a quantum computing company in Sydney founded by the physicist and engineer Andrew Dzurak, is building toward a single chip carrying millions of qubits — and betting that almost nobody who uses one will ever be in the same building as the hardware. Dzurak's model puts quantum processors in data centers beside large AI factories, reached remotely the way cloud AI services are reached today, which he argues lowers cost and energy use and takes the technology out of the exclusive hands of governments and well-funded organizations. He says meaningful commercial returns are still several years away. Asked in January 2025 when useful quantum computers would arrive, Nvidia chief executive Jensen Huang said 15 years would probably be too optimistic, and that 20 was the figure most people would call realistic.

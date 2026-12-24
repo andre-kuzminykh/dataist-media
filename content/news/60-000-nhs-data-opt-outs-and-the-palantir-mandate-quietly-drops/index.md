@@ -7,15 +7,10 @@ published_at: '2026-09-07T16:09:37.946131+00:00'
 cover: /news/nedoverie-k-palantir-mozhet-povliiat-na-issledovaniia-nhs-ministr-zdravookhranen/cover.jpg
 author: neuronium_gh
 translation: /news/nedoverie-k-palantir-mozhet-povliiat-na-issledovaniia-nhs-ministr-zdravookhranen/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
+- medicine
 ---
 
 A British health minister has told a parliamentary committee that public distrust of Palantir is now measurable in the NHS's own data. In a letter to Layla Moran, chair of the Commons health committee, Frith wrote that distrust of the American defence and healthcare technology company could affect how willing people are to hand over their data — and attached a number. Between mid-May and mid-July, a two-month window, an additional 60,000 patients used the national data opt-out to withdraw permission for their personal medical information to be used. Frith linked the increase to heavier media coverage of Palantir's role. It is the first time the government has priced the political cost of its supplier in units of lost data.

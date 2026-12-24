@@ -8,6 +8,7 @@ category: ai
 score: 0.8
 source: https://www.theguardian.com/technology/2026/sep/20/your-ai-doomsday-questions-answered-could-ai-technology-really-end-humanity
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 The latest AI-apocalypse debate is less about machines suddenly acquiring a will of their own than about people choosing where to put them. A question-and-answer discussion with Blake Montgomery, Aisha Down and Dan Milmo moves from engineered viruses and nuclear weapons to Nvidia’s hardware, OpenAI’s finances, global regulation and chatbot attachment. Its most uncomfortable conclusion is also the least cinematic: ordinary people may have little power over the systems they are being told to fear, while the companies and governments directing them retain plenty.

@@ -7,17 +7,11 @@ published_at: '2026-09-09T14:14:57.931363+00:00'
 cover: /news/sequoia-usilivaet-stavku-na-cymphony-ii-agenty-sozdaiut-novye-riski-bezopasnosti/cover.jpg
 author: neuronium_gh
 translation: /news/sequoia-usilivaet-stavku-na-cymphony-ii-agenty-sozdaiut-novye-riski-bezopasnosti/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 ---
 
 Cymphony has raised a $25 million Series A co-led by Sequoia and the SMBC Fin Atlas Beyond Fund, putting the two-year-old startup's valuation above $100 million. Total funding now stands at $30 million, which leaves roughly $5 million for a seed round Sequoia led more than two years ago and never announced. The company, split between New York and Tel Aviv, sells a single view of who can reach what inside an organisation, covering employees, AI agents and other non-human identities in the same picture.

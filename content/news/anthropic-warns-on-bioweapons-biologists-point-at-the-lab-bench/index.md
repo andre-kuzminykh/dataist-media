@@ -7,6 +7,7 @@ published_at: '2026-09-18T09:08:07.883628+00:00'
 cover: /news/pochemu-ii-vriad-li-unichtozhit-chelovechestvo-s-pomoshchiu-biologicheskogo-oruz/cover.jpg
 author: neuronium_gh_meta
 translation: /news/pochemu-ii-vriad-li-unichtozhit-chelovechestvo-s-pomoshchiu-biologicheskogo-oruz/
+robots: max-image-preview:large
 ---
 
 Anthropic published a report last week describing attempts to use Claude in ways that could support the development of biological weapons, and called biological misuse "one of the most serious risks of frontier AI models." Shortly afterwards, CEO Dario Amodei urged the government to help AI labs keep pace with frontier development. The biologists who work with pathogens for a living are markedly less alarmed, and their objection is narrow and physical: the hard part of building a bioweapon was never finding the protocol, and finding protocols is the part AI is good at.

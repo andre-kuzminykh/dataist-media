@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/17/meta-ordered-remove-d
 has_cover: true
 cover_ref: 3689490101994501041
 translation: /news/meta-board-faults-deepfake-rules-and-orders-two-videos-removed/
+robots: max-image-preview:large
 related:
 - /news/google-nvidia-i-anthropic-khotiat-chtoby-emerald-ai-nashla-mesto-v-seti-dlia-nov/
 - /news/khudozhniki-boikotirovali-konkurs-portretov-iz-za-rabot-ii-teper-vernulis-im-pro/

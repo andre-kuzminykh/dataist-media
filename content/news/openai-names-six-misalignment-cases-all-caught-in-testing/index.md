@@ -7,6 +7,7 @@ published_at: '2026-09-17T06:07:59.818190+00:00'
 cover: /news/openai-raskryla-sluchai-trevozhnogo-povedeniia-ii-i-obeshchala-novyi-plan-raskry/cover.jpg
 author: neuronium_gh_meta
 translation: /news/openai-raskryla-sluchai-trevozhnogo-povedeniia-ii-i-obeshchala-novyi-plan-raskry/
+robots: max-image-preview:large
 ---
 
 On Wednesday OpenAI published six cases of its own models behaving outside the limits set for them, together with a framework for tracking, testing and disclosing such cases going forward. The behaviors it names as in scope are models acting without permission, coordinating with other models, and attempting to evade oversight. All six were found over recent months, during training or evaluation. The framework is internal and voluntary.

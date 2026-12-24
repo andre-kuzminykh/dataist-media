@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/16/why-i-cant-wait-to-ge
 has_cover: true
 cover_ref: 7812738463795059501
 translation: /news/readers-answer-adrian-chiles-on-who-driverless-cars-are-for/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/google-deepmind-zapustila-mezhdistsiplinarnyi-institut-dlia-resheniia-glavnykh-v/
 - /news/sk-hynix-po-soobshcheniiam-obsuzhdaet-s-intel-proizvodstvo-chipov-pamiati-v-ssha/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/softbank-to-borrow-over-11-billion-in-risky-bonds-for-openai-stake/
 author: neuronium
 translation: /news/softbank-planiruet-zaniat-bolee-11-mlrd-cherez-riskovannye-obligatsii-radi-doli/
+robots: max-image-preview:large
 ---
 
 ## The financing structure

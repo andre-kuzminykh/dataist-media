@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/gabrielalinzainescu/2026/09/09/meta-launche
 has_cover: true
 cover_ref: 14192056028189729990
 translation: /news/meta-ships-muse-at-what-it-calls-its-minimum-launch-bar/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 related:
 - /news/platforma-dlia-robotov-pri-podderzhke-nvidia-ii-napisal-80-koda-i-sokratil-obuch/
 - /news/cnn-tolko-chto-vydal-odin-iz-khudshikh-v-zhizni-khvalebnykh-siuzhetov-ob-ii-aktr/

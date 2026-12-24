@@ -10,6 +10,8 @@ source: https://www.theguardian.com/us-news/2026/sep/15/datacenters-local-electi
 has_cover: true
 cover_ref: 1681344264574405385
 translation: /news/working-families-party-fields-50-data-center-opponents-in-local-races/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/k-2035-godu-data-tsentry-ssha-mogut-potrebliat-bolshe-gaza-chem-germaniia-i-iapo/
 - /news/dzhensen-khuang-ii-ne-nuzhno-regulirovat-ostavte-bezopasnost-nam/

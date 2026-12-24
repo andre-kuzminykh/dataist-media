@@ -10,6 +10,7 @@ source: https://www.theguardian.com/commentisfree/2026/sep/25/open-ai-attacked-a
 has_cover: true
 cover_ref: 13962792276088900815
 translation: /news/openais-australian-health-database-breach-tests-accountability/
+robots: max-image-preview:large
 related:
 - /news/eshche-odin-issledovatel-google-deepmind-uvolilsia-nazvav-sozdanie-sverkhrazumno/
 - /news/nekotorye-klienty-supabase-otkryli-v-internete-dannye-tysiach-liudei/

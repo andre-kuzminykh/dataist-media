@@ -9,6 +9,10 @@ score: 0.8
 source: https://www.forbes.com/sites/timbajarin/2026/09/08/jensen-huangs-agi-claim-is-a-business-case-not-settled-fact/?ss=ai
 has_cover: true
 translation: /news/jensen-huangs-agi-claim-rests-on-a-billion-dollar-company-test/
+robots: max-image-preview:large
+topics:
+- business
+- society
 related:
 - /news/endriu-garfild-igraet-sema-altmana-v-zhutkom-pervom-tizere-artificial/
 - /news/openai-zaiavila-o-krupnom-otkrytii-v-matematike-chast-akademikov-negoduet/

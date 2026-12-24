@@ -7,15 +7,10 @@ published_at: '2026-08-30T19:51:51.605809+00:00'
 cover: /news/pitstserii-pochemu-roboty-pitstsaiolo-ne-spravliaiutsia/cover.jpg
 author: neuronium_gh
 translation: /news/pitstserii-pochemu-roboty-pitstsaiolo-ne-spravliaiutsia/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- robotics
 ---
 
 Picnic, the supplier that built modular pizza-assembly machines, abruptly stopped operating in May, and its technical support disappeared along with it. That left Lee Kindell, founder and CEO of Moto Pizza in Seattle, holding two cabinet-housed robots worth $160,000 (£118,000) that nobody can now service, and deciding whether he would ever buy pizza robots again. He says the failure has made him doubt he wants to enter another partnership like it. Picnic joins Zume, Pazzi and Basil Street on the list of pizza-robotics companies that have left the market.

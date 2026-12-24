@@ -29,7 +29,7 @@ Roundabouts improve traffic flow, but a bus journey between Oxford and Cambridge
 
 ## When optimal decisions collide
 
-The third pitfall arises when decisions that benefit individual parts of a system create problems for the system as a whole. On May 6, 2010, US financial markets showed what this can lead to. Against a backdrop of falling prices, the S&P; 500 index dropped a further 5% in five minutes. The market then rebounded sharply, recovering within 10 minutes. Hundreds of individual securities briefly traded at implausibly low prices.
+The third pitfall arises when decisions that benefit individual parts of a system create problems for the system as a whole. On May 6, 2010, US financial markets showed what this can lead to. Against a backdrop of falling prices, the S&P 500 index dropped a further 5% in five minutes. The market then rebounded sharply, recovering within 10 minutes. Hundreds of individual securities briefly traded at implausibly low prices.
 
 One factor behind the swings was an automated program that sold 75,000 futures contracts worth more than $4 billion. Other automated participants reacted almost instantly. Their actions began to affect one another, and liquidity disappeared. Each algorithm might have been acting rationally on its own, but together they triggered market chaos.
 

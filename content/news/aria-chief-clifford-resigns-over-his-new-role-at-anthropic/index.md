@@ -7,15 +7,10 @@ published_at: '2026-09-07T15:09:46.663315+00:00'
 cover: /news/arkhitektor-britanskoi-ii-politiki-ushel-posle-opasenii-konflikta-interesov-s-an/cover.jpg
 author: neuronium_gh
 translation: /news/arkhitektor-britanskoi-ii-politiki-ushel-posle-opasenii-konflikta-interesov-s-an/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- science
 ---
 
 Clifford, who has led the British research agency Aria since 2022 and shaped much of the country's AI policy, announced his resignation on Monday after taking a position at Anthropic. He said he did not want the new job to draw attention away from Aria's work, and will stay in post until 6 November under the conflict-of-interest safeguards already agreed. The resignation followed a complaint from Chi Onwurah, chair of the House of Commons science, innovation and technology committee, who called the situation a clear conflict of interest in a letter to AI minister Kanishka Narayan.

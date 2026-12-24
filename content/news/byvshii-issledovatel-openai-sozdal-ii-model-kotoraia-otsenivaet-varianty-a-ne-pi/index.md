@@ -10,6 +10,9 @@ source: https://the-decoder.com/former-openai-researcher-builds-an-ai-model-that
 has_cover: true
 cover_ref: 9227893228669763856
 translation: /news/typesafes-jev-picks-options-instead-of-writing-at-0-per-output-token/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/strakh-chto-ii-unichtozhit-chelovechestvo-vzvintil-aktsii-otdelnykh-kompanii/
 - /news/krestnyi-otets-ii-schitaet-chto-regulirovanie-tekhnologii-blizko-k-povorotu-po-s/

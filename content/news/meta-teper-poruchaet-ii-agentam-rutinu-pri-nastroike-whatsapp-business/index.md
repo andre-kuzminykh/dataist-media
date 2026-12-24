@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/15/meta-now-lets-ai-agents-handle-the-bor
 has_cover: true
 cover_ref: 5310803266140671417
 translation: /news/metas-new-mcp-server-lets-agents-set-up-whatsapp-business/
+robots: max-image-preview:large
+topics:
+- agents
+- code
 related:
 - /news/berni-sanders-i-stiv-bennon-prizvali-ogranichit-ii-na-sammite-za-cheloveka/
 - /news/ne-vse-ubezhdeny-chto-predlozhennoe-krupnymi-ii-kompaniiami-zamedlenie-i-pravda/

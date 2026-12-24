@@ -10,6 +10,7 @@ source: https://www.wired.com/story/rabbit-r1-os3-jesse-lyu/
 has_cover: true
 cover_ref: 2382713549485476231
 translation: /news/rabbit-moves-from-the-r1-gadget-to-a-cross-platform-agent-os/
+robots: max-image-preview:large
 related:
 - /news/openai-prizyvaet-k-mezhdunarodnym-standartam-dlia-ii-sposobnogo-k-samouluchsheni/
 - /news/tramp-v-oon-ssha-teper-nazyvaiut-ii-sverkhintellektom-vo-vsekh-ofitsialnykh-doku/

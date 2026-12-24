@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/software-engineer-ai-chaos-
 has_cover: true
 cover_ref: 14001215280312914829
 translation: /news/claude-code-and-the-engineers-reduced-to-pressing-enter/
+robots: max-image-preview:large
 related:
 - /news/at-t-avtomatizatsiei-izbavliaetsia-ot-rabochikh-mest-i-staroi-telekom-imperii/
 - /news/umnye-ochki-meta-uzhe-seiut-khaos-v-indii/

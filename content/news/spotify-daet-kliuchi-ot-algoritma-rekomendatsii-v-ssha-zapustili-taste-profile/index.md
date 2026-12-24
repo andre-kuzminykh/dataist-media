@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/23/spotify-is-giving-you-the-keys-to-its-
 has_cover: true
 cover_ref: 1084723433666648377
 translation: /news/spotify-opens-taste-profile-to-premium-users-in-the-us/
+robots: max-image-preview:large
 related:
 - /news/ii-pomoshchnik-meta-muse-vyshel-s-sereznoi-uiazvimostiu-bezopasnosti/
 - /news/alibaba-vypustila-qwen-audio-3-1-i-novye-modeli-sniziv-tseny-na-ii-audio-maksimu/

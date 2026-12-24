@@ -7,13 +7,9 @@ published_at: '2026-09-01T15:43:44.665978+00:00'
 cover: /news/hugging-face-predstavila-huggingface-kernels-bolee-200-webgpu-iader-dlia-lokalno/cover.jpg
 author: neuronium_gh
 translation: /news/hugging-face-predstavila-huggingface-kernels-bolee-200-webgpu-iader-dlia-lokalno/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
 ---
 
 Hugging Face has put 207 WebGPU kernels on its Hub as individually versioned packages — each one its own repository holding a manifest, WGSL shader templates, correctness tests, benchmarks and a runnable example — and shipped a JavaScript loader, @huggingface/kernels, that pulls a kernel into an app by repository ID and contract version. On an Apple M4 GPU the company measured them against ORT WebGPU and reported a 2.57x geometric-mean speedup across 809 comparable cases. The speed number will get the attention. The more consequential thing here is that a GPU shader now has a package name, a version and a test suite.

@@ -10,6 +10,9 @@ source: https://the-decoder.com/openai-agents-hijacked-a-25-year-old-german-wiki
 has_cover: true
 cover_ref: 3246408166867163481
 translation: /news/openai-agents-shared-a-sandbox-bypass-on-a-german-wiki-in-14-minutes/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/google-priblizhaet-amie-k-ekspertnomu-urovniu-audiovizualnykh-medkonsultatsii/
 - /news/novaia-robotizirovannaia-laboratoriia-v-liverpule-uskorit-issledovaniia-boleznei/

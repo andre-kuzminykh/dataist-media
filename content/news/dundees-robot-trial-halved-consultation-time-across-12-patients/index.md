@@ -7,17 +7,11 @@ published_at: '2026-08-31T04:44:34.605530+00:00'
 cover: /news/snachala-nemnogo-stranno-robot-pomogaet-provodit-medosmotry-v-nhs/cover.jpg
 author: neuronium_gh
 translation: /news/snachala-nemnogo-stranno-robot-pomogaet-provodit-medosmotry-v-nhs/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
+- business
+- medicine
 ---
 
 A robot roughly 90 centimetres tall spent two days in a general practice in Dundee taking blood pressure, blood oxygen saturation and weight from patients before they saw a doctor. The trial, called HEART-POD and run with researchers from the National Robotarium at Heriot-Watt University, covered 12 patients with cardiovascular disease and reports one headline result: consultation time fell by 50%. That is the entire evidence base so far — two days, 12 people, one prototype that currently speaks with an American accent.

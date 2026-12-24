@@ -7,13 +7,9 @@ published_at: '2026-09-04T21:41:44.784453+00:00'
 cover: /news/dobro-pozhalovat-v-eru-agi-openai-predstavila-gpt-6-astra/cover.jpg
 author: neuronium_gh
 translation: /news/dobro-pozhalovat-v-eru-agi-openai-predstavila-gpt-6-astra/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
 ---
 
 OpenAI started handing GPT-6 Astra to enterprise customers on Thursday through Daybreak, a closed program, and framed it not as a better chatbot but as a model that drives a computer the way a person does. At a closed press briefing, Greg Brockman said the AGI era is arriving, and said he sees solid grounds for calling Astra itself AGI. OpenAI's own materials, shared in advance with VentureBeat, describe it as the world's best computer-use model. The claim that will decide whether enterprises care is narrower than the one in the headline: that companies can stop wiring AI into their software one connector at a time.

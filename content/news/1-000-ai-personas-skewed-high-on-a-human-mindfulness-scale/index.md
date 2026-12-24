@@ -7,15 +7,10 @@ published_at: '2026-08-31T06:38:00.070914+00:00'
 cover: /news/ii-persony-issleduiut-psikhologicheskuiu-osnovu-shkaly-osoznannosti-langera/cover.jpg
 author: neuronium_gh
 translation: /news/ii-persony-issleduiut-psikhologicheskuiu-osnovu-shkaly-osoznannosti-langera/
-hub:
-- - https://dataist.ai/topic/rl
-  - Reinforcement learning
-- - https://dataist.ai/topic/prompting
-  - Working with models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- rl
+- prompting
 ---
 
 A researcher built a synthetic population of 1,000 AI personas, handed each one the Langer Mindfulness Scale, and got back the wrong shape. A deliberately varied population should have produced something close to a bell curve. What came back clustered in the middle and upper part of the scale. His explanation is not psychology but training: reinforcement learning from human feedback rewards curiosity and flexibility, the model absorbs that preference, and a 14-item instrument built for people picked it up.

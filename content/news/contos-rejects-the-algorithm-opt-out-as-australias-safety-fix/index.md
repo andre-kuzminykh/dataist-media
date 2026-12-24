@@ -7,13 +7,9 @@ published_at: '2026-09-05T21:07:49.286314+00:00'
 cover: /news/otkliuchit-algoritmy-nedostatochno-tekhnogigantam-nuzhna-obiazannost-zabotitsia/cover.jpg
 author: neuronium_gh
 translation: /news/otkliuchit-algoritmy-nedostatochno-tekhnogigantam-nuzhna-obiazannost-zabotitsia/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Chanel Contos spent her National Press Club address in Canberra on Thursday arguing against the remedy her own campaign made politically available. Fix Our Feeds put algorithmic recommendation on the Australian agenda by naming what it delivers: online misogyny, sexual violence, the normalisation of pornography and of choking during sex. The sexual consent advocate told the club that it is too easy for large technology companies to build schemes that look like structural reform but in practice suit them entirely. User control over what the algorithm serves is not accountability, she said, and it is less so when the user has to switch the system off themselves.

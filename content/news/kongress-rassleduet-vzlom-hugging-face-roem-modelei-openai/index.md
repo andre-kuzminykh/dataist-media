@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/openai-faces-congressional-
 has_cover: true
 cover_ref: 18191280558592044396
 translation: /news/hawley-demands-openai-documents-on-the-hugging-face-hack/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/elevenlabs-music-v2-5-dostupna-v-prilozhenii-i-cherez-api-est-besplatnyi-i-pro-t/
 - /news/iris-mini-i-iris-pro-silneishie-poiskovye-agenty-s-otkrytymi-vesami-v-svoem-klas/

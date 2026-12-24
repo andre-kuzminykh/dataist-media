@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/robin-williams-daughter-ai-
 has_cover: true
 cover_ref: 5425442866358022706
 translation: /news/zelda-williams-calls-out-a-13-second-ai-deepfake-of-her-father/
+robots: max-image-preview:large
 related:
 - /news/claude-opus-5-5-ne-ustupaet-fable-5-1-deshevle-i-obeshchaet-menshe-klaudovskogo/
 - /news/draftkings-ispolzuet-ii-chtoby-vyiavliat-zavisimykh-igrokov-i-podsazhivat-ikh/

@@ -7,13 +7,9 @@ published_at: '2026-09-04T22:41:15.935941+00:00'
 cover: /news/microsoft-predstavila-ii-modeli-sposobnye-sopernichat-s-openai/cover.jpg
 author: neuronium_gh
 translation: /news/microsoft-predstavila-ii-modeli-sposobnye-sopernichat-s-openai/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 Microsoft released three of its own AI models on Thursday: MAI-Transcribe-1 for speech-to-text, MAI-Voice-1 for speech generation and MAI-Image-2 for images. Each was built by a team of under ten people. The transcription model runs on half the GPUs that competing frontier systems need, and all three are priced below what any other major cloud provider charges, Amazon and Google included. Until October 2025 Microsoft's contract with OpenAI barred it from doing any of this. None of the three models is a language model.

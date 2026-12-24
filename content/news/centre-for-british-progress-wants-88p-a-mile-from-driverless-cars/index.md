@@ -7,15 +7,10 @@ published_at: '2026-09-11T21:08:02.147256+00:00'
 cover: /news/centre-for-british-progress-prizval-oblozhit-bespilotnye-avto-nalogom-iz-za-pote/cover.jpg
 author: neuronium_gh
 translation: /news/centre-for-british-progress-prizval-oblozhit-bespilotnye-avto-nalogom-iz-za-pote/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- business
 ---
 
 Robotaxis reached London's streets this month, and a British think tank already wants them taxed by the mile. The Centre for British Progress, a non-partisan group working on economic growth, has published a report urging ministers to introduce a charge on autonomous vehicles before the vehicles are common — partly to cushion the hit to the 417,000 taxi and private hire drivers in England, and partly to build a revenue line to replace fuel duty as it disappears. By 2050, the report calculates, a levy pitched at the social cost of congestion, around 88 pence a mile, would raise £47 billion a year.

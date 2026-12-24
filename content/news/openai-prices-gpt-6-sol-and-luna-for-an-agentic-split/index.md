@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/technology/openai-releases-gpt-6-sol-and-luna-models-slashing-api-costs-50-or-more
 author: neuronium
 translation: /news/openai-vypustila-gpt-6-sol-i-luna-sniziv-stoimost-api-na-50-i-bolee/
+robots: max-image-preview:large
 ---
 
 ```facts cols=2

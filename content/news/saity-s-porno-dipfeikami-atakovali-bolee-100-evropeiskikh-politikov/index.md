@@ -10,6 +10,9 @@ source: https://www.wired.com/story/sexually-explicit-deepfake-sites-target-100-
 has_cover: true
 cover_ref: 4327664260103988470
 translation: /news/deepfake-sites-named-138-women-mps-across-22-eu-countries/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/dzhek-torn-preduprezhdaet-nekotorye-stsenaristy-ispolzuiut-ii-chtoby-zhulnichat/
 - /news/mozhno-li-zashchitit-kareru-ot-ii-vybrav-ustoichivuiu-k-nemu-spetsialnost/

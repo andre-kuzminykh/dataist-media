@@ -10,6 +10,8 @@ source: https://the-decoder.com/nvidia-wants-to-pour-up-to-10-billion-into-anthr
 has_cover: true
 cover_ref: 1211123975837887824
 translation: /news/nvidia-plans-up-to-10-billion-in-anthropics-ipo/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/dipfeiki-podryvaiut-doverie-k-infliuenseram-odna-falshivaia-reklama-za-drugoi/
 - /news/verner-khertsog-raznes-bezdarnykh-khalturshchikov-kopiruiushchikh-drugikh-rezhis/

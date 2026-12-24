@@ -10,6 +10,9 @@ source: https://the-decoder.com/elevenlabs-makes-music-v2-5-available-via-app-an
 has_cover: true
 cover_ref: 14782262362646720303
 translation: /news/elevenlabs-ships-music-v2-5-outside-its-universal-licensing-deal/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/iris-mini-i-iris-pro-silneishie-poiskovye-agenty-s-otkrytymi-vesami-v-svoem-klas/
 - /news/kaliforniia-delaet-ves-ii-otravliaiushchii-detei-i-ogranichila-ego-dlia-svoikh-d/

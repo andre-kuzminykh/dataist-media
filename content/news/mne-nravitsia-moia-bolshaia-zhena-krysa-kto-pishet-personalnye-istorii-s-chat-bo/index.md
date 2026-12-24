@@ -10,6 +10,8 @@ source: https://www.wired.com/story/chatbot-generated-fiction-i-like-my-big-rat-
 has_cover: true
 cover_ref: 1379563924867916330
 translation: /news/a-third-of-500-000-chatbot-prompts-turn-out-to-be-fiction/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/aktsii-ii-kompanii-padaiut-investorov-trevozhit-prizyv-zamedlit-razrabotku-bizne/
 - /news/tsunami-pfas-zapuskaiut-dlia-ii-industrii-preduprezhdaiut-aktivisty/

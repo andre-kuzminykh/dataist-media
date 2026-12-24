@@ -10,6 +10,11 @@ source: https://the-decoder.com/google-geminis-new-agent-based-video-analysis-cu
 has_cover: true
 cover_ref: 9475855103908351208
 translation: /news/gemini-flash-models-choose-their-own-frames-cutting-tokens-up-to-88/
+robots: max-image-preview:large
+topics:
+- agents
+- vision
+- efficiency
 related:
 - /news/s-nas-khvatit-tysiachi-sotrudnikov-sidneiskogo-universiteta-bastuiut-iz-za-ii-i/
 - /news/razrabotchik-strategii-britanskogo-pravitelstva-v-sfere-ii-perekhodit-v-anthropi/

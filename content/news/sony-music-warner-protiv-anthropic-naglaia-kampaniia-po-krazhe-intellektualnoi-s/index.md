@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/08/29/sony-music-warner-sue-anthropic-allegi
 has_cover: true
 cover_ref: 8226813960585077043
 translation: /news/sony-music-and-warner-sue-anthropic-over-torrented-lyric-books/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/onlyfans-i-obuchenie-ii-pochemu-pokoleniiu-z-vse-ravno-otkuda-u-nas-dengi/
 - /news/za-predelami-imt-otsenka-kardiometabolicheskogo-riska-po-foto-so-smartfona/

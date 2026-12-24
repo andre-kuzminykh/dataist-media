@@ -7,13 +7,9 @@ published_at: '2026-09-09T11:07:51.855037+00:00'
 cover: /news/ml-intern-ot-hugging-face-pozvoliaet-liubomu-zapuskat-ml-eksperimenty-v-chate/cover.jpg
 author: neuronium_gh
 translation: /news/ml-intern-ot-hugging-face-pozvoliaet-liubomu-zapuskat-ml-eksperimenty-v-chate/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Hugging Face has released ML Intern, an agent that carries a machine learning experiment from a chat message to a finished artifact on the Hub without anyone opening a terminal. In the run the company demonstrated, it worked for roughly six hours and cost under $0.50. The tool arrives while Hugging Face is itself being acquired by Nvidia, whose chief executive Jensen Huang has promised to keep the platform open and not tied to any particular hardware.

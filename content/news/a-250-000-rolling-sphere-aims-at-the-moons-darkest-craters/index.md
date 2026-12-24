@@ -7,13 +7,9 @@ published_at: '2026-09-03T12:40:43.510883+00:00'
 cover: /news/luchshii-sposob-issledovat-lunnye-kratery-gigantskii-robot-shar/cover.jpg
 author: neuronium_gh
 translation: /news/luchshii-sposob-issledovat-lunnye-kratery-gigantskii-robot-shar/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
 ---
 
 A team at Texas A&M University in College Station has published the design of RoboBall, a large inflatable sphere meant to roll into lunar craters that astronauts cannot safely enter, along with a hypothetical mission plan and the results of its first field tests in a quarry in central Texas. The target is somewhere like Shackleton crater at the Moon's south pole: 21 kilometres across, up to 4 kilometres deep, riddled with smaller and deeper pits, and partly never touched by sunlight. Those permanently dark, cold pockets may hold layers of ancient lunar geology and reserves of frozen water that a future lunar base could use. The current robot cost about $250,000 to build.

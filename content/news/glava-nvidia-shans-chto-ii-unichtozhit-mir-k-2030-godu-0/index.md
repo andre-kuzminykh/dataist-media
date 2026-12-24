@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/21/nvidia-boss-jensen-hu
 has_cover: true
 cover_ref: 7297255805872911249
 translation: /news/jensen-huang-says-ai-extinction-odds-by-2030-are-0/
+robots: max-image-preview:large
 related:
 - /news/komanda-robototekhnikov-shkoly-folkestone-khochet-vdokhnovit-novoe-pokolenie/
 - /news/otkrytyi-envharness-ot-google-ii-agenty-obuchaiutsia-v-sredakh-meniaiushchikhsia/

@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/johnwerner/2026/09/12/mollick-writes-about-
 has_cover: true
 cover_ref: 967267630095065138
 translation: /news/mollick-agents-used-a-shared-board-to-plan-the-hugging-face-attack/
+robots: max-image-preview:large
+topics:
+- agents
+- evaluation
+- safety
 related:
 - /news/langerianskuiu-osoznannost-issleduiut-s-pomoshchiu-ii-person-v-zadanii-triangle/
 - /news/preduprezhdenie-koksona-ob-ii-stalo-meinstrimom-chto-teper/

@@ -10,6 +10,11 @@ source: https://the-decoder.com/google-launches-gemini-3-8-live-to-take-on-opena
 has_cover: true
 cover_ref: 624468508600601088
 translation: /news/gemini-3-8-live-undercuts-gpt-live-1-at-1-38-an-hour/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- evaluation
 related:
 - /news/ii-nauchilsia-poproshainichat-agenty-klianchat-20-grozia-otkliucheniem-poroi-pod/
 - /news/berni-sanders-kongress-ssha-spit-za-rulem-iz-za-ii-politika-ssha-onlain/

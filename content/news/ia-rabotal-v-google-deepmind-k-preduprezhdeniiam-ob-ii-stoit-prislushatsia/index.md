@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/14/google-deepmind-ai-wa
 has_cover: true
 cover_ref: 3690203122390994701
 translation: /news/ex-deepmind-researcher-puts-ai-takeover-odds-at-one-in-three/
+robots: max-image-preview:large
+topics:
+- agents
+- code
 related:
 - /news/saity-s-porno-dipfeikami-atakovali-bolee-100-evropeiskikh-politikov/
 - /news/dzhek-torn-preduprezhdaet-nekotorye-stsenaristy-ispolzuiut-ii-chtoby-zhulnichat/

@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/mathematicians-openai-agent
 has_cover: true
 cover_ref: 2694658138439178336
 translation: /news/openais-navier-stokes-result-solves-a-narrower-problem/
+robots: max-image-preview:large
 related:
 - /news/situatsionnyi-otchet/
 - /news/pervyi-robot-pitpro-dlia-zameny-shin-zarabotal-v-kanade/

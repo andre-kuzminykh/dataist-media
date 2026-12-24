@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/paulmonckton/2026/08/29/pixel-11-pro-xl-vid
 has_cover: true
 cover_ref: 304241193234522273
 translation: /news/pixel-11-pro-xl-video-boost-records-4k60-as-30-fps-plus-interpolation/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/vstraivaite-fizicheskii-ii-v-sushchestvuiushchie-prilozheniia-biblioteki-nvidia/
 - /news/investitsii-v-ii-tsody-k-2030-godu-mogut-dostich-7-trln-kto-vyigraet/

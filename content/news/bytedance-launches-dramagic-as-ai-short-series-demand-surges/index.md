@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/bytedance-launches-dramagic-a-full-pipeline-ai-platform-for-producing-short-dramas-from-script-to-screen/
 author: neuronium
 translation: /news/bytedance-zapustila-dramagic-ii-platformu-dlia-korotkikh-serialov-ot-stsenariia/
+robots: max-image-preview:large
 ---
 
 ## The market behind the launch

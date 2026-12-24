@@ -9,6 +9,10 @@ source: https://www.anthropic.com/news/claude-text-watermark
 has_cover: true
 cover_ref: 2328943444800375832
 translation: /news/anthropic-watermarks-claudes-text-worldwide-before-its-detector-ships/
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

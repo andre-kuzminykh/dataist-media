@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/11/y-combinators-garry-tan-wants-u-s-open
 has_cover: true
 cover_ref: 6578241599716560366
 translation: /news/garry-tan-wants-us-labs-to-distill-us-frontier-models-too/
+robots: max-image-preview:large
+topics:
+- efficiency
+- science
 related:
 - /news/centre-for-british-progress-prizval-oblozhit-bespilotnye-avto-nalogom-iz-za-pote/
 - /news/moonshot-ai-sozdatel-kimi-rasschityvaet-vyiti-na-2-mlrd-godovoi-vyruchki/

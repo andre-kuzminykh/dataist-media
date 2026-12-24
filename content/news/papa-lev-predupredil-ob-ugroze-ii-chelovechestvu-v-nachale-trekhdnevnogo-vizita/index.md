@@ -10,6 +10,7 @@ source: https://www.theguardian.com/world/2026/sep/25/pope-leo-ai-threat-to-huma
 has_cover: true
 cover_ref: 226065247765857065
 translation: /news/pope-leo-puts-ai-ethics-at-the-center-of-his-france-visit/
+robots: max-image-preview:large
 related:
 - /news/ii-proekt-stargate-trampa-v-sereznoi-bede-data-tsentr-za-18-mlrd-katitsia-k-zabv/
 - /news/ee-osudili-za-ubiistvo-kotorogo-ona-po-ee-slovam-ne-sovershala-potom-galliutsina/

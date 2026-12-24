@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/lutzfinger/2026/08/30/sam-altman-and-meta-a
 has_cover: true
 cover_ref: 5227706320561680
 translation: /news/meta-drops-its-agent-restructuring-as-fde-roles-jump-729/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- business
 related:
 - /news/rassleduem-tri-realnykh-intsidenta-v-nashikh-kiberispytaniiakh/
 - /news/nvidia-halos-dlia-robototekhniki-polnyi-stek-funktsionalnoi-bezopasnosti-fiziche/

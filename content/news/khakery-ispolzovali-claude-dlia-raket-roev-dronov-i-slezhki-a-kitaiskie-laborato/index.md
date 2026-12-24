@@ -10,6 +10,10 @@ source: https://the-decoder.com/how-hackers-used-claude-for-missiles-drone-swarm
 has_cover: true
 cover_ref: 9569248220908670120
 translation: /news/anthropic-ties-claude-to-missile-guidance-code-and-seven-chinese-labs/
+robots: max-image-preview:large
+topics:
+- code
+- science
 related:
 - /news/matematicheskii-institut-bezopasnosti-ii-khochet-dokazat-ego-bezopasnost-kak-kri/
 - /news/anthropic-presecheny-popytki-inostrantsev-ispolzovat-claude-dlia-sozdaniia-vozmo/

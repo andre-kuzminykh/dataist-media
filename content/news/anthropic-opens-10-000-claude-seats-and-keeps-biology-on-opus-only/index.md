@@ -7,13 +7,9 @@ published_at: '2026-08-31T02:12:20.372404+00:00'
 cover: /news/rasshiriaem-podderzhku-uchenykh/cover.jpg
 author: neuronium_gh
 translation: /news/rasshiriaem-podderzhku-uchenykh/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 Anthropic is opening 10,000 seats on a new Claude tier for research staff. Scientists anywhere in the world get a year of free or discounted access: standard seats cost nothing, premium seats with five times the usage limits cost $15 a month. A lab that runs through its allowance can apply to the company's AI for Science program for up to $50,000 in compute credits on a single project. Anthropic says it plans to raise the number of seats substantially over the coming months.

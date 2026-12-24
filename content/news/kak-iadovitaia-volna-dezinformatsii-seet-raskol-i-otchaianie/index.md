@@ -10,6 +10,7 @@ source: https://www.theguardian.com/world/2026/sep/23/how-the-poisonous-tide-of-
 has_cover: true
 cover_ref: 11370052607798037261
 translation: /news/britain-creates-a-centre-to-confront-networked-disinformation/
+robots: max-image-preview:large
 related:
 - /news/youtube-pozvolit-s-pomoshchiu-ii-sozdavat-sobstvennye-algoritmy-rekomendatsii/
 - /news/sem-altman-i-dario-amodei-vystupili-v-sovete-bezopasnosti-oon/

@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.forbes.com/sites/johnwerner/2026/09/17/openai-agents-were-using-messaging-prior-to-hugging-face-incident/?ss=ai
 has_cover: true
 cover_ref: 1104324366449718807
+robots: max-image-preview:large
 related:
 - /news/bezopasnost-ii-nuzhna-biznesu-chtoby-ego-vnedriali-klienty/
 - /news/glava-alation-preduprezhdaet-dazhe-umnye-ii-agenty-mogut-nepravilno-poniat-vash/

@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/orchestration/text-handoffs-slow-ai-models-down-c2c-lets-them-communicate-through-kv-caches-instead
 author: neuronium
 translation: /news/c2c-zameniaet-tekstovuiu-peredachu-dannykh-mezhdu-ii-modeliami/
+robots: max-image-preview:large
 ---
 
 ## What C2C changes

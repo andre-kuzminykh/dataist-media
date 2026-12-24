@@ -7,15 +7,10 @@ published_at: '2026-09-02T15:08:09.755884+00:00'
 cover: /news/kanberru-predupredili-ii-materialy-nesut-lozhnye-svedeniia-v-parlamentskie-rassl/cover.jpg
 author: neuronium_gh
 translation: /news/kanberru-predupredili-ii-materialy-nesut-lozhnye-svedeniia-v-parlamentskie-rassl/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- science
 ---
 
 Chairs of Australia's federal parliamentary committees say AI-generated submissions are already reaching the point where they shape decisions. An analysis by Guardian Australia found that inquiries are being filled with documents in which language models invented studies and attributed nonexistent work to real academics and authors. In some cases, committee reports cited submissions where most of the sources appeared to be fabrications. Committees are obliged to consider everything they receive, and under Senate guidance the accuracy of a submission is the sender's responsibility.

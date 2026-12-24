@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/googles-new-flash-tts-models-let-you-design-ai-voices-from-scratch-using-text-descriptions/
 author: neuronium
 translation: /news/novye-modeli-flash-tts-ot-google-sozdaiut-ii-golosa-s-nulia-po-opisaniiu/
+robots: max-image-preview:large
 ---
 
 ## Two models, two jobs

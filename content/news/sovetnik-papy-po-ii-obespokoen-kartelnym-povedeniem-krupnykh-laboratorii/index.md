@@ -10,6 +10,7 @@ source: https://www.wired.com/story/popes-ai-advisor-warns-of-cartel-behavior-bi
 has_cover: true
 cover_ref: 434042123605183362
 translation: /news/a-papal-ai-adviser-sees-cartel-logic-in-frontier-labs/
+robots: max-image-preview:large
 related:
 - /news/chatgpt-voice-vse-blizhe-k-ona-dostup-k-pochte-kalendariu-i-slack/
 - /news/byvshii-rukovoditel-google-preduprezhdaet-ii-mozhet-vredit-detiam-silnee-sotsset/

@@ -10,6 +10,8 @@ source: https://www.theguardian.com/technology/2026/sep/08/apple-new-folding-iph
 has_cover: true
 cover_ref: 7306604852959037381
 translation: /news/apple-enters-foldables-at-1-999-with-ternuss-first-launch/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/muzhchina-zaiavil-chto-v-garazhe-sinteziroval-novoe-lekarstvo-ot-shizofrenii-po/
 - /news/anthropic-sozdala-model-mrachnye-prognozy-ee-ceo-o-zaniatosti-lish-krainii-stsen/

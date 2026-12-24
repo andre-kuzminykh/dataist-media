@@ -6,11 +6,8 @@ published_at: '2026-09-10T05:07:49.823342+00:00'
 cover: /news/weatherwatch-ii-model-prevzoshla-standartnye-metody-prognozirovaniia-tsiklonov/cover.jpg
 author: neuronium_gh
 translation: /news/weatherwatch-ii-model-prevzoshla-standartnye-metody-prognozirovaniia-tsiklonov/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Google's WeatherNext has outperformed existing methods at forecasting cyclones. The gain is described in the only unit that matters to anyone living under one: an extra day of warning, which is the difference between preparing for a hurricane or typhoon and reacting to it. It is one of several AI systems now reshaping weather prediction, in a shift that has been gathering pace for about a year.

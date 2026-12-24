@@ -7,13 +7,9 @@ published_at: '2026-09-12T10:09:57.852869+00:00'
 cover: /news/ii-model-google-predskazyvaet-budushchee-po-prodazham-pogode-i-grafiku-skidok/cover.jpg
 author: neuronium_gh
 translation: /news/ii-model-google-predskazyvaet-budushchee-po-prodazham-pogode-i-grafiku-skidok/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
 ---
 
 Google has released TimesFM-3, the first model in its time-series forecasting family that can read more than one variable at a time. Every previous version, up to TimesFM-2.5 in September 2025, handled a single series in isolation. The new model is a 330-million-parameter Transformer trained on real and synthetic series totaling more than a trillion data points, and it accepts related series, history-only factors and events known in advance — a promotion calendar, a weather forecast. Google says it finished first on the Gift-Eval, FEV-Bench and Time benchmarks among pretrained forecasting models, on both point accuracy and uncertainty calibration. It is on GitHub and Hugging Face now, with BigQuery promised in the coming weeks.

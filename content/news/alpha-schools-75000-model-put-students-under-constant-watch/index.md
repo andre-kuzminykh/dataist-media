@@ -9,6 +9,7 @@ score: 0.9
 source: https://futurism.com/artificial-intelligence/situation-alpha-school-darker-possible
 author: neuronium
 translation: /news/situatsiia-v-alpha-school-okazalas-mrachnee-chem-mozhno-bylo-predstavit/
+robots: max-image-preview:large
 ---
 
 ## What former students describe

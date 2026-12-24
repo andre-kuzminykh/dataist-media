@@ -10,6 +10,9 @@ source: https://the-decoder.com/at-ubs-ai-skills-are-now-a-condition-for-landing
 has_cover: true
 cover_ref: 14666000065972636387
 translation: /news/ubs-makes-ai-skills-a-mandatory-condition-of-being-hired/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/arkhitektor-britanskoi-ii-politiki-ushel-posle-opasenii-konflikta-interesov-s-an/
 - /news/qwen-drive-1-0-obiasniaet-pochemu-tormozit-no-ee-obiasneniia-mogut-raskhoditsia/

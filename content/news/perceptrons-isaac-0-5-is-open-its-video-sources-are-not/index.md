@@ -7,17 +7,11 @@ published_at: '2026-08-30T19:48:17.024518+00:00'
 cover: /news/byvshie-issledovateli-meta-khotiat-vnedrit-vizualnyi-ii-na-proizvodstve/cover.jpg
 author: neuronium_gh
 translation: /news/byvshie-issledovateli-meta-khotiat-vnedrit-vizualnyi-ii-na-proizvodstve/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- vision
+- safety
 ---
 
 Perceptron, a company founded in November 2024 by two former Meta scientists, released Isaac 0.5 this week — a vision model its creators say gives machines the ability to "perceive, reason and act" in industrial settings. The software is aimed at robots with computer vision moving through warehouses and shop floors, and at companies that want to extract visual data from the video those robots record. Isaac 0.5 is distributed as an open model: anyone can inspect its parameters and the materials used in training. Perceptron raised $16 million in 2024 from Bessemer Venture Partners, The Explorer Fund and SmartGateVC, according to PitchBook, and is now closing an additional round, according to TechCrunch.

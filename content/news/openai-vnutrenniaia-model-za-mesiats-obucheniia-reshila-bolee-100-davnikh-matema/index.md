@@ -10,6 +10,7 @@ source: https://the-decoder.com/openai-says-its-internal-model-solved-over-100-l
 has_cover: true
 cover_ref: 14793576954704926519
 translation: /news/openai-says-its-month-old-model-solved-over-100-math-problems/
+robots: max-image-preview:large
 related:
 - /news/novyi-bezumnyi-sait-pozvoliaet-streliat-v-tire-iz-turelei-menee-smertonosnymi-bo/
 - /news/ii-i-razgovory-s-zhivotnymi-nam-umnee-a-im-chto/

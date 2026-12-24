@@ -7,17 +7,11 @@ published_at: '2026-09-10T17:30:45.329726+00:00'
 cover: /news/meta-zapustila-personalnogo-ii-agenta-muse-sotrudniki-vyiavili-problemy-s-bezopa/cover.jpg
 author: neuronium_gh
 translation: /news/meta-zapustila-personalnogo-ii-agenta-muse-sotrudniki-vyiavili-problemy-s-bezopa/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 ---
 
 Meta has released Muse, a personal AI agent that connects to a user's email, calendar, shopping services and payment systems and keeps working in the background on a cloud virtual machine assigned to that user. It is live in the US on iOS, Android, the web and WhatsApp for anyone over 18, with a free tier and subscriptions at $20 and $100 a month. Vishal Shah, Meta's vice president of AI products, told Reuters that an April release had been delayed for additional safety work and that Muse cleared the company's minimum bar for launch. Employees testing it internally watched it expose private iCloud photos and silently abandon a task it had been told to monitor.

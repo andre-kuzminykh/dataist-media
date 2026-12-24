@@ -10,6 +10,7 @@ source: https://the-decoder.com/microsoft-gives-copilot-another-makeover-adding-
 has_cover: true
 cover_ref: 7173335728616541202
 translation: /news/microsoft-splits-copilot-into-agents-and-usage-based-billing/
+robots: max-image-preview:large
 related:
 - /news/gendirektor-nvidia-ii-kompanii-zasudiat-esli-peredovye-modeli-prodolzhat-tvorit/
 - /news/papa-lev-predupredil-ob-ugroze-ii-chelovechestvu-v-nachale-trekhdnevnogo-vizita/

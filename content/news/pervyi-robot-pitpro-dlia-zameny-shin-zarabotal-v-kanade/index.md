@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/23/pitpros-first-tire-changing-robot-goes
 has_cover: true
 cover_ref: 6510887041362372913
 translation: /news/pitpro-puts-its-first-tire-changing-robot-to-work-in-canada/
+robots: max-image-preview:large
 related:
 - /news/ema-privlekla-77-mln-ii-nachinaet-tesnit-korporativnoe-po-i-uslugi/
 - /news/kak-ustroen-basecamp-research-ii-startap-prevrashchaiushchii-evoliutsiiu-v-danny/

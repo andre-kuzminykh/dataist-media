@@ -10,6 +10,11 @@ source: https://the-decoder.com/apple-is-reportedly-building-an-enterprise-ai-se
 has_cover: true
 cover_ref: 14171927307409607680
 translation: /news/apple-weighs-an-m8-ultra-ai-server-but-not-before-2029/
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
+- business
 related:
 - /news/retsenziia-no-big-deal-neuzheli-ii-pogubit-chelovechestvo-sitkomom-do-smerti-ot/
 - /news/anthropic-obediniaet-claude-chat-cowork-i-drugie-servisy-v-odnom-produkte/

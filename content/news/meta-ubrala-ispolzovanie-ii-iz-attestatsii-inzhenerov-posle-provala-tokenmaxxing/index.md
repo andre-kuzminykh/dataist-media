@@ -10,6 +10,9 @@ source: https://the-decoder.com/meta-drops-ai-usage-from-engineer-performance-re
 has_cover: true
 cover_ref: 9241492145991344256
 translation: /news/meta-drops-ai-use-from-engineer-reviews-after-tokenmaxxing/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/zhurnalistka-obvinila-gazetu-ogaio-ii-statiu-podpisali-ee-imenem-bez-vedoma-poka/
 - /news/glava-arm-holdings-ii-pomozhet-naiti-lekarstvo-ot-raka-pri-nashei-zhizni/

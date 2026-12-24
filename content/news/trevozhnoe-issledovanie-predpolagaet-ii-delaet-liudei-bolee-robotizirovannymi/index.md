@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/alarming-ai-humans-more-rob
 has_cover: true
 cover_ref: 13090992993730703906
 translation: /news/untested-model-claims-chatbots-are-making-users-more-machine-like/
+robots: max-image-preview:large
+topics:
+- robotics
+- science
+- society
 related:
 - /news/pugaet-kak-dezinformatsiia-i-galliutsinatsii-ii-pronikaiut-v-parlament-avstralii/
 - /news/openai-nachinaet-brat-s-nekotorykh-klientov-platu-tolko-posle-uspeshnoi-raboty-i/

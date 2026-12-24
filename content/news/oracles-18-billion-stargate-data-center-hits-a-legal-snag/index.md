@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/future-society/donal-trump-stargate-megaproject-ai-data-center-oracle-shrivels
 author: neuronium
 translation: /news/ii-proekt-stargate-trampa-v-sereznoi-bede-data-tsentr-za-18-mlrd-katitsia-k-zabv/
+robots: max-image-preview:large
 ---
 
 ```facts cols=2

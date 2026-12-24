@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/mom-travels-ai-clone-for-so
 has_cover: true
 cover_ref: 2712511143860458595
 translation: /news/a-mother-built-an-ai-clone-of-herself-her-son-asked-it-for-tactics/
+robots: max-image-preview:large
+topics:
+- reasoning
 related:
 - /news/u-fable-5-uluchshili-zashchitnye-mekhanizmy/
 - /news/kak-otsenivat-universalnye-politiki-robotov-pered-primeneniem-v-realnom-mire/

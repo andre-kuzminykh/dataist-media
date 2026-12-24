@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/15/salesforce-and-nvidias-new-reasoning-m
 has_cover: true
 cover_ref: 1830550974998826202
 translation: /news/salesforce-and-nvidia-built-koa-to-cut-agentforces-token-bill/
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
+- business
 related:
 - /news/chto-dolzhno-proizoiti-chtoby-trillionnaia-stavka-na-ii-okupilas/
 - /news/apple-predstavila-polnostiu-obnovlennuiu-siri-na-baze-google-gemini-no-ne-v-es/

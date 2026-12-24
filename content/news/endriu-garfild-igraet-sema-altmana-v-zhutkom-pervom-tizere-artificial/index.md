@@ -10,6 +10,8 @@ source: https://www.theguardian.com/film/2026/sep/08/andrew-garfield-sam-altman-
 has_cover: true
 cover_ref: 8750547093469574049
 translation: /news/andrew-garfield-plays-sam-altman-in-the-first-artificial-teaser/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/openai-zaiavila-o-krupnom-otkrytii-v-matematike-chast-akademikov-negoduet/
 - /news/asml-zaruchilas-podderzhkoi-tsmc-samsung-i-intel-poka-huawei-rvetsia-iz-ee-khvat/

@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/jefffromm/2026/09/16/ai-agents-will-become-
 has_cover: true
 cover_ref: 3173710684979277244
 translation: /news/metas-muse-arrives-for-the-loyalty-programs-built-on-friction/
+robots: max-image-preview:large
+topics:
+- agents
+- business
+- society
 related:
 - /news/ekonomisty-vstrevozheny-puzyr-ii-vot-vot-lopnet/
 - /news/psikhologiia-doveriia-k-ii-sbivaetsia-iz-za-kovarnogo-paradoksa-raskrytiia/

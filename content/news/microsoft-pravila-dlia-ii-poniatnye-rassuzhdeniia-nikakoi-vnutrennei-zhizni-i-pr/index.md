@@ -10,6 +10,11 @@ source: https://the-decoder.com/microsofts-ai-rulebook-readable-thinking-no-inne
 has_cover: true
 cover_ref: 12871719471740662123
 translation: /news/microsofts-ai-code-rejects-model-rights-and-starts-in-2027/
+robots: max-image-preview:large
+topics:
+- reasoning
+- safety
+- society
 related:
 - /news/glava-upravleniia-signalov-ustarevshie-tekhnologii-avstralii-uiazvimy-dlia-ii-at/
 - /news/a-vinyl-bar-in-shibuya-startap-s-veselymi-muzykalnymi-prilozheniiami-bez-ii-prom/

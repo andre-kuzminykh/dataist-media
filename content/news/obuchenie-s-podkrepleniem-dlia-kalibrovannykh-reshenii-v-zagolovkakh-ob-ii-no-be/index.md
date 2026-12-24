@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/lanceeliot/2026/09/18/new-reinforcement-learning-for-calibrated-decisions-makes-ai-headlines-but-look-past-the-hype/?ss=ai
 has_cover: true
 cover_ref: 9808009923933077977
+robots: max-image-preview:large
 related:
 - /news/roi-iz-700-agentov-chemu-openai-i-hugging-face-nauchili-rukovoditelei-biznesa/
 - /news/chto-upravliaet-ii-agentami/

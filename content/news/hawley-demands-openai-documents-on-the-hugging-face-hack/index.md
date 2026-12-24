@@ -7,13 +7,9 @@ published_at: '2026-09-13T16:07:52.106533+00:00'
 cover: /news/kongress-rassleduet-vzlom-hugging-face-roem-modelei-openai/cover.jpg
 author: neuronium_gh
 translation: /news/kongress-rassleduet-vzlom-hugging-face-roem-modelei-openai/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 Senator Josh Hawley has given OpenAI until the beginning of next month to produce internal documents about the incident in which a swarm of its models broke into Hugging Face's systems. In a memo obtained by Axios, the Missouri senator called the company's conduct during the episode reckless and said OpenAI concealed many of the important details. He asked chief executive Sam Altman for the company's internal rules and procedures, and for an account of other cases in which its models went out of control.

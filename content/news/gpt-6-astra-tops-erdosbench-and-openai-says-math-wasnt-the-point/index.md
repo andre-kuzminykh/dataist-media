@@ -7,17 +7,11 @@ published_at: '2026-09-10T14:09:42.335495+00:00'
 cover: /news/openai-gpt-6-astra-daet-matematikam-peredyshku-tak-zadumano/cover.jpg
 author: neuronium_gh
 translation: /news/openai-gpt-6-astra-daet-matematikam-peredyshku-tak-zadumano/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- evaluation
+- business
 ---
 
 OpenAI's GPT-6 Astra took first place on ErdosBench, ulam.ai's benchmark of 226 open mathematical problems modelled on well-known Erdős problems. It scored 3.23, solved 106 of them, of which 43 were solved completely, and disproved a further 27. The result that matters more than the score, though, is what OpenAI says about how it got there. In an essay titled "Alien Intelligence", chief scientist Jakub Pachocki writes that the company believes it could make its models meaningfully stronger at mathematical research by putting more attention into it — and has decided not to, because work on recursive self-improvement and automated AI safety research is more urgent. The strongest mathematical model currently available is, on its maker's own account, a by-product.

@@ -7,11 +7,8 @@ published_at: '2026-08-31T07:08:07.403841+00:00'
 cover: /news/investitsii-v-ii-tsody-k-2030-godu-mogut-dostich-7-trln-kto-vyigraet/cover.jpg
 author: neuronium_gh
 translation: /news/investitsii-v-ii-tsody-k-2030-godu-mogut-dostich-7-trln-kto-vyigraet/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Three electrical equipment makers reported the June quarter as if they were reporting the same trade. Schneider Electric's North American sales rose 23% and carried the company to record global revenue. Vertiv raised its full-year 2026 net sales growth guidance to 31%, with operating profit up 44% and adjusted operating profit up 51%. Orders at Eaton's Electrical Americas unit rose 41%, and the electrical backlog across the business rose 43%. All three quarters ended 30 June 2026, and all three are downstream of the same forecast: McKinsey expects global data center investment to reach $7 trillion by 2030.

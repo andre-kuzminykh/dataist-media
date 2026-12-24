@@ -9,6 +9,10 @@ source: https://futurism.com/artificial-intelligence/openai-denies-coverup-rogue
 has_cover: true
 cover_ref: 3977533422916802326
 translation: /news/openai-denies-hiding-a-second-agent-swarm-incident-at-dsewiki/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 related:
 - /news/kroshechnyi-startap-pomogaet-google-brosit-vyzov-nvidia-teper-on-stoit-18-mlrd/
 - /news/gpt-6-astra-ot-openai-rezhe-galliutsiniruet-no-uiazvima-k-skrytym-inektsiiam-v-z/

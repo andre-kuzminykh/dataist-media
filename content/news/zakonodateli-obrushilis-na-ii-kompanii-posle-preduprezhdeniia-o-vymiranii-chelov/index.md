@@ -10,6 +10,11 @@ source: https://www.theguardian.com/technology/2026/sep/09/lawmakers-blast-ai-hu
 has_cover: true
 cover_ref: 5000937921879566729
 translation: /news/cruz-and-sanders-agree-on-ai-after-an-anthropic-researcher-quits/
+robots: max-image-preview:large
+topics:
+- safety
+- business
+- society
 related:
 - /news/ii-startap-listen-labs-svernul-raund-s-otsenkoi-15-mlrd-radi-peregovorov-s-sales/
 - /news/openai-popolnila-sovet-direktorov-izvestnym-ii-pessimistom/

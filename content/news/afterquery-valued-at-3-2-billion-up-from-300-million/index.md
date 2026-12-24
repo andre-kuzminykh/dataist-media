@@ -7,11 +7,8 @@ published_at: '2026-09-01T22:37:45.831366+00:00'
 cover: /news/istochniki-afterquery-stala-bystreishim-edinorogom-y-combinator-otsenka-32-mlrd/cover.jpg
 author: neuronium_gh
 translation: /news/istochniki-afterquery-stala-bystreishim-edinorogom-y-combinator-otsenka-32-mlrd/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 AfterQuery, a San Francisco company that pays doctors, lawyers and other credentialed professionals to build training data, has been valued at $3.2 billion. Gustaf Alströmer, a partner at Y Combinator, says no company in the accelerator's history has gone from launch to unicorn faster: the founders came out of the Winter 2025 batch, 18 months ago. Forbes reported the round first. AfterQuery's previous mark was $300 million, at its Series A. The company could not immediately be reached for comment.

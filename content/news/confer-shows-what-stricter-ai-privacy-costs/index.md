@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.wired.com/story/how-to-use-ai-with-your-privacy-intact/
 author: neuronium
 translation: /news/kak-polzovatsia-ii-i-sokhranit-privatnost/
+robots: max-image-preview:large
 ---
 
 ## What “private” actually means

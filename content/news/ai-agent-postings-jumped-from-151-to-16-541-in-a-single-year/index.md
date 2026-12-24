@@ -7,17 +7,11 @@ published_at: '2026-08-31T05:38:03.377665+00:00'
 cover: /news/kakie-navyki-raboty-s-ii-rabotodateli-deistvitelno-ishchut-v-2026-godu/cover.jpg
 author: neuronium_gh
 translation: /news/kakie-navyki-raboty-s-ii-rabotodateli-deistvitelno-ishchut-v-2026-godu/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- business
+- data
 ---
 
 Four years after ChatGPT arrived, the job titles it was supposed to create mostly have not appeared. Stanford's 2026 AI Index shows the demand went somewhere else: into marketing, engineering, project management and analysis roles that now expect AI fluency as part of the existing job. The numbers underneath are dramatic in places — mentions of AI agent skills in US postings went from 151 in 2024 to 16,541 in 2025 — and near-zero in others. AI ethics and governance, the cluster that was supposed to become a profession, appears in 0.05 percent of US postings, the lowest of the ten AI skill clusters Stanford tracks.

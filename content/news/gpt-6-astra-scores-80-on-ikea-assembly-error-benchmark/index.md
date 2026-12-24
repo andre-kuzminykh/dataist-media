@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/openais-gpt-6-astra-can-now-tell-you-exactly-where-you-screwed-up-your-ikea-shelf/
 author: neuronium
 translation: /news/gpt-6-astra-ot-openai-teper-tochno-ukazhet-gde-vy-oshiblis-pri-sborke-mebeli-ike/
+robots: max-image-preview:large
 ---
 
 ## What the benchmark measures

@@ -10,6 +10,9 @@ source: https://www.wired.com/story/ai-actor-tilly-norwood-told-me-that-all-live
 has_cover: true
 cover_ref: 961189578441872844
 translation: /news/particle-6-puts-ai-actress-tilly-norwood-on-a-14-call/
+robots: max-image-preview:large
+topics:
+- society
 related:
 - /news/u-ii-laboratorii-problema-doveriia-k-dannym-ikh-pravila-ee-ne-reshili/
 - /news/meta-usilivaet-stavku-na-podpiski-novymi-tarifami-s-uporom-na-ii/

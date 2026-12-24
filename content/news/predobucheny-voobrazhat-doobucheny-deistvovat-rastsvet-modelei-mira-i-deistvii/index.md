@@ -10,6 +10,11 @@ source: https://developer.nvidia.com/blog/pretrained-to-imagine-fine-tuned-to-ac
 has_cover: true
 cover_ref: 2968280054908465449
 translation: /news/video-models-become-the-second-base-for-robot-policies/
+robots: max-image-preview:large
+topics:
+- vision
+- robotics
+- world-models
 related:
 - /news/sem-altman-i-meta-priznali-problemu-ii-fdes-ee-reshaiut/
 - /news/rassleduem-tri-realnykh-intsidenta-v-nashikh-kiberispytaniiakh/

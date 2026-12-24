@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/openai-takes-aim-at-the-legal-market-with-astra-for-law/
 has_cover: true
 cover_ref: 5821099272748189904
+robots: max-image-preview:large
 related:
 - /news/esli-by-ii-industriia-prislushalas-k-sobstvennym-issledovaniiam-ona-uzhe-mogla-b/
 - /news/bolshinstvo-amerikantsev-teper-v-uzhase-ot-ii/

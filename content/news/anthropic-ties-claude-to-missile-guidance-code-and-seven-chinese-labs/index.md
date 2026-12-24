@@ -7,15 +7,10 @@ published_at: '2026-09-11T14:08:28.398424+00:00'
 cover: /news/khakery-ispolzovali-claude-dlia-raket-roev-dronov-i-slezhki-a-kitaiskie-laborato/cover.jpg
 author: neuronium_gh
 translation: /news/khakery-ispolzovali-claude-dlia-raket-roev-dronov-i-slezhki-a-kitaiskie-laborato/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- science
 ---
 
 A cell in northern Yemen used Claude Code in place of human developers to write guidance, navigation and control software for three missile programs, one of them multistage with a calculated range above 2,000 km. That is the first time Anthropic has described its own model being used to build weapons, and it appears in an eight-month threat intelligence report that also documents an autonomous kamikaze drone swarm, a surveillance platform built to cover 25 million SIM cards in Mali, and seven Chinese labs pulling capability out of Claude through networks of fraudulent accounts.

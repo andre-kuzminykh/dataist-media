@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/technology/2026/sep/26/oxford-university-bodleian-library-open-ai-chat-gpt
 author: neuronium
 translation: /news/oksford-razreshil-openai-obuchat-ii-modeli-na-materialakh-bodlianskoi-biblioteki/
+robots: max-image-preview:large
 ---
 
 ## Why old books matter to AI companies

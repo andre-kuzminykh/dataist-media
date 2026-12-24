@@ -7,15 +7,10 @@ published_at: '2026-09-11T07:07:51.873144+00:00'
 cover: /news/ekonomika-velikobritanii-udivila-prognozy-vyrosshi-v-iiule-na-04/cover.jpg
 author: neuronium_gh
 translation: /news/ekonomika-velikobritanii-udivila-prognozy-vyrosshi-v-iiule-na-04/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
 ---
 
 Britain's economy grew 0.4% in July against a City of London forecast of zero, and the largest single contribution came from computer programming. The Office for National Statistics went further than that in its commentary: many of the companies with the highest revenue in July 2026 were tied to AI and cloud computing. This is a national accounts release naming the AI build-out as the thing keeping a G7 economy growing through an energy shock, and it lands six weeks before a chancellor has to write a budget around it.

@@ -10,6 +10,7 @@ source: https://www.theguardian.com/politics/2026/sep/15/politicians-play-catchu
 has_cover: true
 cover_ref: 9480995700207177165
 translation: /news/trump-calls-ai-fear-a-hoax-as-britain-sends-a-minister-to-calm-the-country/
+robots: max-image-preview:large
 related:
 - /news/openai-sozdala-novyi-freimvork-dlia-raskrytiia-nezhelatelnogo-povedeniia-ii/
 - /news/ii-startap-byvshego-glavy-infosys-privlek-eshche-53-mln/

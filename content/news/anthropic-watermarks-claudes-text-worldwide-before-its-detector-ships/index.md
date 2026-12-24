@@ -7,15 +7,10 @@ published_at: '2026-08-30T21:28:06.476983+00:00'
 cover: /news/kak-rabotaet-tekstovyi-vodianoi-znak-claude/cover.jpg
 author: neuronium_gh
 translation: /news/kak-rabotaet-tekstovyi-vodianoi-znak-claude/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
 ---
 
 Anthropic has begun watermarking the text Claude writes. The mark is invisible to readers, it is built on SynthID-Text, the method Google DeepMind described in Nature in 2024, and it is going out worldwide rather than in Europe alone — the company says it has no reliable way yet to confine it to particular regions. The reason it exists is regulatory: in July 2026 Anthropic joined other major model developers and roughly 190 organizations in signing the EU Code of Practice on transparency for AI-generated content, which requires providers to mark the text their systems produce.

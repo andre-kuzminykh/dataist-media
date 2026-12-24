@@ -10,6 +10,7 @@ source: https://the-decoder.com/us-and-china-experts-push-for-shared-rules-banni
 has_cover: true
 cover_ref: 14575963521378300435
 translation: /news/us-and-chinese-experts-propose-four-red-lines-for-nuclear-ai/
+robots: max-image-preview:large
 related:
 - /news/endriu-khasti-ii-posovetoval-napisat-pozdravliaiu-muzhchine-planirovavshemu-evta/
 - /news/pochemu-ii-vriad-li-unichtozhit-chelovechestvo-s-pomoshchiu-biologicheskogo-oruz/

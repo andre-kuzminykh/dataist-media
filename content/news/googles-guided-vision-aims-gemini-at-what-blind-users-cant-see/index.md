@@ -7,11 +7,8 @@ published_at: '2026-09-01T21:38:07.611740+00:00'
 cover: /news/google-obnovila-android-menshe-ukachivaniia-bolshe-dostupnosti-i-ne-tolko/cover.jpg
 author: neuronium_gh
 translation: /news/google-obnovila-android-menshe-ukachivaniia-bolshe-dostupnosti-i-ne-tolko/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Google is shipping an Android feature for people who get sick looking at a phone in a moving car. Motion Assist lays bubbles over whatever is on screen and moves them with the vehicle, narrowing the mismatch between what the eyes see and what the body feels. Google says it needs Android 17. The same wave of updates includes Guided Vision, a camera-and-Gemini tool for blind and low-vision users, which reaches phones as far back as Android 9 — eight releases of distance between the two most substantial things in one announcement.

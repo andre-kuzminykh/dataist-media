@@ -10,6 +10,9 @@ source: https://venturebeat.com/technology/welcome-to-the-agi-era-openai-launche
 has_cover: true
 cover_ref: 15224180372210993453
 translation: /news/openai-calls-gpt-6-astra-agi-and-skips-its-own-economic-benchmark/
+robots: max-image-preview:large
+topics:
+- society
 related:
 - /news/hydrafusion-ot-github-snizhaet-raskhody-no-ustupaet-v-kachestve/
 - /news/nvidia-pokupaet-hugging-face-posle-sdelki-stripe-po-openrouter-chto-delat-razrab/

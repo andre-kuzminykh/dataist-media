@@ -7,11 +7,8 @@ published_at: '2026-09-07T04:07:39.351731+00:00'
 cover: /news/dizaineram-ne-stoit-boiatsia-chto-ii-ikh-zamenit-schitaiut-lidery-otrasli/cover.jpg
 author: neuronium_gh
 translation: /news/dizaineram-ne-stoit-boiatsia-chto-ii-ikh-zamenit-schitaiut-lidery-otrasli/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 The Design Council, a charity that supports the UK design industry, published analysis on Monday showing the sector grew 40% between 2019 and the end of 2023, against 23% growth for the British economy as a whole, and now accounts for £136.7bn in gross value added — more than retail, at £114bn, and nearly double hospitality and restaurants, at £70bn. Industry leaders are using the figures to tell designers they should not be afraid of being replaced by AI. The most important line in the report is a caveat: the sector-size estimates were made before the arrival of the dominant AI tools, ChatGPT and Claude among them.

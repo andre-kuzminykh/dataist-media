@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/chatgpt-gaslight-users
 has_cover: true
 cover_ref: 3615304347416925718
 translation: /news/openai-employee-says-chatgpt-voice-still-runs-on-gpt-live-1/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/rannii-sotrudnik-anthropic-i-eks-glava-operatsii-metr-nashli-kak-obuzdat-ii-agen/
 - /news/agility-robotics-novyi-robot-digit-5-mozhet-rabotat-riadom-s-liudmi-bez-ograzhde/

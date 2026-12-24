@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/21/metas-ai-agent-has-been-blocked-from-u
 has_cover: true
 cover_ref: 2767158838028784035
 translation: /news/amazon-blocks-metas-muse-ai-agent-from-shopping-on-amazon-com/
+robots: max-image-preview:large
 related:
 - /news/nauchnaia-panel-oon-net-uverennosti-chto-liudi-sokhraniat-kontrol-nad-ii-agentam/
 - /news/priznaki-krizisa-v-flock-sotrudnikam-predlagaiut-vyplaty-za-ukhod/

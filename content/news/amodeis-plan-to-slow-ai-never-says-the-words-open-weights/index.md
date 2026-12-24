@@ -7,17 +7,11 @@ published_at: '2026-09-14T20:13:47.764584+00:00'
 cover: /news/v-plane-amodei-po-zamedleniiu-ii-net-ni-slova-ob-otkrytykh-vesakh/cover.jpg
 author: neuronium_gh
 translation: /news/v-plane-amodei-po-zamedleniiu-ii-net-ni-slova-ob-otkrytykh-vesakh/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
+- business
+- science
 ---
 
 Dario Amodei published "Pace the Frontier" on Saturday morning, an essay asking Washington to slow down the industry his company competes in. The plan has three parts: mandatory independent evaluators working inside the labs that build frontier models; a narrow antitrust exemption letting American developers discuss pace together, set capability thresholds and consider limits on training compute; and an international treaty at some later date. Within hours Elon Musk endorsed it in three words — "Dario is right." Sam Altman said OpenAI would take on the same commitments. Across several thousand words, the phrase "open weights" never appears.

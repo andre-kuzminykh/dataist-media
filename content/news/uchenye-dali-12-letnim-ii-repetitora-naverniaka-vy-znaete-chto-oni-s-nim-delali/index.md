@@ -9,6 +9,9 @@ source: https://futurism.com/future-society/12-year-olds-access-ai-tutor-ignored
 has_cover: true
 cover_ref: 17858134481236220872
 translation: /news/khanmigo-reached-18-tennessee-schools-most-students-ignored-it/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

@@ -7,17 +7,11 @@ published_at: '2026-08-30T21:21:01.614763+00:00'
 cover: /news/razrabotchiki-ii-dlia-robotov-vykhodiat-iz-epokhi-gpt-2/cover.jpg
 author: neuronium_gh
 translation: /news/razrabotchiki-ii-dlia-robotov-vykhodiat-iz-epokhi-gpt-2/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/rl
-  - Reinforcement learning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
+- rl
 ---
 
 Unitree lost close to half its market value this week, days after an IPO on the Chinese exchange often compared to Nasdaq valued the humanoid maker at $66 billion. Analysts tie the fall to something the industry does not actually dispute: robot bodies keep improving, while the machines still lack the knowledge and skill to do work that produces economic value. A week earlier, 1,500 people had gathered at the Actuate conference to discuss that exact gap, and left without closing it.

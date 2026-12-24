@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/technology/2026/sep/25/australia-medicare-openai-hack-safeguarding-un-leaders
 author: neuronium
 translation: /news/odnogo-pisma-na-obshchedostupnyi-adres-nedostatochno-chtoby-zashchitit-avstralii/
+robots: max-image-preview:large
 ---
 
 ## A breach, then a slow notification chain

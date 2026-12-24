@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/meta-banning-ads-virginia-w
 has_cover: true
 cover_ref: 7378693227058127217
 translation: /news/meta-blocks-a-feminist-theatre-ad-while-violent-content-stays-up/
+robots: max-image-preview:large
 related:
 - /news/openai-sozdala-matematicheskii-sovet-poka-ee-ii-reshaet-svyshe-100-otkrytykh-zad/
 - /news/bristolskie-issledovateli-meditsina-uzhe-umeet-rabotat-s-chernymi-iashchikami-ii/

@@ -7,17 +7,11 @@ published_at: '2026-09-05T07:08:21.632517+00:00'
 cover: /news/pokhozhe-my-blizki-k-cherte-sbyvaiutsia-li-preduprezhdeniia-o-neupravliaemom-ii/cover.jpg
 author: neuronium_gh
 translation: /news/pokhozhe-my-blizki-k-cherte-sbyvaiutsia-li-preduprezhdeniia-o-neupravliaemom-ii/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
+- efficiency
 ---
 
 OpenAI says its new model, GPT-6 Astra, is artificial general intelligence — by the company's own definition, "autonomous systems that outperform humans at most economically valuable work." The same model is the first OpenAI has ever placed in the "critical" category for cybersecurity capability, and the company has confirmed it shows a "substantial reduction in chain-of-thought monitorability" compared with its predecessors. All of this landed in one week, while OpenAI prepared a possible share offering that would value it at $850bn (£630bn). The reaction was immediate: a US senator called for frontier development to stop, and British MPs began drafting a law requiring kill switches.

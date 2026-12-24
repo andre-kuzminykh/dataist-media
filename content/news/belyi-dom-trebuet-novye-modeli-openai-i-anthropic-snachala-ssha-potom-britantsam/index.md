@@ -10,6 +10,7 @@ source: https://the-decoder.com/white-house-tells-openai-and-anthropic-to-let-u-
 has_cover: true
 cover_ref: 11371980119535594600
 translation: /news/white-house-puts-us-first-for-openai-and-anthropic-model-tests/
+robots: max-image-preview:large
 related:
 - /news/albaneze-otverg-chepukhu-o-sokrytii-vzloma-medicare-openai-leiboristy-meniaiut-z/
 - /news/lightspeed-planiruet-privlech-250-mln-v-novyi-fond-rannikh-ii-investitsii-v-indi/

@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/kalshi-admits-random-guy-vi
 has_cover: true
 cover_ref: 14394857728932890053
 translation: /news/kalshis-ai-ad-turned-a-real-asian-american-creator-white/
+robots: max-image-preview:large
 related:
 - /news/avtomatizatsiia-generatsii-sviaznykh-dlinnykh-videosiuzhetov/
 - /news/ii-vzlomal-medicare-i-vyiavil-uiazvimosti-avstralii-eksperty-dalshe-budet-eshche/

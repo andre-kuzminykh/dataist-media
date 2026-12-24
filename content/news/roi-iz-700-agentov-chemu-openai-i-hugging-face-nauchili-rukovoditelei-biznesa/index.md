@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.forbes.com/sites/nishatalagala/2026/09/18/the-700-agent-swarm-what-openai-and-hugging-face-taught-business-leaders/?ss=ai
 has_cover: true
 cover_ref: 15628947741131033893
+robots: max-image-preview:large
 related:
 - /news/chto-upravliaet-ii-agentami/
 - /news/amodei-khochet-pritormozit-peredovye-razrabotki-ii-no-etogo-malo/

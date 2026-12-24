@@ -37,7 +37,7 @@ from dmedia.gitrepo import Repo, merge3  # noqa: E402
 from dmedia.html import canon, parse  # noqa: E402
 from dmedia.site import ROOT, Site  # noqa: E402
 from migrate import MOVED, PLACEHOLDERS, is_news  # noqa: E402
-from verify import news_fields  # noqa: E402
+from verify import compare  # noqa: E402
 
 STATE = "migration/synced.json"
 TEXT = (".html", ".txt", ".md", ".json", ".xml", ".csv", ".py", ".yml", ".js", ".css", ".svg")
@@ -127,15 +127,6 @@ class Virtual:
         self.layout = fm.get("layout") or rel.split("/", 1)[0]
 
 
-def same_page(a, b):
-    """Is the news page a the same material as b (template aside)?"""
-    if canon(parse(a)) == canon(parse(b)):
-        return []
-    fa, fb = news_fields(a), news_fields(b)
-    # a card of «Читайте также» shows the present title of the other news
-    return sorted(k for k in fa if fa[k] != fb[k] and k != "related")
-
-
 class Sync:
     def __init__(self, src, ref):
         self.media, self.old_repo = Repo(ROOT), Repo(src)
@@ -194,7 +185,8 @@ class Sync:
                     ours = f.read()
             if theirs is not None and is_news(d):
                 try:
-                    bad = ", ".join(same_page(new.html(d), news.render(virtual[d], self.site)))
+                    ui = self.site.data["ui"][virtual[d].fm["lang"]]
+                    bad = ", ".join(compare(new.html(d), news.render(virtual[d], self.site), ui, related=False)[1])
                 except Exception as e:  # noqa: BLE001
                     bad = f"{type(e).__name__}: {e}"[:200]
                 if bad:

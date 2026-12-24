@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/21/metas-muse-is-outpacing-chatgpts-early
 has_cover: true
 cover_ref: 2021917558450103179
 translation: /news/metas-muse-beats-chatgpt-in-its-first-12-mobile-days/
+robots: max-image-preview:large
 related:
 - /news/grok-4-7-koding-luchshe-pri-toi-zhe-dostupnoi-tsene-no-raskhod-tokenov-ugrozhaet/
 - /news/googlebook-za-899-stavka-google-na-to-chto-vy-kupite-novyi-noutbuk-radi-gemini/

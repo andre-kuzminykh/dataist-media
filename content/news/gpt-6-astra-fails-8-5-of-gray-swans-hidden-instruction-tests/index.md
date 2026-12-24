@@ -7,17 +7,11 @@ published_at: '2026-09-04T17:38:03.992755+00:00'
 cover: /news/gpt-6-astra-ot-openai-rezhe-galliutsiniruet-no-uiazvima-k-skrytym-inektsiiam-v-z/cover.jpg
 author: neuronium_gh
 translation: /news/gpt-6-astra-ot-openai-rezhe-galliutsiniruet-no-uiazvima-k-skrytym-inektsiiam-v-z/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 ---
 
 OpenAI's system card for GPT-6 Astra reports near-total resistance to one kind of prompt injection and a thoroughly ordinary result on the other. When the user is the one trying to override the model with their own instructions, Astra holds 99.99% of the time. When the instruction is hidden inside a document the model is reading, it was breached in 8.5% of 1,810 scenarios run by the external red team Gray Swan. Anthropic's Claude Opus 5 failed 4.8% of the same set. For a model being sold into agent workloads, the second number describes the deployment and the first one does not.

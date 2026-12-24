@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/23/youtube-releases-new-ai-features-for-creators-within-its-studio-app/
 author: neuronium
 translation: /news/youtube-dobavila-v-studio-novye-ii-funktsii-dlia-avtorov/
+robots: max-image-preview:large
 ---
 
 ## From channel data to the first cut

@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.wired.com/story/kernel-panic-ai-vulnerability-explosion/
 has_cover: true
 cover_ref: 1733091654495915116
+robots: max-image-preview:large
 related:
 - /news/iclr-tonet-v-tezisakh-do-dedlaina-eshche-nedelia-a-zaiavok-uzhe-okolo-50-000/
 - /news/protestuiushchie-razgromili-ii-laboratoriiu-i-ostavili-graffiti-szhech-data-tsen/

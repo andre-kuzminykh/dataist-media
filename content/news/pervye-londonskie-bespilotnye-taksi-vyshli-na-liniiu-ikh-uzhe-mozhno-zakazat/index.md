@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/03/london-first-self-dri
 has_cover: true
 cover_ref: 3109286363127794585
 translation: /news/uber-puts-15-wayve-robotaxis-on-london-roads-drivers-still-aboard/
+robots: max-image-preview:large
+topics:
+- agents
+- business
 related:
 - /news/meta-prodvigaet-sredi-sotrudnikov-novogo-ii-agenta-no-sdaet-nazad-s-tokenmaksing/
 - /news/palo-alto-networks-zaplatila-500-mln-za-console-podderzhannyi-thrive-po-dannym-i/

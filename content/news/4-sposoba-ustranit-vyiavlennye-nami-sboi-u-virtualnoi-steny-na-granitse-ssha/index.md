@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.technologyreview.com/2026/09/21/1144164/border-towers-surveillance-policy-recommendations/
 has_cover: true
 cover_ref: 3415813067695777011
+robots: max-image-preview:large
 related:
 - /news/softbank-planiruet-zaniat-bolee-11-mlrd-cherez-riskovannye-obligatsii-radi-doli/
 - /news/kak-my-sozdali-pervuiu-podrobnuiu-kartu-smertei-u-virtualnoi-steny-na-granitse-s/

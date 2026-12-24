@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/09/the-hinge-for-apples-new-foldable-phon
 has_cover: true
 cover_ref: 14585726471192864873
 translation: /news/apples-duo-hinge-is-matched-to-its-housing-by-factory-ai/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/openai-reshila-davniuiu-zadachu-roem-iz-10-000-agentov-no-ne-iskliuchaet-pomoshc/
 - /news/gendirektor-apple-dzhon-ternus-luchshim-ustroistvom-dlia-ii-po-prezhnemu-ostaets/

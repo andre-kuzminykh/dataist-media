@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/22/snorkel-ai-triples-valuation-to-3-5b-as-demand-for-ai-training-data-booms/
 author: neuronium
 translation: /news/snorkel-ai-utroila-otsenku-do-35-mlrd-na-fone-buma-sprosa-na-dannye-dlia-obuchen/
+robots: max-image-preview:large
 ---
 
 ## The round and the revaluation

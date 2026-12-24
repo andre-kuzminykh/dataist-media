@@ -10,6 +10,9 @@ source: https://the-decoder.com/aws-is-using-qualcomm-for-ai-inference-while-qua
 has_cover: true
 cover_ref: 3543113052447257352
 translation: /news/aws-taps-qualcomm-for-inference-chips-designed-on-aws-bedrock/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/sequoia-usilivaet-stavku-na-cymphony-ii-agenty-sozdaiut-novye-riski-bezopasnosti/
 - /news/unichtozhit-li-ii-chelovechestvo-uchenye-i-politiki-sporiat-o-ego-riskakh/

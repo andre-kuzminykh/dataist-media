@@ -7,6 +7,7 @@ published_at: '2026-09-18T00:07:57.340507+00:00'
 cover: /news/virtualnye-miry-gde-obuchaiut-robotov/cover.jpg
 author: neuronium_gh_meta
 translation: /news/virtualnye-miry-gde-obuchaiut-robotov/
+robots: max-image-preview:large
 ---
 
 A robot named Freddo walks across an office and takes a plastic bottle from an employee's outstretched hand. The act is not remarkable. The clock is: developing those skills — walking, recognising the bottle, closing a hand around it — and loading them into the machine took a few minutes. Freddo runs software from Vsim, a ten-engineer startup that rebuilt robot simulation from scratch so it would run on GPUs, and the result is fast enough to ride onboard. About a second ahead of itself, Freddo evaluates 20,000 versions of what might happen next.

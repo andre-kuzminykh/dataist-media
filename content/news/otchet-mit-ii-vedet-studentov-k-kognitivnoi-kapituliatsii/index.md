@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/future-society/mit-report-ai-cognitive-surrender-students
 has_cover: true
 cover_ref: 17361641480868946906
+robots: max-image-preview:large
 related:
 - /news/dream-rsi-ot-google-deepmind-pomogaet-ii-agentam-sovershenstvovatsia-vo-sne-o-pr/
 - /news/ii-aktrisa-tilli-norvud-sbilas-na-interviu-i-nachala-bessviazno-govorit-po-kitai/

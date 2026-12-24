@@ -7,13 +7,9 @@ published_at: '2026-08-31T15:40:26.494544+00:00'
 cover: /news/vlozhenie-nvidia-35-mlrd-v-mediatek-raskrylo-plan-protiv-ii-chipov-big-tech/cover.jpg
 author: neuronium_gh
 translation: /news/vlozhenie-nvidia-35-mlrd-v-mediatek-raskrylo-plan-protiv-ii-chipov-big-tech/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 Nvidia is investing $3.5 billion in MediaTek and opening its NVLink Fusion ecosystem to the chip designer, which will keep building custom data-center chips for cloud companies and AI labs — now with Nvidia's interconnect and rack-level architecture inside them. The deal arrives as Amazon, Google, Microsoft, OpenAI and Anthropic all develop their own chips specifically to reduce their dependence on Nvidia GPUs. MediaTek said in June it expects $2 billion in revenue from custom server ASICs in 2026. Nvidia has just paid more than that entire expected year for a position in the business.

@@ -7,15 +7,10 @@ published_at: '2026-09-16T18:13:09.474215+00:00'
 cover: /news/teper-ii-agenty-mogut-upravliat-ustroistvami-google-home/cover.jpg
 author: neuronium_gh
 translation: /news/teper-ii-agenty-mogut-upravliat-ustroistvami-google-home/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 ---
 
 Google has opened an MCP server for Google Home, giving AI agents access to connected devices and to the event history behind them. Through it, an agent can pull camera summaries, track activity in the house, control devices and build custom smart-home dashboards, all driven by a plain-language description of what the user wants. Access begins today and widens over the coming weeks — but only for Google Home Premium Advanced subscribers in the United States, the most expensive tier at $20 a month.

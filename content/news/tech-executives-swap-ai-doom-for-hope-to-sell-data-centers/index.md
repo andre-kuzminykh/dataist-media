@@ -7,11 +7,8 @@ published_at: '2026-08-31T01:19:35.660719+00:00'
 cover: /news/zapanikovavshie-tekhnoglavy-pytaiutsia-smenit-ritoriku-ob-ii-tsodakh/cover.jpg
 author: neuronium_gh
 translation: /news/zapanikovavshie-tekhnoglavy-pytaiutsia-smenit-ritoriku-ob-ii-tsodakh/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Alexis Ohanian, co-founder of Reddit, posted that the industry needs to come up with a new way of talking about data centers; Axios picked it up. Matt Higgins, co-founder and chief executive of the investment firm RSE Ventures, was more specific. He proposed renaming them outright: "fraud prevention centers," "clean energy efficiency centers," "precision agriculture centers." His reasoning is that the phrase "data center" describes only the infrastructure and not the breakthroughs its compute makes possible. Behind the vocabulary exercise sit two figures: $130 billion in projects under threat, and a three-month window, the first months of 2026.

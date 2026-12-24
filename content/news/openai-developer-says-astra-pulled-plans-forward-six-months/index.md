@@ -7,13 +7,9 @@ published_at: '2026-09-06T14:07:38.758011+00:00'
 cover: /news/razrabotchik-openai-astra-tak-povysila-produktivnost-chto-chast-planov-sdvinuli/cover.jpg
 author: neuronium_gh
 translation: /news/razrabotchik-openai-astra-tak-povysila-produktivnost-chto-chast-planov-sdvinuli/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 A developer at OpenAI says Astra has raised the company's internal productivity enough that part of its plans were brought forward by six months. That is a claim about a calendar rather than a benchmark, and the calendar is the harder of the two to audit: there is no score to reproduce and no eval to rerun, only a company reporting that its own software made it faster at building its own software. It is also, in outline, the threshold the field has spent years describing as the one that changes the shape of everything after it.

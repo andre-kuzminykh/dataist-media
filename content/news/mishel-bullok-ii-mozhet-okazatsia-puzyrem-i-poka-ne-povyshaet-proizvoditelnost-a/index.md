@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/22/ai-could-be-a-bubble-
 has_cover: true
 cover_ref: 10175305463368148821
 translation: /news/bullock-warns-ai-has-yet-to-lift-australias-productivity/
+robots: max-image-preview:large
 related:
 - /news/kak-polzovatsia-ii-i-sokhranit-privatnost/
 - /news/dzhun-kim-sozdatel-i-meinteiner-omlx-prisoedinilsia-k-hugging-face-dlia-podderzh/

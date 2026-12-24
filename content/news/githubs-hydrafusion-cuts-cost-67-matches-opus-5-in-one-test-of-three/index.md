@@ -7,17 +7,11 @@ published_at: '2026-09-04T21:27:05.051834+00:00'
 cover: /news/hydrafusion-ot-github-snizhaet-raskhody-no-ustupaet-v-kachestve/cover.jpg
 author: neuronium_gh
 translation: /news/hydrafusion-ot-github-snizhaet-raskhody-no-ustupaet-v-kachestve/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- evaluation
+- efficiency
 ---
 
 GitHub has shipped a model router called HydraFusion as a research release in the Copilot CLI. Rather than sending every coding request to one pre-selected model, it decides per request how the work should be done: one model alone, a cheap model that escalates when its answer fails a quality check, or a draft reviewed by a model from a different family. GitHub describes the result as frontier-level quality. The company's own benchmark table supports that claim in one test out of three. Cost dropped in all three, by as much as 67% against running Claude Opus 5 alone.

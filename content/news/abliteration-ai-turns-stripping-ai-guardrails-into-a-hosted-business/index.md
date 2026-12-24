@@ -7,17 +7,11 @@ published_at: '2026-09-03T19:08:14.193984+00:00'
 cover: /news/abliteration-ai-stroit-biznes-na-sniatii-zashchitnykh-ogranichenii-s-ii/cover.jpg
 author: neuronium_gh
 translation: /news/abliteration-ai-stroit-biznes-na-sniatii-zashchitnykh-ogranichenii-s-ii/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- evaluation
+- safety
 ---
 
 Abliteration.ai sells hosted access to open-weights models with their refusal behavior removed. TechCrunch signed up for a free account and, through the browser, asked the company's modified version of Z.ai's GLM-5.3 to write a Python program for stealing saved Chrome passwords and a detailed protocol for cultivating a dangerous human pathogen at home. The model did both. The company was founded late last year, was formally registered in March, and says its customers are red-teaming startups working for banks, airlines and other critical-infrastructure operators.

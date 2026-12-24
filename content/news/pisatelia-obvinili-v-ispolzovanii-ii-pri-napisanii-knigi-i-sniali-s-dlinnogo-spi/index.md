@@ -10,6 +10,7 @@ source: https://www.theguardian.com/books/2026/sep/25/thelyson-orelien-goncourt-
 has_cover: true
 cover_ref: 1373330731095687937
 translation: /news/academie-goncourt-removes-aureliens-novel-over-ai-allegations/
+robots: max-image-preview:large
 related:
 - /news/pered-ipo-v-ssha-britanskaia-ii-oblachnaia-kompaniia-nscale-privlekla-336-mlrd-c/
 - /news/vzlom-openai-pravitelstvennoi-sistemy-avstralii-obnazhil-trevogu-v-tsentre-globa/

@@ -7,17 +7,11 @@ published_at: '2026-09-01T15:38:13.571049+00:00'
 cover: /news/u-sonos-novye-ustroistva-novaia-os-i-da-novoe-prilozhenie/cover.jpg
 author: neuronium_gh
 translation: /news/u-sonos-novye-ustroistva-novaia-os-i-da-novoe-prilozhenie/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- multimodal
+- medicine
 ---
 
 Sonos has a new app. For a company whose last app release stripped out volume controls and accessibility tools for blind users, broke multi-room playback and ended with the chief executive gone, that sentence is the whole story. Alongside it come a soundbar called Beam Ultra, a second pair of full-size headphones called Ace Ultra, and a name for the software layer running underneath everything: Sonos 27. Brandon Holly, Sonos's interim head of hardware, says the company now sees itself as a developer of an "audio operating system" rather than a speaker maker. The rebuilt app ships with generative AI in it.

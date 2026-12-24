@@ -10,6 +10,8 @@ source: https://the-decoder.com/deepminds-alphagenome-atlas-maps-every-possible-
 has_cover: true
 cover_ref: 1011393915835901646
 translation: /news/deepmind-maps-all-9-billion-possible-dna-changes-into-one-petabyte/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/pogodite-tsukerberg-tolko-chto-otzhal-u-gruppy-muse-instagram-nik-dlia-novogo-ii/
 - /news/chatgpt-images-2-5-bystree-i-tochnee-no-dlia-vsekh-po-raznomu/

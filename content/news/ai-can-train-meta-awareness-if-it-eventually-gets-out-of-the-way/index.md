@@ -9,6 +9,7 @@ score: 0.75
 source: https://www.forbes.com/sites/lanceeliot/2026/09/22/ai-helps-meta-mindfulness-to-oversee-mindfulness-and-keep-mindlessness-in-check/
 author: neuronium
 translation: /news/ii-pomogaet-metaosoznannosti-sledit-za-osoznannostiu-i-sderzhivat-bezdumnost/
+robots: max-image-preview:large
 ---
 
 ## The useful distinction

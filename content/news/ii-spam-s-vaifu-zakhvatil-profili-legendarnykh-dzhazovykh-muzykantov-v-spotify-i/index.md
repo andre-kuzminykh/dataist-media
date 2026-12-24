@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/spotify-youtube-music-jazz-
 has_cover: true
 cover_ref: 13564011463902443961
 translation: /news/one-publisher-slipped-ai-tracks-into-four-jazz-musicians-profiles/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/servis-zametok-na-vstrechakh-circleback-dobavil-besplatnyi-tarif-chtoby-privlech/
 - /news/ii-vredit-politike-ssha-kak-kandidaty-mogut-obratit-ego-vo-blago/

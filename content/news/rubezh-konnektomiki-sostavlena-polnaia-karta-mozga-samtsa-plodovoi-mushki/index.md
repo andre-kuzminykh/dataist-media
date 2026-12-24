@@ -10,6 +10,8 @@ source: https://research.google/blog/a-connectomics-milestone-mapping-the-comple
 has_cover: true
 cover_ref: 1172127442743313456
 translation: /news/hhmi-janelia-and-google-map-166-000-neurons-in-a-male-fly/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/ii-sistemy-obrashchaiutsia-k-filosofam-i-uchenym-s-voprosami-o-sobstvennom-sozna/
 - /news/novaia-pogodnaia-ii-model-google-zabyt-zont-bolshe-ne-opravdanie/

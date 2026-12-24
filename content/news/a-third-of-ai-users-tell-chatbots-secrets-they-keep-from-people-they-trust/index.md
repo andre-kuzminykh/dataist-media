@@ -7,11 +7,8 @@ published_at: '2026-09-05T13:14:33.213348+00:00'
 cover: /news/liudi-rasskazyvaiut-ii-samye-temnye-mysli-ne-ponimaia-chto-ikh-legko-obnarodovat/cover.jpg
 author: neuronium_gh
 translation: /news/liudi-rasskazyvaiut-ii-samye-temnye-mysli-ne-ponimaia-chto-ikh-legko-obnarodovat/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 A third of the people who use AI chatbots have told one a secret they would not tell someone they trust. The figure comes from a DuckDuckGo survey reported by CNET, and it sits beside a number from the Washington Post: chatbot conversations have surfaced in public records in at least 12 court cases over the past two years. The same survey found that 53% of regular users did not know chatbots can train on what they type, and 75% did not know those conversations can be demanded through a court.

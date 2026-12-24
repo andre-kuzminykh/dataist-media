@@ -10,6 +10,11 @@ source: https://www.bbc.com/news/articles/cn0n9ndd7ero
 has_cover: true
 cover_ref: 247546716071060196
 translation: /news/dundees-robot-trial-halved-consultation-time-across-12-patients/
+robots: max-image-preview:large
+topics:
+- robotics
+- business
+- medicine
 related:
 - /news/predobucheny-voobrazhat-doobucheny-deistvovat-rastsvet-modelei-mira-i-deistvii/
 - /news/sem-altman-i-meta-priznali-problemu-ii-fdes-ee-reshaiut/

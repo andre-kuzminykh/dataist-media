@@ -7,13 +7,9 @@ published_at: '2026-09-13T16:09:34.859859+00:00'
 cover: /news/obama-prizval-demokratov-razrabotat-plan-bezopasnosti-ii/cover.jpg
 author: neuronium_gh
 translation: /news/obama-prizval-demokratov-razrabotat-plan-bezopasnosti-ii/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Barack Obama used a closed-door fundraiser in Manhattan last week to tell Democrats that AI governance and safety should become a party priority, and asked House Minority Leader Hakeem Jeffries to build a public agenda around the issue if he becomes Speaker. According to people familiar with the remarks, the former president proposed a broad framework covering a possible "slowdown" of the race on safety grounds, domestic job losses and the wellbeing of children. The New York Times first reported the transcript of the Thursday remarks.

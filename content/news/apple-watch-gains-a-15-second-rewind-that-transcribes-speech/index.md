@@ -7,13 +7,9 @@ published_at: '2026-09-09T21:13:36.717683+00:00'
 cover: /news/novye-ii-funktsii-apple-watch-delaiut-normoi-mysl-chto-tekhnika-vsegda-slushaet/cover.jpg
 author: neuronium_gh
 translation: /news/novye-ii-funktsii-apple-watch-delaiut-normoi-mysl-chto-tekhnika-vsegda-slushaet/
-hub:
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- multimodal
 ---
 
 At its "Surprise and Shine" iPhone event, Apple gave the Apple Watch three features that process ambient sound in real time: Audio Intelligence, which alerts the wearer to sirens, alarms, doorbells and a crying baby; Live Rewind, which transcribes the last 15 seconds of speech after a double-press of the digital crown; and Siri Recap, which listens in the background and writes short notes summarizing conversations. The foldable iPhone was not the most consequential thing on that stage. A company that has spent years selling caution about personal data just put speech-to-text on a wrist device that is always in the room.

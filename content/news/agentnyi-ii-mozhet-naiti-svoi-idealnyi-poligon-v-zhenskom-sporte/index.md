@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/sandycarter/2026/09/22/agentic-ai-could-fin
 has_cover: true
 cover_ref: 7017001004224335282
 translation: /news/treasure-ai-puts-agentic-fan-engagement-on-portlands-court/
+robots: max-image-preview:large
 related:
 - /news/doch-robina-uiliamsa-v-uzhase-ot-ii-rolikov-o-nem-s-teoriiami-zagovora-spustia-g/
 - /news/claude-opus-5-5-ne-ustupaet-fable-5-1-deshevle-i-obeshchaet-menshe-klaudovskogo/

@@ -7,13 +7,9 @@ published_at: '2026-09-15T08:08:05.063700+00:00'
 cover: /news/odnogo-zamedleniia-nedostatochno-dlia-bezopasnosti-ii/cover.jpg
 author: neuronium_gh
 translation: /news/odnogo-zamedleniia-nedostatochno-dlia-bezopasnosti-ii/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Dario Amodei has published a 3,800-word letter titled "We Must Pace the Frontier", proposing that frontier labs agree to limit how fast capabilities advance rather than stop training models. Sam Altman, Elon Musk, Demis Hassabis and Satya Nadella all backed it. Stuart Russell, distinguished professor of computer science at UC Berkeley and president of the International Association for Safe and Ethical AI, says the metaphor underneath it is wrong: you cannot set a slower pace of capability development and hope that buys enough safety. Requirements have to be fixed first, and progress allowed only once they are met.

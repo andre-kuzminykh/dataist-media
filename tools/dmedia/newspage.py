@@ -26,9 +26,13 @@ def tail_kind(n):
         return "related"
     if n.tag == "div" and "relative" in c and "bg-white" in c:
         return "cta"
-    if n.tag == "nav" and n.get("data-hub-nav") is not None:
-        return "hub"
+    if is_topics(n):
+        return "topics"
     return None
+
+
+def is_topics(n):
+    return n.tag == "nav" and ("data-hub-nav", None) in [(k, v or None) for k, v in n.attrs]
 
 
 def slots(src: str) -> dict:
@@ -135,6 +139,9 @@ def slots(src: str) -> dict:
                               "left": wrap.get("data-left") if wrap else None,
                               "right": wrap.get("data-right") if wrap else None,
                               "items": items}
-        elif k == "hub":
-            out["hub"] = [(a.get("href"), _txt(a)) for a in c.find_all(lambda n: n.tag == "a")]
+    # «Темы: … · Разобранные работы · Словарь терминов»: inside the section of
+    # related news on Russian pages, after it on English ones
+    nav = ac.find(is_topics) if ac else None
+    out["topics"] = {"text": _txt(nav), "links": [(a.get("href"), _txt(a)) for a in nav.find_all(lambda n: n.tag == "a")]} \
+        if nav else None
     return out

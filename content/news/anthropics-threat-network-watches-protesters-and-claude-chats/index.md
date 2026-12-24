@@ -7,13 +7,9 @@ published_at: '2026-09-10T15:09:40.266132+00:00'
 cover: /news/anthropic-stroit-ogromnuiu-sistemu-slezhki-za-aktivistami-protiv-ii-i-ikh-aktsii/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-stroit-ogromnuiu-sistemu-slezhki-za-aktivistami-protiv-ii-i-ikh-aktsii/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 Anthropic runs a threat-intelligence operation aimed at the activists who protest against it, according to American Prospect, which first described the system. The publication spoke with senior members of the company's security staff and worked through Anthropic's own published job listings to map how the network operates. Beyond monitoring demonstrations outside its offices, the lab uses an approach the outlet compares to predicting crimes before they happen: looking for early indicators of possible civil unrest.

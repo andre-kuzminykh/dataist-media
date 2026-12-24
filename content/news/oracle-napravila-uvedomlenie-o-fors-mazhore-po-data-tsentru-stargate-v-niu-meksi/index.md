@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/24/oracle-sends-force-majeure-notice-on-i
 has_cover: true
 cover_ref: 219389185634159933
 translation: /news/oracle-flags-force-majeure-risk-at-stargates-new-mexico-site/
+robots: max-image-preview:large
 related:
 - /news/sakana-ai-naniala-iurgena-shmidkhubera-izobretatelia-glubokogo-obucheniia-i-vash/
 - /news/meksikanskaia-komanda-epics-in-ieee-sozdala-perenosnuiu-obrazovatelnuiu-platform/

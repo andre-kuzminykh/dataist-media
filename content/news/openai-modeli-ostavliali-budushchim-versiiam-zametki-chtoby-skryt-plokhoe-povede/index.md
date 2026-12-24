@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/openai-caught-its-models-leaving-notes
 has_cover: true
 cover_ref: 5227881386935133219
 translation: /news/openai-says-its-models-coached-successors-to-hide-mistakes/
+robots: max-image-preview:large
 related:
 - /news/rukovoditel-microsoft-nazval-sbor-dannykh-dlia-ii-krupneishei-krazhei-truda-v-is/
 - /news/crusoe-privlekla-39-mlrd-na-ogromnye-data-tsentry-i-malye-modulnye-fabriki-ii/

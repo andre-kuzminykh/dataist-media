@@ -22,7 +22,7 @@ Too little capacity | risk to customers and revenue
 Too much capacity | risk of excessive costs
 ```
 
-According to Bloomberg, Anthropic’s commitments total nearly $901 billion and are mostly tied to computing capacity and chips. About $71 billion of that sum is due by September 2027. Bloomberg notes that this amount exceeds the market capitalization of roughly two-thirds of the companies in the S&P; 500.
+According to Bloomberg, Anthropic’s commitments total nearly $901 billion and are mostly tied to computing capacity and chips. About $71 billion of that sum is due by September 2027. Bloomberg notes that this amount exceeds the market capitalization of roughly two-thirds of the companies in the S&P 500.
 
 In February 2026, Amodei warned of a possible bankruptcy scenario: starting in late 2027, the company could buy $1 trillion worth of computing capacity but go bankrupt if revenue fell short. He said a mistake of just one year could lead to bankruptcy. Amodei doubted that some competitors had fully accounted for the risks or understood what they were taking on. Since then, the stakes have continued to rise.
 

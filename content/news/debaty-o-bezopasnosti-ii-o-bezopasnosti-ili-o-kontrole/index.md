@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/is-the-ai-safety-debate-about-safety-o
 has_cover: true
 cover_ref: 14756216039959876593
 translation: /news/openai-and-anthropic-are-building-their-own-ai-standards-body/
+robots: max-image-preview:large
 related:
 - /news/openai-modeli-ostavliali-budushchim-versiiam-zametki-chtoby-skryt-plokhoe-povede/
 - /news/rukovoditel-microsoft-nazval-sbor-dannykh-dlia-ii-krupneishei-krazhei-truda-v-is/

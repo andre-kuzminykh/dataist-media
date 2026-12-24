@@ -10,6 +10,11 @@ source: https://www.theguardian.com/technology/2026/sep/12/deepfakes-wrecking-in
 has_cover: true
 cover_ref: 1807655747504987485
 translation: /news/deepfake-ads-impersonate-influencers-faster-than-meta-removes-them/
+robots: max-image-preview:large
+topics:
+- vision
+- society
+- medicine
 related:
 - /news/verner-khertsog-raznes-bezdarnykh-khalturshchikov-kopiruiushchikh-drugikh-rezhis/
 - /news/agenty-openai-atakovali-rubygems-2-000-paketami-radi-dannykh-kotorye-mog-zagugli/

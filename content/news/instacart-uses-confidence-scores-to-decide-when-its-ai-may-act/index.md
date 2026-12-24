@@ -7,15 +7,10 @@ published_at: '2026-09-01T13:10:20.718008+00:00'
 cover: /news/v-instacart-gibridnyi-ii-reshaet-khronicheskuiu-problemu-nadezhnosti-ii/cover.jpg
 author: neuronium_gh
 translation: /news/v-instacart-gibridnyi-ii-reshaet-khronicheskuiu-problemu-nadezhnosti-ii/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 Instacart's substitution model does two jobs with one number. When a shopper in the aisle cannot find the item a customer ordered, the model ranks the available replacements by the probability the customer will be satisfied — and that same probability becomes the system's confidence in its own pick, the value that decides whether it acts. Ahsaas Bajaj, who leads machine learning at Instacart, calls substitution harder than most machine learning projects because of the size of the decision space: potentially thousands of items for every prediction. His system uses explicitly defined confidence levels that shape decisions at runtime.

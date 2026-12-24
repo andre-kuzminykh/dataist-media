@@ -7,11 +7,8 @@ published_at: '2026-09-01T16:37:51.311980+00:00'
 cover: /news/vyshedshaia-iz-inkubatora-sequoia-empirik-zapustilas-s-21-mln-predskazyvat-sboi/cover.jpg
 author: neuronium_gh
 translation: /news/vyshedshaia-iz-inkubatora-sequoia-empirik-zapustilas-s-21-mln-predskazyvat-sboi/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Empirik announced on Tuesday that it has spun out of Sequoia Capital as an independent company with $21 million in seed funding. Its origin is unusual: it started inside the venture firm's own IT organization. Avon Puri, who joined Sequoia in 2020 after more than a decade working on infrastructure at Rubrik and VMware, began it three years ago with Sudheer Dhurjati, another IT leader at the firm, when large language models started to show what they could do. The product watches changes across large infrastructures and works out what each change could cascade into. The pitch is prediction rather than response: catch the failure before the systems go down instead of reacting after they have.

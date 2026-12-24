@@ -10,6 +10,7 @@ source: https://venturebeat.com/technology/should-your-enterprise-build-a-custom
 has_cover: true
 cover_ref: 5498263253526809542
 translation: /news/inkitt-turns-its-ai-video-workflow-into-a-product/
+robots: max-image-preview:large
 related:
 - /news/eshte-bogatykh-spasaite-planetu-klimaticheskie-aktivisty-oblichili-otryv-bigtekh/
 - /news/kazhetsia-ia-nashel-ii-agenta-radi-kotorogo-stoit-poiti-na-risk/

@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/23/andy-burnham-national
 has_cover: true
 cover_ref: 7378696320813862349
 translation: /news/britain-plans-a-centre-to-counter-russias-information-attacks/
+robots: max-image-preview:large
 related:
 - /news/kak-ii-voobshche-mozhet-ubit-vsekh-liudei-piat-samykh-veroiatnykh-stsenariev/
 - /news/nik-klegg-mozhet-zarabotat-ps30-mln-na-vykhode-startapa-data-tsentrov-nscale-na/

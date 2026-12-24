@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/openai-sam-altman-chatgpt-h
 has_cover: true
 cover_ref: 2604249533607914925
 translation: /news/altman-has-pitched-grid-cybersecurity-to-four-us-utilities/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 related:
 - /news/ochen-polezno-ii-butkempy-dlia-resheniia-problemy-bezrabotitsy-sredi-molodezhi-b/
 - /news/ii-agenty-zhazhdut-energii/

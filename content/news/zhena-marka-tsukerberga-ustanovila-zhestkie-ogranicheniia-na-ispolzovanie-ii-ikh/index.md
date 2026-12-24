@@ -9,6 +9,7 @@ score: 0.7
 source: https://futurism.com/artificial-intelligence/mark-zuckerberg-wife-daughter-ai
 has_cover: true
 cover_ref: 10145704187188557109
+robots: max-image-preview:large
 related:
 - /news/mozhet-li-ii-predstavliat-sereznuiu-ugrozu-dlia-nashego-sushchestvovaniia/
 - /news/openai-natselilas-na-iuridicheskii-rynok-s-astra-for-law/

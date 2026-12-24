@@ -7,11 +7,8 @@ published_at: '2026-09-16T05:08:06.299323+00:00'
 cover: /news/ia-sozdal-mamu-i-razgovarivaiu-s-nei-ii-prizraki-i-smerteslop-meniaiut-to-kak-my/cover.jpg
 author: neuronium_gh
 translation: /news/ia-sozdal-mamu-i-razgovarivaiu-s-nei-ii-prizraki-i-smerteslop-meniaiut-to-kak-my/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Dolly Parton died last month, and the tributes arrived on schedule: Jack White playing "Jolene" at a London show, Kesha singing "Old Flames (Can't Hold a Candle to You)", the song her own mother wrote for the country star, Pitbull stopping a Madison Square Garden set to honour Parton and every "strong woman" in the room. The tribute that travelled furthest was made by nobody. "Run Jolene", a country song credited to an AI act called Country Mile, has passed 1.4 million views in clips on TikTok. Parton's family has asked people to stop circulating "fake AI garbage".

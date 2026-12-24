@@ -7,13 +7,9 @@ published_at: '2026-09-08T17:14:47.518228+00:00'
 cover: /news/google-cloud-speshit-dognat-konkurentov-v-gonke-za-vnedrenie-ii-sdelka-s-accentu/cover.jpg
 author: neuronium_gh
 translation: /news/google-cloud-speshit-dognat-konkurentov-v-gonke-za-vnedrenie-ii-sdelka-s-accentu/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Google will train up to 1,000 Accenture deployment engineers to build custom AI applications for corporate clients on Gemini Enterprise, under a joint unit called the Accenture Gemini Enterprise Business Group. The Wall Street Journal reported the unit first. The reason for the deal sits in a number Google did not put in the announcement: according to Ramp, in August Google took roughly 6% of what US companies spent on enterprise AI, against 43.5% for Anthropic and 39.7% for OpenAI. Google expanded its deployment engineering program after falling behind, and this is the largest version of that effort so far.

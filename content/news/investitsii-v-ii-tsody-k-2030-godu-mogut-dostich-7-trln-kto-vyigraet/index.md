@@ -10,6 +10,8 @@ source: https://www.forbes.com/sites/martineparis/2026/08/31/ai-data-center-inve
 has_cover: true
 cover_ref: 10834850428060897039
 translation: /news/eaton-orders-jump-41-as-ai-data-center-capex-forecasts-reach-7-trillion/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/bill-geits-obiavil-sebia-pervym-v-istorii-chelovekom-obespokoennym-posledstviiam/
 - /news/ii-persony-issleduiut-psikhologicheskuiu-osnovu-shkaly-osoznannosti-langera/
@@ -43,7 +45,7 @@ $1,3 трлн | расходы шести операторов облачной 
 
 McKinsey прогнозирует, что мировые инвестиции в центры обработки данных до 2030 года достигнут $7 трлн.
 
-По данным S&P; Global, совокупные капитальные затраты Amazon, Microsoft, Alphabet, Meta, Oracle и SpaceX превысят $1,3 трлн к 2027 году.
+По данным S&P Global, совокупные капитальные затраты Amazon, Microsoft, Alphabet, Meta, Oracle и SpaceX превысят $1,3 трлн к 2027 году.
 
 NEMA ожидает, что центры обработки данных обеспечат 38% чистого прироста потребления электроэнергии в США до 2037 года. Поэтому доступ к электричеству быстро становится одним из главных ограничений для расширения отрасли.
 

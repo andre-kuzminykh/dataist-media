@@ -7,11 +7,8 @@ published_at: '2026-09-03T16:09:14.036839+00:00'
 cover: /news/rubezh-konnektomiki-sostavlena-polnaia-karta-mozga-samtsa-plodovoi-mushki/cover.jpg
 author: neuronium_gh
 translation: /news/rubezh-konnektomiki-sostavlena-polnaia-karta-mozga-samtsa-plodovoi-mushki/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 A decade-long collaboration led by the HHMI Janelia research campus, with Google Research and academic partners, has produced the complete wiring diagram of a male fruit fly's central nervous system: 166,000 neurons and 125 million synaptic connections. The work, published as "Sexual dimorphism in the complete connectome of the male Drosophila central nervous system", covers the central brain, the optic lobes and the ventral nerve cord. Because a female map already exists, neuroscience now has two complete nervous systems of the same species that can be laid side by side.

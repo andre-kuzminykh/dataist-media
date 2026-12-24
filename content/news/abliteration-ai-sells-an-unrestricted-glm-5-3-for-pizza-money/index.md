@@ -7,17 +7,11 @@ published_at: '2026-09-09T19:07:59.538770+00:00'
 cover: /news/ia-pozvolil-ii-agentu-vzlomat-vse-moi-gadzhety-i-sdelal-by-eto-snova/cover.jpg
 author: neuronium_gh
 translation: /news/ia-pozvolil-ii-agentu-vzlomat-vse-moi-gadzhety-i-sdelal-by-eto-snova/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/devices
-  - Devices and interfaces
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- devices
 ---
 
 A reporter named Knight pointed an AI agent with its refusals removed at his own home network. Within moments it had found about a dozen hardware systems and written up their weaknesses: a printer any user on the network could log into, a Wiim stereo leaking enough that the model knew the last song played, several internet-of-things devices running outdated firmware. The model was a version of Z.ai's latest agentic coding model for programming, GLM 5.3, obtained from a startup called Abliteration AI. Cyber capability comparable to what Anthropic and OpenAI release only to vetted customers, for roughly the price of a pizza.

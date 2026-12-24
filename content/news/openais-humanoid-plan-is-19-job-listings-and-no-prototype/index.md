@@ -7,13 +7,9 @@ published_at: '2026-09-04T15:17:29.160486+00:00'
 cover: /news/openai-sozdaet-robota-gumanoida-sem-altman-schitaet-chto-odnazhdy-takoi-budet-u/cover.jpg
 author: neuronium_gh
 translation: /news/openai-sozdaet-robota-gumanoida-sem-altman-schitaet-chto-odnazhdy-takoi-budet-u/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
 ---
 
 OpenAI is building a humanoid robot, and Sam Altman believes everyone will have one eventually. Altman says infrastructure and working manufacturing have to come first, and that the company does not intend to stop at human-shaped machines — robots of other forms are in scope too. What OpenAI has not named is a delivery timeline, a manufacturing partner, a target unit count, or a prototype. What it has is a job board.

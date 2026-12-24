@@ -10,6 +10,7 @@ source: https://www.theguardian.com/australia-news/2026/sep/25/ai-hack-medicare-
 has_cover: true
 cover_ref: 1808543357922236315
 translation: /news/openai-breach-puts-australias-ai-oversight-under-pressure/
+robots: max-image-preview:large
 related:
 - /news/deepmind-sozdavali-radi-agi-a-novyi-glava-khochet-poskoree-vypustit-gemini-4/
 - /news/startap-feather-sozdaet-dlia-razrabotchikov-android-robototekhniki/

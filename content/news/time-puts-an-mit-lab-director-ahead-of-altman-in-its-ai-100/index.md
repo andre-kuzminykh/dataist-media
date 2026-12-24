@@ -7,17 +7,11 @@ published_at: '2026-08-31T08:38:09.358691+00:00'
 cover: /news/vzglianite-na-top-100-zhurnala-time-v-sfere-ii/cover.jpg
 author: neuronium_gh
 translation: /news/vzglianite-na-top-100-zhurnala-time-v-sfere-ii/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- robotics
+- science
 ---
 
 Time has published a list it calls AI 100, and the first name on it is not a chief executive. It is Daniela Rus, who runs MIT's Computer Science and Artificial Intelligence Laboratory, cited among other things for her part in Liquid AI. Sam Altman follows, listed alongside his colleagues Mark Chen and Greg Brockman. Then Elon Musk. Then the twins Dario and Daniela Amodei, who founded Anthropic. Jeff Bezos turns up further down. The ordering is the most deliberate thing in the package: a university lab director placed ahead of the people whose companies set the market's terms.

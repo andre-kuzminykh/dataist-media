@@ -7,17 +7,11 @@ published_at: '2026-09-11T00:08:22.668838+00:00'
 cover: /news/openai-khochet-vyiasnit-budet-li-voobshche-zakonnym-zamedlenie-razvitiia-ii-otra/cover.jpg
 author: neuronium_gh
 translation: /news/openai-khochet-vyiasnit-budet-li-voobshche-zakonnym-zamedlenie-razvitiia-ii-otra/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- safety
+- science
 ---
 
 OpenAI has spent recent weeks asking members of Congress for a clear answer to an unusual question: would it be legal for the AI industry to agree to slow itself down? According to people familiar with the approaches, meaningful safety coordination between frontier labs risks colliding with US antitrust law, and that risk is making it harder to bring the largest technology companies into any such arrangement. The lobbying follows a blog post published last weekend by OpenAI chief scientist Jakub Pachocki, who wrote that coordinated deceleration of future development is one possible path for the research field and would help make self-improving AI systems safe.

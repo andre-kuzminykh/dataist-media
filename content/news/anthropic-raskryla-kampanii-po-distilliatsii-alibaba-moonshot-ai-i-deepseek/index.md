@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/10/anthropic-details-distillation-campaig
 has_cover: true
 cover_ref: 1954023601716541044
 translation: /news/anthropic-ties-151-million-claude-exchanges-to-an-alibaba-campaign/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- reasoning
 related:
 - /news/anthropic-opisala-kak-zloumyshlenniki-pytalis-ispolzovat-ee-ii-dlia-biooruzhiia/
 - /news/toolgrad-datasety-dlia-raboty-s-instrumentami-generiruiut-s-tekstovymi-gradienta/

@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/aug/30/ais-worst-disasters-w
 has_cover: true
 cover_ref: 15629892644055681357
 translation: /news/the-ai-risk-that-needs-no-hiroshima-moment/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/pochemu-samye-goriachie-novinki-sredi-nosimykh-ustroistv-khotiat-chtoby-ikh-igno/
 - /news/nastroeniia-vokrug-ii-portiatsia-otzyvy-rabotnikov-pokazyvaiut-rastushchee-nedov/

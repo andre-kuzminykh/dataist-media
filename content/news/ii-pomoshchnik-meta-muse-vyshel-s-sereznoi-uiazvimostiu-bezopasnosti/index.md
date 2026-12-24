@@ -10,6 +10,7 @@ source: https://www.wired.com/story/metas-muse-ai-agent-zero-day/
 has_cover: true
 cover_ref: 17072271821289612484
 translation: /news/metas-muse-exposed-its-full-control-to-any-macos-app/
+robots: max-image-preview:large
 related:
 - /news/alibaba-vypustila-qwen-audio-3-1-i-novye-modeli-sniziv-tseny-na-ii-audio-maksimu/
 - /news/inzhener-ii-seet-khaos-kodery-ves-den-zhmut-enter-ne-dumaia-i-ne-ponimaia-kod/

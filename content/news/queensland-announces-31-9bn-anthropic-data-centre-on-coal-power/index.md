@@ -7,13 +7,9 @@ published_at: '2026-09-16T08:08:00.272315+00:00'
 cover: /news/krisefulli-anthropic-dogovorilas-o-data-tsentre-za-31-mlrd-v-zapadnom-kvinslende/cover.jpg
 author: neuronium_gh
 translation: /news/krisefulli-anthropic-dogovorilas-o-data-tsentre-za-31-mlrd-v-zapadnom-kvinslende/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Queensland Premier David Crisafulli told the state parliament on Wednesday that Anthropic has agreed to a $31.9 billion data centre in the state's Western Downs. The site will be built by the Singaporean firm Zerra DC inside the Western Downs digital park near Dalby, northwest of Toowoomba, connected to the Braemar power station, and developed in four stages across roughly 725.5 hectares that currently include a cattle feedlot. The first stage is due to open next year. The local council has not yet issued a development permit.

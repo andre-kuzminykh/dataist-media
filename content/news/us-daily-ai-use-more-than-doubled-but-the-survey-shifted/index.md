@@ -8,6 +8,7 @@ category: ai
 score: 0.85
 source: https://the-decoder.com/daily-ai-usage-in-the-u-s-has-more-than-doubled-in-just-six-months/
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 ## What the surveys measured

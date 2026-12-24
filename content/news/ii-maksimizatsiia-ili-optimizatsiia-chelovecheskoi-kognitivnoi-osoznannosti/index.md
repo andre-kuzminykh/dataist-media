@@ -9,6 +9,7 @@ score: 0.7
 source: https://www.forbes.com/sites/lanceeliot/2026/09/19/ai-and-the-maximization-versus-optimization-of-human-cognitive-mindfulness/?ss=ai
 has_cover: true
 cover_ref: 10168446906492020964
+robots: max-image-preview:large
 related:
 - /news/pochemu-inzhenery-vnedreniia-vdrug-okazalis-tak-vostrebovany/
 - /news/ii-mozhet-sokratit-vashi-zatraty-i-vse-ravno-ostavit-vas-pozadi/

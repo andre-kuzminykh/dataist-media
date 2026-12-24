@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/20/is-the-ai-industry-really-ready-to-slow-down/
 author: neuronium
 translation: /news/deistvitelno-li-industriia-ii-gotova-sbavit-temp/
+robots: max-image-preview:large
 ---
 
 ## A consensus without a mechanism

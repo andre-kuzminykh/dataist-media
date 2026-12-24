@@ -10,6 +10,11 @@ source: https://the-decoder.com/anthropic-scientist-puts-the-odds-of-ai-destroyi
 has_cover: true
 cover_ref: 12415815691184983372
 translation: /news/anthropic-researcher-puts-ai-extinction-odds-above-10-this-decade/
+robots: max-image-preview:large
+topics:
+- safety
+- science
+- society
 related:
 - /news/desiatki-gumanoidnykh-robotov-sobralis-na-protest-marshirovali-i-razmakhivali-pl/
 - /news/suno-zameniaet-ii-modeli-novoi-obuchennoi-na-litsenzirovannoi-muzyke-poka-mnozha/

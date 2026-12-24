@@ -10,6 +10,8 @@ source: https://the-decoder.com/anthropic-opens-claude-ai-text-detection-to-regu
 has_cover: true
 cover_ref: 4011065918630735446
 translation: /news/anthropic-opens-claude-watermark-checks-to-regulators-and-press/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/anthropic-razrabatyvaet-korporativnye-peredovye-mery-zashchity-vmeste-s-klientam/
 - /news/openai-skoro-vypustit-pervuiu-ii-model-s-kriticheskimi-kibersposobnostiami/

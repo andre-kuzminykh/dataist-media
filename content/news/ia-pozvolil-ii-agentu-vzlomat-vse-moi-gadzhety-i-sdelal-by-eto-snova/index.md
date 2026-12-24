@@ -10,6 +10,11 @@ source: https://www.wired.com/story/i-used-ai-to-hack-my-home-network/
 has_cover: true
 cover_ref: 3563425055907125332
 translation: /news/abliteration-ai-sells-an-unrestricted-glm-5-3-for-pizza-money/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- devices
 related:
 - /news/apple-nashla-novyi-sposob-dokazat-chto-foto-s-iphone-ne-ii-musor/
 - /news/besxar-stroit-orbitalnuiu-fabriku-poluprovodnikov-raketa-spacex-za-raketoi/

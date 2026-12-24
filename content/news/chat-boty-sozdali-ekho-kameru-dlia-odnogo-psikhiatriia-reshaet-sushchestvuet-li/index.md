@@ -10,6 +10,10 @@ source: https://the-decoder.com/chatbots-built-an-echo-chamber-of-one-and-now-ps
 has_cover: true
 cover_ref: 1745193338213808306
 translation: /news/ai-psychosis-lacks-a-diagnosis-and-clinicians-want-screening-now/
+robots: max-image-preview:large
+topics:
+- multimodal
+- medicine
 related:
 - /news/ia-otets-troikh-detei-izuchaiushchii-vliianie-ii-chto-roditeliam-nuzhno-znat/
 - /news/moi-nedolgii-letnii-roman-s-siri-s-ii/

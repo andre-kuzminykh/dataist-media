@@ -10,6 +10,8 @@ source: https://www.theguardian.com/technology/2026/sep/02/new-york-city-school-
 has_cover: true
 cover_ref: 10715383631928700217
 translation: /news/new-york-will-bar-ai-for-900-000-students-until-high-school/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/u-burning-man-problema-s-umnymi-ochkami-meta/
 - /news/hiddenlayer-privlekla-100-mln-poka-kompanii-speshat-zashchishchat-svoi-ii-sistem/

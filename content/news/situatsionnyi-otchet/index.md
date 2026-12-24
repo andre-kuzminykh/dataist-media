@@ -10,6 +10,7 @@ source: https://www.anthropic.com/features/ebola-response
 has_cover: true
 cover_ref: 6726434018840155442
 translation: /news/claude-turns-ebola-outbreak-reporting-into-a-sub-hour-workflow/
+robots: max-image-preview:large
 related:
 - /news/pervyi-robot-pitpro-dlia-zameny-shin-zarabotal-v-kanade/
 - /news/ema-privlekla-77-mln-ii-nachinaet-tesnit-korporativnoe-po-i-uslugi/

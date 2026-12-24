@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/stanford-ai-fake-black-stud
 has_cover: true
 cover_ref: 16493558870324331749
 translation: /news/stanfords-ai-posters-replaced-a-real-student-with-a-fictional-one/
+robots: max-image-preview:large
 related:
 - /news/soobshchestvo-ii-sviazyvaiut-s-trevozhnoi-kulturoi-seksualnogo-nasiliia/
 - /news/perenos-inferensa-dlia-fizicheskikh-ii-robotov-v-realnom-mire/

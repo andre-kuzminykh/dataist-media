@@ -7,13 +7,9 @@ published_at: '2026-09-13T10:08:08.969052+00:00'
 cover: /news/dvukhletnee-issledovanie-zapret-ii-v-vuzakh-ukhudshaet-rezultaty-studentov/cover.jpg
 author: neuronium_gh
 translation: /news/dvukhletnee-issledovanie-zapret-ii-v-vuzakh-ukhudshaet-rezultaty-studentov/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
 ---
 
 A two-year randomized experiment at Vrije Universiteit Amsterdam produced a result its own author had not expected: the students barred from using ChatGPT came last both years. Thibault Schrepel split his AI Law course into three groups — no AI, AI with no instruction, and AI with hands-on training — gave all of them the same task and the same exams, ran it with 66 students in 2024 and repeated it with 164 in 2025, and came out of it publicly abandoning the position he started with.

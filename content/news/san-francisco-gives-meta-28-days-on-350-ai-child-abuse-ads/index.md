@@ -7,13 +7,9 @@ published_at: '2026-09-09T22:08:03.436994+00:00'
 cover: /news/san-frantsisko-potreboval-ot-meta-perestat-propuskat-reklamu-ii-nasiliia-nad-det/cover.jpg
 author: neuronium_gh
 translation: /news/san-frantsisko-potreboval-ot-meta-perestat-propuskat-reklamu-ii-nasiliia-nad-det/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 San Francisco City Attorney David Chiu has given Meta 28 days to explain how more than 350 advertisements that turned still images of minors into short sexualized video clips ran on Facebook, Instagram and Threads. His four-page letter to Meta's lawyers followed a WIRED report published Tuesday. Meta's response to the city was jurisdictional: it says it has no indication the ads were shown in San Francisco, which in its view puts the matter outside a city attorney's authority.

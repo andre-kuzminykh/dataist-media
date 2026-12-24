@@ -7,15 +7,10 @@ published_at: '2026-09-09T07:08:06.950172+00:00'
 cover: /news/data-tsentry-britanii-sozdadut-lish-25-rabochikh-mest-iz-prognoza-tekhsektora-an/cover.jpg
 author: neuronium_gh
 translation: /news/data-tsentry-britanii-sozdadut-lish-25-rabochikh-mest-iz-prognoza-tekhsektora-an/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 ---
 
 Britain's planned data centres will directly support around 10,400 jobs, roughly a quarter of the more than 40,000 promised by the industry lobby TechUK, according to an analysis by the environmental think tank Verdant. The figure for sites already built is starker: fewer than 4,400 direct jobs, or about 8.6 jobs per megawatt of power, against the 43.7 per megawatt implied by TechUK's forecasts. The gap matters because the Labour government has repeated TechUK's employment numbers while classifying AI data centres as critical national infrastructure to accelerate their approval, against rising public scepticism about their water and electricity demands.

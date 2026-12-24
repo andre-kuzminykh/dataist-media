@@ -7,13 +7,9 @@ published_at: '2026-09-02T23:37:51.368358+00:00'
 cover: /news/palo-alto-networks-zaplatila-500-mln-za-console-podderzhannyi-thrive-po-dannym-i/cover.jpg
 author: neuronium_gh
 translation: /news/palo-alto-networks-zaplatila-500-mln-za-console-podderzhannyi-thrive-po-dannym-i/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 Palo Alto Networks has paid $500 million for Console, a Thrive-backed startup that automates IT service work with AI agents, according to sources. Console had raised $29 million in total and, according to PitchBook, carried a $157 million valuation before the sale — so the price is a little over three times the startup's last private mark, and roughly seventeen times the money ever put into it. Palo Alto Networks declined to comment.

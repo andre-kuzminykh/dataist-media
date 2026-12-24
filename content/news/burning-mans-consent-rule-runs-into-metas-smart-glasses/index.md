@@ -7,15 +7,10 @@ published_at: '2026-09-02T15:12:22.341865+00:00'
 cover: /news/u-burning-man-problema-s-umnymi-ochkami-meta/cover.jpg
 author: neuronium_gh
 translation: /news/u-burning-man-problema-s-umnymi-ochkami-meta/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/devices
-  - Devices and interfaces
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- devices
 ---
 
 Burning Man's rules require you to ask permission from everyone who will appear in frame before using any device — a phone, a camera or smart glasses — and that includes the people in the background, not only the subject. Meta's glasses have run straight into that rule, and the sharpest response is not coming from the organisers, who have so far stopped short of a ban, but from the attendees. A recent thread on r/BurningMan asking how to get Meta's glasses barred from the festival drew hundreds of comments calling the devices spyware and "pervert glasses" and their owners "glassholes."

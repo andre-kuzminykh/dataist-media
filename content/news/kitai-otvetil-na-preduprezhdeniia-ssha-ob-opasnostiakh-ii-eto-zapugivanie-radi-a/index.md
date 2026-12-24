@@ -10,6 +10,8 @@ source: https://the-decoder.com/china-fires-back-at-u-s-ai-safety-warnings-calli
 has_cover: true
 cover_ref: 6439649513366575894
 translation: /news/beijing-names-mythos-and-gpt-5-5-cyber-as-it-rejects-an-ai-slowdown/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/profsoiuzy-dolzhny-obedinitsia-protiv-data-tsentrov-dlia-ii/
 - /news/institut-matematiki-kleia-zadacha-tysiacheletiia-nave-stoksa-po-vsei-vidimosti-r/

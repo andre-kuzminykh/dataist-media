@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/prismml-hopes-its-tiny-llm-could-chang
 has_cover: true
 cover_ref: 9259556470814182420
 translation: /news/prismml-shrinks-a-27b-reasoning-model-to-5-9-gb-keeps-98/
+robots: max-image-preview:large
 related:
 - /news/vot-kak-mozhet-vygliadet-apokalipsis-ii/
 - /news/robototekhnika-kompanii-naperegonki-uluchshaiut-sistemy-obucheniia-robotov/

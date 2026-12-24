@@ -9,6 +9,7 @@ score: 0.85
 source: https://the-decoder.com/tencents-gander-aims-to-keep-talking-while-it-works-in-the-background/
 author: neuronium
 translation: /news/gander-ot-tencent-stremitsia-ne-zamolkat-rabotaia-v-fone/
+robots: max-image-preview:large
 ---
 
 ## What Gander is built to do

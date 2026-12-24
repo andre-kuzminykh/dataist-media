@@ -10,6 +10,11 @@ source: https://the-decoder.com/how-ai-wiped-out-an-entire-industry-in-nairobi/
 has_cover: true
 cover_ref: 3588468217582767153
 translation: /news/chatgpt-collapsed-nairobis-70-a-paper-essay-trade/
+robots: max-image-preview:large
+topics:
+- multimodal
+- business
+- medicine
 related:
 - /news/teper-etot-robot-vozmet-u-vas-krov/
 - /news/raskhody-biznesa-na-ii-okupaemost-ne-dokazana/

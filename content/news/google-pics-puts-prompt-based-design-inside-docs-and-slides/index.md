@@ -7,13 +7,9 @@ published_at: '2026-09-01T17:37:48.133763+00:00'
 cover: /news/otvet-google-canva-ii-instrument-gde-vmesto-dizaina-zadaiut-zaprosy/cover.jpg
 author: neuronium_gh
 translation: /news/otvet-google-canva-ii-instrument-gde-vmesto-dizaina-zadaiut-zaprosy/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 Google has launched Google Pics, an AI image tool aimed at the ground Canva and Adobe Express occupy. It starts appearing today in Docs and Slides, and Google says it will reach Google Drive later. The functional overlap with the incumbents is real, but the starting point is inverted: rather than opening a template and arranging elements until a layout exists, the user writes a prompt and gets the finished image.

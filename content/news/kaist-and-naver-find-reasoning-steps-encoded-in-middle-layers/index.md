@@ -7,13 +7,9 @@ published_at: '2026-09-12T16:08:25.282547+00:00'
 cover: /news/shagi-rassuzhdenii-ii-modelei-sootvetstvuiut-raznym-vnutrennim-patternam-issledo/cover.jpg
 author: neuronium_gh
 translation: /news/shagi-rassuzhdenii-ii-modelei-sootvetstvuiut-raznym-vnutrennim-patternam-issledo/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
 ---
 
 Researchers at KAIST and Naver AI Lab report that the discrete steps a reasoning model writes out — pulling data, decomposing the problem, recalling a formula, computing — correspond to separable patterns inside the model's numeric representations. The separation is strongest in the middle layers, holds across three different models, and survives the case that matters most to anyone hoping to use it: it still works when the model gets the answer wrong.

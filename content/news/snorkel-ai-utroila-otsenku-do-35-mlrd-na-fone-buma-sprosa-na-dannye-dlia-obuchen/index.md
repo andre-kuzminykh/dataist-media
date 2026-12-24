@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/22/snorkel-ai-triples-valuation-to-3-5b-a
 has_cover: true
 cover_ref: 18229710309448281326
 translation: /news/snorkel-ai-raises-350-million-at-a-3-5-billion-valuation/
+robots: max-image-preview:large
 related:
 - /news/c2c-zameniaet-tekstovuiu-peredachu-dannykh-mezhdu-ii-modeliami/
 - /news/tramp-ii-ne-nuzhno-regulirovat-s-klimatom-otsutstvie-pravil-tozhe-rabotaet/

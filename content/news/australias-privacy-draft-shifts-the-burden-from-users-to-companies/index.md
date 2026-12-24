@@ -7,11 +7,8 @@ published_at: '2026-09-02T03:07:53.940249+00:00'
 cover: /news/tekhnogiganty-ubivaiut-privatnost-avstraliia-poluchila-redkii-shans-urezat-ikh-v/cover.jpg
 author: neuronium_gh
 translation: /news/tekhnogiganty-ubivaiut-privatnost-avstraliia-poluchila-redkii-shans-urezat-ikh-v/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Australia has published a draft rewrite of a privacy regime most of which was written around 40 years ago, and its centrepiece moves the burden off the individual and onto the company. Instead of asking people to consent to terms nobody can actually read, a fairness and reasonableness test would ask firms whether collecting and using the data was fair and reasonable in the first place. The draft also proposes a right to have information deleted. If it passes, Australian rules move considerably closer to Europe's and California's. Lizzie O'Shea, a lawyer and the chair of Digital Rights Watch, calls the draft a first step and argues that the machinery to enforce it is not there.

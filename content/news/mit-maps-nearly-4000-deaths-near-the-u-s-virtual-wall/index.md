@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.technologyreview.com/2026/09/21/1144161/border-towers-surveillance-methodology/
 author: neuronium
 translation: /news/kak-my-sozdali-pervuiu-podrobnuiu-kartu-smertei-u-virtualnoi-steny-na-granitse-s/
+robots: max-image-preview:large
 ---
 
 ```figure

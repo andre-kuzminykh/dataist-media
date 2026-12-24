@@ -10,6 +10,10 @@ source: https://www.anthropic.com/news/claude-sonnet-5
 has_cover: true
 cover_ref: 3544936754218349074
 translation: /news/claude-sonnet-5-nears-opus-4-8-at-2-per-million-input-tokens/
+robots: max-image-preview:large
+topics:
+- agents
+- efficiency
 related:
 - /news/generiruite-traektorii-tsepochki-rassuzhdenii-i-avtometki-s-nvidia-alpamayo-2-su/
 - /news/nvidia-obkhodit-amd-do-piati-raz-v-novom-teste-ii-agentov/

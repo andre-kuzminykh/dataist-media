@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/09/apples-revamped-health-app-will-calcul
 has_cover: true
 cover_ref: 8166227085064693865
 translation: /news/apple-health-adds-a-health-age-score-and-a-119-blood-panel/
+robots: max-image-preview:large
+topics:
+- medicine
 related:
 - /news/ia-pozvolil-ii-agentu-vzlomat-vse-moi-gadzhety-i-sdelal-by-eto-snova/
 - /news/apple-nashla-novyi-sposob-dokazat-chto-foto-s-iphone-ne-ii-musor/

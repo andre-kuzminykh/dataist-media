@@ -8,6 +8,7 @@ category: ai
 score: 0.9
 source: https://venturebeat.com/infrastructure/an-ai-system-designed-an-inference-chip-in-two-weeks-now-architect-labs-has-to-prove-it-in-silicon
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 Architect Labs says its AI system designed the Redwood accelerator in less than two weeks, starting from a high-level specification supplied by two architects and ending with a tested hardware design, firmware and kernels. The system also modeled performance, generated the hardware description and deployed the result to an FPGA. Redwood has not yet been built as a silicon chip, so the announcement is less a product launch than a test of whether chip development can become iterative enough to follow changing AI workloads.

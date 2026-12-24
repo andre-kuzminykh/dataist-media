@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.technologyreview.com/2026/09/25/1145144/pentagon-ai-lie-detector/
 author: neuronium
 translation: /news/pentagon-khochet-poluchit-30-mln-na-sozdanie-detektora-lzhi-s-ii/
+robots: max-image-preview:large
 ---
 
 ## What Polygraph+ would do

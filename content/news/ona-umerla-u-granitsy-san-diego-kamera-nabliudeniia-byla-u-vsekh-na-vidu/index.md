@@ -10,6 +10,7 @@ source: https://www.technologyreview.com/2026/09/21/1144170/border-towers-survei
 has_cover: true
 cover_ref: 11967760238931019379
 translation: /news/border-towers-watched-the-terrain-where-graciela-died/
+robots: max-image-preview:large
 related:
 - /news/xai-predstavila-grok-4-7-po-nizkoi-tsene-no-testy-pokazali-bolshoi-razryv-s-clau/
 - /news/pochemu-ia-ne-boius-chto-ii-nas-vsekh-ubet-i-vam-tozhe-ne-stoit/

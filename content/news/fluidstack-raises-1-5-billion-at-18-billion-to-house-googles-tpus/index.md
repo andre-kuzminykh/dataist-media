@@ -7,11 +7,8 @@ published_at: '2026-09-04T18:43:59.824171+00:00'
 cover: /news/kroshechnyi-startap-pomogaet-google-brosit-vyzov-nvidia-teper-on-stoit-18-mlrd/cover.jpg
 author: neuronium_gh
 translation: /news/kroshechnyi-startap-pomogaet-google-brosit-vyzov-nvidia-teper-on-stoit-18-mlrd/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Fluidstack, a British company that began in 2017 by helping gamers rent out their graphics cards to AI researchers, has raised a previously undisclosed $1.5 billion at a valuation above $18 billion. The round was led by the quant fund Jane Street. The money does not buy chips. Fluidstack buys neither GPUs nor accelerators of any kind; it builds the buildings they sit in and rents out the space. That model has made it the physical layer of Google's attempt to sell its Tensor Processing Units as a real alternative to Nvidia.

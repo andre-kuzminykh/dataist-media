@@ -10,6 +10,11 @@ source: https://the-decoder.com/runways-solaris-is-an-ai-system-that-generates-s
 has_cover: true
 cover_ref: 12731874861343839862
 translation: /news/runways-solaris-generates-app-interfaces-instead-of-running-them/
+robots: max-image-preview:large
+topics:
+- code
+- vision
+- world-models
 related:
 - /news/v-instacart-gibridnyi-ii-reshaet-khronicheskuiu-problemu-nadezhnosti-ii/
 - /news/obzory-ii-google-o-vyborakh-neprozrachny-ispolzuiut-malo-istochnikov-i-inogda-pr/

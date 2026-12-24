@@ -7,15 +7,10 @@ published_at: '2026-09-12T23:07:54.604677+00:00'
 cover: /news/sem-altman-openai-ne-provedet-ipo-v-2026-godu-iz-za-riskov-dlia-bezopasnosti-ii/cover.jpg
 author: neuronium_gh
 translation: /news/sem-altman-openai-ne-provedet-ipo-v-2026-godu-iz-za-riskov-dlia-bezopasnosti-ii/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 OpenAI will not go public in 2026, Sam Altman told Fortune in an interview published Saturday, and he gave AI safety as the reason. What is happening in safety, he said, makes 2026 the wrong moment for a listing, and the company is under no pressure and no obligation to hurry. The New York Times reported in June that the San Francisco company was weighing a delay of a potential multi-trillion-dollar offering until the following year. Altman has now confirmed the delay and attached a condition to it that has nothing to do with markets.

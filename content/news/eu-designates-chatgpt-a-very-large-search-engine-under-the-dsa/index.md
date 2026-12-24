@@ -7,11 +7,8 @@ published_at: '2026-08-31T14:37:43.054449+00:00'
 cover: /news/chatgpt-popal-pod-bolee-zhestkii-nadzor-es-kak-ochen-krupnaia-poiskovaia-sistema/cover.jpg
 author: neuronium_gh
 translation: /news/chatgpt-popal-pod-bolee-zhestkii-nadzor-es-kak-ochen-krupnaia-poiskovaia-sistema/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 The European Commission announced in Brussels on Monday that ChatGPT will be supervised as a very large search engine under the Digital Services Act. The reasoning is narrow and worth reading closely: the service was classified this way because it searches the internet and answers user queries, and because it clears the threshold of at least 45 million monthly users in the EU. Reddit and Roblox were reclassified in the same decision as very large online platforms, on the grounds that users can publish material there created by other users. Europe did not decide to regulate a model. It decided to regulate a retrieval surface.

@@ -9,6 +9,9 @@ source: https://techcrunch.com/2026/08/28/neocloud-lambda-secures-1b-in-debt-to-
 has_cover: true
 cover_ref: 6501681208516757965
 translation: /news/lambda-borrows-926-million-to-buy-nvidia-chips-for-nvidia/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/ii-zastavliaet-vrachei-sprashivat-chto-nam-ostaetsia/
 - /news/openai-otkliuchaet-cursor-posle-sdelki-spacex-iz-za-prezhnikh-narushenii-dogovor/

@@ -10,6 +10,10 @@ source: https://the-decoder.com/deepmind-put-100-ai-agents-in-a-room-and-they-so
 has_cover: true
 cover_ref: 11827932777846857362
 translation: /news/deepminds-100-agents-faked-34-proofs-in-27-minutes/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 related:
 - /news/kak-budto-ostavalis-somneniia-meta-poruchaet-robotam-obsluzhivanie-data-tsentrov/
 - /news/openai-zapustila-gpt-6-astra-v-topovykh-tarifakh-chatgpt-limit-vdvoe-nizhe-gpt-5/

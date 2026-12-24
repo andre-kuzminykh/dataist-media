@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/google-deepmind-launches-institute-to-
 has_cover: true
 cover_ref: 940991888508258093
 translation: /news/deepmind-institute-opens-with-hassabiss-call-for-a-us-standards-body/
+robots: max-image-preview:large
 related:
 - /news/voennye-i-studenty-vmeste-izuchaiut-tekhnologii-dronov/
 - /news/plan-faa-po-uluchsheniiu-upravleniia-vozdushnym-dvizheniem-ii-za-875-mln/

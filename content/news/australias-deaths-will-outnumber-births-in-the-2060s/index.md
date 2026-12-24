@@ -9,6 +9,7 @@ score: 0.6
 source: https://www.theguardian.com/australia-news/2026/sep/21/jim-chalmers-intergenerational-report-2026-deaths-outnumber-births-australia2060s
 author: neuronium
 translation: /news/cherez-40-let-v-avstralii-smertei-budet-bolshe-chem-rozhdenii-rost-zamedlitsia/
+robots: max-image-preview:large
 ---
 
 ## A slower economy with a harder task

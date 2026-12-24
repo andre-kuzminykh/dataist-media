@@ -7,13 +7,9 @@ published_at: '2026-09-09T21:07:54.945760+00:00'
 cover: /news/muzhchina-zaiavil-chto-v-garazhe-sinteziroval-novoe-lekarstvo-ot-shizofrenii-po/cover.jpg
 author: neuronium_gh
 translation: /news/muzhchina-zaiavil-chto-v-garazhe-sinteziroval-novoe-lekarstvo-ot-shizofrenii-po/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 A man posting as Yao has gone viral on X with a photograph of a small vial of yellow powder and the claim that it is the first sample of a new schizophrenia drug, PAC-3310, whose molecule was designed by ChatGPT. He describes himself as a young biochemist with no pharmaceutical employer. His laboratory is several folding tables in a garage. He says the compound is a selective M4 muscarinic receptor agonist, and he compares it to Cobenfy, the recently approved antipsychotic, calling his own version an improvement on it.

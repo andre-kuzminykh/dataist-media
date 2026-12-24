@@ -25,7 +25,7 @@ The key caveat is straightforward: Anthropic does not yet know what ART does. It
 - The system was found in giant phages
 ```
 
-The finding also has a history. Microbiologist Jason Gill of Texas A&M; University and colleagues described the same reverse transcriptase in a 2021 study of giant phages. Claude may have added value by spotting nearby repeats and proposing that the enzyme could belong to a CRISPR-like system. That is a meaningful research lead, but not the same as discovering the enzyme itself.
+The finding also has a history. Microbiologist Jason Gill of Texas A&M University and colleagues described the same reverse transcriptase in a 2021 study of giant phages. Claude may have added value by spotting nearby repeats and proposing that the enzyme could belong to a CRISPR-like system. That is a meaningful research lead, but not the same as discovering the enzyme itself.
 
 ## What the AI did—and what it didn’t
 

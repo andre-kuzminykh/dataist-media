@@ -7,15 +7,10 @@ published_at: '2026-09-10T17:31:21.249664+00:00'
 cover: /news/kak-ii-pomogaet-uzhitsia-osoznannosti-i-bezdumnosti-v-chelovecheskom-soznanii/cover.jpg
 author: neuronium_gh
 translation: /news/kak-ii-pomogaet-uzhitsia-osoznannosti-i-bezdumnosti-v-chelovecheskom-soznanii/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- society
 ---
 
 A writer who has published 200 analyses of AI and mental health, and discussed the subject on CBS's 60 Minutes, is arguing that mindfulness and mindlessness are not states a person switches between but two processes sharing one mind in shifting proportions — and that generative AI is the instrument for adjusting the ratio. The claim sounds modest and is not. If the mix is continuous rather than binary, it can be observed, nudged and managed, and the essay proposes that ChatGPT, GPT-5, Claude, Gemini, Copilot and Grok are the systems to do it. A follow-up piece is promised on the prompts required.

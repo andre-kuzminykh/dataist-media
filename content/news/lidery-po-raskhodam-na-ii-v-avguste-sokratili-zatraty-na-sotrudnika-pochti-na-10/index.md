@@ -10,6 +10,9 @@ source: https://the-decoder.com/top-ai-spenders-cut-per-employee-costs-by-nearly
 has_cover: true
 cover_ref: 5714522114487192724
 translation: /news/ramp-top-1-of-ai-buyers-cut-spend-per-employee-9-7-in-august/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/sharnir-novogo-skladnogo-telefona-apple-izgotovili-s-pomoshchiu-ii/
 - /news/openai-reshila-davniuiu-zadachu-roem-iz-10-000-agentov-no-ne-iskliuchaet-pomoshc/

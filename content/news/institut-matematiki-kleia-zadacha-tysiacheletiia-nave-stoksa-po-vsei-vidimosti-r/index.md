@@ -10,6 +10,9 @@ source: https://the-decoder.com/clay-mathematics-institute-says-the-navier-stoke
 has_cover: true
 cover_ref: 2667546185074397536
 translation: /news/clay-institute-says-navier-stokes-appears-solved-amid-credit-dispute/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/ia-rabotal-v-google-deepmind-k-preduprezhdeniiam-ob-ii-stoit-prislushatsia/
 - /news/saity-s-porno-dipfeikami-atakovali-bolee-100-evropeiskikh-politikov/

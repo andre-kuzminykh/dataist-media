@@ -28,7 +28,7 @@ But its use remains limited. Several midsize technology companies told WIRED the
 
 ## The new wave of AI tools
 
-&Truth; has raised $70 million from investors and hopes eventually to verify software written in any language. Its competitor Harmonic, co-founded by Robinhood CEO Vlad Tenev, has raised $295 million. This week, Harmonic said its math-focused AI agent Aristotle can verify C programs and hardware designs written in Verilog. The company is testing the technology with potential customers, including chipmakers Tensordyne and Nvidia; Nvidia’s venture arm has also invested in the startup.
+&Truth has raised $70 million from investors and hopes eventually to verify software written in any language. Its competitor Harmonic, co-founded by Robinhood CEO Vlad Tenev, has raised $295 million. This week, Harmonic said its math-focused AI agent Aristotle can verify C programs and hardware designs written in Verilog. The company is testing the technology with potential customers, including chipmakers Tensordyne and Nvidia; Nvidia’s venture arm has also invested in the startup.
 
 Last week, Anthropic and startup Theorem said they had used AI to find bugs in open-source software that had survived trillions of tests. They also introduced an add-on for Claude to help developers with verification. They did not disclose the cost of the initial project.
 

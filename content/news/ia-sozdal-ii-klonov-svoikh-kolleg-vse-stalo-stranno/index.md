@@ -10,6 +10,7 @@ source: https://www.wired.com/story/ai-coworker-bots-loved-improv-and-interstell
 has_cover: true
 cover_ref: 3336062347034215186
 translation: /news/wired-s-ai-clones-copied-colleagues-and-exposed-the-cost/
+robots: max-image-preview:large
 related:
 - /news/britaniia-ne-skatyvaetsia-bernkhem-vystupit-v-oon-pered-pervoi-vstrechei-s-tramp/
 - /news/anthropic-sozdaet-biolaboratoriiu-gde-claude-upravliaet-robotami-v-eksperimentak/

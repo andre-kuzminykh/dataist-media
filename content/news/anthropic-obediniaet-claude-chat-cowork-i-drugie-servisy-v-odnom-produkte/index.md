@@ -10,6 +10,8 @@ source: https://the-decoder.com/anthropic-merges-claude-chat-cowork-and-more-int
 has_cover: true
 cover_ref: 9857478872977952424
 translation: /news/anthropic-folds-cowork-into-claude-and-lets-the-model-choose/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/ochki-tsukerberga-dlia-izvrashchentsev-zakleimili-meta-po-soobshcheniiam-gotovit/
 - /news/laboratorii-ii-khotiat-vnutrennikh-auditorov-no-snachala-im-stoit-zaperet-vkhodn/

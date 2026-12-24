@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/patrickmoorhead/2026/09/11/open-weights-are
 has_cover: true
 cover_ref: 782160039391095395
 translation: /news/open-weights-is-rung-two-of-a-five-rung-openness-ladder/
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
 related:
 - /news/itan-mollik-o-roiakh-ii-agentov-i-provale-hugging-face/
 - /news/langerianskuiu-osoznannost-issleduiut-s-pomoshchiu-ii-person-v-zadanii-triangle/

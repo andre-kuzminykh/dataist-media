@@ -7,6 +7,7 @@ published_at: '2026-09-17T20:09:18.816624+00:00'
 cover: /news/anthropic-priblizhaet-claude-code-k-avtonomnomu-kodingu-s-novymi-parallelnymi-ag/cover.jpg
 author: neuronium_gh_meta
 translation: /news/anthropic-priblizhaet-claude-code-k-avtonomnomu-kodingu-s-novymi-parallelnymi-ag/
+robots: max-image-preview:large
 ---
 
 Anthropic has rebuilt the Projects feature in Claude Code around parallel agents. The user describes a goal; a coordinator then splits the work across several threads, each running in its own cloud session. The threads can open pull requests and run tests on their own, and progress is watchable either in the main chat or thread by thread, including from a phone. It is in beta for selected Pro and Max subscribers who already use cloud sessions in Claude Code, by waitlist, with Team and Enterprise access to follow and local execution planned.

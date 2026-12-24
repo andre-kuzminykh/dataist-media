@@ -10,6 +10,7 @@ source: https://the-decoder.com/top-ai-experts-badly-underestimated-how-fast-the
 has_cover: true
 cover_ref: 5353685448060818739
 translation: /news/fri-finds-ai-benchmarks-outran-expert-forecasts-by-years/
+robots: max-image-preview:large
 related:
 - /news/kalshi-priznala-ii-sdelal-sluchainogo-parnia-vedushchim-reklamy-i-smenil-emu-ras/
 - /news/avtomatizatsiia-generatsii-sviaznykh-dlinnykh-videosiuzhetov/

@@ -7,13 +7,9 @@ published_at: '2026-09-11T23:07:37.385693+00:00'
 cover: /news/mecka-ai-blizka-k-otsenke-500-mln-sequoia-vedet-raund-na-fone-gonki-za-dannymi-r/cover.jpg
 author: neuronium_gh
 translation: /news/mecka-ai-blizka-k-otsenke-500-mln-sequoia-vedet-raund-na-fone-gonki-za-dannymi-r/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
 ---
 
 Sequoia Capital is leading a funding round that could value Mecka AI at $500 million. The two-year-old startup pays people to record themselves doing ordinary things — making coffee, repairing a car — using body-worn sensors and smartphones, and sells the recordings as training data for robots. The new round extends financing Mecka AI announced three months ago, a $60 million deal that also included Menlo Ventures, SV Angel and Kindred Ventures. Mecka AI did not respond to a request for comment. Sequoia Capital declined to comment.

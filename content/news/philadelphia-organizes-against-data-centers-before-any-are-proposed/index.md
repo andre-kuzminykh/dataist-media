@@ -7,13 +7,9 @@ published_at: '2026-09-15T22:11:22.563990+00:00'
 cover: /news/bum-ii-data-tsentrov-stalkivaetsia-s-gorodami-izranennymi-tiazheloi-promyshlenno/cover.jpg
 author: neuronium_gh
 translation: /news/bum-ii-data-tsentrov-stalkivaetsia-s-gorodami-izranennymi-tiazheloi-promyshlenno/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 More than 100 people rallied at Philadelphia City Hall on Monday to open a campaign called No Data Centers in Philly and demand a moratorium on construction. No developer has filed an application in the city. What exists so far is a shortlist: officials have identified two possible sites, one in Northeast Philadelphia, one in Grays Ferry, the southwest neighborhood that lived beside what was then the largest refinery on the East Coast until an explosion shut it down in 2019. The opposition has arrived before the projects have.

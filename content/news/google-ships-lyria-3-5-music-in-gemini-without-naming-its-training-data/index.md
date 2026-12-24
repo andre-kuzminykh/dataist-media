@@ -7,11 +7,8 @@ published_at: '2026-09-06T10:07:32.975997+00:00'
 cover: /news/google-dobavila-v-prilozhenie-gemini-generatsiiu-muzyki-s-ii-na-novoi-modeli-lyr/cover.jpg
 author: neuronium_gh
 translation: /news/google-dobavila-v-prilozhenie-gemini-generatsiiu-muzyki-s-ii-na-novoi-modeli-lyr/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Google has added AI music generation to the Gemini app, running on a new model called Lyria 3.5. The same model is available in Google Flow Music, where it carries additional features, in Google AI Studio for developers, and in Google Vids. Google says Lyria 3.5 was trained only on licensed content, and drew the contrast with Suno's music model by name. It did not disclose what that licensed content actually is.

@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/20/voccis-ring-adds-a-new-form-factor-to-
 has_cover: true
 cover_ref: 4837713840485905267
 translation: /news/voccis-249-ring-makes-meeting-recording-its-main-job/
+robots: max-image-preview:large
 related:
 - /news/deistvitelno-li-industriia-ii-gotova-sbavit-temp/
 - /news/scrolled-khochet-prevratit-uchebniki-v-tiktok/

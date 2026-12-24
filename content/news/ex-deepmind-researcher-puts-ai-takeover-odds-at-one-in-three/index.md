@@ -7,15 +7,10 @@ published_at: '2026-09-14T12:09:57.476571+00:00'
 cover: /news/ia-rabotal-v-google-deepmind-k-preduprezhdeniiam-ob-ii-stoit-prislushatsia/cover.jpg
 author: neuronium_gh
 translation: /news/ia-rabotal-v-google-deepmind-k-preduprezhdeniiam-ob-ii-stoit-prislushatsia/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
 ---
 
 A researcher who spent several years at Google DeepMind being paid to build future superintelligent systems that would want to help people now puts the probability of an AI takeover at about one in three. Turner's proposed remedy is to treat computing power the way governments treat fissile material: track its use, cap access to the volumes that would push AI capability above known safe levels, and verify compliance with international treaties limiting compute. He is writing in the days after executives at major AI labs came out for slowing AI development down, and his argument is that they cannot do it on their own.

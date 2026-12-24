@@ -7,13 +7,9 @@ published_at: '2026-09-10T10:08:16.800733+00:00'
 cover: /news/lidery-po-raskhodam-na-ii-v-avguste-sokratili-zatraty-na-sotrudnika-pochti-na-10/cover.jpg
 author: neuronium_gh
 translation: /news/lidery-po-raskhodam-na-ii-v-avguste-sokratili-zatraty-na-sotrudnika-pochti-na-10/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 In August the heaviest corporate buyers of AI spent less on it per employee than they had the month before. Median spend inside the top 1% of companies fell 9.7% to $7,205, according to the September edition of Ramp's AI Index, which tracks what American businesses actually run through their corporate cards. Adoption itself kept widening over the same month: 43.8% of US companies paid for something from Anthropic, 39.8% for something from OpenAI. Breadth up, depth down — and the split arrives with Anthropic reportedly preparing an IPO filing for October.

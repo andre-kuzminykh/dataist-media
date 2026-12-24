@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/bernardmarr/2026/09/14/humanoid-robots-are-
 has_cover: true
 cover_ref: 10362729549931419078
 translation: /news/unitrees-13-000-g1-and-bmws-30-000-cars-anchor-the-humanoid-case/
+robots: max-image-preview:large
+topics:
+- safety
+- robotics
 related:
 - /news/pochemu-budushchee-za-produktami-kotorye-umeiut-dumat-soobshcha/
 - /news/kak-eksportnye-ogranicheniia-ssha-nauchili-kitaiskie-ii-kompanii-nakhodit-novye/

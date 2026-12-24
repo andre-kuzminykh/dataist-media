@@ -7,13 +7,9 @@ published_at: '2026-08-31T03:17:29.382130+00:00'
 cover: /news/mama-razezzhaiushchaia-po-rabote-sozdala-ii-klona-chtoby-sostavit-kompaniiu-synu/cover.jpg
 author: neuronium_gh
 translation: /news/mama-razezzhaiushchaia-po-rabote-sozdala-ii-klona-chtoby-sostavit-kompaniiu-synu/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
 ---
 
 Baldeo travels for work, so she built a chatbot version of herself to keep her teenage son company while she is gone. She tuned it on screenshots of her text conversations with him plus files setting out her values and the family rules, and she encouraged him to bring it his problems. He did. One of the things he asked it was how to persuade his biological mother to let him meet friends at a coffee shop in Chicago.

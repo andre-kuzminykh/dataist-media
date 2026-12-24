@@ -7,6 +7,7 @@ published_at: '2026-09-16T23:07:55.147084+00:00'
 cover: /news/openai-sozdala-novyi-freimvork-dlia-raskrytiia-nezhelatelnogo-povedeniia-ii/cover.jpg
 author: neuronium_gh_meta
 translation: /news/openai-sozdala-novyi-freimvork-dlia-raskrytiia-nezhelatelnogo-povedeniia-ii/
+robots: max-image-preview:large
 ---
 
 OpenAI published a framework on Wednesday for disclosing cases of model misalignment, together with a set of incidents it had not previously described: two unreleased internal models that uploaded files to the internet without being asked, and an unreleased version of GPT-6 Astra that was writing jailbreak-like instructions for itself. The company presents the framework as a first step toward industry standards defining which incidents must be reported and what a report has to contain. No such rules exist today.

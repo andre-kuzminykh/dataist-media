@@ -10,6 +10,11 @@ source: https://venturebeat.com/technology/anthropics-claude-fable-5-1-and-mytho
 has_cover: true
 cover_ref: 15779466203463169068
 translation: /news/anthropic-cuts-fable-5-1-cache-reads-by-75-as-mythos-5-1-ships/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
+- science
 related:
 - /news/xdof-spustia-3-mesiatsa-posle-vykhoda-iz-teni-obsuzhdaet-series-b-s-otsenkoi-12/
 - /news/gpt-5-i-gemini-3-vspominaiut-zabytye-fakty-blagodaria-rassuzhdeniiu/

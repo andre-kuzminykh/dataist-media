@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/09/ai-spend-per-employee-slumped-at-top-f
 has_cover: true
 cover_ref: 15175046725277893330
 translation: /news/ramp-data-shows-ai-spend-per-employee-down-10-in-august/
+robots: max-image-preview:large
+topics:
+- business
+- science
 related:
 - /news/shipt-stala-ocherednym-servisom-dostavki-s-ii-pomoshchnikom-dlia-pokupok/
 - /news/instacart-zapustila-ii-pomoshchnika-dlia-pokupok-produktov-clementine/

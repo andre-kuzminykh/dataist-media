@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/10/openai-puts-pro-subscriptions-on-hold-
 has_cover: true
 cover_ref: 1064230563466713116
 translation: /news/openai-stops-selling-200-pro-plans-as-astra-demand-outruns-compute/
+robots: max-image-preview:large
+topics:
+- code
+- reasoning
+- efficiency
 related:
 - /news/swarmchasers-ishchut-agentov-otstupnikov-anthropic-rassleduet-sebia-obshchii-sle/
 - /news/ii-agent-meta-muse-stal-vtorym-po-populiarnosti-prilozheniem-v-ssha/

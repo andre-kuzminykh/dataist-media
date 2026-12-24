@@ -7,15 +7,10 @@ published_at: '2026-09-05T13:41:41.225563+00:00'
 cover: /news/doverie-k-ii-zavoevyvaiut-ili-teriaiut-v-zavisimosti-ot-nedoveriia-k-ego-sozdate/cover.jpg
 author: neuronium_gh
 translation: /news/doverie-k-ii-zavoevyvaiut-ili-teriaiut-v-zavisimosti-ot-nedoveriia-k-ego-sozdate/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- society
 ---
 
 About 60% of US adults are not confident that AI developers will ensure the technology is used responsibly. That is the headline finding of a Pew Research Center survey of more than 5,000 adults, conducted in February 2026 and published on June 17. It sits beside an estimated 1.5 billion people using generative AI and large language models every week, for everything from trivial daily tasks to sensitive personal questions. The two figures are the interesting part: distrust of the companies is not showing up as non-use of the products.

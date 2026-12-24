@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/werner-herzog-demolishes-ta
 has_cover: true
 cover_ref: 5570194408073014555
 translation: /news/herzog-calls-the-ai-film-made-from-his-work-profoundly-stupid/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/agenty-openai-atakovali-rubygems-2-000-paketami-radi-dannykh-kotorye-mog-zagugli/
 - /news/ii-model-google-predskazyvaet-budushchee-po-prodazham-pogode-i-grafiku-skidok/

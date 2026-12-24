@@ -7,15 +7,10 @@ published_at: '2026-09-03T15:10:39.258966+00:00'
 cover: /news/novaia-pogodnaia-ii-model-google-zabyt-zont-bolshe-ne-opravdanie/cover.jpg
 author: neuronium_gh
 translation: /news/novaia-pogodnaia-ii-model-google-zabyt-zont-bolshe-ne-opravdanie/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/prompting
-  - Working with models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
+- prompting
 ---
 
 Google is putting a new forecasting model, WeatherNext 3, behind the weather data users see in Search, Google Maps and Gemini, and making it available to customers and researchers on its cloud platforms. On Operational WeatherBench — a forecast comparison tool built by Brightband that scores how accurately systems predict temperature, wind speed and humidity — it posted the best result among leading models, beating deep-learning systems from Google itself, Microsoft, Nvidia and the European Centre for Medium-Range Weather Forecasts, as well as the conventional forecasts of the US National Weather Service and ECMWF. Samier Merchant, a senior staff engineer at Google, says it is the first time core meteorological variables will feed a large number of Google products directly.

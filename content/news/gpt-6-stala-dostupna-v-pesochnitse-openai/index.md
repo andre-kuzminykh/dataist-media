@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/johnwerner/2026/09/07/gpt-6-is-out-in-opena
 has_cover: true
 cover_ref: 3479115981459953828
 translation: /news/gpt-6-astra-opens-to-daybreak-defenders-days-before-paid-users/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/istoriia-s-neupravliaemym-ii-ne-prosto-preduprezhdaiushchii-vystrel-ili-reklamny/
 - /news/rabochie-bastuiut-protiv-gumanoidnykh-robotov-i-eto-lish-nachalo/

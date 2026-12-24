@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/04/googles-gemini-spark-can-now-manage-yo
 has_cover: true
 cover_ref: 9230458622140433190
 translation: /news/google-lets-gemini-spark-run-your-google-photos-library/
+robots: max-image-preview:large
+topics:
+- agents
+- vision
 related:
 - /news/openai-sozdaet-robota-gumanoida-sem-altman-schitaet-chto-odnazhdy-takoi-budet-u/
 - /news/bezumie-ii-nastupaet-chelovecheskaia-sviaz-nuzhna-kak-nikogda-za-nee-pridetsia-b/

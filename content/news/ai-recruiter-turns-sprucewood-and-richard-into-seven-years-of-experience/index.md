@@ -7,15 +7,10 @@ published_at: '2026-09-05T12:11:42.092903+00:00'
 cover: /news/muzhchina-pritvoriaetsia-chto-galliutsiniruet-na-sobesedovanii-s-ii-botom-i-tot/cover.jpg
 author: neuronium_gh
 translation: /news/muzhchina-pritvoriaetsia-chto-galliutsiniruet-na-sobesedovanii-s-ii-botom-i-tot/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- safety
 ---
 
 A man sat down for an automated job interview and answered in fluent nonsense — "freight, rhythm, walnut, a bit of Richard, sprucewood" — and the machine wrote it up as a career. In a video by Graham Zip, a digital woman named Dana Whitfield greets the candidate and asks him to tell her about himself. He introduces himself as Chick Haversplat, Chick Bongo for short. The system never flags a single answer. It thanks him for the conversation and says it will be in touch shortly about next steps.

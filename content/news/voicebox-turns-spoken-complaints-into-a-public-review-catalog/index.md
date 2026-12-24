@@ -7,13 +7,9 @@ published_at: '2026-09-07T11:07:39.836827+00:00'
 cover: /news/sheptat-zhaloby-v-telefon-vozmozhno-budushchee-otzyvov-klientov/cover.jpg
 author: neuronium_gh
 translation: /news/sheptat-zhaloby-v-telefon-vozmozhno-budushchee-otzyvov-klientov/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 Voicebox, a startup whose existing customers include airport terminals, has launched a "catalog" that lets someone record a spoken review of any place from anywhere, rather than only from a tag on the counter. Until now the product did one thing: a customer scans a QR code in a store or taps their phone against an NFC tag, talks for as long as they want, and the service transcribes the recording, pushes it to the company's dashboard and attaches a sentiment analysis. If the company wants to follow up, it can do so by email. The catalog removes the tag from the loop, and in future versions users will be able to find other people's public opinions about a specific company. That is a different business from the one Voicebox has been in.

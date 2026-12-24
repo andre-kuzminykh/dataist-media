@@ -10,6 +10,11 @@ source: https://the-decoder.com/anthropic-ceo-amodei-wants-ai-speed-limits-befor
 has_cover: true
 cover_ref: 1587262904485938220
 translation: /news/amodei-proposes-a-salt-style-speed-limit-on-ai-self-improvement/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- safety
 related:
 - /news/studenty-kolledzhei-dokhodiat-do-absurda-chtoby-spisyvat-s-ii-i-ne-popastsia/
 - /news/nvidia-khochet-vlozhit-do-10-mlrd-v-rekordnoe-ipo-anthropic/

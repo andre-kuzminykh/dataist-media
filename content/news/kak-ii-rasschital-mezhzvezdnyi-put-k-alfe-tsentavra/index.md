@@ -10,6 +10,9 @@ source: https://www.technologyreview.com/2026/09/01/1143247/ai-interstellar-jour
 has_cover: true
 cover_ref: 8390473263267148659
 translation: /news/ai-found-the-alpha-centauri-route-fermis-engineers-could-not/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/google-research-kartiruet-globalnye-vybrosy-metana-iz-kosmosa-pri-pomoshchi-glub/
 - /news/chatgpt-health-podkliuchili-k-epic-vrachi-smogut-importirovat-dannye-patsientov/

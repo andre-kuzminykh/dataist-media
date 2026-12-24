@@ -10,6 +10,7 @@ source: https://www.wired.com/story/a-tool-for-tracking-ai-integrated-malware-un
 has_cover: true
 cover_ref: 8675275139133000844
 translation: /news/cisco-talos-finds-ai-run-malware-with-cairn/
+robots: max-image-preview:large
 related:
 - /news/ne-daite-sebia-obmanut-etoi-letnei-shumikhoi-vokrug-ii/
 - /news/nedorogaia-flagmanskaia-ii-model-xiaomi-vozglavila-reiting-otkrytykh-modelei-ant/

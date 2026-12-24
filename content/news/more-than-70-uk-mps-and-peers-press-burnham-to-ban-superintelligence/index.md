@@ -7,13 +7,9 @@ published_at: '2026-09-11T17:08:09.446936+00:00'
 cover: /news/ledeniashchie-preduprezhdeniia-deputaty-britanii-prizvali-endi-bernema-zapretit/cover.jpg
 author: neuronium_gh
 translation: /news/ledeniashchie-preduprezhdeniia-deputaty-britanii-prizvali-endi-bernema-zapretit/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
 ---
 
 More than 70 British MPs and peers have written to Prime Minister Andy Burnham asking him to back a bill, introduced in the House of Commons on Tuesday, that would ban the creation of artificial superintelligence — an AI that does not yet exist and that would exceed human ability across most domains. The signatories include fifteen former ministers, former head of the civil service Robin Butler, senior Labour figures including John McDonnell, Conservative MPs, Liberal Democrats and members of the Scottish National Party. A government spokesperson said the measures proposed in the bill are not the right approach.

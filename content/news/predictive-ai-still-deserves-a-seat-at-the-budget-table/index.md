@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/ericsiegel/2026/09/22/dont-let-genais-glitz-distract-from-predictive-ais-low-hanging-fruit/
 author: neuronium
 translation: /news/ne-daite-blesku-generativnogo-ii-zaslonit-legkie-pobedy-predskazatelnogo-ii/
+robots: max-image-preview:large
 ---
 
 ## Two kinds of AI, one budget

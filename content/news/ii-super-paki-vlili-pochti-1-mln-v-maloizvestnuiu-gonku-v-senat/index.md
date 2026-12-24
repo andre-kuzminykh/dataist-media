@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.wired.com/story/ai-pacs-have-dumped-nearly-1-million-into-an-obscure-senate-race/
 has_cover: true
 cover_ref: 11863801539718588592
+robots: max-image-preview:large
 related:
 - /news/priiutite-etot-pliushevyi-data-tsentr-i-uslyshite-ego-pronzitelnyi-krik/
 - /news/anthropic-claude-vedet-chetvert-ee-issledovanii-no-vedet-ne-to-chto-vy-dumaete/

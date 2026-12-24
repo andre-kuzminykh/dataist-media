@@ -7,15 +7,10 @@ published_at: '2026-09-12T19:26:57.716024+00:00'
 cover: /news/zakony-shtatov-o-chatakh-ii-o-psikhicheskom-zdorove-vedut-k-trevozhnomu-iurisdik/cover.jpg
 author: neuronium_gh
 translation: /news/zakony-shtatov-o-chatakh-ii-o-psikhicheskom-zdorove-vedut-k-trevozhnomu-iurisdik/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- medicine
 ---
 
 Illinois, Nevada and Utah have each passed laws governing whether and how AI systems may discuss mental health with their residents. Each one binds only inside its own borders, and there is no federal statute to reconcile them. The practical consequence is that a widely available chatbot must work out which state its user is sitting in, then decide whether to answer at all. One analysis of the pattern calls the result jurisdictional model drift: the same product, the same question, materially different behaviour, set not by the user but by whichever legislature has claim to their location.

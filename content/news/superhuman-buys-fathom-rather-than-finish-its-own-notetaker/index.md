@@ -7,13 +7,9 @@ published_at: '2026-09-14T16:13:13.960150+00:00'
 cover: /news/superhuman-kupila-podderzhannyi-y-combinator-servis-fathom-na-fone-gonki-za-ii-a/cover.jpg
 author: neuronium_gh
 translation: /news/superhuman-kupila-podderzhannyi-y-combinator-servis-fathom-na-fone-gonki-za-ii-a/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 Superhuman has acquired Fathom, the Y Combinator-backed meeting notetaker, after building a version of the same product itself earlier this year and deciding not to finish it. Fathom was founded in 2020, raised more than $30 million and was valued at $94 million in 2024, according to PitchBook. A generous free tier gave it more than 400,000 monthly active users, and the company has said over a million people have recorded meetings with it. The notes are not the point of the deal. Superhuman recently launched a platform for building AI agents, and an agent that waits to be prompted is not much of an agent.

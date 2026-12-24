@@ -7,11 +7,8 @@ published_at: '2026-09-08T17:10:25.260419+00:00'
 cover: /news/endriu-garfild-igraet-sema-altmana-v-zhutkom-pervom-tizere-artificial/cover.jpg
 author: neuronium_gh
 translation: /news/endriu-garfild-igraet-sema-altmana-v-zhutkom-pervom-tizere-artificial/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 The first teaser for Artificial is out, and it is cut like horror. Andrew Garfield, playing Sam Altman, walks through a lavish mansion, goes down into the basement and finds dozens of machine guns stored there. Over anxious electronic music his Altman says the future is inevitable, that countries will fall and whole industries will collapse, and that it falls to them to lead people into a new world. The film is about Altman's abrupt firing and return as chief executive of OpenAI, and the fight at its centre is over who should control the technology. Neon is releasing it. Amazon, which owned it first, decided earlier this summer that the film would be better off at another studio.

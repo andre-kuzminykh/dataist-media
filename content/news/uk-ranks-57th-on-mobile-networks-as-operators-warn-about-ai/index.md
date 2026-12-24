@@ -7,13 +7,9 @@ published_at: '2026-08-30T20:20:52.094780+00:00'
 cover: /news/velikobritaniia-riskuet-otstat-v-gonke-ii-bez-uskoreniia-modernizatsii-setei-pre/cover.jpg
 author: neuronium_gh
 translation: /news/velikobritaniia-riskuet-otstat-v-gonke-ii-bez-uskoreniia-modernizatsii-setei-pre/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 British mobile networks rank 57th in the world for network performance, behind every one of the 27 EU member states and every other G7 country, according to a report from the consumer group Which? built on Opensignal data. The country's largest mobile operator says that gap is a problem now, before AI traffic arrives, and that closing it does not require government money. What it requires is planning permission, which is the part of the argument worth examining.

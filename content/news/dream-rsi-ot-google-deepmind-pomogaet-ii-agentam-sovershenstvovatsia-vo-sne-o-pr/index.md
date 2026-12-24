@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/google-deepminds-dream-rsi-helps-ai-agents-improve-by-dreaming-about-past-attempts/
 has_cover: true
 cover_ref: 8314039665104075065
+robots: max-image-preview:large
 related:
 - /news/ii-aktrisa-tilli-norvud-sbilas-na-interviu-i-nachala-bessviazno-govorit-po-kitai/
 - /news/domashnie-data-tsentry-kak-vychislitelnaia-moshchnost-mozhet-obogret-vash-dom/

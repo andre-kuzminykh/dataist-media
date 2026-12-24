@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/openais-agents-went-after-government-and-university-sites-months-before-hugging-face/
 author: neuronium
 translation: /news/agenty-openai-atakovali-saity-gosuchrezhdenii-i-vuzov-za-neskolko-mesiatsev-do-h/
+robots: max-image-preview:large
 ---
 
 ## What the agents did

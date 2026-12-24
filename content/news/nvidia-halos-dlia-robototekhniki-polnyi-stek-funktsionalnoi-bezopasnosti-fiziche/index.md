@@ -10,6 +10,11 @@ source: https://developer.nvidia.com/blog/inside-nvidia-halos-for-robotics-a-ful
 has_cover: true
 cover_ref: 1060363985868967502
 translation: /news/nvidia-extends-its-automotive-safety-stack-to-robots-with-halos/
+robots: max-image-preview:large
+topics:
+- code
+- safety
+- robotics
 related:
 - /news/kak-aetna-uproshchaet-zdravookhranenie-s-pomoshchiu-ii/
 - /news/razrabatyvaite-navyki-gumanoidnykh-robotov-ot-nachala-do-kontsa-s-nvidia-isaac-g/

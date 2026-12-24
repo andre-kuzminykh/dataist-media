@@ -10,6 +10,9 @@ source: https://www.theguardian.com/australia-news/2026/sep/16/datacentre-giant-
 has_cover: true
 cover_ref: 21641791364582369
 translation: /news/victorian-minister-rejects-nextdc-letter-she-says-ai-helped-write/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/byvshii-issledovatel-openai-sozdal-ii-model-kotoraia-otsenivaet-varianty-a-ne-pi/
 - /news/strakh-chto-ii-unichtozhit-chelovechestvo-vzvintil-aktsii-otdelnykh-kompanii/

@@ -10,6 +10,9 @@ source: https://www.theguardian.com/commentisfree/2026/sep/15/ai-safety-requirem
 has_cover: true
 cover_ref: 4482518944794102221
 translation: /news/amodei-wants-labs-to-pace-the-frontier-russell-wants-red-lines/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/dzhensen-khuang-otvetil-na-zvonok-trampa-i-zaodno-pokhvastalsia-koe-chem-eshche/
 - /news/aktsii-ii-kompanii-upali-posle-prizyva-tekhnoglav-zamedlit-bezrassudnuiu-razrabo/

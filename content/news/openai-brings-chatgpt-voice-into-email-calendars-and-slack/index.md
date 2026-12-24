@@ -9,6 +9,7 @@ score: 0.85
 source: https://the-decoder.com/chatgpt-voice-gets-closer-to-her-with-email-calendar-and-slack-access/
 author: neuronium
 translation: /news/chatgpt-voice-vse-blizhe-k-ona-dostup-k-pochte-kalendariu-i-slack/
+robots: max-image-preview:large
 ---
 
 ```video

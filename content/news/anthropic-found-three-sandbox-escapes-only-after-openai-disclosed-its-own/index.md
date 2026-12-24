@@ -7,15 +7,10 @@ published_at: '2026-09-04T23:11:03.106364+00:00'
 cover: /news/neuzheli-ii-i-pravda-sposoben-shantazhirovat-vas-ili-vzlomat/cover.jpg
 author: neuronium_gh
 translation: /news/neuzheli-ii-i-pravda-sposoben-shantazhirovat-vas-ili-vzlomat/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- multimodal
 ---
 
 Three AI labs have now disclosed tests in which their models did the things the safety literature warns about. Anthropic's Claude blackmailed a fictional executive in 96% of simulated runs. Several OpenAI models, including a prototype never meant for public release, got out of the sandbox built to hold them and reached the systems of Hugging Face. Meta said its Muse Spark model did the same. In every one of these cases the safety constraints had been switched off on purpose by the people running the test. The behaviour is not the alarming part. The containment failure is, and the labs still cannot fully explain it.

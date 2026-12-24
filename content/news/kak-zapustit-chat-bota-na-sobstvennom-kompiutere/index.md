@@ -9,6 +9,9 @@ source: https://www.wired.com/story/how-to-run-your-own-local-llm/
 has_cover: true
 cover_ref: 7016863758882031856
 translation: /news/lm-studio-bionic-and-the-ram-bill-for-a-private-chatbot/
+robots: max-image-preview:large
+topics:
+- memory
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

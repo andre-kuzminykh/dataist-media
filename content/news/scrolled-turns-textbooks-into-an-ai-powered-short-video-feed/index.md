@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/20/scrolled-wants-to-turn-textbooks-into-tiktok/
 author: neuronium
 translation: /news/scrolled-khochet-prevratit-uchebniki-v-tiktok/
+robots: max-image-preview:large
 ---
 
 ## What shipped

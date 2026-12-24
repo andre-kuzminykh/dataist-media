@@ -9,6 +9,7 @@ score: 0.85
 source: https://the-decoder.com/sakana-ai-hires-jurgen-schmidhuber-inventor-of-deep-learning-world-models-and-your-next-chatgpt-update/
 author: neuronium
 translation: /news/sakana-ai-naniala-iurgena-shmidkhubera-izobretatelia-glubokogo-obucheniia-i-vash/
+robots: max-image-preview:large
 ---
 
 ## The ideas Sakana is buying

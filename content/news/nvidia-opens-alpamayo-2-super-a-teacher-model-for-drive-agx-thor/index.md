@@ -7,17 +7,11 @@ published_at: '2026-08-31T01:40:45.571133+00:00'
 cover: /news/generiruite-traektorii-tsepochki-rassuzhdenii-i-avtometki-s-nvidia-alpamayo-2-su/cover.jpg
 author: neuronium_gh
 translation: /news/generiruite-traektorii-tsepochki-rassuzhdenii-i-avtometki-s-nvidia-alpamayo-2-su/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/rl
-  - Reinforcement learning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- vision
+- rl
 ---
 
 Nvidia has released Alpamayo 2 Super, an open-weights driving model that takes a 360-degree view from seven cameras and returns future trajectories, causal reasoning chains, high-level meta-actions, grounded answers about the scene and automatic reasoning labels from one input. The weights are on Hugging Face and the inference notebooks on GitHub, under OpenMDW-1.1, the Linux Foundation's permissive license for open models. It allows fine-tuning, derivative models and commercial distribution; distilled versions can ship in commercial products without further permission from Nvidia, and the license makes no claim on what the model outputs. This is a teacher model given away, and the student it was built to teach is Nvidia's own DRIVE AGX Thor.

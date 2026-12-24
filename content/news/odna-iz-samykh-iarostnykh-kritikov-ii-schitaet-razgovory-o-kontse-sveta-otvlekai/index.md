@@ -10,6 +10,11 @@ source: https://www.wired.com/story/one-of-ais-fiercest-critics-says-all-the-doo
 has_cover: true
 cover_ref: 11881692362290284744
 translation: /news/timnit-gebru-calls-ai-extinction-talk-a-distraction-from-real-harm/
+robots: max-image-preview:large
+topics:
+- safety
+- science
+- society
 related:
 - /news/khakery-ispolzovali-claude-dlia-raket-roev-dronov-i-slezhki-a-kitaiskie-laborato/
 - /news/matematicheskii-institut-bezopasnosti-ii-khochet-dokazat-ego-bezopasnost-kak-kri/

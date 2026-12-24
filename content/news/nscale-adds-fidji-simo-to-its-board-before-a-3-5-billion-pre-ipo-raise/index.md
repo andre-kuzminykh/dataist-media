@@ -7,11 +7,8 @@ published_at: '2026-09-11T17:11:02.683512+00:00'
 cover: /news/nscale-dobavila-eks-rukovoditelnitsu-openai-fidzhi-simo-v-sovet-pered-vozmozhnym/cover.jpg
 author: neuronium_gh
 translation: /news/nscale-dobavila-eks-rukovoditelnitsu-openai-fidzhi-simo-v-sovet-pered-vozmozhnym/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Nscale has added Fidji Simo to its board of directors, a week after Bloomberg reported, citing unnamed sources, that the company is looking to raise up to $3.5 billion ahead of a planned IPO. Simo led AGI deployment at OpenAI, effectively the lab's second most senior executive, until she stepped down in July for health reasons; she continues to advise OpenAI part-time. Nscale, founded two years ago, designs, builds and operates data centers for AI, and its valuation has climbed sharply over those two years on demand for AI infrastructure.

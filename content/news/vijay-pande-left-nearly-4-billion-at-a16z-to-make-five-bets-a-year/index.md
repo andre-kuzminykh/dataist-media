@@ -7,17 +7,11 @@ published_at: '2026-08-30T19:20:01.415546+00:00'
 cover: /news/my-ne-delaem-30-stavok-v-god-vidzhai-pande-o-nebolshikh-stavkakh-posle-4-mlrd-v/cover.jpg
 author: neuronium_gh
 translation: /news/my-ne-delaem-30-stavok-v-god-vidzhai-pande-o-nebolshikh-stavkakh-posle-4-mlrd-v/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- business
+- science
 ---
 
 Vijay Pande spent more than a decade building the bio and health practice at Andreessen Horowitz, a firm that had spent its first five years avoiding both healthcare and the life sciences. By the time he left in June of last year, he was running close to $4 billion. He now runs VZVC, where the entire investment side is two people: Pande and longtime investor Zach Werner. No junior staff, roughly five investments a year instead of 30. Pande's thesis is that drug development is becoming an engineering discipline. His own description of the field is the strongest argument for why it is not one yet.

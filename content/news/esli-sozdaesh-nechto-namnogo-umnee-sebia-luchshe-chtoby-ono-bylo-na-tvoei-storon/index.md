@@ -10,6 +10,10 @@ source: https://www.theguardian.com/news/2026/sep/01/if-you-build-something-vast
 has_cover: true
 cover_ref: 5786084615673252681
 translation: /news/ai-deception-reports-up-fivefold-while-labs-pick-their-own-auditors/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 related:
 - /news/ot-billa-geitsa-do-berni-sandersa-bolshinstvo-schitaet-gonku-ii-gubitelnoi-ostan/
 - /news/apple-predstavila-shokiruiushchie-dokazatelstva-protiv-eks-sotrudnika-iz-za-kraz/

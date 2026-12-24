@@ -10,6 +10,7 @@ source: https://www.theguardian.com/society/2026/sep/24/thats-so-ai-what-gen-alp
 has_cover: true
 cover_ref: 14144713922459835341
 translation: /news/generation-alpha-has-turned-ai-into-a-synonym-for-bad/
+robots: max-image-preview:large
 related:
 - /news/meta-sozdala-nosimoe-ustroistvo-v-dukhe-tamagochi-dlia-ii-agenta-muse/
 - /news/vse-novoe-chto-poiavitsia-v-ii-agente-meta-muse/

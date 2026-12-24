@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/technology/2026/sep/18/a-critical-moment-concern-uk-is-not-up-to-speed-in-acting-on-ai-risks
 has_cover: true
 cover_ref: 13038988203091673288
+robots: max-image-preview:large
 related:
 - /news/ii-super-paki-vlili-pochti-1-mln-v-maloizvestnuiu-gonku-v-senat/
 - /news/priiutite-etot-pliushevyi-data-tsentr-i-uslyshite-ego-pronzitelnyi-krik/

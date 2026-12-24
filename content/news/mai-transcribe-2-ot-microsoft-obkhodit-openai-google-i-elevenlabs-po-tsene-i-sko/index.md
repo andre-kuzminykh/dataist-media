@@ -10,6 +10,10 @@ source: https://venturebeat.com/infrastructure/microsoft-ais-mai-transcribe-2-un
 has_cover: true
 cover_ref: 2838221219181585506
 translation: /news/microsoft-cut-transcription-from-36-to-10-cents-an-hour-in-five-months/
+robots: max-image-preview:large
+topics:
+- efficiency
+- multimodal
 related:
 - /news/vashi-faily-ostaiutsia-na-meste-gibridnyi-ii-perplexity-ne-otpravliaet-konfident/
 - /news/agenty-openai-prodolzhaiut-sbegat-a-formalnoi-protsedury-ikh-rassledovaniia-net/

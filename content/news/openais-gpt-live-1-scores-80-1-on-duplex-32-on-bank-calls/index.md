@@ -7,17 +7,11 @@ published_at: '2026-09-10T18:09:13.127071+00:00'
 cover: /news/api-gpt-live-1-ot-openai-pozvoliaet-sozdavat-prilozheniia-kotorye-odnovremenno-s/cover.jpg
 author: neuronium_gh
 translation: /news/api-gpt-live-1-ot-openai-pozvoliaet-sozdavat-prilozheniia-kotorye-odnovremenno-s/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- reasoning
+- efficiency
 ---
 
 OpenAI has released GPT-Live-1 through its API, a speech model built so that an application can listen and speak at the same time. On OpenAI's own benchmarks it scores 80.1% on full-duplex interaction against 45.4% for GPT-Realtime-2.1, cuts turn-handover latency from 1.4 seconds to 0.8, and lifts tool-calling accuracy from 60% to 87%. It ships 12 new voices spanning accents, dialects and languages, and returns ASR transcripts alongside the response text rather than making developers bolt on their own. The numbers are large, and one of them is much smaller than the rest.

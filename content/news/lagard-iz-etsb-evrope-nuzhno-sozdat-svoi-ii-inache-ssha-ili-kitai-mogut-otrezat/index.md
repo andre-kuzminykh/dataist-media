@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/14/europe-ai-datacentres
 has_cover: true
 cover_ref: 6156800679164435672
 translation: /news/lagarde-tells-europe-to-build-its-own-ai-on-5-of-world-compute/
+robots: max-image-preview:large
+topics:
+- efficiency
+- business
 related:
 - /news/v-plane-amodei-po-zamedleniiu-ii-net-ni-slova-ob-otkrytykh-vesakh/
 - /news/kitai-otvergaet-zapugivanie-ii-a-glava-gosbezopasnosti-preduprezhdaet-ob-ugroze/

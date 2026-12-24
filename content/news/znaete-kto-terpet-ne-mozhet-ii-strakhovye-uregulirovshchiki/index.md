@@ -10,6 +10,10 @@ source: https://www.wired.com/story/insurance-claims-adjusters-really-hate-ai/
 has_cover: true
 cover_ref: 7353857082227502363
 translation: /news/claims-adjusters-post-98-negative-ai-reviews-as-jobs-fall-21/
+robots: max-image-preview:large
+topics:
+- safety
+- business
 related:
 - /news/pustye-polki-ili-poteriannye-kliuchi-uzkoe-mesto-izvlechenie-faktov/
 - /news/sony-music-warner-protiv-anthropic-naglaia-kampaniia-po-krazhe-intellektualnoi-s/

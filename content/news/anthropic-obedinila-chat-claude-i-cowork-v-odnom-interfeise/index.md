@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/16/anthropic-merges-claude-chat-and-cowor
 has_cover: true
 cover_ref: 9896192056946938250
 translation: /news/anthropic-folds-cowork-artifacts-and-design-into-one-claude-window/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/pochemu-ia-ne-mogu-dozhdatsia-poezdki-na-bespilotnom-avtomobile/
 - /news/google-deepmind-zapustila-mezhdistsiplinarnyi-institut-dlia-resheniia-glavnykh-v/

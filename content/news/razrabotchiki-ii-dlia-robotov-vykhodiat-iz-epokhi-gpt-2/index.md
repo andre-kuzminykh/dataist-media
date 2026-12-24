@@ -9,6 +9,11 @@ source: https://techcrunch.com/2026/08/26/robot-brain-builders-are-pushing-out-o
 has_cover: true
 cover_ref: 9627656339554735772
 translation: /news/unitrees-66-billion-peak-meets-the-gpt-2-problem-in-robotics/
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
+- rl
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

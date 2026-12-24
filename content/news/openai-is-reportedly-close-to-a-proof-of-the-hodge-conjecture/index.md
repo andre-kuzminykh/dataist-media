@@ -7,6 +7,7 @@ published_at: '2026-09-17T19:07:56.574644+00:00'
 cover: /news/openai-po-soobshcheniiam-blizka-k-resheniiu-vtoroi-zadachi-tysiacheletiia-gipote/cover.jpg
 author: neuronium_gh_meta
 translation: /news/openai-po-soobshcheniiam-blizka-k-resheniiu-vtoroi-zadachi-tysiacheletiia-gipote/
+robots: max-image-preview:large
 ---
 
 OpenAI is reportedly close to a proof of the Hodge conjecture, which would make it the second Millennium Prize problem the company has taken down. The first, Navier–Stokes, was handled with a variant of OpenAI's next pretrained model, codenamed "Doug," at an estimated cost of millions of dollars. What the company wants out of either result is unclear — apparently including to people who work there. Some employees reportedly believe the work feeds recursive self-improvement.

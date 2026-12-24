@@ -7,6 +7,7 @@ published_at: '2026-09-17T15:09:12.277409+00:00'
 cover: /news/tri-brata-prevratili-kuplennye-smi-v-zombi-fermy-ii-musora-50-mln-prosmotrov-v-m/cover.jpg
 author: neuronium_gh_meta
 translation: /news/tri-brata-prevratili-kuplennye-smi-v-zombi-fermy-ii-musora-50-mln-prosmotrov-v-m/
+robots: max-image-preview:large
 ---
 
 Three Australian brothers, working out of Southeast Asia with about a dozen employees, have assembled a network of at least 24 acquired websites that claims more than 50 million pageviews a month and fills them almost entirely with machine-written text. A Futurism investigation published this month identified more than 50 invented authors across Brown Brothers Media's properties: a NASA Jet Propulsion Laboratory engineer, a Dublin psychologist, a retired English teacher whose stated age moved between 68 and 71 over four months. None of them exist. When reporters started contacting people connected to the company in May, BBM deleted the personas and replaced them with something harder to see.

@@ -7,15 +7,10 @@ published_at: '2026-09-09T13:12:18.703500+00:00'
 cover: /news/startap-iz-teni-schitaet-chto-tolko-chto-pobedil-defitsit-pamiati/cover.jpg
 author: neuronium_gh
 translation: /news/startap-iz-teni-schitaet-chto-tolko-chto-pobedil-defitsit-pamiati/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
+- science
 ---
 
 Kepler Computing, a San Jose company founded in 2018 by a team of physicists and computer scientists, has spent more than seven years in stealth rearranging the architecture of computer memory. It now says its approach can ease the global shortage of memory chips — if it can be manufactured in volume. The pitch is a supply argument rather than a performance one: Kepler claims a high-bandwidth memory design that raises density without extreme ultraviolet lithography, and that runs in semiconductor plants that already exist. The company has raised $468 million, and in July the US Commerce Department committed up to $245 million toward building the technology domestically.

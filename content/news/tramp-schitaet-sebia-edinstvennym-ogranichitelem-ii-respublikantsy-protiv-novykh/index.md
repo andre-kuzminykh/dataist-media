@@ -10,6 +10,9 @@ source: https://www.theguardian.com/us-news/live/2026/sep/14/donald-trump-mail-i
 has_cover: true
 cover_ref: 10127624339081464073
 translation: /news/trump-says-he-is-the-guardrail-then-cites-power-over-ai-firms/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/microsoft-pravila-dlia-ii-poniatnye-rassuzhdeniia-nikakoi-vnutrennei-zhizni-i-pr/
 - /news/glava-upravleniia-signalov-ustarevshie-tekhnologii-avstralii-uiazvimy-dlia-ii-at/

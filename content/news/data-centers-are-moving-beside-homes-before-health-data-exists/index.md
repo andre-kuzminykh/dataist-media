@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.forbes.com/sites/technology/article/are-data-centers-dangerous/
 author: neuronium
 translation: /news/naskolko-bezopasno-zhit-riadom-s-data-tsentrom-vozmozhnye-riski/
+robots: max-image-preview:large
 ---
 
 ## The distance rule is not a health standard

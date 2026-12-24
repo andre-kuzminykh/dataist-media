@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/21/metas-ai-agent-has-been-blocked-from-using-amazon-com/
 author: neuronium
 translation: /news/ii-agent-meta-zablokirovali-na-amazon-com/
+robots: max-image-preview:large
 ---
 
 ## What Amazon blocked

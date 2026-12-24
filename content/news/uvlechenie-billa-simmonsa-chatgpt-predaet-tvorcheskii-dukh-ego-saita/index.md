@@ -10,6 +10,8 @@ source: https://www.theguardian.com/sport/2026/sep/03/bill-simmons-ai-ads-podcas
 has_cover: true
 cover_ref: 5497853135693843217
 translation: /news/chatgpt-sponsors-the-bill-simmons-podcast-and-senior-staff-object/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/vot-poiskovyi-ii-instrument-flock-dlia-politseiskikh/
 - /news/perezhivshaia-detskoe-seksualnoe-nasilie-chatbot-ilona-maska-sozdaval-nezakonnye/

@@ -7,13 +7,9 @@ published_at: '2026-09-15T18:12:45.920123+00:00'
 cover: /news/berni-sanders-kongress-ssha-spit-za-rulem-iz-za-ii-politika-ssha-onlain/cover.jpg
 author: neuronium_gh
 translation: /news/berni-sanders-kongress-ssha-spit-za-rulem-iz-za-ii-politika-ssha-onlain/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Bernie Sanders told a meeting of the Prohumanist Assembly in Washington that Congress is asleep at the wheel on artificial intelligence, and that it makes no difference whether Republicans or Democrats control it. The Vermont independent, one of the country's leading progressives and for several years now a voice warning that the technology is moving too fast, has already introduced a bill with Representative Greg Casar that would permanently ban the development of artificial superintelligence. He also called Donald Trump's incompetence on the subject genuinely shameful.

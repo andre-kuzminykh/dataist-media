@@ -7,6 +7,7 @@ published_at: '2026-09-17T23:07:51.360383+00:00'
 cover: /news/robototekhnika-kompanii-naperegonki-uluchshaiut-sistemy-obucheniia-robotov/cover.jpg
 author: neuronium_gh_meta
 translation: /news/robototekhnika-kompanii-naperegonki-uluchshaiut-sistemy-obucheniia-robotov/
+robots: max-image-preview:large
 ---
 
 A robot called Freddo walks, recognises a bottle and picks it up. Set beside the machine that recently broke Usain Bolt's 100m record, that is a modest demonstration. The interesting part is not what Freddo does but where the thinking happens: the simulator that trained it also runs on the hardware the robot carries, and it keeps running while the robot moves. Freddo belongs to Vsim, a British startup in Cambridge founded in 2022 by Michelle Lu and Kier Storey, who helped build the early version of Nvidia's Isaac Sim before setting out to write their own. Vsim has ten engineers working on the technology. Nvidia's robotics software division has hundreds.

@@ -7,13 +7,9 @@ published_at: '2026-09-13T10:12:34.222013+00:00'
 cover: /news/ochen-polezno-ii-butkempy-dlia-resheniia-problemy-bezrabotitsy-sredi-molodezhi-b/cover.jpg
 author: neuronium_gh
 translation: /news/ochen-polezno-ii-butkempy-dlia-resheniia-problemy-bezrabotitsy-sredi-molodezhi-b/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 The British government is testing whether AI training can move young people off the NEET rolls. In a newly opened community centre called Vault, across from Preston bus station, a publicly funded pilot is running three-week AI bootcamps for 70 people aged 16 to 24 who are not in education, employment or training, or at risk of falling into that category. Graduates get access to apprenticeship places reserved by JD Sports, Heinz and the IT firm Agilysys. Nearly a million young people in the UK are NEET — a little over one in ten of their age group.

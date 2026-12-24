@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/25/anthropics-founders-seek-voting-control-ahead-of-ipo/
 author: neuronium
 translation: /news/soosnovateli-anthropic-dobivaiutsia-prava-kontrolirovat-golosovanie-pered-ipo/
+robots: max-image-preview:large
 ---
 
 ## Control without a larger financial stake

@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/25/at-meta-connect-the-companys-smart-gla
 has_cover: true
 cover_ref: 7448790173128045086
 translation: /news/metas-audio-glasses-trade-cameras-for-practical-uses/
+robots: max-image-preview:large
 related:
 - /news/borba-vlastei-novogo-iuzhnogo-uelsa-s-poddelannymi-ii-obiavleniiami-ob-arende-up/
 - /news/astra-i-opus-proshli-eshche-odno-ispytanie-tiuringa/

@@ -7,17 +7,11 @@ published_at: '2026-09-15T20:09:56.929872+00:00'
 cover: /news/ne-vse-ubezhdeny-chto-predlozhennoe-krupnymi-ii-kompaniiami-zamedlenie-i-pravda/cover.jpg
 author: neuronium_gh
 translation: /news/ne-vse-ubezhdeny-chto-predlozhennoe-krupnymi-ii-kompaniiami-zamedlenie-i-pravda/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- multimodal
+- science
 ---
 
 Anthropic, OpenAI and Google have asked the industry and governments to agree on slowing the development of frontier AI systems. Dario Amodei went further and asked that the companies joining such an agreement be granted antitrust exemptions; Sam Altman and Elon Musk backed the idea. The proposal has drawn objections from the chief executive of a rival lab, an engineer at Hugging Face, the White House's AI czar and the president of the United States. Barack Obama, Bernie Sanders and Kamala Harris came out in favour of it.

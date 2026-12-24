@@ -7,6 +7,7 @@ published_at: '2026-09-18T06:07:52.050438+00:00'
 cover: /news/voennye-i-studenty-vmeste-izuchaiut-tekhnologii-dronov/cover.jpg
 author: neuronium_gh_meta
 translation: /news/voennye-i-studenty-vmeste-izuchaiut-tekhnologii-dronov/
+robots: max-image-preview:large
 ---
 
 NMITE has opened a degree in autonomous systems, robotics and drone technology in which serving British soldiers study alongside civilian students. The soldiers come off active duty for three years, take the course, and are expected to carry the engineering back into the army afterwards. The mechanism is the news here: the army is not procuring this expertise or contracting it out, it is pulling people out of the force for three years to grow it inside.

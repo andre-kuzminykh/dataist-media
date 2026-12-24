@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/ai-chatbot-users-darkest-th
 has_cover: true
 cover_ref: 434323909098998563
 translation: /news/a-third-of-ai-users-tell-chatbots-secrets-they-keep-from-people-they-trust/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/tarakany-kiborgi-mogut-vonzit-v-vas-iglu/
 - /news/sem-minut-s-chat-botom-luchshe-spravilis-so-snizheniem-very-v-teorii-zagovora-ch/

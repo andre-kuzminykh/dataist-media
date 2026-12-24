@@ -10,6 +10,10 @@ source: https://the-decoder.com/nearly-one-in-five-ai-researchers-already-expect
 has_cover: true
 cover_ref: 2970185785610615155
 translation: /news/ai-impacts-survey-puts-mean-extinction-risk-at-18-for-2024/
+robots: max-image-preview:large
+topics:
+- business
+- society
 related:
 - /news/pravitelstvo-ssha-podvodit-amerikantsev-v-sfere-ii/
 - /news/krisefulli-anthropic-dogovorilas-o-data-tsentre-za-31-mlrd-v-zapadnom-kvinslende/

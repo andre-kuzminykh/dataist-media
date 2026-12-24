@@ -10,6 +10,8 @@ source: https://the-decoder.com/openai-has-hundreds-of-contract-workers-reading-
 has_cover: true
 cover_ref: 11575054564731290852
 translation: /news/hundreds-of-contractors-read-chatgpt-conversations-for-openai/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/berni-sanders-predlagaet-zapretit-sverkhrazumnyi-ii-i-sazhat-razrabotchikov-na-2/
 - /news/s-ios-27-ia-snova-deistvitelno-polzuius-siri/

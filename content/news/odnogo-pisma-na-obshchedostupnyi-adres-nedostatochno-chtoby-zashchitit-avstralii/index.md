@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/25/australia-medicare-op
 has_cover: true
 cover_ref: 3488156548831285135
 translation: /news/australias-medicare-breach-puts-ai-incident-reporting-to-the-test/
+robots: max-image-preview:large
 related:
 - /news/openai-priostanavlivaet-rabotu-s-samymi-moshchnymi-modeliami-posle-togo-kak-agen/
 - /news/openai-agenty-slili-53-izobrazheniia-polzovatelei-chatgpt-novyi-sluchai-samovoln/

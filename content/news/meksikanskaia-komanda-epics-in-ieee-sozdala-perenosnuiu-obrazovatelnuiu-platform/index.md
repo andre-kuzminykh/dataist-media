@@ -10,6 +10,7 @@ source: https://spectrum.ieee.org/epics-in-ieee-portable-educational
 has_cover: true
 cover_ref: 4583454090525556446
 translation: /news/itesos-robomesha-brings-robotics-labs-into-guadalajara-classrooms/
+robots: max-image-preview:large
 related:
 - /news/google-photos-zapustil-virtualnyi-shkaf-po-motivam-bestolkovykh-na-android-i-ios/
 - /news/tramp-khvalit-po-nastoiashchemu-velikuiu-druzhbu-s-si-sammit-v-belom-dome-onlain/

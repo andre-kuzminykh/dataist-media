@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/jonmarkman/2026/09/08/metas-hatch-agent-cha
 has_cover: true
 cover_ref: 6646014992273665052
 translation: /news/metas-hatch-agent-reset-a-password-before-its-199-99-launch/
+robots: max-image-preview:large
+topics:
+- agents
+- data
+- science
 related:
 - /news/stavka-32-mln-robotam-ne-nuzhny-dannye-iz-realnogo-mira-na-milliard-dollarov/
 - /news/karernaia-stabilnost-v-epokhu-ii-predprinimatelstva-i-franchaizinga/

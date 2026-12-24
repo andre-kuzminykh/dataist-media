@@ -7,17 +7,11 @@ published_at: '2026-09-09T13:10:05.227788+00:00'
 cover: /news/uchenyi-anthropic-veroiatnost-gibeli-chelovechestva-ot-ii-v-etom-desiatiletii-vy/cover.jpg
 author: neuronium_gh
 translation: /news/uchenyi-anthropic-veroiatnost-gibeli-chelovechestva-ot-ii-v-etom-desiatiletii-vy/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- science
+- society
 ---
 
 Evan Hubinger, an AI safety researcher at Anthropic, has put the odds that a superintelligent AI not aligned with human goals destroys humanity within the next ten years at more than 10%. He said it after the departure of Jacob Coxon, who ran pretraining research at Anthropic and before that at OpenAI, and who left claiming that both companies are staking the survival of humanity. Coxon spent three years working on the pretraining of large models at the two labs. Neither man is an outside critic; both built the thing.

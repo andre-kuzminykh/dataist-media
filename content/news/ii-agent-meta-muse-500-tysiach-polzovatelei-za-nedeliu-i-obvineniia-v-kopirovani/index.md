@@ -10,6 +10,7 @@ source: https://the-decoder.com/metas-ai-agent-muse-draws-500000-users-in-a-week
 has_cover: true
 cover_ref: 2651183053060184066
 translation: /news/metas-muse-gets-500000-users-while-borrowing-openclaws-playbook/
+robots: max-image-preview:large
 related:
 - /news/sovetnik-papy-po-ii-obespokoen-kartelnym-povedeniem-krupnykh-laboratorii/
 - /news/chatgpt-voice-vse-blizhe-k-ona-dostup-k-pochte-kalendariu-i-slack/

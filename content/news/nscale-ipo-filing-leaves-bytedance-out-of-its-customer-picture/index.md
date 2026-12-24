@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/nvidia-backed-nscale-keeps-its-biggest-customer-bytedance-out-of-its-ipo-filing/
 author: neuronium
 translation: /news/nscale-pri-podderzhke-nvidia-ne-ukazala-krupneishego-klienta-bytedance-v-zaiavke/
+robots: max-image-preview:large
 ---
 
 ## The hardware route

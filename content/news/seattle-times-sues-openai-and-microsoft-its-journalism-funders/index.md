@@ -7,11 +7,8 @@ published_at: '2026-09-05T23:08:40.675564+00:00'
 cover: /news/the-seattle-times-i-newsday-stali-poslednimi-smi-podavshimi-v-sud-na-openai-i-mi/cover.jpg
 author: neuronium_gh
 translation: /news/the-seattle-times-i-newsday-stali-poslednimi-smi-podavshimi-v-sud-na-openai-i-mi/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 The Seattle Times and Newsday have sued OpenAI and Microsoft, the latest publishers to take the two companies to court over copyright. The complaint argues that the arrival of AI could leave the news business "destroyed beyond repair," and compares generative AI to a snake eating its own tail: a technology capable of killing off the organizations that produce the material it trains on. One detail sets the Seattle Times case apart from the others. Microsoft and OpenAI have funded journalism projects and fellowships at the paper.

@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/23/everything-new-coming-to-metas-ai-agen
 has_cover: true
 cover_ref: 508650654146982195
 translation: /news/meta-turns-muse-into-an-agent-for-glasses-macs-and-commerce/
+robots: max-image-preview:large
 related:
 - /news/albaneze-openai-vzlomal-medicare-i-spustia-mesiatsy-napisal-vlastiam-na-obshchii/
 - /news/meta-predstavila-umnye-ochki-bez-kamery-i-ochki-virtualnoi-realnosti/

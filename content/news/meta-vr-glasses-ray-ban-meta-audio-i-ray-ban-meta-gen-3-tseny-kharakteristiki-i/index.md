@@ -10,6 +10,7 @@ source: https://www.wired.com/story/metas-answer-to-the-meta-creep-camera-free-s
 has_cover: true
 cover_ref: 1628943164328186805
 translation: /news/meta-prices-new-vr-glasses-at-1300-and-ray-bans-at-349/
+robots: max-image-preview:large
 related:
 - /news/kak-iadovitaia-volna-dezinformatsii-seet-raskol-i-otchaianie/
 - /news/youtube-pozvolit-s-pomoshchiu-ii-sozdavat-sobstvennye-algoritmy-rekomendatsii/

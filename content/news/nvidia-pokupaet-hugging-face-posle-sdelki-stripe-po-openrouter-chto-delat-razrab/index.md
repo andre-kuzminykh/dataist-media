@@ -10,6 +10,9 @@ source: https://venturebeat.com/infrastructure/nvidia-acquires-hugging-face-afte
 has_cover: true
 cover_ref: 1412889035693765445
 translation: /news/nvidia-buys-hugging-face-for-12-93-billion-two-weeks-after-stripe-took/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/venturebeat-naznachil-roba-strecheia-pervym-vedushchim-analitikom-i-narastit-iss/
 - /news/openai-otritsaet-sokrytie-roi-agentov-po-soobshcheniiam-atakoval-vtoroi-sait-pos/

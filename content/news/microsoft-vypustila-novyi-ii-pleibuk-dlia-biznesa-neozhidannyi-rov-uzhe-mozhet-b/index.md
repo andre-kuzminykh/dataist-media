@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/technology/microsoft-releases-new-ai-playbook-for-enterprises-based-on-its-own-learnings-and-it-reveals-a-surprising-moat-your-biz-may-already-have
 has_cover: true
 cover_ref: 11249531291600950707
+robots: max-image-preview:large
 related:
 - /news/tramp-sozdast-ii-sily-dlia-kontrolia-ii-na-fone-strakha-pered-neupravliaemymi-ag/
 - /news/anthropic-zapustila-claude-code-projects-vsegda-na-sviazi-pomnit-i-raspredeliaet/

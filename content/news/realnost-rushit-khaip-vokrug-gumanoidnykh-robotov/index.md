@@ -10,6 +10,11 @@ source: https://spectrum.ieee.org/humanoid-robot-scaling
 has_cover: true
 cover_ref: 443374917422892903
 translation: /news/humanoid-robot-targets-meet-90-minute-batteries-and-99-99-uptime/
+robots: max-image-preview:large
+topics:
+- safety
+- robotics
+- data
 related:
 - /news/vzglianite-na-top-100-zhurnala-time-v-sfere-ii/
 - /news/ii-instrument-rasstavliaet-po-prioritetu-kandidatov-v-biomarkery-po-dannym-nosim/

@@ -10,6 +10,10 @@ source: https://www.wired.com/story/openai-elon-musk-cursor-billion-revenue/
 has_cover: true
 cover_ref: 10561947814466213446
 translation: /news/openai-drops-a-1-billion-customer-rather-than-serve-musk/
+robots: max-image-preview:large
+topics:
+- code
+- society
 related:
 - /news/mir-pogruzilsia-v-khaos-chatgpt-claude-i-grok-vnezapno-rukhnuli-nakonets-to-ia-v/
 - /news/ollie-rasschityvaet-chto-aktsent-na-privatnosti-pomozhet-emu-vyigrat-gonku-ii-po/

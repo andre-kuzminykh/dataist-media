@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.bbc.com/news/articles/cmwyz83xgn9jo
 author: neuronium
 translation: /news/komanda-robototekhnikov-shkoly-folkestone-khochet-vdokhnovit-novoe-pokolenie/
+robots: max-image-preview:large
 ---
 
 ## What the team is building

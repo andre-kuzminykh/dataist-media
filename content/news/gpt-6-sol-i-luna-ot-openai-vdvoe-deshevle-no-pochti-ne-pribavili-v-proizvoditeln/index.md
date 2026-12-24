@@ -10,6 +10,7 @@ source: https://the-decoder.com/openais-gpt-6-sol-and-luna-cut-prices-in-half-bu
 has_cover: true
 cover_ref: 7449537857349421923
 translation: /news/gpt-6-sol-and-luna-halve-prices-barely-move-scores/
+robots: max-image-preview:large
 related:
 - /news/openai-predstavila-gpt-6-sol-i-luna-s-bolee-nizkoi-tsenoi-i-menshim-chislom-oshi/
 - /news/pochemu-vse-govoriat-o-jev-ii-kotoryi-ne-vedet-dialogov/

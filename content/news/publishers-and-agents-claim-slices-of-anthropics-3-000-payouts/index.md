@@ -7,13 +7,9 @@ published_at: '2026-09-06T21:10:43.193952+00:00'
 cover: /news/avtory-otbivaiutsia-izdateli-i-agenty-pretenduiut-na-doliu-vyplat-anthropic/cover.jpg
 author: neuronium_gh
 translation: /news/avtory-otbivaiutsia-izdateli-i-agenty-pretenduiut-na-doliu-vyplat-anthropic/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 Authors owed $3,000 for each of their pirated books under Anthropic's copyright settlement are discovering that someone else has claimed the money. April Henry, a mystery and thriller writer, said HarperCollins claimed the payout on a book whose rights reverted to her at least 17 years ago; the same day, she received a notification that HarperCollins had been added as her employer, which it never was. Victoria Strauss, who writes the Writers Beware blog, says she is now receiving two distinct kinds of complaint, and that literary agencies — which hold no rights in the books they sell — are also claiming a share.

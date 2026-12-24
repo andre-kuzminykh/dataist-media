@@ -7,11 +7,8 @@ published_at: '2026-08-31T13:10:54.326049+00:00'
 cover: /news/ii-spam-s-vaifu-zakhvatil-profili-legendarnykh-dzhazovykh-muzykantov-v-spotify-i/cover.jpg
 author: neuronium_gh
 translation: /news/ii-spam-s-vaifu-zakhvatil-profili-legendarnykh-dzhazovykh-muzykantov-v-spotify-i/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Someone spent this year uploading AI-generated songs into the Spotify, Amazon Music and YouTube profiles of jazz musicians who are in no position to object. Two tracks credited to alto saxophonist Sonny Criss, who died in 1977, went up with covers showing an anime girl. Four more appeared under the name of clarinetist Jimmie Noone, dead since 1944. Every upload is dated 2026 and carries the copyright of a publisher calling itself "Ami bacuk". Spotify removed most of it after Futurism asked — roughly a year after the company announced protections against exactly this.

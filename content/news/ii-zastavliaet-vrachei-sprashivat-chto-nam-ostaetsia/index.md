@@ -9,6 +9,10 @@ source: https://www.wired.com/story/ai-has-human-doctors-asking-whats-left-for-u
 has_cover: true
 cover_ref: 3704607911235647857
 translation: /news/autonomous-ai-will-beat-doctor-plus-ai-by-2030-says-ama-journal/
+robots: max-image-preview:large
+topics:
+- society
+- medicine
 related:
 - /news/openai-otkliuchaet-cursor-posle-sdelki-spacex-iz-za-prezhnikh-narushenii-dogovor/
 - /news/uchenye-dali-12-letnim-ii-repetitora-naverniaka-vy-znaete-chto-oni-s-nim-delali/

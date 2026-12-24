@@ -19,7 +19,7 @@ Volta searches browsers for saved passwords, Microsoft OAuth tokens, cookies, pa
 
 The malware then uses its initial findings to dig further into a victim’s Gmail or another central account. It collects details about the person, their location and habits, including receipts and order histories from services such as UberEats and DoorDash.
 
-Stealers have long been a source of stolen credentials at scale. In recent years, they have been linked to major breaches affecting AT&T; and Ticketmaster in attacks related to Snowflake, and to the theft of a terabyte of Disney data. Hundreds of millions of credentials have been stolen with their help.
+Stealers have long been a source of stolen credentials at scale. In recent years, they have been linked to major breaches affecting AT&T and Ticketmaster in attacks related to Snowflake, and to the theft of a terabyte of Disney data. Hundreds of millions of credentials have been stolen with their help.
 
 Volta’s distinction is what happens after collection. Cisco Talos researcher Ryan Fetterman said the malware assembles its findings into a structured dossier and sends it to multiple language models, which are asked to act as intelligence analysts and produce a sourced assessment of the victim, including a target-priority ranking.
 

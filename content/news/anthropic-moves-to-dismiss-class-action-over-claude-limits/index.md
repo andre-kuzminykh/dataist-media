@@ -7,13 +7,9 @@ published_at: '2026-09-11T10:07:43.025538+00:00'
 cover: /news/kollektivnyi-isk-anthropic-obviniaiut-v-zavyshenii-podpisochnykh-limitov-claude/cover.jpg
 author: neuronium_gh
 translation: /news/kollektivnyi-isk-anthropic-obviniaiut-v-zavyshenii-podpisochnykh-limitov-claude/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 A class action against Anthropic argues that the usage limits advertised for Claude subscriptions do not hold across the whole subscription period, and that the multipliers used to describe those limits mislead buyers. Anthropic has asked the court to dismiss the case, saying every material term was available through links at the point of sign-up. What the company has not done is dispute the structure itself: its own help page sets it out, and reserves the right to restrict usage further at its discretion. That is what makes the case worth watching. The argument is not about what Claude's limits are. It is about whether linking to them counts as telling a customer what they bought.

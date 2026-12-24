@@ -7,6 +7,7 @@ published_at: '2026-09-17T14:10:31.999542+00:00'
 cover: /news/razreshit-ii-kompaniiam-sgovor-radi-sderzhivaniia-perednego-kraia-opasno/cover.jpg
 author: neuronium_gh_meta
 translation: /news/razreshit-ii-kompaniiam-sgovor-radi-sderzhivaniia-perednego-kraia-opasno/
+robots: max-image-preview:large
 ---
 
 Dario Amodei has proposed that the leading AI labs slow down together: coordinate safety standards and agree to jointly restrain frontier development. Sam Altman, Elon Musk and Demis Hassabis signed on quickly. Stripped of the safety language, the mechanism the plan needs is narrower and stranger than the framing suggests — an exemption from the antitrust rules that exist to keep American competitors from agreeing with each other on anything at all.

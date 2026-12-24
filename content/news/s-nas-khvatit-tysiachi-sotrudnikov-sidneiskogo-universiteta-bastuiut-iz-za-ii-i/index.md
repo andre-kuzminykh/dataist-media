@@ -10,6 +10,10 @@ source: https://www.theguardian.com/australia-news/2026/sep/02/we-have-had-enoug
 has_cover: true
 cover_ref: 4010399622524020113
 translation: /news/sydney-university-staff-strike-to-put-ai-rules-in-the-contract/
+robots: max-image-preview:large
+topics:
+- business
+- society
 related:
 - /news/razrabotchik-strategii-britanskogo-pravitelstva-v-sfere-ii-perekhodit-v-anthropi/
 - /news/tekhnogiganty-ubivaiut-privatnost-avstraliia-poluchila-redkii-shans-urezat-ikh-v/

@@ -7,13 +7,9 @@ published_at: '2026-09-04T04:41:13.613482+00:00'
 cover: /news/za-neappetitnymi-meniu-sozdannymi-ii-problema-odinakovosti/cover.jpg
 author: neuronium_gh
 translation: /news/za-neappetitnymi-meniu-sozdannymi-ii-problema-odinakovosti/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 Walk into a cafe, look at the board of bagel sandwiches, and something is off before you can name it. Every item is flawlessly symmetric, too smooth, missing the small irregularities real food has. Sometimes the tell is obvious, like cheese on a burrito bubbling so hard the dish reads as avant-garde sculpture rather than lunch. More often the image passes until you actually look. Alex Lyle of Reality Defender, which sells tools for detecting AI-generated material and verifying authenticity, compares these pictures to an alien attempting a pizza without understanding the principles of one. A user on X put it more locally: in New York you can throw a rock and hit a mildly disturbing AI food ad.

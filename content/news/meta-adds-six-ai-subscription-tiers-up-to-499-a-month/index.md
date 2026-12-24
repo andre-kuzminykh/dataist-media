@@ -7,15 +7,10 @@ published_at: '2026-09-15T17:09:40.118362+00:00'
 cover: /news/meta-usilivaet-stavku-na-podpiski-novymi-tarifami-s-uporom-na-ii/cover.jpg
 author: neuronium_gh
 translation: /news/meta-usilivaet-stavku-na-podpiski-novymi-tarifami-s-uporom-na-ii/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- business
 ---
 
 Meta has added six paid tiers to its subscription business, ranging from $7.99 to $499 a month and built around its Muse AI models under a bundle called Meta One. Two are aimed at heavy AI users, four at businesses and creators. The company already sells Instagram Plus and Facebook Plus at $3.99 a month and WhatsApp Plus at $2.99, all introduced in March, and those are now producing real money: Appfigures estimates that in the week of September 9, Instagram's average worldwide daily revenue reached $1.2 million and Facebook's $528,000, up 475% and 143% across the week.

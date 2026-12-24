@@ -7,17 +7,11 @@ published_at: '2026-08-30T21:23:22.431381+00:00'
 cover: /news/postobuchenie-nvidia-cosmos-3-edge-dlia-upravleniia-robotami-na-ustroistve/cover.jpg
 author: neuronium_gh
 translation: /news/postobuchenie-nvidia-cosmos-3-edge-dlia-upravleniia-robotami-na-ustroistve/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- reasoning
+- robotics
 ---
 
 Nvidia has published a recipe for turning Cosmos 3 Edge, a 4-billion-parameter world model, into a robot manipulation policy that runs entirely on a Jetson Thor with no server GPU in the loop. In closed-loop testing on the RoboLab benchmark, the post-trained policy completes 22.9% of tasks. Nvidia's own larger Cosmos 3 Nano reaches 36.8% on the same benchmark. The company is shipping the weaker number on purpose: with Edge the claim is about where the model runs, not how often it succeeds.

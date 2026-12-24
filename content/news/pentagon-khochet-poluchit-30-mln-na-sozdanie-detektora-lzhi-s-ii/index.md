@@ -10,6 +10,7 @@ source: https://www.technologyreview.com/2026/09/25/1145144/pentagon-ai-lie-dete
 has_cover: true
 cover_ref: 3619682930709256572
 translation: /news/the-pentagon-wants-30-3-million-for-an-ai-lie-detector/
+robots: max-image-preview:large
 related:
 - /news/sozdatel-ruby-on-rails-devid-khainemaier-khansson-bolshe-ne-pishet-kod-vruchnuiu/
 - /news/vse-znaiut-bez-dvizheniia-stradaet-telo-a-chto-zavisimost-ot-ii-delaet-s-mozgom/

@@ -7,15 +7,10 @@ published_at: '2026-09-16T17:09:48.112392+00:00'
 cover: /news/pochemu-ia-ne-mogu-dozhdatsia-poezdki-na-bespilotnom-avtomobile/cover.jpg
 author: neuronium_gh
 translation: /news/pochemu-ia-ne-mogu-dozhdatsia-poezdki-na-bespilotnom-avtomobile/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 Three readers wrote in to answer a question Adrian Chiles asked in his article "Driverless cars are taking us nowhere": who actually wants one of these things? Two of the answers came from people for whom the question is not rhetorical. Lars Janssen, of Haywards Heath, has nystagmus, an eye condition that means he will never drive. Richard Connell's 18-year-old daughter will never live independently and depends entirely on the help of others. Both told Chiles, in their different ways, that filing autonomous vehicles under tech-bro vanity is a position you can hold comfortably only if your own mobility is not in question.

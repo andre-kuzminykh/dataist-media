@@ -10,6 +10,10 @@ source: https://the-decoder.com/political-opposites-unite-in-washington-to-rein-
 has_cover: true
 cover_ref: 18437730260188066815
 translation: /news/sanders-and-bannon-share-a-stage-as-openai-backs-the-frontier-act/
+robots: max-image-preview:large
+topics:
+- code
+- safety
 related:
 - /news/ii-agenty-stanut-novymi-privratnikami-klientskoi-loialnosti/
 - /news/ekonomisty-vstrevozheny-puzyr-ii-vot-vot-lopnet/

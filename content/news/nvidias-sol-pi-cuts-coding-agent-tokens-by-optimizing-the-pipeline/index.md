@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/nvidias-sol-pi-system-cuts-coding-agent-token-usage-nearly-in-half-by-optimizing-the-harness/
 author: neuronium
 translation: /news/sol-pi-ot-nvidia-pochti-vdvoe-sokrashchaet-raskhod-tokenov-u-koding-agentov-opti/
+robots: max-image-preview:large
 ---
 
 ## The pipeline is part of the bill

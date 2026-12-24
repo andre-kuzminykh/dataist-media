@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/22/qualcomm-launches-two-new-smartphone-c
 has_cover: true
 cover_ref: 5476451148421801510
 translation: /news/qualcomm-brings-a-30-billion-parameter-model-to-phones/
+robots: max-image-preview:large
 related:
 - /news/byvshii-aviadispetcher-v-uzhase-novaia-ii-sistema-budet-galliutsinirovat-i-vyzov/
 - /news/meta-priznala-skhodstvo-muse-s-openclaw-ne-sluchaino/

@@ -7,15 +7,10 @@ published_at: '2026-09-08T02:09:20.873539+00:00'
 cover: /news/ugroza-dipfeikov-i-vyzovy-dlia-nashei-tsifrovoi-ekosistemy/cover.jpg
 author: neuronium_gh
 translation: /news/ugroza-dipfeikov-i-vyzovy-dlia-nashei-tsifrovoi-ekosistemy/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 Deepfake production has gone from roughly 140,000 pieces a month in 2023 to more than 900,000 in 2026, and the operational damage is already documented. In 2026 the Singapore Police confirmed a case in which fraudsters ran a Zoom conference populated by synthetic government officials and walked a single victim out of at least S$4.9 million. The question for security teams is no longer whether generated video is convincing enough to fool someone. It is what a payment process does once video evidence stops counting as evidence at all.

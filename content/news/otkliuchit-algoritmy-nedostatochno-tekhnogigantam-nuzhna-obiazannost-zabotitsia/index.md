@@ -10,6 +10,9 @@ source: https://www.theguardian.com/commentisfree/2026/sep/06/digital-duty-of-ca
 has_cover: true
 cover_ref: 16565138355667913549
 translation: /news/contos-rejects-the-algorithm-opt-out-as-australias-safety-fix/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/trevozhnaia-reklama-s-ii-zapolonila-sotsseti-pered-vyborami-v-viktorii-no-kto-za/
 - /news/genesys-vykhodit-za-predely-kontakt-tsentra-chtoby-koordinirovat-agentnyi-ii/

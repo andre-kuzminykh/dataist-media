@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/business/2026/sep/20/ai-slowdown-calls-collapse-of-bubble-datacentre-tech-firms
 author: neuronium_gh_meta
 translation: /news/prizyvy-zamedlit-razvitie-ii-opravdanny-no-krakh-puzyria-mozhet-stat-bolee-blizk/
+robots: max-image-preview:large
 ---
 
 ## The cost of the AI buildout

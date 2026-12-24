@@ -10,6 +10,10 @@ source: https://the-decoder.com/openais-millennium-proof-dispute-raises-the-ques
 has_cover: true
 cover_ref: 8734798106795465626
 translation: /news/openai-chased-a-millennium-prize-problem-on-an-anthropic-rumor/
+robots: max-image-preview:large
+topics:
+- science
+- society
 related:
 - /news/ml-intern-ot-hugging-face-pozvoliaet-liubomu-zapuskat-ml-eksperimenty-v-chate/
 - /news/sotrudniki-trevozhatsia-chto-ii-zamenit-ikh-dazhe-kogda-ikh-mesta-ne-pod-ugrozoi/

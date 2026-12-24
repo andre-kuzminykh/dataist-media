@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/sep/13/ai-bootcamps-uk-youth
 has_cover: true
 cover_ref: 11768863929701491505
 translation: /news/uk-trials-a-three-week-ai-bootcamp-for-70-neet-young-people/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/ii-agenty-zhazhdut-energii/
 - /news/dvukhletnee-issledovanie-zapret-ii-v-vuzakh-ukhudshaet-rezultaty-studentov/

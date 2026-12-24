@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.wired.com/story/adopt-this-data-center-plushie-and-hear-its-piercing-scream/
 has_cover: true
 cover_ref: 12858464618134425816
+robots: max-image-preview:large
 related:
 - /news/anthropic-claude-vedet-chetvert-ee-issledovanii-no-vedet-ne-to-chto-vy-dumaete/
 - /news/openai-etichno-vzlomali-s-pomoshchiu-chat-bota-claude-ot-anthropic/

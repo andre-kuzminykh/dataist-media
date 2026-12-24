@@ -10,6 +10,9 @@ source: https://www.theguardian.com/us-news/live/2026/sep/15/supreme-court-mail-
 has_cover: true
 cover_ref: 2748926843464862489
 translation: /news/sanders-calls-for-a-permanent-ban-on-superintelligence/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/ii-aktrisa-tilli-norvud-skazala-mne-vse-zhizni-vazhny/
 - /news/u-ii-laboratorii-problema-doveriia-k-dannym-ikh-pravila-ee-ne-reshili/

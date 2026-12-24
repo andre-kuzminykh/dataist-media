@@ -7,15 +7,10 @@ published_at: '2026-09-12T17:07:46.897491+00:00'
 cover: /news/openai-gpt-6-astra-nuzhny-bolee-korotkie-promty-i-menshe-ogranichenii/cover.jpg
 author: neuronium_gh
 translation: /news/openai-gpt-6-astra-nuzhny-bolee-korotkie-promty-i-menshe-ogranichenii/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
 ---
 
 OpenAI is telling developers that the guardrails they wrote for earlier coding models have become the problem. In new guidance on Codex skills and repository instructions, Eric Provancher argues that GPT-6 Astra does better with short skill descriptions, documentation read selectively rather than on every change, and permissions granted in advance — and that the detailed step-by-step procedures teams wrote for previous generations now slow the model down. The advice extends the prompting recommendations OpenAI published for Astra recently.

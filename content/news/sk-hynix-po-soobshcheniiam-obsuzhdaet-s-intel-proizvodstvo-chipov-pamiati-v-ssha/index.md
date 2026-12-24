@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/16/sk-hynix-reportedly-in-talks-with-inte
 has_cover: true
 cover_ref: 10859508258875707149
 translation: /news/sk-hynix-may-rent-space-in-intels-ohio-fab-for-memory-chips/
+robots: max-image-preview:large
+topics:
+- memory
+- business
 related:
 - /news/giganta-data-tsentrov-obvinili-v-ispolzovanii-ii-radi-podderzhki-ministra-viktor/
 - /news/byvshii-issledovatel-openai-sozdal-ii-model-kotoraia-otsenivaet-varianty-a-ne-pi/

@@ -10,6 +10,10 @@ source: https://www.wired.com/story/openai-navier-stokes-math-discovery-academic
 has_cover: true
 cover_ref: 4924037346618495458
 translation: /news/openai-says-its-model-solved-navier-stokes-nyus-buckmaster-objects/
+robots: max-image-preview:large
+topics:
+- agents
+- science
 related:
 - /news/asml-zaruchilas-podderzhkoi-tsmc-samsung-i-intel-poka-huawei-rvetsia-iz-ee-khvat/
 - /news/kto-to-sgeneriroval-polnostiu-falshivuiu-pesniu-eminema-i-ona-zavirusilas-na-you/

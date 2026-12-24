@@ -7,17 +7,11 @@ published_at: '2026-09-04T13:13:02.572144+00:00'
 cover: /news/google-priblizhaet-amie-k-ekspertnomu-urovniu-audiovizualnykh-medkonsultatsii/cover.jpg
 author: neuronium_gh
 translation: /news/google-priblizhaet-amie-k-ekspertnomu-urovniu-audiovizualnykh-medkonsultatsii/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- vision
+- multimodal
 ---
 
 Google has put its medical AI on a video call. In a study titled "Towards expert-level medical AI for real-time video consultations," a joint Google Research and Google DeepMind team introduced AMIE (Video), a configuration of its Articulate Medical Intelligence Explorer built on Gemini and Project Astra that runs synchronous clinical video visits, reads non-verbal cues, and talks a patient through a virtual physical exam while reasoning about the diagnosis at the same time. Across 100 scenarios, 300 consultations and a group of 30 board-certified general practitioners, Google calls it the first evaluation of an AI system reaching specialist-level results in real-time clinical video consultations.

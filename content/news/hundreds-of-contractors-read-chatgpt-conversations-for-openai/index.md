@@ -7,11 +7,8 @@ published_at: '2026-09-14T18:09:18.242776+00:00'
 cover: /news/sotni-podriadchikov-openai-chitaiut-vashi-razgovory-v-chatgpt/cover.jpg
 author: neuronium_gh
 translation: /news/sotni-podriadchikov-openai-chitaiut-vashi-razgovory-v-chatgpt/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Hundreds of contractors read ChatGPT conversations for OpenAI, and the clearest notice users get is one line in a FAQ that has sat on the company's site, barely altered, since at least 2023. 404 Media obtained internal OpenAI documents and spoke to people doing the work. One reviewer told the outlet he does not believe users know a human is on the other end. The prompts crossing his screen support him: some of them contain explicit instructions telling ChatGPT not to reveal what was said.

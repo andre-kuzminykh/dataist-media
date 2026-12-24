@@ -10,6 +10,8 @@ source: https://www.theguardian.com/business/2026/sep/05/food-delivery-riders-pl
 has_cover: true
 cover_ref: 2028328922963155925
 translation: /news/a-deliveroo-couriers-ledger-shows-per-order-pay-down-to-3-42/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/mai-transcribe-2-ot-microsoft-obkhodit-openai-google-i-elevenlabs-po-tsene-i-sko/
 - /news/vashi-faily-ostaiutsia-na-meste-gibridnyi-ii-perplexity-ne-otpravliaet-konfident/

@@ -10,6 +10,11 @@ source: https://www.theguardian.com/technology/2026/sep/05/uncontrollable-ai-art
 has_cover: true
 cover_ref: 8271580169073825476
 translation: /news/openai-claims-agi-with-astra-a-model-it-rates-critical-for-cyber/
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
+- efficiency
 related:
 - /news/kurery-trebuiut-ot-platform-raskryt-ii-chernyi-iashchik-po-ikh-slovam-on-urezal/
 - /news/mai-transcribe-2-ot-microsoft-obkhodit-openai-google-i-elevenlabs-po-tsene-i-sko/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/washingtonbytes/2026/09/17/the-business-case-for-ai-safety-is-customer-adoption/?ss=ai
 has_cover: true
 cover_ref: 1958394844968807470
+robots: max-image-preview:large
 related:
 - /news/glava-alation-preduprezhdaet-dazhe-umnye-ii-agenty-mogut-nepravilno-poniat-vash/
 - /news/dario-amodei-soslalsia-na-rekursivnoe-samouluchshenie-v-sentiabrskom-esse/

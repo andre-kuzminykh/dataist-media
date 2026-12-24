@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/jamesbroughel/2026/09/14/how-us-export-cont
 has_cover: true
 cover_ref: 8297648268366783527
 translation: /news/beijing-now-blocks-the-nvidia-chips-washington-cleared-for-sale/
+robots: max-image-preview:large
+topics:
+- memory
+- science
 related:
 - /news/tramp-schitaet-sebia-edinstvennym-ogranichitelem-ii-respublikantsy-protiv-novykh/
 - /news/microsoft-pravila-dlia-ii-poniatnye-rassuzhdeniia-nikakoi-vnutrennei-zhizni-i-pr/

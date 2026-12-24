@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/18/googles-new-cc-is-an-ai-agent-that-helps-families-run-their-households/
 has_cover: true
 cover_ref: 13961938139886117875
+robots: max-image-preview:large
 related:
 - /news/manus-ishchet-500-mln-pri-otsenke-4-mlrd-posle-vozvrashcheniia-k-samostoiatelnoi/
 - /news/press-tur-tilli-norvud-idet-rovno-tak-kak-i-sledovalo-ozhidat-ot-ii/

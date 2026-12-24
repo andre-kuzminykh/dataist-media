@@ -10,6 +10,10 @@ source: https://futurism.com/future-society/ai-agents-electricity-study-energy-r
 has_cover: true
 cover_ref: 2537557595169755943
 translation: /news/claude-code-draws-up-to-5-9-kwh-a-day-in-one-users-count/
+robots: max-image-preview:large
+topics:
+- agents
+- code
 related:
 - /news/novaia-model-rassuzhdeniia-salesforce-i-nvidia-vse-chego-ii-laboratoriiam-stoit/
 - /news/chto-dolzhno-proizoiti-chtoby-trillionnaia-stavka-na-ii-okupilas/

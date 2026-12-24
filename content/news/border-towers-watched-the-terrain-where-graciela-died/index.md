@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.technologyreview.com/2026/09/21/1144170/border-towers-surveillance-feature/
 author: neuronium
 translation: /news/ona-umerla-u-granitsy-san-diego-kamera-nabliudeniia-byla-u-vsekh-na-vidu/
+robots: max-image-preview:large
 ---
 
 ## What the cameras were built to see

@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/college-graduate-employment
 has_cover: true
 cover_ref: 10832333783862021903
 translation: /news/texas-pauses-data-center-hookups-as-graduate-hiring-falls/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/agenty-openai-zakhvatili-25-letniuiu-nemetskuiu-viki-chiterili-i-delilis-eksploi/
 - /news/google-priblizhaet-amie-k-ekspertnomu-urovniu-audiovizualnykh-medkonsultatsii/

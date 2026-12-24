@@ -7,17 +7,11 @@ published_at: '2026-09-05T17:31:22.676881+00:00'
 cover: /news/kiberbezopasnost-v-2026-m-god-kogda-ii-stal-polem-boia-chto-dalshe/cover.jpg
 author: neuronium_gh
 translation: /news/kiberbezopasnost-v-2026-m-god-kogda-ii-stal-polem-boia-chto-dalshe/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
+- business
 ---
 
 Cybersecurity stopped being a function in 2026 and became an operating condition. Across the first eight months of the year attackers coordinated better, moved faster and automated more, while defenders retrofitted AI, zero trust and resilience into architectures already carrying production load. The numbers attached to that shift are specific. Exploited vulnerabilities now account for 31% of breaches, passing stolen credentials as the most common way in. Ransomware appears in 44% to 48% of the chains that end in a breach. IBM Security's 2026 figures put the average breach at $10.22 million in the United States and $4.44 million worldwide.

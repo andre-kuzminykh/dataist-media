@@ -10,6 +10,11 @@ source: https://research.google/blog/bypassing-inference-bottlenecks-acceleratin
 has_cover: true
 cover_ref: 1172127442743313456
 translation: /news/retrieve-for-train-compiles-rl-rewards-into-a-53-9m-retriever/
+robots: max-image-preview:large
+topics:
+- reasoning
+- vision
+- efficiency
 related:
 - /news/google-zapuskaet-gemini-3-8-live-vyzov-gpt-live-1-ot-openai-za-doliu-tseny/
 - /news/ii-nauchilsia-poproshainichat-agenty-klianchat-20-grozia-otkliucheniem-poroi-pod/

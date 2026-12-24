@@ -10,6 +10,8 @@ source: https://the-decoder.com/seven-minutes-with-a-chatbot-beat-a-fact-sheet-a
 has_cover: true
 cover_ref: 9413123701656063014
 translation: /news/seven-minutes-with-gemini-beat-a-fact-sheet-on-fresh-conspiracy-theories/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/muzhchina-pritvoriaetsia-chto-galliutsiniruet-na-sobesedovanii-s-ii-botom-i-tot/
 - /news/kak-figure-obiazalas-poluchit-ii-vychisleniia-na-35-mlrd-privlekaia-lish-19-mlrd/

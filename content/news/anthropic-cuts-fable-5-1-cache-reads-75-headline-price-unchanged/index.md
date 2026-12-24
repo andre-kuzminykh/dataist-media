@@ -7,17 +7,11 @@ published_at: '2026-09-05T17:11:21.349372+00:00'
 cover: /news/anthropic-udeshevila-vychisleniia-dlia-ii-agentov-pered-vypuskom-fable-5-1/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-udeshevila-vychisleniia-dlia-ii-agentov-pered-vypuskom-fable-5-1/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- efficiency
 ---
 
 Anthropic cut the cost of cache reads in Claude Fable 5.1 by 75%, to $0.25 per million tokens, and left untouched the two numbers everyone quotes: $10 per million input tokens and $50 per million output, identical to the previous version. By the company's own measurement, four weeks of usage through August showed ordinary bills falling around 25%, and bills for agent-heavy work falling by as much as 45%. The deepest cut in the release landed on the one line of the rate card almost nobody mentions.

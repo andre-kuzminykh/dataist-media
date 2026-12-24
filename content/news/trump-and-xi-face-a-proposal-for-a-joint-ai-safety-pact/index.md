@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/commentisfree/2026/sep/21/can-trump-and-xi-cooperate-to-guide-humanity-through-the-ai-revolution-humanity-might-depend-on-it
 author: neuronium
 translation: /news/tramp-i-si-smogut-li-oni-provesti-chelovechestvo-cherez-revoliutsiiu-ii-ot-etogo/
+robots: max-image-preview:large
 ---
 
 ## The clock is moving faster

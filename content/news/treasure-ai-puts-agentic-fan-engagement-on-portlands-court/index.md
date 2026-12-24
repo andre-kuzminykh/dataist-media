@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/sandycarter/2026/09/22/agentic-ai-could-find-its-perfect-testing-ground-in-womens-sports/
 author: neuronium
 translation: /news/agentnyi-ii-mozhet-naiti-svoi-idealnyi-poligon-v-zhenskom-sporte/
+robots: max-image-preview:large
 ---
 
 ## The system behind the sponsorship

@@ -7,17 +7,11 @@ published_at: '2026-08-31T01:38:04.373982+00:00'
 cover: /news/nvidia-obkhodit-amd-do-piati-raz-v-novom-teste-ii-agentov/cover.jpg
 author: neuronium_gh
 translation: /news/nvidia-obkhodit-amd-do-piati-raz-v-novom-teste-ii-agentov/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- evaluation
 ---
 
 SemiAnalysis published AgentX on 24 August, a benchmark that replays recorded coding-agent sessions on production inference stacks rather than firing fixed-length prompts at them. On GLM 5.3 running through open-source SGLang, Nvidia hardware showed up to a fivefold cost-efficiency advantage over AMD at 150 output tokens per second per user. By SemiAnalysis's arithmetic, even if the competing accelerators were handed over free, the resulting cost per token would still come out higher once hosting and electricity are counted. That is one configuration rather than a market verdict, but it is a configuration built to resemble what agents actually do.

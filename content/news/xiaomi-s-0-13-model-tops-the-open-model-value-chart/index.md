@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/xiaomis-affordable-flagship-ai-leads-the-open-models-and-anthropic-says-claude-helped-get-it-there/
 author: neuronium
 translation: /news/nedorogaia-flagmanskaia-ii-model-xiaomi-vozglavila-reiting-otkrytykh-modelei-ant/
+robots: max-image-preview:large
 ---
 
 ## What Xiaomi shipped

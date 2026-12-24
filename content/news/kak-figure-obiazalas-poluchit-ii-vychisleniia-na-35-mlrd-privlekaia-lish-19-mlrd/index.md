@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/johnkoetsier/2026/09/04/how-figure-committe
 has_cover: true
 cover_ref: 9740500603809305893
 translation: /news/figure-promises-nscale-3-5b-after-raising-1-9b-in-total/
+robots: max-image-preview:large
+topics:
+- multimodal
 related:
 - /news/openai-priznala-ei-nuzhno-luchshe-raskryvat-vzlom-nemetskoi-viki-avtonomnymi-age/
 - /news/deepmind-sobrala-100-ii-agentov-te-razdelilis-na-moshennikov-perebezhchikov-i-ra/

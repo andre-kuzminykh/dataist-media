@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/14/superhuman-acquires-yc-backed-notetake
 has_cover: true
 cover_ref: 15042195228099135724
 translation: /news/superhuman-buys-fathom-rather-than-finish-its-own-notetaker/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/gumanoidnye-roboty-uzhe-na-podkhode-chto-nuzhno-znat-kazhdomu/
 - /news/pochemu-budushchee-za-produktami-kotorye-umeiut-dumat-soobshcha/

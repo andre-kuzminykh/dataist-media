@@ -7,13 +7,9 @@ published_at: '2026-09-08T13:09:42.052506+00:00'
 cover: /news/zhurnalistka-obvinila-gazetu-ogaio-ii-statiu-podpisali-ee-imenem-bez-vedoma-poka/cover.jpg
 author: neuronium_gh
 translation: /news/zhurnalistka-obvinila-gazetu-ogaio-ii-statiu-podpisali-ee-imenem-bez-vedoma-poka/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Cleveland.com government correspondent Durbin says the site ran a story under her byline that she did not write and had never read. She was on her honeymoon. On September 7 she said so on X: the piece, reporting that the law director of Cuyahoga County, Ohio, was leaving the post, had nothing to do with her work and she had not checked it before publication. Cleveland.com's editor announced an AI-based newsroom in February.

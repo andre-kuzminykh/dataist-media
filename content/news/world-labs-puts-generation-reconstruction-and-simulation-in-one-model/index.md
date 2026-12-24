@@ -7,17 +7,11 @@ published_at: '2026-09-02T12:38:47.951670+00:00'
 cover: /news/world-labs-predstavila-atlas-edinuiu-ii-model-dlia-generatsii-vosstanovleniia-i/cover.jpg
 author: neuronium_gh
 translation: /news/world-labs-predstavila-atlas-edinuiu-ii-model-dlia-generatsii-vosstanovleniia-i/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- robotics
+- world-models
 ---
 
 World Labs has introduced Atlas, a single model that generates 3D scenes from photographs, reconstructs real places from a handful of shots and simulates them well enough to produce the sensor data a robot would see moving through them. It is the first model the company has built for spatial intelligence at large scale, the idea it has pursued since it was founded. Atlas is available only to selected partners under an early access program, and will sit underneath the next versions of Marble, the product World Labs already ships.

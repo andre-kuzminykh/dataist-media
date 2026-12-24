@@ -10,6 +10,8 @@ source: https://the-decoder.com/new-york-city-bans-ai-tools-from-public-schools-
 has_cover: true
 cover_ref: 4957562478260538388
 translation: /news/new-york-bars-ai-tools-in-public-schools-through-eighth-grade/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/anthropic-po-soobshcheniiam-zakliuchila-vychislitelnye-kontrakty-na-517-mlrd-pos/
 - /news/gpt-6-astra-proshla-portal-ot-nachala-do-kontsa-bez-pomoshchi-cheloveka-menee-ch/

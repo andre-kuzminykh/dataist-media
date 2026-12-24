@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/top-ai-experts-badly-underestimated-how-fast-the-field-is-moving-study-finds/
 author: neuronium
 translation: /news/issledovanie-vedushchie-eksperty-po-ii-silno-nedootsenili-tempy-razvitiia-otrasl/
+robots: max-image-preview:large
 ---
 
 ## The misses are years, not months

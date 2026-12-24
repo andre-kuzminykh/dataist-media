@@ -7,13 +7,9 @@ published_at: '2026-09-03T17:40:41.579614+00:00'
 cover: /news/toronto-blue-jays-vysmeiali-za-ii-khalturu-v-reklame-nestle-vydannuiu-za-rabotu/cover.jpg
 author: neuronium_gh
 translation: /news/toronto-blue-jays-vysmeiali-za-ii-khalturu-v-reklame-nestle-vydannuiu-za-rabotu/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 The Toronto Blue Jays' account posted a short cartoon made as an advertising partnership with Nestea, the Nestlé drink, in the visual register of adult animated series like BoJack Horseman and Family Guy. It carries the familiar tells of hurried generative AI: hands drawn wrong and tangled together, lettering that resolves into nothing. A community note attached to the post listed them — garbled text on boxes of baseball cards, a player with three arms on a rookie poster — and pointed out that those details contradict the claim that a real animator made the clip. The team's response was to repeat the claim.

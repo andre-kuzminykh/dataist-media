@@ -7,11 +7,8 @@ published_at: '2026-09-01T19:39:40.807489+00:00'
 cover: /news/kuriruiushchii-voennyi-ii-chinovnik-pentagona-prodal-aktsii-ii-kompanii-na-milli/cover.jpg
 author: neuronium_gh
 translation: /news/kuriruiushchii-voennyi-ii-chinovnik-pentagona-prodal-aktsii-ii-kompanii-na-milli/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Emil Michael, the Pentagon official who oversees military AI, sold his stake in Perplexity in June, according to his latest financial disclosure. The filing puts the sale somewhere between $5 million and $25 million and does not say whether he made money on it: the value bands are too wide to tell. The Lever reported in March that he held the shares. It was the second private position he exited while in office. In April he sold his stake in Brex for at least $5 million, a gain the same filing records at no less than 473%.

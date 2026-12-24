@@ -7,15 +7,10 @@ published_at: '2026-09-09T12:10:46.590423+00:00'
 cover: /news/suno-zameniaet-ii-modeli-novoi-obuchennoi-na-litsenzirovannoi-muzyke-poka-mnozha/cover.jpg
 author: neuronium_gh
 translation: /news/suno-zameniaet-ii-modeli-novoi-obuchennoi-na-litsenzirovannoi-muzyke-poka-mnozha/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- data
 ---
 
 Suno announced Suno v6 on Wednesday, a family of three music generation models the company says was built on licensed data from labels and distributors including Warner Music Group, BMG and Believe. Suno went out of its way to state that v6 was not trained on the data behind its earlier models, and that those earlier models will be retired. The announcement landed a day after Suno acknowledged using YouTube clips to train its models, and while Sony and Universal Music Group are still suing it.

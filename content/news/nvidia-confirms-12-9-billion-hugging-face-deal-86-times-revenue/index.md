@@ -7,15 +7,10 @@ published_at: '2026-09-03T13:12:45.983958+00:00'
 cover: /news/nvidia-podtverdila-pokupku-hugging-face-za-129-mlrd/cover.jpg
 author: neuronium_gh
 translation: /news/nvidia-podtverdila-pokupku-hugging-face-za-129-mlrd/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
 ---
 
 Nvidia has confirmed it is buying Hugging Face for $12.9 billion, taking ownership of the registry where three million models, one million applications and 500,000 datasets sit in front of 18 million developers. The Information reported last month that Hugging Face had reached $150 million in annualised revenue, which puts the price at roughly 86 times revenue. Last year, according to the Financial Times, the company turned down a $500 million deal with Nvidia. Whatever changed in the interval, it was worth about 26 times the earlier offer.

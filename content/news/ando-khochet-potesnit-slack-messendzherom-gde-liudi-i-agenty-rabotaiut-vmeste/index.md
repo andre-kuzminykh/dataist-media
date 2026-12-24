@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/24/ando-eyes-slack-as-it-builds-team-mess
 has_cover: true
 cover_ref: 9785138742213958509
 translation: /news/ando-raises-20-million-to-rebuild-workplace-chat-around-ai-agents/
+robots: max-image-preview:large
 related:
 - /news/nuzhen-li-biznesu-svoi-ii-freimvork-inkitt-sozdala-ego-dlia-videoservisa-5-vyvod/
 - /news/eshte-bogatykh-spasaite-planetu-klimaticheskie-aktivisty-oblichili-otryv-bigtekh/

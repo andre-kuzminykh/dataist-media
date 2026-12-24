@@ -7,13 +7,9 @@ published_at: '2026-09-16T15:07:54.827741+00:00'
 cover: /news/ii-i-pravda-vykashivaet-vakansii-dlia-nachinaiushchikh-spetsialistov-pokazyvaiut/cover.jpg
 author: neuronium_gh
 translation: /news/ii-i-pravda-vykashivaet-vakansii-dlia-nachinaiushchikh-spetsialistov-pokazyvaiut/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Entry-level job postings in New York's computer and mathematical occupations have fallen 49% since 2022, according to a report from the nonprofit Center for an Urban Future, first reported by The City. Most predictions of mass AI job destruction have not come true. This is the exception, and it has landed on the people who were supposed to go on to build the systems: computer science graduates looking for a first job.

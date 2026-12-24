@@ -7,17 +7,11 @@ published_at: '2026-09-10T20:08:06.153392+00:00'
 cover: /news/byvshii-piarshchik-deepmind-utverzhdaet-chto-tam-zapreshchali-publichno-obsuzhda/cover.jpg
 author: neuronium_gh
 translation: /news/byvshii-piarshchik-deepmind-utverzhdaet-chto-tam-zapreshchali-publichno-obsuzhda/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- science
+- society
 ---
 
 A former DeepMind press officer says the lab forbade its people from publicly discussing the risk that AI could cause human extinction. After several months of internal pressure, according to Maini, the rule was softened rather than dropped: safety material became publishable if it was written in a positive tone. Extinction risk could be named, as long as the piece around it used friendly language.

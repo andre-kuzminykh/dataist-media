@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.wired.com/story/apollo-ai-model-ancient-greek-secrets-papyrus/
 author: neuronium
 translation: /news/novyi-chat-bot-khochet-raskryt-tainy-vetkhikh-drevnegrecheskikh-tekstov/
+robots: max-image-preview:large
 ---
 
 ## What Apollo actually does

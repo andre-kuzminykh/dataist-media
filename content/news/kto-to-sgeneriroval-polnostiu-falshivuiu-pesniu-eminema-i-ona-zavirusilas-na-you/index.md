@@ -10,6 +10,8 @@ source: https://futurism.com/future-society/ai-fake-eminem-song-viral-youtube
 has_cover: true
 cover_ref: 14495162520560437657
 translation: /news/an-ai-eminem-track-outranked-his-real-songs-in-youtube-search/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/patagoniia-daet-ii-data-tsentram-vse-nuzhnoe-poka-bez-soprotivleniia/
 - /news/leiboristy-khotiat-dat-avstraliitsam-vybor-otkazatsia-ot-algoritmov-v-seti-chto/

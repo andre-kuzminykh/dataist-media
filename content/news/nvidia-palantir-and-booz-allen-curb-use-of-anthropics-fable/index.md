@@ -7,17 +7,11 @@ published_at: '2026-09-15T18:08:18.382748+00:00'
 cover: /news/u-ii-laboratorii-problema-doveriia-k-dannym-ikh-pravila-ee-ne-reshili/cover.jpg
 author: neuronium_gh
 translation: /news/u-ii-laboratorii-problema-doveriia-k-dannym-ikh-pravila-ee-ne-reshili/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- safety
+- science
 ---
 
 Nvidia, Booz Allen Hamilton and Palantir have each restricted how Anthropic's Fable can be used inside their businesses, and the stated reason is the same in all three cases: none of them is confident about what the model does with what it is shown. Nvidia now confines Fable to lower-sensitivity work such as open-source projects and runs its own Nemotron models for internal processes, including AI-assisted supply-chain monitoring. Booz Allen Hamilton has barred employees from using Fable with its own cybersecurity software. Palantir has blocked Fable from launching through the software it ships to its customers.

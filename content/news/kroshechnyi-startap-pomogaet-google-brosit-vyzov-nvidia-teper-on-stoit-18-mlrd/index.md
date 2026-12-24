@@ -10,6 +10,8 @@ source: https://www.forbes.com/sites/iainmartin/2026/09/03/a-tiny-startup-helpin
 has_cover: true
 cover_ref: 1881125426497666649
 translation: /news/fluidstack-raises-1-5-billion-at-18-billion-to-house-googles-tpus/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/gpt-6-astra-ot-openai-rezhe-galliutsiniruet-no-uiazvima-k-skrytym-inektsiiam-v-z/
 - /news/protiv-openai-podali-uzhe-bolee-50-iskov-o-vrede-polzovateliam-i-nepravomernykh/

@@ -7,15 +7,10 @@ published_at: '2026-08-31T09:12:10.538080+00:00'
 cover: /news/caterpillar-vnedriaet-ii-opiraias-na-opyt-avtomatizatsii-gornykh-rabot/cover.jpg
 author: neuronium_gh
 translation: /news/caterpillar-vnedriaet-ii-opiraias-na-opyt-avtomatizatsii-gornykh-rabot/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
+- business
 ---
 
 Caterpillar is moving the autonomy playbook it built in mining onto construction sites and quarries, and it has put a number on the internal cost of doing so: $100 million over the next five years to train its 118,000 employees in AI, autonomous technology and robotics. Chief technology officer Jaime Mineart laid out the approach to TechCrunch at the Ai4 conference in Las Vegas earlier this month. The company is running it on 1.6 million connected assets and 16 petabytes of structured data — and funding it from a quarter in which demand for AI infrastructure pushed revenue to a record $20.5 billion.

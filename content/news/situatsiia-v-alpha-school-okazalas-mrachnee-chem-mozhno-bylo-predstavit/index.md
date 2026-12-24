@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/situation-alpha-school-dark
 has_cover: true
 cover_ref: 15045625790378209649
 translation: /news/alpha-schools-75000-model-put-students-under-constant-watch/
+robots: max-image-preview:large
 related:
 - /news/vibeops-reshaet-problemu-upravleniia-korporativnym-vaib-kodingom/
 - /news/google-gemini-teper-mozhet-zvonit-za-vas-na-smartfonakh-pixel/

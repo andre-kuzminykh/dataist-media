@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/22/were-already-fighting-yesterdays-battl
 has_cover: true
 cover_ref: 1083984109233842580
 translation: /news/greeces-ai-pitch-comes-with-a-warning-about-losing-control/
+robots: max-image-preview:large
 related:
 - /news/bernem-novoe-britanskoe-vedomstvo-dast-otpor-informatsionnoi-voine-rossii-i-drug/
 - /news/kak-ii-voobshche-mozhet-ubit-vsekh-liudei-piat-samykh-veroiatnykh-stsenariev/

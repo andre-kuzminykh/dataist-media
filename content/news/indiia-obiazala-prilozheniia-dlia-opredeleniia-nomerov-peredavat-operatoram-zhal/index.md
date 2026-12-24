@@ -9,6 +9,7 @@ score: 0.85
 source: https://techcrunch.com/2026/09/18/india-forces-caller-id-apps-to-feed-spam-reports-to-telcos/
 has_cover: true
 cover_ref: 6651054457589483343
+robots: max-image-preview:large
 related:
 - /news/google-model-gemini-vzlomala-sistemy-eshche-trekh-kompanii/
 - /news/startap-sozdaiushchii-drugie-startapy-privlek-100-mln-i-ushel-v-fizicheskii-ii/

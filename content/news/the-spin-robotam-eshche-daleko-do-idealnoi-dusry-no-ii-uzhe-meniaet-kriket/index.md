@@ -10,6 +10,7 @@ source: https://www.theguardian.com/sport/2026/sep/16/robots-bowling-the-perfect
 has_cover: true
 cover_ref: 4783426101517365037
 translation: /news/crickets-real-ai-shift-is-2-000-coach-ratings-not-robot-bowlers/
+robots: max-image-preview:large
 related:
 - /news/anthropic-predstavila-programmu-life-sciences-verification-program/
 - /news/konkuriruiushchie-ii-agenty-instinct-i-muse-ot-meta-poluchili-vozmozhnost-zvonit/

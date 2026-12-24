@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.wired.com/story/appeals-court-lets-the-pentagon-designate-anthropic-a-supply-chain-risk/
 author: neuronium
 translation: /news/apelliatsionnyi-sud-razreshil-pentagonu-priznat-anthropic-riskom-dlia-tsepochki/
+robots: max-image-preview:large
 ---
 
 ## What the court decided

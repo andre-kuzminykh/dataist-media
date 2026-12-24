@@ -10,6 +10,10 @@ source: https://www.theguardian.com/society/2026/sep/07/ai-transcriptions-are-no
 has_cover: true
 cover_ref: 7847071982102682893
 translation: /news/an-nhs-gp-says-ai-scribes-just-move-the-proofreading-work/
+robots: max-image-preview:large
+topics:
+- multimodal
+- medicine
 related:
 - /news/chatgpt-otvoeval-555-veb-trafika-a-kambek-gemini-skhodit-na-net/
 - /news/gpt-6-stala-dostupna-v-pesochnitse-openai/

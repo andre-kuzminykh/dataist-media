@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.wired.com/story/metas-answer-to-the-meta-creep-camera-free-smart-glasses/
 author: neuronium
 translation: /news/meta-vr-glasses-ray-ban-meta-audio-i-ray-ban-meta-gen-3-tseny-kharakteristiki-i/
+robots: max-image-preview:large
 ---
 
 ## A lighter Quest, with compromises

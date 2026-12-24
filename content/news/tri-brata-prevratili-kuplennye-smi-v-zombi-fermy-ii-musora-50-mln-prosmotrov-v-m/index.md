@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/brown-brothers-media-ai-slo
 has_cover: true
 cover_ref: 2166959553447052934
 translation: /news/brown-brothers-media-swapped-fake-authors-for-real-peoples-names/
+robots: max-image-preview:large
 related:
 - /news/huawei-planiruet-vypustit-novyi-ii-chip-v-i-kvartale-2027-goda-sopernichaia-s-nv/
 - /news/razreshit-ii-kompaniiam-sgovor-radi-sderzhivaniia-perednego-kraia-opasno/

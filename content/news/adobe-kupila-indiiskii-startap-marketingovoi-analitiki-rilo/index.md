@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/02/adobe-acquires-indian-market-intellige
 has_cover: true
 cover_ref: 9476751377817615507
 translation: /news/adobe-buys-rilo-a-six-person-startup-that-raised-1-million/
+robots: max-image-preview:large
+topics:
+- vision
+- business
+- data
 related:
 - /news/zapros-o-svobode-informatsii-vlasti-britanii-ne-znaiut-dlia-chego-ispolzuiut-dat/
 - /news/zhestkii-isk-ii-ochki-meta-narushili-soglasie-millionov-prokhozhikh/

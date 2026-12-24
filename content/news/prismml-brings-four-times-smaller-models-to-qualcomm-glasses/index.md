@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/24/prismml-brings-its-tiny-llms-to-qualcomm-powered-smart-glasses/
 author: neuronium
 translation: /news/prismml-perenosit-svoi-kompaktnye-iazykovye-modeli-na-umnye-ochki-s-chipami-qual/
+robots: max-image-preview:large
 ---
 
 ## What PrismML shipped

@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/world/2026/sep/23/how-the-poisonous-tide-of-disinformation-stokes-division-and-sows-despair
 author: neuronium
 translation: /news/kak-iadovitaia-volna-dezinformatsii-seet-raskol-i-otchaianie/
+robots: max-image-preview:large
 ---
 
 ## From viral fakes to an information ecosystem

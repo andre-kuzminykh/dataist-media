@@ -10,6 +10,10 @@ source: https://www.theguardian.com/us-news/2026/sep/12/openai-delays-ipo-sam-al
 has_cover: true
 cover_ref: 1645191359527398701
 translation: /news/altman-rules-out-a-2026-openai-ipo-on-safety-grounds/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/avstraliia-priblizhaetsia-k-budushchemu-sozdannomu-ii-zakon-o-pravakh-cheloveka/
 - /news/zakony-shtatov-o-chatakh-ii-o-psikhicheskom-zdorove-vedut-k-trevozhnomu-iurisdik/

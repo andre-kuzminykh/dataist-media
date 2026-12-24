@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/janakirammsv/2026/08/24/nvidia-amd-ai-agent
 has_cover: true
 cover_ref: 13543441166069364697
 translation: /news/nvidia-leads-amd-by-up-to-5x-in-semianalysiss-agentx-replay-test/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- evaluation
 related:
 - /news/zapanikovavshie-tekhnoglavy-pytaiutsia-smenit-ritoriku-ob-ii-tsodakh/
 - /news/znakomtes-muse-image-i-muse-video/

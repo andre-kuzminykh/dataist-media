@@ -7,13 +7,9 @@ published_at: '2026-08-31T00:21:56.173133+00:00'
 cover: /news/nastroeniia-vokrug-ii-portiatsia-otzyvy-rabotnikov-pokazyvaiut-rastushchee-nedov/cover.jpg
 author: neuronium_gh
 translation: /news/nastroeniia-vokrug-ii-portiatsia-otzyvy-rabotnikov-pokazyvaiut-rastushchee-nedov/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 The share of Glassdoor reviews in which US employees speak positively about AI has fallen from 81 percent in 2019 to 43 percent by mid-2026, with negative sentiment now at 53 percent. Over the same stretch, the share of reviews that mention AI at all rose from under 0.2 percent to more than 2.3 percent, growing 240 percent in the year to May 2026 alone. Far more people are writing about AI at work than ever before, and the majority of them are complaining.

@@ -8,6 +8,7 @@ category: ai
 score: 0.85
 source: https://www.theguardian.com/us-news/2026/sep/19/donald-trump-ai-force
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 ## What Trump proposed

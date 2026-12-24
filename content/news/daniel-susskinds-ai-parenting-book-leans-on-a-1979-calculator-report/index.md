@@ -7,13 +7,9 @@ published_at: '2026-09-09T06:07:58.366399+00:00'
 cover: /news/what-should-my-children-do-deniela-sasskinda-retsenziia-za-tekhnologii-v-klasse/cover.jpg
 author: neuronium_gh
 translation: /news/what-should-my-children-do-deniela-sasskinda-retsenziia-za-tekhnologii-v-klasse/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Daniel Susskind, an economist at King's College London, has written a short book for parents who no longer know what to tell their children about work. What Should My Children Do? argues that the right response to AI in education is absorption rather than resistance, and it rests that case on an unlikely foundation: a 1979 British government report about pocket calculators. Susskind, a former policy adviser in the UK Prime Minister's office who also researches AI ethics at Oxford University's Institute for Ethics in AI, is explicit about the parallel. He sees himself as a sort of Cockcroft of the 2020s.

@@ -10,6 +10,10 @@ source: https://www.theguardian.com/business/2026/sep/08/ai-cure-cancer-arm-hold
 has_cover: true
 cover_ref: 868090940359111573
 translation: /news/arm-ceo-rene-haas-ties-a-cancer-cure-to-better-computers/
+robots: max-image-preview:large
+topics:
+- code
+- robotics
 related:
 - /news/ii-predprinimatel-sozdaet-agentov-umeiushchikh-zaranee-planirovat-na-sluchai-neo/
 - /news/eta-osnovatelnitsa-uchit-chipy-povtorno-ispolzovat-sobstvennuiu-energiiu/

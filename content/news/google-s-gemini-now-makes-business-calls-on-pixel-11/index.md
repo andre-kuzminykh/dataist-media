@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.wired.com/story/googles-gemini-can-now-make-calls-for-you-on-pixel-phones/
 author: neuronium
 translation: /news/google-gemini-teper-mozhet-zvonit-za-vas-na-smartfonakh-pixel/
+robots: max-image-preview:large
 ---
 
 ## What Call for Me actually does

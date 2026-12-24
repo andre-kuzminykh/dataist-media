@@ -15,7 +15,7 @@ translation: /news/paralleli-mezhdu-nvidia-i-enron-stanoviatsia-po-nastoiashchem
 
 A year ago, Nvidia rejected investor accusations that it was propping up an AI bubble through questionable financing schemes, saying it was nothing like Enron. The Houston-based energy corporation went bankrupt in 2001 after some of the largest accounting frauds in history came to light.
 
-In late 2001, Nvidia took Enron’s place in the S&P; 500—just as Enron began bankruptcy proceedings. The coincidence proves nothing on its own, but the two companies’ histories also intersect in the circumstances surrounding their leaders.
+In late 2001, Nvidia took Enron’s place in the S&P 500—just as Enron began bankruptcy proceedings. The coincidence proves nothing on its own, but the two companies’ histories also intersect in the circumstances surrounding their leaders.
 
 In the summer of 2001, as questions arose about Enron’s accounting and its stock plunged, CEO Jeffrey Skilling abruptly resigned. The company’s founder, Kenneth Lay, was seen as his successor. Lay returned to the helm of Enron and assured Wall Street that everything would be all right. Skilling had held the job for just six months.
 

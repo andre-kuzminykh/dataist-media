@@ -7,15 +7,10 @@ published_at: '2026-09-11T21:11:33.152563+00:00'
 cover: /news/garri-tan-prizval-amerikanskie-laboratorii-otkrytykh-modelei-tozhe-distillirovat/cover.jpg
 author: neuronium_gh
 translation: /news/garri-tan-prizval-amerikanskie-laboratorii-otkrytykh-modelei-tozhe-distillirovat/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- science
 ---
 
 Garry Tan, who runs one of Silicon Valley's best known and most active accelerators, told CNBC he would do nothing about Chinese labs distilling American frontier models, and said an American distillation regime was worth considering. Speaking afterwards to TechCrunch, he made the second half explicit: small American labs should be able to apply the same training methods to American frontier developers, which would widen the choice of open models that have nothing to do with China. He said it in the same week Anthropic published its second report accusing Chinese labs of "illegal distillation attacks".

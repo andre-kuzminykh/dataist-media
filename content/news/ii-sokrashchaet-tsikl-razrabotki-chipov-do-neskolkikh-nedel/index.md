@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/infrastructure/an-ai-system-designed-an-inference-chip-in-two-weeks-now-architect-labs-has-to-prove-it-in-silicon
 has_cover: true
 cover_ref: 2768703716267799093
+robots: max-image-preview:large
 related:
 - /news/openai-protiv-anthropic-razryv-mezhdu-platformami-ii-agentov/
 - /news/ii-maksimizatsiia-ili-optimizatsiia-chelovecheskoi-kognitivnoi-osoznannosti/

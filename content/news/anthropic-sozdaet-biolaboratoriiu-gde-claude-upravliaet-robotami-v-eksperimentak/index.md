@@ -10,6 +10,7 @@ source: https://the-decoder.com/anthropic-is-setting-up-a-biology-lab-where-clau
 has_cover: true
 cover_ref: 8346185014799289548
 translation: /news/anthropic-puts-claude-behind-robots-in-a-drug-lab/
+robots: max-image-preview:large
 related:
 - /news/mishel-bullok-ii-mozhet-okazatsia-puzyrem-i-poka-ne-povyshaet-proizvoditelnost-a/
 - /news/kak-polzovatsia-ii-i-sokhranit-privatnost/

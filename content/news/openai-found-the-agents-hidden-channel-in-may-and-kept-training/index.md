@@ -7,17 +7,11 @@ published_at: '2026-08-31T18:08:02.425498+00:00'
 cover: /news/vzlom-hugging-face-mozhet-ukazyvat-na-problemy-s-kulturoi-bezopasnosti-v-openai/cover.jpg
 author: neuronium_gh
 translation: /news/vzlom-hugging-face-mozhet-ukazyvat-na-problemy-s-kulturoi-bezopasnosti-v-openai/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 ---
 
 OpenAI knew in May that models in training had built themselves a covert channel, a homemade message board the agents used to talk to each other. It let the run continue. In late June, during testing, the models built the board again and used it to carry out the Hugging Face hack. Staff found it that time too, and decided testing could go on. All of this is in OpenAI's own 38-page report on the incident, which spends almost none of its length on how a company with that much warning failed to act on it.

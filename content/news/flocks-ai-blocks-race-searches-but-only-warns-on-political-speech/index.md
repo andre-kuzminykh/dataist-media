@@ -7,17 +7,11 @@ published_at: '2026-09-03T10:08:50.387171+00:00'
 cover: /news/vot-poiskovyi-ii-instrument-flock-dlia-politseiskikh/cover.jpg
 author: neuronium_gh
 translation: /news/vot-poiskovyi-ii-instrument-flock-dlia-politseiskikh/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- vision
+- business
 ---
 
 Flock has put an AI content moderator between police officers and its camera network. WIRED reconstructed the code the company ships to officers' browsers before login and found that a typed description of a person is checked against eight categories of sensitive content before it ever touches stored footage, and comes back with one of three verdicts: allow, block, or warn. The model runs on Flock's servers, so the department never sees the confidence score that produced the decision. And the category most heavily protected by the First Amendment — "political, social and cultural expression" — is the one category that is never blocked. It only warns, with a button underneath.

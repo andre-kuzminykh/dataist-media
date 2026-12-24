@@ -9,6 +9,10 @@ source: https://www.bbc.co.uk/news/articles/czxq0wgkkdjo?at_medium=RSS&at_campai
 has_cover: true
 cover_ref: 5352838348487338264
 translation: /news/picnics-collapse-strands-160-000-of-pizza-robots-in-seattle/
+robots: max-image-preview:large
+topics:
+- efficiency
+- robotics
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/11/openais-feud-with-mathematicians-is-on
 has_cover: true
 cover_ref: 11213008436419114694
 translation: /news/openai-drops-caltech-math-sponsorship-as-proof-dispute-widens/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/detiam-nuzhno-obshchenie-a-ne-ii/
 - /news/garri-tan-prizval-amerikanskie-laboratorii-otkrytykh-modelei-tozhe-distillirovat/

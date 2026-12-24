@@ -7,11 +7,8 @@ published_at: '2026-09-14T11:08:03.576733+00:00'
 cover: /news/dzhek-torn-preduprezhdaet-nekotorye-stsenaristy-ispolzuiut-ii-chtoby-zhulnichat/cover.jpg
 author: neuronium_gh
 translation: /news/dzhek-torn-preduprezhdaet-nekotorye-stsenaristy-ispolzuiut-ii-chtoby-zhulnichat/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Jack Thorne has called for passing AI-generated work off as your own to be made illegal, treated as fraud, and punished by the industry as well as the courts — and asked broadcasters including the BBC and Channel 4 to sanction writers who do it. Thorne, one of Britain's most successful writers for film, television and theatre, said in a speech that he had heard from company and studio executives, and from several writers close to him, that some in the profession are using AI to cheat. He made that demand in the same speech in which he attacked Keir Starmer's government for failing to protect writers' copyright from models that, in his word, steal from the creative industries.

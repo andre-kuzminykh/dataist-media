@@ -7,11 +7,8 @@ published_at: '2026-09-01T17:12:19.777820+00:00'
 cover: /news/fbr-muzhchina-otravil-obzory-ii-google-i-ubedil-zhenshchin-chto-on-igrok-nfl/cover.jpg
 author: neuronium_gh
 translation: /news/fbr-muzhchina-otravil-obzory-ii-google-i-ubedil-zhenshchin-chto-on-igrok-nfl/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 The FBI says a 35-year-old man named Love ran a romance-investment scam by posing as an injured San Francisco 49ers receiver, and that when his victims tried to check the story, search engines and AI systems sometimes told them it was true. Court filings describe women who grew suspicious, looked him up online, and were informed that he really did play professional football. Love had manufactured that answer himself, by posting the claim across Instagram, TikTok and LinkedIn in enough volume that the machines reading the internet treated it as established.

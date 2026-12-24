@@ -7,11 +7,8 @@ published_at: '2026-09-12T19:17:20.962456+00:00'
 cover: /news/langerianskuiu-osoznannost-issleduiut-s-pomoshchiu-ii-person-v-zadanii-triangle/cover.jpg
 author: neuronium_gh
 translation: /news/langerianskuiu-osoznannost-issleduiut-s-pomoshchiu-ii-person-v-zadanii-triangle/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 A researcher gave the Triangle Task, a creative-association test from a 2017 paper, to 1,000 AI personas. They marked 38 of the 50 words on average. The two human samples in the original study marked 7.47 and 13.84. The run belongs to a longer series on Langerian mindfulness, and its real question was narrower than that gap suggests: whether a persona's self-reported mindfulness score predicts how it behaves on a task nobody mentioned when the persona was created. It does. Higher scores on the Langer Mindfulness Scale came with more words marked, the same direction found in people.

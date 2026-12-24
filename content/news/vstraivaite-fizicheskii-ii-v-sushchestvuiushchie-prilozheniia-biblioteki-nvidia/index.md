@@ -10,6 +10,10 @@ source: https://developer.nvidia.com/blog/integrate-physical-ai-capabilities-int
 has_cover: true
 cover_ref: 17675200718125766033
 translation: /news/nvidia-unbundles-omniverse-into-three-embeddable-libraries/
+robots: max-image-preview:large
+topics:
+- agents
+- world-models
 related:
 - /news/investitsii-v-ii-tsody-k-2030-godu-mogut-dostich-7-trln-kto-vyigraet/
 - /news/bill-geits-obiavil-sebia-pervym-v-istorii-chelovekom-obespokoennym-posledstviiam/

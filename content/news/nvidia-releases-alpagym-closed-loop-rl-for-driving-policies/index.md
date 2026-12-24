@@ -7,15 +7,10 @@ published_at: '2026-08-31T05:41:18.390419+00:00'
 cover: /news/kak-doobuchat-modeli-avtonomnogo-vozhdeniia-v-zamknutom-konture-s-nvidia-alpamay/cover.jpg
 author: neuronium_gh
 translation: /news/kak-doobuchat-modeli-avtonomnogo-vozhdeniia-v-zamknutom-konture-s-nvidia-alpamay/
-hub:
-- - https://dataist.ai/topic/rl
-  - Reinforcement learning
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- rl
+- world-models
 ---
 
 NVIDIA has released AlpaGym, a system that post-trains autonomous driving policies on the consequences of their own actions inside a simulator rather than on recorded expert trajectories. It ships as part of Alpamayo, NVIDIA's open platform of AV models, simulation tools and datasets, alongside the AlpaSim simulator. The target is a structural weakness in vision-language-action driving models: they are trained open-loop, with their outputs scored against reference behaviour, and never see how their own braking or steering changes the next state of the road.

@@ -7,17 +7,11 @@ published_at: '2026-08-31T16:40:12.137619+00:00'
 cover: /news/clipto-s-pomoshchiu-ii-ishchet-terabaity-video-otsenka-250-mln/cover.jpg
 author: neuronium_gh
 translation: /news/clipto-s-pomoshchiu-ii-ishchet-terabaity-video-otsenka-250-mln/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- multimodal
+- business
 ---
 
 Clipto has raised $15 million at a $250 million post-money valuation to index the video, audio, images and documents already sitting on a user's own machine. The San Francisco company, which also has teams in Singapore and Hong Kong, reached $15 million in annual recurring revenue in early 2026 and says it is profitable with a little over 20 employees. HSG — formerly Sequoia China — GL Ventures, EnvisionX Capital, Palm Drive Capital, Hans Tung, Lu Zhang and 522 Ventures took part. The bet runs against the direction of almost everything else funded this cycle: not making more files, but finding the ones people already have.

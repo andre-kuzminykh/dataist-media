@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.wired.com/story/viture-vonder-glasses-are-meant-to-map-your-mind/
 author: neuronium
 translation: /news/ochki-vonder-ot-viture-prizvany-sostavit-kartu-vashego-soznaniia/
+robots: max-image-preview:large
 ---
 
 ## What Vonder is for

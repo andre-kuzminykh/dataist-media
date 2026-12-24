@@ -10,6 +10,7 @@ source: https://www.bbc.com/news/articles/c79g0j3d4q9o
 has_cover: true
 cover_ref: 11067897290062875852
 translation: /news/vsim-simulates-20-000-futures-a-second-ahead-on-the-robot-itself/
+robots: max-image-preview:large
 related:
 - /news/pinterest-pokazala-novuiu-funktsiiu-restyle-ii-pomozhet-peredelat-komnatu/
 - /news/direktor-microsoft-nazval-ii-krupneishei-krazhei-truda-v-istorii-chelovechestva/

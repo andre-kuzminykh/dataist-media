@@ -9,6 +9,11 @@ source: https://www.anthropic.com/news/model-hardware-standard-research-preview
 has_cover: true
 cover_ref: 1804115622437464166
 translation: /news/anthropic-puts-mhs-its-lab-hardware-standard-into-research-preview/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- robotics
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

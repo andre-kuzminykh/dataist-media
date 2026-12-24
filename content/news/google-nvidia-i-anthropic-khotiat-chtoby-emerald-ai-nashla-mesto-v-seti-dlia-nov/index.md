@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/google-nvidia-and-anthropic-want-emera
 has_cover: true
 cover_ref: 2248201881786088788
 translation: /news/emerald-ai-raises-150m-to-make-data-centers-draw-less/
+robots: max-image-preview:large
 related:
 - /news/khudozhniki-boikotirovali-konkurs-portretov-iz-za-rabot-ii-teper-vernulis-im-pro/
 - /news/gpt-6-astra-chempion-pokemon-za-18-chasov-posle-vzryva-kripera-fermer-kartofelia/

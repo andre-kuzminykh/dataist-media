@@ -9,6 +9,7 @@ score: 0.85
 source: https://techcrunch.com/2026/09/19/vals-backed-by-andreessen-horowitz-is-looking-to-become-the-gold-standard-for-ai-benchmarking/
 has_cover: true
 cover_ref: 3725519066899197735
+robots: max-image-preview:large
 related:
 - /news/otchet-mit-ii-vedet-studentov-k-kognitivnoi-kapituliatsii/
 - /news/dream-rsi-ot-google-deepmind-pomogaet-ii-agentam-sovershenstvovatsia-vo-sne-o-pr/

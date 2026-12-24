@@ -7,13 +7,9 @@ published_at: '2026-09-08T17:07:46.674243+00:00'
 cover: /news/asml-zaruchilas-podderzhkoi-tsmc-samsung-i-intel-poka-huawei-rvetsia-iz-ee-khvat/cover.jpg
 author: neuronium_gh
 translation: /news/asml-zaruchilas-podderzhkoi-tsmc-samsung-i-intel-poka-huawei-rvetsia-iz-ee-khvat/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 ASML has secured commitments from the largest chipmakers to adopt its newest production technology, Bloomberg reports. Samsung will use High-NA EUV lithography for mass production from 2028 and TSMC from 2030, joining Intel, which already runs the machines at roughly $400 million each. The substantive part of the agreement is smaller and stranger than the machine purchases: all four companies plan to move from today's six-inch photomasks to 12-inch ones, a change ASML says can raise High-NA throughput by 40%.

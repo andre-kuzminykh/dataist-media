@@ -7,6 +7,7 @@ published_at: '2026-09-18T08:07:59.422799+00:00'
 cover: /news/zhestoko-sidneiskii-brend-zaiavil-o-krazhe-tysiach-dizainov-futbolok-na-temu/cover.jpg
 author: neuronium_gh_meta
 translation: /news/zhestoko-sidneiskii-brend-zaiavil-o-krazhe-tysiach-dizainov-futbolok-na-temu/
+robots: max-image-preview:large
 ---
 
 A Sydney t-shirt label spent 15 years building a catalogue of 4,000 products. It took one listing on Temu for its founder to find thousands of copies — not only the artwork, but the product photographs, the mockups his studio made, the item descriptions, and the name Lonely Kids Club itself. Levi, 37, who designs graphic tees in Sydney with local artists, eventually got most of the listings taken down. What worked was not copyright, which in Australia protects original creative work automatically. It was a trademark on the company's name.

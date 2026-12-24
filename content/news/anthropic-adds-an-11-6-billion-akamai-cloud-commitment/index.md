@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/anthropic-signs-11-6-billion-cloud-deal-with-akamai-pushing-its-compute-spending-past-500-billion-in-under-a-year/
 author: neuronium
 translation: /news/anthropic-zakliuchila-s-akamai-oblachnuiu-sdelku-na-116-mlrd-raskhody-na-vychisl/
+robots: max-image-preview:large
 ---
 
 ## Anthropic’s commitments keep stacking

@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/nyc-basement-smart-glasses
 has_cover: true
 cover_ref: 1809621390304940835
 translation: /news/new-york-club-basement-threatens-lifetime-ban-over-smart-glasses/
+robots: max-image-preview:large
+topics:
+- vision
+- safety
+- devices
 related:
 - /news/ii-i-uravnenie-dikoi-prirody/
 - /news/snachala-nemnogo-stranno-robot-pomogaet-provodit-medosmotry-v-nhs/

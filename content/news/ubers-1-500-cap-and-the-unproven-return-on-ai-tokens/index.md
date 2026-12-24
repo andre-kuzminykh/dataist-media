@@ -7,17 +7,11 @@ published_at: '2026-09-07T13:12:30.099320+00:00'
 cover: /news/raskhody-biznesa-na-ii-okupaemost-ne-dokazana/cover.jpg
 author: neuronium_gh
 translation: /news/raskhody-biznesa-na-ii-okupaemost-ne-dokazana/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- business
 ---
 
 Uber has capped what each employee can spend on each agentic coding tool at $1,500 a month. Microsoft questioned the cost of Claude Code licenses before cancelling their use in its Experiences and Devices division. Duolingo abandoned a plan to factor AI usage into employee performance reviews after staff objected to using the tools for the sake of using them. Three different companies, three different mechanisms, one shared problem: token consumption went up and nobody could show what it bought.

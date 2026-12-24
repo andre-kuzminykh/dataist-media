@@ -7,13 +7,9 @@ published_at: '2026-08-31T16:07:39.026834+00:00'
 cover: /news/kitaiskaia-cxmt-vpervye-vypustila-chipy-hbm3e-sokrashchaia-otstavanie-v-ii-pamia/cover.jpg
 author: neuronium_gh
 translation: /news/kitaiskaia-cxmt-vpervye-vypustila-chipy-hbm3e-sokrashchaia-otstavanie-v-ii-pamia/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
 ---
 
 CXMT has produced HBM3E chips for the first time, putting a Chinese manufacturer into the memory generation that AI accelerators are currently built around. It remains one generation behind Samsung, SK Hynix and Micron, all of which are already mass-producing HBM4. Two domestic customers are lined up: T-Head, Alibaba's chip unit, and Cambricon, both testing HBM3E now and planning to use it in products from 2027.

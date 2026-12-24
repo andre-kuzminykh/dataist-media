@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.forbes.com/sites/johnsviokla/2026/09/19/ai-can-cut-your-costs-and-still-leave-you-behind/?ss=ai
 has_cover: true
 cover_ref: 940421143353416414
+robots: max-image-preview:large
 related:
 - /news/google-teper-prosit-polzovatelei-zapisyvat-video-selfi-dlia-podtverzhdeniia-lich/
 - /news/novaia-ii-kormushka-petlibro-meniaet-pravila-igry-v-domakh-s-neskolkimi-koshkami/

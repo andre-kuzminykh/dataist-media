@@ -10,6 +10,11 @@ source: https://www.wired.com/story/openai-wants-to-know-if-an-ai-industry-slowd
 has_cover: true
 cover_ref: 11976894791831616379
 translation: /news/openai-asks-congress-whether-slowing-down-ai-would-be-legal/
+robots: max-image-preview:large
+topics:
+- code
+- safety
+- science
 related:
 - /news/anthropic-raskryla-kampanii-po-distilliatsii-alibaba-moonshot-ai-i-deepseek/
 - /news/anthropic-opisala-kak-zloumyshlenniki-pytalis-ispolzovat-ee-ii-dlia-biooruzhiia/

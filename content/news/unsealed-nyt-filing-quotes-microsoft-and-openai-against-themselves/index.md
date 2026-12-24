@@ -7,6 +7,7 @@ published_at: '2026-09-17T22:07:48.328115+00:00'
 cover: /news/direktor-microsoft-nazval-ii-krupneishei-krazhei-truda-v-istorii-chelovechestva/cover.jpg
 author: neuronium_gh_meta
 translation: /news/direktor-microsoft-nazval-ii-krupneishei-krazhei-truda-v-istorii-chelovechestva/
+robots: max-image-preview:large
 ---
 
 A newly unsealed, fully unredacted motion in the ongoing case between The New York Times, OpenAI and Microsoft quotes two of the defendants' own executives making the plaintiff's argument for it. Brent Hecht, Microsoft's director of applied research, is quoted describing the development of AI as "the largest theft of labor in human history." Greg Brockman, OpenAI's co-founder and president, is quoted calling generative AI an "existential threat" to publishers. The Times' lawyers assembled a section of their filing out of those statements — the claim being that the foundation of the AI industry was built on an enormous volume of intellectual property used without permission.

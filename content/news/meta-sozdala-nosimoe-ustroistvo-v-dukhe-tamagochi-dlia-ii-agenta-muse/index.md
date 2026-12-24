@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/23/meta-made-a-tamagotchi-like-wearable-f
 has_cover: true
 cover_ref: 3764022082568336432
 translation: /news/meta-s-muse-charm-puts-its-ai-agent-in-a-tamagotchi-like-gadget/
+robots: max-image-preview:large
 related:
 - /news/vse-novoe-chto-poiavitsia-v-ii-agente-meta-muse/
 - /news/albaneze-openai-vzlomal-medicare-i-spustia-mesiatsy-napisal-vlastiam-na-obshchii/

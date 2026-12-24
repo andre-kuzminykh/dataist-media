@@ -10,6 +10,9 @@ source: https://venturebeat.com/orchestration/long-running-ai-agents-quietly-dro
 has_cover: true
 cover_ref: 7812835804710802066
 translation: /news/the-case-for-putting-agent-compliance-rules-outside-the-llm/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/chat-boty-ekspluatiruiut-nashu-bazovuiu-potrebnost-v-priviazannosti-kak-zdorovee/
 - /news/slishkom-malo-slishkom-pozdno-kritiki-nedoumevaiut-i-podozrevaiut-liderov-ii-pri/

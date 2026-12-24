@@ -10,6 +10,8 @@ source: https://futurism.com/future-society/amazon-ai-force-lips-dub
 has_cover: true
 cover_ref: 7017959304239739771
 translation: /news/amazon-adds-ai-lip-sync-to-dubs-starting-with-one-show/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/obama-prizval-demokratov-razrabotat-plan-bezopasnosti-ii/
 - /news/kongress-rassleduet-vzlom-hugging-face-roem-modelei-openai/

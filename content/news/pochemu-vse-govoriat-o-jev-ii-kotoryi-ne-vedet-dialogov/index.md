@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/ronschmelzer/2026/09/22/why-everyone-is-tal
 has_cover: true
 cover_ref: 11972285917440340337
 translation: /news/typesafes-jev-trades-language-model-output-for-cheap-decisions/
+robots: max-image-preview:large
 related:
 - /news/anthropic-claude-opus-5-5-oboshla-fable-5-1-v-agentnykh-testakh-pri-api-na-60-de/
 - /news/kak-poluchit-svoiu-doliu-v-kompensatsii-apple-na-250-mln-po-delu-siri/

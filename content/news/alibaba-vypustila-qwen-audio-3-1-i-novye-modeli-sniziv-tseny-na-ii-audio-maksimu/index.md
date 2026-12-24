@@ -10,6 +10,7 @@ source: https://the-decoder.com/alibaba-launches-qwen-audio-3-1-with-five-new-mo
 has_cover: true
 cover_ref: 3589030896953240914
 translation: /news/alibaba-cuts-qwen-audio-prices-by-up-to-95/
+robots: max-image-preview:large
 related:
 - /news/inzhener-ii-seet-khaos-kodery-ves-den-zhmut-enter-ne-dumaia-i-ne-ponimaia-kod/
 - /news/at-t-avtomatizatsiei-izbavliaetsia-ot-rabochikh-mest-i-staroi-telekom-imperii/

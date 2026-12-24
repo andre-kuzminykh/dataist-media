@@ -10,6 +10,11 @@ source: https://the-decoder.com/gpt-6-astra-pilots-a-surveillance-drone-and-runs
 has_cover: true
 cover_ref: 3536184576978816451
 translation: /news/gpt-6-astra-tops-vending-bench-and-every-drone-bench-stage/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- evaluation
 related:
 - /news/sem-altman-teper-pytaetsia-vziat-pod-kontrol-energoseti/
 - /news/ochen-polezno-ii-butkempy-dlia-resheniia-problemy-bezrabotitsy-sredi-molodezhi-b/

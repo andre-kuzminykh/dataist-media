@@ -10,6 +10,8 @@ source: https://www.theguardian.com/technology/2026/sep/02/macquarie-university-
 has_cover: true
 cover_ref: 7635132101356905
 translation: /news/macquaries-chatbot-replaces-in-person-classes-on-two-psychology-courses/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/utekla-trassirovka-pomoev-nvidia-ii-priukrashivaet-igry-rezultat-uzhasnee-myslim/
 - /news/ii-poisk-google-ubral-sovety-vyzyvat-ekstrennye-sluzhby-po-natsionalnosti-no-vse/

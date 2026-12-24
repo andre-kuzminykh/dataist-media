@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/18/disneys-first-cto-led-an-ai-startup-it-once-accused-of-copying-its-characters/
 has_cover: true
 cover_ref: 1017376370569926214
+robots: max-image-preview:large
 related:
 - /news/gubernator-kalifornii-gevin-niusom-podpisal-ukaz-ii-modeliam-vykliuchatel/
 - /news/zhena-marka-tsukerberga-ustanovila-zhestkie-ogranicheniia-na-ispolzovanie-ii-ikh/

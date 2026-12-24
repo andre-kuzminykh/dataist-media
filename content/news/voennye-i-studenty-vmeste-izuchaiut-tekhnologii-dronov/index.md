@@ -10,6 +10,7 @@ source: https://www.bbc.co.uk/news/articles/cwvgyj1z381mo
 has_cover: true
 cover_ref: 4901098101177484547
 translation: /news/nmite-takes-serving-soldiers-off-duty-for-a-three-year-drone-degree/
+robots: max-image-preview:large
 related:
 - /news/plan-faa-po-uluchsheniiu-upravleniia-vozdushnym-dvizheniem-ii-za-875-mln/
 - /news/debaty-o-bezopasnosti-ii-o-bezopasnosti-ili-o-kontrole/

@@ -7,15 +7,10 @@ published_at: '2026-09-07T13:08:00.186182+00:00'
 cover: /news/openai-soobshchaet-ob-ii-nauchnykh-stazherakh-i-preduprezhdaet-o-sobstvennom-tem/cover.jpg
 author: neuronium_gh
 translation: /news/openai-soobshchaet-ob-ii-nauchnykh-stazherakh-i-preduprezhdaet-o-sobstvennom-tem/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- science
 ---
 
 OpenAI says it has hit the target it set last autumn: an "automated research intern," a system that takes on well-defined research tasks under human direction, including tasks that would cost an experienced researcher several days. The claim arrives inside two documents published together — an internal report on how much of OpenAI's own research is now run by agents, and an essay titled "Alien Mind" from chief scientist Jakub Pachocki. The report is dense with numbers. The intern claim is not: OpenAI says the milestone was reached "according to our measurements" and publishes no verification of it. A full automated AI researcher is due by March 2028.

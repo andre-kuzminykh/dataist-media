@@ -10,6 +10,11 @@ source: https://www.theguardian.com/technology/2026/sep/09/ai-superintelligence-
 has_cover: true
 cover_ref: 17288876340321119225
 translation: /news/anthropic-alignment-lead-puts-extinction-odds-above-10-as-uk-weighs-an-asi-ban/
+robots: max-image-preview:large
+topics:
+- safety
+- science
+- society
 related:
 - /news/facebook-zapolonili-zhutkie-ii-video-s-nasiliem-nad-detmi-meta-pochti-ne-udaliae/
 - /news/startap-iz-teni-schitaet-chto-tolko-chto-pobedil-defitsit-pamiati/

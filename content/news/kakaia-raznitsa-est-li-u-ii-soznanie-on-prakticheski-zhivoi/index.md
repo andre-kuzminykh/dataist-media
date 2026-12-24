@@ -10,6 +10,10 @@ source: https://www.wired.com/story/who-cares-if-ai-is-conscious-its-basically-a
 has_cover: true
 cover_ref: 10274415053439315233
 translation: /news/philosophers-on-a-galapagos-cruise-find-no-test-for-ai-consciousness/
+robots: max-image-preview:large
+topics:
+- agents
+- society
 related:
 - /news/deepseek-planiruet-krupneishii-klaster-huawei-160-tys-chipov-vo-vnutrennei-mongo/
 - /news/trudoustroistvo-vypusknikov-kolledzhei-obvalivaetsia-tam-gde-stroiat-data-tsentr/

@@ -7,11 +7,8 @@ published_at: '2026-09-05T06:08:20.260397+00:00'
 cover: /news/kurery-trebuiut-ot-platform-raskryt-ii-chernyi-iashchik-po-ikh-slovam-on-urezal/cover.jpg
 author: neuronium_gh
 translation: /news/kurery-trebuiut-ot-platform-raskryt-ii-chernyi-iashchik-po-ikh-slovam-on-urezal/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Couriers gathered on a weekday at Bristo Square in central Edinburgh, bikes and thermal bags beside them, to compare what they earn. One of them keeps a ledger. Dylan, a Deliveroo rider in Scotland for more than five years, has logged his monthly income, order count and average pay per order since mid-2023. His orders per hour barely moved across three years: 3.6 to 3.8. His average pay per order fell every year — £3.67 in 2023, £3.63 in 2024, £3.51 in 2025, £3.42 in the first half of 2026. The same week, drivers in the UK, the Netherlands and other countries filed a class action against Uber in Amsterdam over the algorithm that sets their pay, with claims that could potentially run to billions of dollars.

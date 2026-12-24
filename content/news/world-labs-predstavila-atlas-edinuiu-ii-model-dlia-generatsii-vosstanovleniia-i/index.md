@@ -10,6 +10,11 @@ source: https://the-decoder.com/world-labs-unveils-atlas-a-single-ai-model-that-
 has_cover: true
 cover_ref: 18152824605197605435
 translation: /news/world-labs-puts-generation-reconstruction-and-simulation-in-one-model/
+robots: max-image-preview:large
+topics:
+- vision
+- robotics
+- world-models
 related:
 - /news/openai-groziat-eshche-30-iskami-iz-za-strelby-v-tumbler-ridzh/
 - /news/frilansery-tonut-v-chistke-bezdushnogo-ii-musora-zhal-chto-prikhoditsia-etim-zan/

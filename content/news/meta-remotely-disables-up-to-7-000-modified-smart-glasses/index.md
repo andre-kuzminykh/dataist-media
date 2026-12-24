@@ -7,17 +7,11 @@ published_at: '2026-09-07T11:09:59.695187+00:00'
 cover: /news/izvrashchentsy-v-otchaianii-meta-udalenno-prevrashchaet-ikh-umnye-ochki-v-kirpic/cover.jpg
 author: neuronium_gh
 translation: /news/izvrashchentsy-v-otchaianii-meta-udalenno-prevrashchaet-ikh-umnye-ochki-v-kirpic/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/devices
-  - Devices and interfaces
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- multimodal
+- devices
 ---
 
 Meta has started remotely disabling smart glasses whose owners physically modified them to defeat the recording indicator — the light that tells people nearby the camera is running. Semafor reported the enforcement. Mark Zuckerberg's company announced the crackdown earlier this month, after a sharp public reaction to the glasses being used to film people without their consent, especially girls and women who are then harassed. Meta will not say how many devices it has switched off. Alex Himel told Semafor that modified units account for less than one tenth of one percent of all glasses sold, which against roughly 7 million sold in 2025 puts the ceiling somewhere around 7,000 devices.

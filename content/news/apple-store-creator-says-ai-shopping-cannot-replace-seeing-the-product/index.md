@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/21/the-man-who-built-apples-stores-doesnt-buy-silicon-valleys-bet-on-ai-shopping/
 author: neuronium
 translation: /news/sozdatel-magazinov-apple-ne-verit-v-stavku-kremnievoi-doliny-na-shoping-s-ii/
+robots: max-image-preview:large
 ---
 
 ## The limit of agentic shopping

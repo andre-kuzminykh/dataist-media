@@ -7,11 +7,8 @@ published_at: '2026-09-14T17:14:01.480531+00:00'
 cover: /news/s-ios-27-ia-snova-deistvitelno-polzuius-siri/cover.jpg
 author: neuronium_gh
 translation: /news/s-ios-27-ia-snova-deistvitelno-polzuius-siri/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Apple has finally shipped the Siri it announced more than two years ago, and the model underneath it belongs to Google. iOS 27 is now available for iPhone 11 and later, plus the second-generation iPhone SE and newer, with a rebuilt assistant running on Google's Gemini models. It replaces a version held together by an expanded knowledge base and an unsteady ChatGPT integration, and it arrives after a string of delays that began when Apple introduced Apple Intelligence.

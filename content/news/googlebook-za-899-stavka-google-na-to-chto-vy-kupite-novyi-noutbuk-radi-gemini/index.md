@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/21/googles-899-googlebook-is-a-bet-that-y
 has_cover: true
 cover_ref: 5772272455410452231
 translation: /news/googlebooks-899-pitch-is-gemini-not-a-new-laptop/
+robots: max-image-preview:large
 related:
 - /news/meta-teper-zapreshchaet-reklamu-v-podderzhku-feminizma/
 - /news/openai-sozdala-matematicheskii-sovet-poka-ee-ii-reshaet-svyshe-100-otkrytykh-zad/

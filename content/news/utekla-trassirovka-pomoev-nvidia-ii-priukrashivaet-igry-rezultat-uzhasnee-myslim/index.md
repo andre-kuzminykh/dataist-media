@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/nvidia-slop-tracing-leak
 has_cover: true
 cover_ref: 13563853288496573323
 translation: /news/nvidias-leaked-dlss-5-build-cut-gta-v-from-90-frames-to-29/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/ii-poisk-google-ubral-sovety-vyzyvat-ekstrennye-sluzhby-po-natsionalnosti-no-vse/
 - /news/solaris-ot-runway-ii-sistema-generiruiushchaia-interfeisy-programm-v-realnom-vre/

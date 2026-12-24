@@ -10,6 +10,10 @@ source: https://the-decoder.com/ai-designed-drug-appears-to-turn-back-the-bodys-
 has_cover: true
 cover_ref: 16256082798624339836
 translation: /news/insilicos-ai-designed-drug-moved-six-aging-clocks-in-42-patients/
+robots: max-image-preview:large
+topics:
+- science
+- medicine
 related:
 - /news/neprozrachnaia-rekurrentnost-i-drugie-terminy-ii-kotorye-vam-stoit-znat/
 - /news/niu-iork-zapretil-ii-instrumenty-v-gosudarstvennykh-shkolakh-do-vosmogo-klassa/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/hamiltonmann/2026/09/18/what-rules-ai-agents/?ss=ai
 has_cover: true
 cover_ref: 2028633558354300684
+robots: max-image-preview:large
 related:
 - /news/amodei-khochet-pritormozit-peredovye-razrabotki-ii-no-etogo-malo/
 - /news/kak-osnovateliam-polzovatsia-ii-ne-stanovias-ot-nego-zavisimymi/

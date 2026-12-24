@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/22/qualcomm-launches-two-new-smartphone-chips-with-emphasis-on-ai/
 author: neuronium
 translation: /news/qualcomm-predstavila-dva-novykh-chipa-dlia-smartfonov-s-uporom-na-ii/
+robots: max-image-preview:large
 ---
 
 ## Smaller models, more personal agents

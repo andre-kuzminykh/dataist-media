@@ -10,6 +10,10 @@ source: https://futurism.com/future-society/us-economy-data-centers-ai-spending-
 has_cover: true
 cover_ref: 506430293259520783
 translation: /news/pwc-sees-31-6-trillion-in-data-centers-as-other-building-collapses/
+robots: max-image-preview:large
+topics:
+- efficiency
+- business
 related:
 - /news/nvidia-podtverdila-pokupku-hugging-face-za-129-mlrd/
 - /news/john-lewis-zapustit-na-youtube-tok-shou-chtoby-chashche-popadat-v-poisk-ii/

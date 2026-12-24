@@ -9,6 +9,7 @@ score: 0.7
 source: https://www.theguardian.com/australia-news/2026/sep/20/intergenerational-report-australian-life-expectancy-forecast-to-rise
 has_cover: true
 cover_ref: 9377430543635470617
+robots: max-image-preview:large
 related:
 - /news/korporativnyi-kod-i-protsessy-na-estestvennom-iazyke-g5-labs-schitaet-g5-vse-sde/
 - /news/kakaia-ii-model-luchshe-dlia-dizaina-video-i-lipsinka-openart-arena-ranzhiruet-m/

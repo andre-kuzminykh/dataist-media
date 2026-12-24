@@ -7,15 +7,10 @@ published_at: '2026-09-16T18:07:53.646379+00:00'
 cover: /news/ekonomisty-vstrevozheny-puzyr-ii-vot-vot-lopnet/cover.jpg
 author: neuronium_gh
 translation: /news/ekonomisty-vstrevozheny-puzyr-ii-vot-vot-lopnet/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 ---
 
 Capital Economics has placed the Western economy in the late stage of a bubble. James Reilly, the London firm's senior markets economist, examined eight types of market indicator and found most of them already at, or close to, the levels that have historically preceded a peak in share prices. Equity and debt issuance is rising sharply. Market capitalization is concentrated in a handful of large technology companies. Earnings growth forecasts for the biggest indexes look progressively less sustainable. The closest analogue Reilly finds for the present is the months before a crash, the top of the dot-com boom among them.

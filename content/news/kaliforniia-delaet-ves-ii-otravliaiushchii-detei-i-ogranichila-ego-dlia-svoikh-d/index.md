@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/california-creating-ai-pois
 has_cover: true
 cover_ref: 5430672239761427998
 translation: /news/newsom-signs-california-ai-child-safety-laws-including-adams-law/
+robots: max-image-preview:large
+topics:
+- memory
+- vision
 related:
 - /news/ii-izmenit-kapitalizm-no-kakim-budet-etot-novyi-stroi/
 - /news/gpt-6-astra-pilotiruet-dron-nabliudeniia-i-sama-vedet-biznes/

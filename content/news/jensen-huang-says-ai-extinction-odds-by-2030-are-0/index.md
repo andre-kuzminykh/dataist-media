@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/technology/2026/sep/21/nvidia-boss-jensen-huang-dismisses-warnings-ai-destroys-world-anthropic
 author: neuronium
 translation: /news/glava-nvidia-shans-chto-ii-unichtozhit-mir-k-2030-godu-0/
+robots: max-image-preview:large
 ---
 
 ## The argument over extinction

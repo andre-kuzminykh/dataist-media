@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.wired.com/story/a-us-china-ai-hotline-wont-be-ready-for-a-while/
 author: neuronium
 translation: /news/goriachaia-liniia-ssha-i-kitaia-po-ii-budet-gotova-eshche-neskoro/
+robots: max-image-preview:large
 ---
 
 ## What Washington is proposing

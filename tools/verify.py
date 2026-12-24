@@ -4,6 +4,7 @@
     python tools/build.py && python tools/verify.py /path/to/dataist
 
 Every file of the old repository is looked up in _site/:
+Every news page is compared twice, by two independent parsers.
   news pages   identical     the whole page is the same (markup, text, links,
                              scripts; comments and indentation not compared)
                same-content  the page had an older template (nrnm-news 2, 3):
@@ -30,11 +31,12 @@ from multiprocessing import Pool
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-from dmedia import newspage  # noqa: E402
+from dmedia import facts, newspage  # noqa: E402
 from dmedia.html import canon, first_diff, parse  # noqa: E402
-from dmedia.site import ROOT  # noqa: E402
+from dmedia.site import ROOT, Site  # noqa: E402
 
 OLD = NEW = None
+UI = Site().data["ui"]
 
 # meta tags that belong to the material (the rest is template)
 NEWS_META = ["og:title", "og:description", "og:url", "og:image", "og:type", "og:site_name",
@@ -69,9 +71,33 @@ def news_fields(src):
         "recent": canon(parse(s["recent"])) if s["recent"] is not None else None,
         "sources": s["sources"],
         "related": s["related"],
-        "hub": s.get("hub"),
+        "topics": s["topics"],
     }
     return f
+
+
+def compare(old, new, ui, related=True):
+    """(status, names of the parts that differ, details) for two news pages.
+
+    Twice, by two independent parsers: part by part (dmedia.newspage) and as a
+    plain list of texts, links and meta tags (dmedia.facts). related=False: the
+    cards of «Читайте также» do not count (they show the present titles)."""
+    co, cn = canon(parse(old)), canon(parse(new))
+    same = co == cn
+    detail = {}
+    fo = fn_ = None
+    if not same:
+        fo, fn_ = news_fields(old), news_fields(new)
+        for k in fo:
+            if fo[k] != fn_[k] and (related or k != "related"):
+                detail[k] = str(first_diff(fo[k], fn_[k]))[:600] if k == "body" else [str(fo[k])[:300], str(fn_[k])[:300]]
+    lost, gained = facts.changes(old, new, None if same else ui)
+    if not related and fo:
+        cards = {str(v) for f in (fo, fn_) if f["related"] for it in f["related"]["items"] for v in it.values()}
+        lost, gained = ([x for x in c if x[-1] not in cards] for c in (lost, gained))
+    if lost or gained:
+        detail["facts"] = [str(list(lost)[:5])[:600], str(list(gained)[:5])[:600]]
+    return ("DIFF" if detail else "identical" if same else "same-content"), sorted(detail), detail
 
 
 def check_files(rel):
@@ -114,23 +140,12 @@ def verify_news(rel):
         new = f.read()
     gen = re.search(r'<meta name="generator" content="([^"]*)"', old)
     res = {"template": gen.group(1) if gen else None}
-    co, cn = canon(parse(old)), canon(parse(new))
-    if co == cn:
-        res["status"] = "identical"
-    else:
-        fo, fn_ = news_fields(old), news_fields(new)
-        diff = sorted(k for k in fo if fo[k] != fn_[k])
-        # the old templates had other wording in a few template-owned places
-        if not diff:
-            res["status"] = "same-content"
-        else:
-            res["status"] = "DIFF"
-            res["fields"] = diff
-            res["detail"] = {k: [str(fo[k])[:300], str(fn_[k])[:300]] for k in diff if k != "body"}
-            if "body" in diff:
-                res["detail"]["body"] = str(first_diff(fo["body"], fn_["body"]))[:600]
-        if res["template"] == "nrnm-news 4" and res["status"] != "DIFF":
-            res["page_diff"] = str(first_diff(co, cn))[:600]
+    lang = re.search(r'<html[^>]*lang="(\w+)', old).group(1)
+    res["status"], fields, detail = compare(old, new, UI[lang])
+    if fields:
+        res["fields"], res["detail"] = fields, detail
+    elif res["template"] == "nrnm-news 4" and res["status"] != "identical":
+        res["page_diff"] = str(first_diff(canon(parse(old)), canon(parse(new))))[:600]
     files = check_files(rel)
     if files:
         res["files"] = files

@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/unity-launches-official-plugins-for-claude-code-and-openai-codex-to-stop-ai-agents-from-using-outdated-tutorials/
 has_cover: true
 cover_ref: 6182481414396497108
+robots: max-image-preview:large
 related:
 - /news/direktor-microsoft-priznal-ii-kradet-kontent-smi-sozdavaia-petliu-gibeli-i-delai/
 - /news/razgovory-o-bezopasnosti-ii-stanoviatsia-vse-bolee-nepravdopodobnymi/

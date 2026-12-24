@@ -7,15 +7,10 @@ published_at: '2026-09-08T21:07:56.870861+00:00'
 cover: /news/muse-novyi-personalnyi-ii-agent-meta-trebuet-doveriia-polzovatelei/cover.jpg
 author: neuronium_gh
 translation: /news/muse-novyi-personalnyi-ii-agent-meta-trebuet-doveriia-polzovatelei/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 ---
 
 Meta released Muse today, a personal AI agent that ships in a standalone iOS and Android app, on Muse.ai, and as a chat partner inside WhatsApp, with the company's AI glasses to follow. Free access is framed as a trial; anyone automating digital work at volume will need one of Meta's paid AI plans. The agent takes natural-language instructions and acts on them — sending email, booking trips, even helping sell a car on the owner's behalf. But the centrepiece of the launch is not the task list. It is the box the tasks run in, and the price Meta has put on breaking it: up to $300,000.

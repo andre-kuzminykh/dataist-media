@@ -7,17 +7,11 @@ published_at: '2026-08-31T05:10:25.435027+00:00'
 cover: /news/samyi-modnyi-klub-niu-iorka-ob-umnykh-ochkakh-pronesete-pozhiznennyi-ban/cover.jpg
 author: neuronium_gh
 translation: /news/samyi-modnyi-klub-niu-iorka-ob-umnykh-ochkakh-pronesete-pozhiznennyi-ban/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/devices
-  - Devices and interfaces
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- safety
+- devices
 ---
 
 Basement, one of New York's best-known contemporary nightclubs, has told prospective guests that anyone carrying smart glasses will be walked straight back out and may be barred permanently. The club's statement ties the rule to its existing ban on photos and video, which it says exists to protect the privacy, safety and freedom of everyone on the dance floor; devices built to record without anyone noticing are incompatible with that. The ban covers bringing the glasses as much as wearing them.

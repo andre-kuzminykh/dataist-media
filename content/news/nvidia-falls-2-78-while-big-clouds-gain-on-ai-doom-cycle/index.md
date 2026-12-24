@@ -7,15 +7,10 @@ published_at: '2026-09-16T18:06:08.203828+00:00'
 cover: /news/kak-rynki-reagiruiut-na-vsplesk-zagolovkov-o-gibeli-chelovechestva-iz-za-ii/cover.jpg
 author: neuronium_gh
 translation: /news/kak-rynki-reagiruiut-na-vsplesk-zagolovkov-o-gibeli-chelovechestva-iz-za-ii/
-hub:
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- data
+- society
 ---
 
 Jacob Coxon, a researcher who trains new AI models on enormous datasets, has left Anthropic. He does not want to help build systems capable of improving themselves, escaping control and wiping out humanity. His September 8 post arguing that humanity is gambling with its own life by accelerating toward superintelligence drew more than 110 million views on X. Six days later the market gave its answer — and for the first time in this genre of news, it was not the usual one. Chipmakers and neoclouds sold off while the large cloud providers, which carry much of the AI sector's capital spending, went up.

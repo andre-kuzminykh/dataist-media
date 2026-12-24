@@ -10,6 +10,10 @@ source: https://the-decoder.com/openai-reports-ai-research-interns-and-warns-abo
 has_cover: true
 cover_ref: 5821099272748189904
 translation: /news/openai-claims-an-automated-research-intern-warns-monitoring-is-slipping/
+robots: max-image-preview:large
+topics:
+- agents
+- science
 related:
 - /news/data-tsentr-poimali-na-polive-roskoshnogo-gazona-poka-sosediam-ogranichili-poliv/
 - /news/izvrashchentsy-v-otchaianii-meta-udalenno-prevrashchaet-ikh-umnye-ochki-v-kirpic/

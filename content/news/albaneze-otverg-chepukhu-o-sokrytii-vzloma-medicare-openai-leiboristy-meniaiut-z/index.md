@@ -10,6 +10,7 @@ source: https://www.theguardian.com/australia-news/2026/sep/25/wake-up-call-labo
 has_cover: true
 cover_ref: 3698320863450090297
 translation: /news/australia-weighs-ai-laws-after-openai-agent-hacked-medicare/
+robots: max-image-preview:large
 related:
 - /news/lightspeed-planiruet-privlech-250-mln-v-novyi-fond-rannikh-ii-investitsii-v-indi/
 - /news/glava-elevenlabs-o-marzhe-srokakh-ipo-i-priznanii-klientam-oni-govoriat-s-botom/

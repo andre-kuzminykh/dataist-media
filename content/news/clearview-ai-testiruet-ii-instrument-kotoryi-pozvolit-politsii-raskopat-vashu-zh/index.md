@@ -10,6 +10,10 @@ source: https://www.wired.com/story/clearview-ai-is-testing-an-ai-tool-that-lets
 has_cover: true
 cover_ref: 13164850109446782036
 translation: /news/clearview-tested-inquiryiq-an-ai-that-builds-profiles-from-a-face/
+robots: max-image-preview:large
+topics:
+- vision
+- society
 related:
 - /news/lidery-po-raskhodam-na-ii-v-avguste-sokratili-zatraty-na-sotrudnika-pochti-na-10/
 - /news/sharnir-novogo-skladnogo-telefona-apple-izgotovili-s-pomoshchiu-ii/

@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/10/indias-pocket-fm-doubles-revenue-run-r
 has_cover: true
 cover_ref: 7522251057665238886
 translation: /news/pocket-fm-doubles-run-rate-to-500m-as-ai-makes-93-of-its-catalog/
+robots: max-image-preview:large
+topics:
+- efficiency
+- multimodal
 related:
 - /news/nvidia-i-palantir-obediniaiut-usiliia-dlia-upravleniia-tsepochkami-postavok-s-ii/
 - /news/microsoft-vypustila-obrazovatelnye-rukovodstva-po-ii-dlia-uchitelei/

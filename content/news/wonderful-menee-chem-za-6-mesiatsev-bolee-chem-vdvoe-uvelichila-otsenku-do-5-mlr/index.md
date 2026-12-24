@@ -9,6 +9,8 @@ score: 0.9
 source: https://techcrunch.com/2026/09/02/wonderful-more-than-doubles-its-valuation-to-5b-in-under-6-months/
 has_cover: true
 translation: /news/wonderfuls-550-million-round-prices-it-at-5-billion-up-from-2-billion/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/voditeli-uber-podali-v-evrope-kollektivnyi-isk-iz-za-bezdushnogo-i-strashnogo-ii/
 - /news/logichnyi-predel-sobesedovanii-s-ii-dva-bota-govoriat-drug-s-drugom/

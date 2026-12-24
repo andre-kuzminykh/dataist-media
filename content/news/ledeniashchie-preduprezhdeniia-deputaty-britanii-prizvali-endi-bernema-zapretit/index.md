@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/sep/11/mps-urge-andy-burnham
 has_cover: true
 cover_ref: 1410633370342439725
 translation: /news/more-than-70-uk-mps-and-peers-press-burnham-to-ban-superintelligence/
+robots: max-image-preview:large
+topics:
+- society
 related:
 - /news/odna-iz-samykh-iarostnykh-kritikov-ii-schitaet-razgovory-o-kontse-sveta-otvlekai/
 - /news/khakery-ispolzovali-claude-dlia-raket-roev-dronov-i-slezhki-a-kitaiskie-laborato/

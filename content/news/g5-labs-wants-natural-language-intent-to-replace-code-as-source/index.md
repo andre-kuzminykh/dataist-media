@@ -8,6 +8,7 @@ category: ai
 score: 0.9
 source: https://venturebeat.com/technology/should-all-enterprise-code-and-workflows-become-natural-language-g5-labs-thinks-so-and-its-new-g5-platform-does-it-for-you
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 ## What G5 is building

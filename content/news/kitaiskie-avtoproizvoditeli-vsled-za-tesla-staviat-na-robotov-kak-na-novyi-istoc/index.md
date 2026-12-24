@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/08/28/chinese-automakers-are-following-tesla
 has_cover: true
 cover_ref: 15895470372751117
 translation: /news/xpengs-robotics-unit-raises-900-million-at-6-3-billion-valuation/
+robots: max-image-preview:large
+topics:
+- robotics
 related:
 - /news/musk-bystree-narastit-vypusk-gazovykh-turbin-no-est-problema-zagriazneniia/
 - /news/meta-bytedance-i-youtube-kontroliruiut-94-rynka-vertikalnogo-video-obemom-150-ml/

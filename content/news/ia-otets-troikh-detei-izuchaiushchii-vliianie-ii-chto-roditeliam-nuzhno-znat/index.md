@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/sep/06/daniel-susskind-fathe
 has_cover: true
 cover_ref: 16707188995358903137
 translation: /news/daniel-susskind-wants-every-subject-taught-twice-with-ai-and-without/
+robots: max-image-preview:large
+topics:
+- society
 related:
 - /news/moi-nedolgii-letnii-roman-s-siri-s-ii/
 - /news/weathernext-3-ot-google-otkazalas-ot-fizicheskikh-simuliatsii-i-uchitsia-prognoz/

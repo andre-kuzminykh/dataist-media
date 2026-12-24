@@ -10,6 +10,7 @@ source: https://the-decoder.com/anthropic-keeps-pushing-claude-code-toward-auton
 has_cover: true
 cover_ref: 10102474684117496204
 translation: /news/anthropic-puts-claude-code-projects-on-parallel-cloud-agents/
+robots: max-image-preview:large
 related:
 - /news/infliuensery-snimaiut-na-ii-ochki-meta-manipuliativnyi-dzhoibeit-s-liudmi-na-uli/
 - /news/dazhe-korolia-anglii-odolevaiut-somneniia-po-povodu-ii/

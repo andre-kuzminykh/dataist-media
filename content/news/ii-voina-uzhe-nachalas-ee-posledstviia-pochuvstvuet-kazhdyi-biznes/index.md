@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/bernardmarr/2026/09/16/the-ai-cold-war-is-h
 has_cover: true
 cover_ref: 12942794654294511116
 translation: /news/export-controls-now-cover-claude-not-just-nvidias-chips/
+robots: max-image-preview:large
+topics:
+- business
+- science
 related:
 - /news/ideinye-protivniki-obedinilis-v-vashingtone-chtoby-obuzdat-ii/
 - /news/ii-agenty-stanut-novymi-privratnikami-klientskoi-loialnosti/

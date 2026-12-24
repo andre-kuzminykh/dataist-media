@@ -7,15 +7,10 @@ published_at: '2026-09-02T10:09:01.031651+00:00'
 cover: /news/pangram-stala-zolotym-standartom-vyiavleniia-ii-tekstov-stoit-li-ei-doveriat/cover.jpg
 author: neuronium_gh
 translation: /news/pangram-stala-zolotym-standartom-vyiavleniia-ii-tekstov-stoit-li-ei-doveriat/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- society
 ---
 
 Pangram, a startup whose model scores any text for how much of it a machine wrote, has become the instrument publishing reaches for when it suspects an author. Its chief executive posted on X that 78% of the manuscript of Shy Girl was machine-generated; Hachette, which had planned to publish the self-released novel, cancelled it. Pangram scores have since been attached to an instalment of the New York Times Modern Love column (100%), a Commonwealth Short Story Prize winner (100%), the novel Daggermouth (60%) and a thriller sold for $2.4 million (97%). Substack is now building the detector into its platform so readers can check a post themselves. The company has raised $9 million and shipped a new model, Pangram 4.

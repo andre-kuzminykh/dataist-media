@@ -9,6 +9,10 @@ source: https://research.google/blog/agenthands-generating-interactive-hand-gest
 has_cover: true
 cover_ref: 1172127442743313456
 translation: /news/googles-agenthands-syncs-xr-agent-gestures-to-speech-word-by-word/
+robots: max-image-preview:large
+topics:
+- agents
+- devices
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/kak-rabotaet-tekstovyi-vodianoi-znak-claude/

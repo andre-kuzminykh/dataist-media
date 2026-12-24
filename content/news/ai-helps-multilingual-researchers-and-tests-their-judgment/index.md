@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/commentisfree/2026/sep/24/my-complicated-relationship-with-ai-chatgpt-factchecking
 author: neuronium
 translation: /news/moi-neprostye-otnosheniia-s-ii-chasto-soblazniaiut-poroi-razdrazhaiut-i-vsegda-t/
+robots: max-image-preview:large
 ---
 
 ## The useful beginning

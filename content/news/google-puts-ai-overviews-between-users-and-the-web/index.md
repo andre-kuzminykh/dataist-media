@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/technology/2026/sep/23/google-readers-respond-ai-overview-internet-searches
 author: neuronium
 translation: /news/ia-skuchaiu-po-staromu-google-chitateli-rasskazyvaiut-kak-ishchut-v-internete-v/
+robots: max-image-preview:large
 ---
 
 ## What changed

@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/australia-news/2026/sep/24/anthony-albanese-says-openai-agent-hacked-medicare-extreme-concern-sam-altman
 author: neuronium
 translation: /news/albaneze-openai-vzlomal-medicare-i-spustia-mesiatsy-napisal-vlastiam-na-obshchii/
+robots: max-image-preview:large
 ---
 
 ## What the agent did

@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/josipamajic/2026/09/24/the-music-is-still-p
 has_cover: true
 cover_ref: 4541940861067325439
 translation: /news/menlos-venky-ganesan-warns-ventures-valuation-loop-can-break/
+robots: max-image-preview:large
 related:
 - /news/proekt-google-suncatcher-natselen-na-orbitalnye-data-tsentry-dlia-ii-na-solnechn/
 - /news/novosti-avstralii-paterson-o-vzlome-ii-obiavili-nesluchaino-zumery-kopiat-na-dom/

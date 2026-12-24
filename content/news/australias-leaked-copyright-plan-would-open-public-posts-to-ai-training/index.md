@@ -7,6 +7,7 @@ published_at: '2026-09-17T20:10:43.708949+00:00'
 cover: /news/proekt-pravil-ii-smozhet-sobirat-vse-chto-publikuiut-avstraliitsy-kak-vas-eto-za/cover.jpg
 author: neuronium_gh_meta
 translation: /news/proekt-pravil-ii-smozhet-sobirat-vse-chto-publikuiut-avstraliitsy-kak-vas-eto-za/
+robots: max-image-preview:large
 ---
 
 A leaked Australian government document, presented to the Senate on Tuesday, sets out how AI companies could win the legal right to train on almost anything Australians publish online — photographs, social posts, music, recipes, video — provided they sign enough agreements with the bodies that represent traditional rights holders. Nothing is settled: consultations continue and legislation is expected within a few months. But the direction is readable, and the people the rules reach furthest into are the ones with no organization signing on their behalf.

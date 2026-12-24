@@ -7,13 +7,9 @@ published_at: '2026-09-07T19:07:28.842203+00:00'
 cover: /news/anthropic-po-soobshcheniiam-zakliuchila-vychislitelnye-kontrakty-na-517-mlrd-pos/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-po-soobshcheniiam-zakliuchila-vychislitelnye-kontrakty-na-517-mlrd-pos/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Anthropic has reportedly signed compute contracts totalling $517 billion — an obligation it cannot cover out of revenue, and neither could OpenAI. Bloomberg puts Anthropic's revenue, annualized from its current rate, above $65 billion; OpenAI's stood above $40 billion as of July. The number is remarkable mainly for whose signature is on it. In early 2026 Anthropic chief executive Dario Amodei was publicly urging the industry not to scale investment this quickly, and saying that his competitors did not fully understand the risks they were taking. Anthropic is now accelerating its own capacity buildout to catch up with the market.

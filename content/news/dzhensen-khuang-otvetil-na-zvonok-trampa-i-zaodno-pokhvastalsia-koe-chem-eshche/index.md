@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/14/jensen-huang-took-a-call-from-trump-an
 has_cover: true
 cover_ref: 2260635570554586
 translation: /news/trump-phones-huang-on-stage-to-say-ai-fear-helps-china/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/aktsii-ii-kompanii-upali-posle-prizyva-tekhnoglav-zamedlit-bezrassudnuiu-razrabo/
 - /news/microsoft-novyi-kodeks-povedeniia-zapreshchaet-ii-vzlamyvat-sistemy-i-obmanyvat/

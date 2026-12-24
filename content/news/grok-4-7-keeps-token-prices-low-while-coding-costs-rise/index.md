@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/technology/grok-4-7-pairs-coding-gains-with-the-same-affordable-pricing-but-high-token-consumption-threatens-real-world-roi
 author: neuronium
 translation: /news/grok-4-7-koding-luchshe-pri-toi-zhe-dostupnoi-tsene-no-raskhod-tokenov-ugrozhaet/
+robots: max-image-preview:large
 ---
 
 ## What shipped

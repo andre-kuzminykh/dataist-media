@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/08/29/at-techbbq-europes-ai-conversations-ke
 has_cover: true
 cover_ref: 2405875917638651595
 translation: /news/at-techbbq-europe-asked-who-owns-the-models-it-rents/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/brosivshii-garvardskuiu-shkolu-prava-privlek-6-mln-na-blue-voice-harvey-dlia-pol/
 - /news/vzlom-hugging-face-mozhet-ukazyvat-na-problemy-s-kulturoi-bezopasnosti-v-openai/

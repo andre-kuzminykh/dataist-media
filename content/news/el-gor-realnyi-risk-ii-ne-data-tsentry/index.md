@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/16/al-gore-has-a-surprisingly-calm-take-o
 has_cover: true
 cover_ref: 1394772472073317482
 translation: /news/al-gore-says-air-conditioning-will-strain-grids-more-than-ai/
+robots: max-image-preview:large
 related:
 - /news/openai-raskryla-sluchai-trevozhnogo-povedeniia-ii-i-obeshchala-novyi-plan-raskry/
 - /news/islandskaia-treble-privlekla-18-mln-na-razvitie-platformy-simuliatsii-golosa/

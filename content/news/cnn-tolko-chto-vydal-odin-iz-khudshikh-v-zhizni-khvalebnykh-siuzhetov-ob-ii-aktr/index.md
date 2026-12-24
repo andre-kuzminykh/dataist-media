@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/cnn-puff-piece-ai-actor
 has_cover: true
 cover_ref: 1117880638441164421
 translation: /news/cnn-runs-a-tilly-norwood-interview-then-admits-it-isnt-one/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/u-claude-fable-5-1-menshe-nesushchikh-konstruktsii-chem-u-predshestvennika/
 - /news/ii-agenty-zavalivaiut-gossluzhby-novymi-obrashcheniiami/

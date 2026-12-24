@@ -10,6 +10,7 @@ source: https://www.wired.com/story/metas-muse-is-better-at-surveilling-than-hel
 has_cover: true
 cover_ref: 5605162082086910767
 translation: /news/metas-muse-is-better-at-tracking-users-than-helping-them/
+robots: max-image-preview:large
 related:
 - /news/vsled-za-openai-anthropic-po-soobshcheniiam-tozhe-perenosit-ipo/
 - /news/ezhednevnoe-ispolzovanie-ii-v-ssha-za-polgoda-vyroslo-bolee-chem-vdvoe/

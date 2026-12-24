@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/01/googles-answer-to-canva-is-an-ai-tool-
 has_cover: true
 cover_ref: 12840647976435891633
 translation: /news/google-pics-puts-prompt-based-design-inside-docs-and-slides/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/fbr-muzhchina-otravil-obzory-ii-google-i-ubedil-zhenshchin-chto-on-igrok-nfl/
 - /news/air-privlekla-50-mln-chtoby-kompanii-proveriali-navyki-i-dopolneniia-ii-agentov/

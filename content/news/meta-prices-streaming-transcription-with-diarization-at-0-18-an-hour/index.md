@@ -7,15 +7,10 @@ published_at: '2026-09-04T23:11:20.017210+00:00'
 cover: /news/meta-muse-voice-transcribe-018-ch-za-diarizatsiiu-20-govoriashchikh-vygodno-li-b/cover.jpg
 author: neuronium_gh
 translation: /news/meta-muse-voice-transcribe-018-ch-za-diarizatsiiu-20-govoriashchikh-vygodno-li-b/
-hub:
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- multimodal
+- business
 ---
 
 Meta Superintelligence Labs has released Muse Voice Transcribe, a streaming speech model that identifies who is talking inside the same network that writes down what they said, priced at $3 per 1,000 minutes — $0.18 an hour, diarization included, streaming and non-streaming billed identically. Meta claims support for more than 20 speakers in a single session. That is not the highest published limit on the market, and it is not what makes the launch matter. The price is roughly a third of what the nearest comparable vendors charge once their separate diarization fees are added in.

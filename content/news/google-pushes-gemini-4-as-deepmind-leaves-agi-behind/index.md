@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/deepmind-was-built-to-chase-agi-but-its-new-chief-just-wants-gemini-4-out-the-door/
 author: neuronium
 translation: /news/deepmind-sozdavali-radi-agi-a-novyi-glava-khochet-poskoree-vypustit-gemini-4/
+robots: max-image-preview:large
 ---
 
 ## Gemini 4 is being pushed toward release

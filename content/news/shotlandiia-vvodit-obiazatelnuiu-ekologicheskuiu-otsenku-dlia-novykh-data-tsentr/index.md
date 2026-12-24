@@ -10,6 +10,8 @@ source: https://www.theguardian.com/uk-news/2026/sep/16/datacentres-scotland-env
 has_cover: true
 cover_ref: 3650887328857009517
 translation: /news/scotland-requires-environmental-review-above-50-mw-rejects-moratorium/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/amazon-zapustila-v-indii-alexa-s-podderzhkoi-khindi/
 - /news/izdatel-mirror-sokratit-220-rabochikh-mest-v-redaktsii-chitateli-perekhodiat-na/

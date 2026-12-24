@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/meta-muse-ai-agent-creepy
 has_cover: true
 cover_ref: 12835366008879933793
 translation: /news/meta-muse-makes-personal-data-access-its-central-feature/
+robots: max-image-preview:large
 related:
 - /news/barbara-matstsolai-khochet-sozdat-novoe-napravlenie-v-robototekhnike/
 - /news/u-kazhdogo-naidetsia-prichina-ne-liubit-stroitelstvo-data-tsentrov/

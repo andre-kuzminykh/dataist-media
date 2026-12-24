@@ -7,13 +7,9 @@ published_at: '2026-09-14T23:07:51.564800+00:00'
 cover: /news/gubernator-tekhasa-prigrozil-shtrafami-data-tsentram-za-narushenie-vodnogo-zakon/cover.jpg
 author: neuronium_gh
 translation: /news/gubernator-tekhasa-prigrozil-shtrafami-data-tsentram-za-narushenie-vodnogo-zakon/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Texas governor Greg Abbott has ordered the state's water regulator to start penalizing data centers that do not report how much water they use. In a letter to the Texas Water Development Board, Abbott wrote that large water users, data centers among them, may have committed civil and criminal violations by failing to file the water-use information the Texas Water Code requires, and told the board to use its authority to punish past failures and apply the consequences the law provides to anyone who does not comply in future. It is the second enforcement move against the industry in a month.

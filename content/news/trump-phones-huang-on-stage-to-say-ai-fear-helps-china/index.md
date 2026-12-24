@@ -7,13 +7,9 @@ published_at: '2026-09-15T02:09:11.364257+00:00'
 cover: /news/dzhensen-khuang-otvetil-na-zvonok-trampa-i-zaodno-pokhvastalsia-koe-chem-eshche/cover.jpg
 author: neuronium_gh
 translation: /news/dzhensen-khuang-otvetil-na-zvonok-trampa-i-zaodno-pokhvastalsia-koe-chem-eshche/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Jensen Huang took a call from Donald Trump in front of a live audience, put it on speakerphone, and the two of them agreed that the mounting fear around AI is overblown. Trump said the panic serves China and "political people", and that the technology cannot be slowed down because it is already "bigger than the internet". Huang pointed out to the president that thousands of people in the hall were applauding. Nvidia's stock, up 33% over the past year, lost a few percentage points that day.

@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/03/accel-reportedly-in-talks-to-lead-1b-r
 has_cover: true
 cover_ref: 2025524850182556125
 translation: /news/accel-may-lead-a-1-billion-round-valuing-thinking-machines-at-40-billion/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/abliteration-ai-stroit-biznes-na-sniatii-zashchitnykh-ogranichenii-s-ii/
 - /news/perenos-obucheniia-dlia-genomnogo-prognozirovaniia-v-nedopredstavlennykh-populia/

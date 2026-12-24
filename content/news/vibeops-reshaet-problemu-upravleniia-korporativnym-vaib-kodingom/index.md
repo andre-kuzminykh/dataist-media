@@ -10,6 +10,7 @@ source: https://venturebeat.com/orchestration/vibeops-tackles-the-governance-cha
 has_cover: true
 cover_ref: 6935296083668185927
 translation: /news/fabrix-ai-puts-three-argos-models-behind-governed-vibeops/
+robots: max-image-preview:large
 related:
 - /news/google-gemini-teper-mozhet-zvonit-za-vas-na-smartfonakh-pixel/
 - /news/anthropic-claude-nashla-fermentnuiu-sistemu-no-crispr-schitaet-eto-rutinnym-geno/

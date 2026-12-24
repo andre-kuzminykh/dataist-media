@@ -10,6 +10,7 @@ source: https://the-decoder.com/anthropic-signs-11-6-billion-cloud-deal-with-aka
 has_cover: true
 cover_ref: 4583092166852608
 translation: /news/anthropic-adds-an-11-6-billion-akamai-cloud-commitment/
+robots: max-image-preview:large
 related:
 - /news/pentagon-khochet-poluchit-30-mln-na-sozdanie-detektora-lzhi-s-ii/
 - /news/sozdatel-ruby-on-rails-devid-khainemaier-khansson-bolshe-ne-pishet-kod-vruchnuiu/

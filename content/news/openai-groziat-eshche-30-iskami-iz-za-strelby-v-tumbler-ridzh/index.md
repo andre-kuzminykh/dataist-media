@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/02/openai-faces-30-more-lawsuits-tied-to-
 has_cover: true
 cover_ref: 14540098761941097114
 translation: /news/openai-faces-30-new-lawsuits-over-the-tumbler-ridge-shooting/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/frilansery-tonut-v-chistke-bezdushnogo-ii-musora-zhal-chto-prikhoditsia-etim-zan/
 - /news/pangram-stala-zolotym-standartom-vyiavleniia-ii-tekstov-stoit-li-ei-doveriat/

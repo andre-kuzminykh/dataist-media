@@ -10,6 +10,7 @@ source: https://the-decoder.com/xiaomis-affordable-flagship-ai-leads-the-open-mo
 has_cover: true
 cover_ref: 618801431334129238
 translation: /news/xiaomi-s-0-13-model-tops-the-open-model-value-chart/
+robots: max-image-preview:large
 related:
 - /news/ii-porozhdaet-novuiu-volnu-populizma-v-ssha-eto-mozhet-stat-perelomnym-momentom/
 - /news/ia-sozdal-ii-klonov-svoikh-kolleg-vse-stalo-stranno/

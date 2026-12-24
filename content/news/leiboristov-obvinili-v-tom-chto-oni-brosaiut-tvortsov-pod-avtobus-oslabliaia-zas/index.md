@@ -10,6 +10,8 @@ source: https://www.theguardian.com/australia-news/2026/sep/16/pocock-says-labor
 has_cover: true
 cover_ref: 5499539786530835789
 translation: /news/australia-weighs-letting-ai-train-on-content-unless-creators-opt-out/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/bum-ii-data-tsentrov-stalkivaetsia-s-gorodami-izranennymi-tiazheloi-promyshlenno/
 - /news/luiza-kheig-velikobritaniia-dolzhna-prislushatsia-k-preduprezhdeniiam-ekspertov/

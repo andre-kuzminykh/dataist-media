@@ -7,11 +7,8 @@ published_at: '2026-09-12T10:07:43.581945+00:00'
 cover: /news/ii-ugrozhaet-rabochim-mestam-podderzhka-profsoiuzov-vzletaet/cover.jpg
 author: neuronium_gh
 translation: /news/ii-ugrozhaet-rabochim-mestam-podderzhka-profsoiuzov-vzletaet/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Approval of labor unions in the United States has reached 71%, close to what Gallup measured in May 1965. Only 23% of Americans now want unions to have less influence, the lowest share of the new millennium, down from 26% in 2023 and far below the 42% recorded in 2009, near the century's high. Another 47% want unions to have more influence than they do. That combination puts public opinion roughly where it stood six decades ago. Union coverage has not followed: around 60 years ago close to a third of Americans were covered by a union. In 2025 it was one in ten.

@@ -7,15 +7,10 @@ published_at: '2026-09-06T13:09:44.788839+00:00'
 cover: /news/zhutko-i-neappetitno-appetit-propadaet-kogda-ii-zapolniaet-meniu/cover.jpg
 author: neuronium_gh
 translation: /news/zhutko-i-neappetitno-appetit-propadaet-kogda-ii-zapolniaet-meniu/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- business
 ---
 
 A nurse in Denver photographed a Jamaican barbecue menu on which the meat looked like leather belts with small bugs crawling over them, posted it to her 26,000 followers on X, and collected more than 500 reposts from people who found the pictures as repellent as she did. The restaurant's manager later confirmed the obvious: the images came from ChatGPT, and using it meant not paying the graphic designer the business hires for its permanent location. That exchange — one designer's fee against the chance of disgusting the customer at the moment of ordering — is the trade American restaurants are now making at scale.

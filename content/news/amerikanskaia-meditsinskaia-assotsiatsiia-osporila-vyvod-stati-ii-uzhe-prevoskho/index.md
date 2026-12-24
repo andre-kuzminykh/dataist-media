@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/american-medical-associatio
 has_cover: true
 cover_ref: 2825788001420000047
 translation: /news/ama-chief-disputes-a-jama-paper-saying-ai-already-beats-doctors/
+robots: max-image-preview:large
+topics:
+- society
+- world-models
+- medicine
 related:
 - /news/gemini-spark-ot-google-teper-umeet-upravliat-bibliotekoi-google-photos/
 - /news/openai-sozdaet-robota-gumanoida-sem-altman-schitaet-chto-odnazhdy-takoi-budet-u/

@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/16/iceland-based-treble-raises-18-million
 has_cover: true
 cover_ref: 216287440720166945
 translation: /news/icelands-treble-raises-18m-to-simulate-audio-data-for-voice-ai/
+robots: max-image-preview:large
 related:
 - /news/neuzheli-ii-deistvitelno-mozhet-unichtozhit-chelovechestvo-shest-ekspertov-razbi/
 - /news/snap-vnov-pytaetsia-opravdat-svoi-umnye-ochki-za-2200/

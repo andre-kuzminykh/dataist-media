@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/ronschmelzer/2026/09/21/from-dashboards-to-
 has_cover: true
 cover_ref: 10646954886463480772
 translation: /news/ai-is-changing-what-companies-buy-from-saas-vendors/
+robots: max-image-preview:large
 related:
 - /news/ii-pomogaet-metaosoznannosti-sledit-za-osoznannostiu-i-sderzhivat-bezdumnost/
 - /news/gruzovik-robot-uveriaet-ego-ii-ezdit-po-shosse-bez-predvaritelnogo-obucheniia/

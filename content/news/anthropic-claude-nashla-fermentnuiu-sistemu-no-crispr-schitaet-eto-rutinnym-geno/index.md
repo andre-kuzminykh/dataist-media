@@ -10,6 +10,7 @@ source: https://the-decoder.com/anthropic-says-claude-discovered-a-new-enzyme-sy
 has_cover: true
 cover_ref: 2550786105760205833
 translation: /news/anthropic-s-art-finding-looks-more-like-genomic-search-than-discovery/
+robots: max-image-preview:large
 related:
 - /news/godovoi-temp-vyruchki-lovable-prevysil-600-mln-na-volne-vibe-coding/
 - /news/ssha-zakonoproekt-predlagaet-navsegda-zapretit-sverkhintellekt-i-sozdat-federaln/

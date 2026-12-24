@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/03/abliteration-ai-is-making-a-business-o
 has_cover: true
 cover_ref: 6940227483931518010
 translation: /news/abliteration-ai-turns-stripping-ai-guardrails-into-a-hosted-business/
+robots: max-image-preview:large
+topics:
+- agents
+- evaluation
+- safety
 related:
 - /news/perenos-obucheniia-dlia-genomnogo-prognozirovaniia-v-nedopredstavlennykh-populia/
 - /news/toronto-blue-jays-vysmeiali-za-ii-khalturu-v-reklame-nestle-vydannuiu-za-rabotu/

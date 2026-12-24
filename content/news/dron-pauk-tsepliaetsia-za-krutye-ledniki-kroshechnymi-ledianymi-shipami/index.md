@@ -10,6 +10,8 @@ source: https://spectrum.ieee.org/arctic-iceberg-drones
 has_cover: true
 cover_ref: 9041921204278822053
 translation: /news/ice-dart-perches-on-steep-icebergs-with-claws-and-ice-spikes/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/microsoft-korol-tokenmaksinga-spustil-28-000-na-ii-za-mesiats-raskhody-pora-umer/
 - /news/ot-mozgovykh-voln-k-slovam-brain2qwerty-novyi-put-k-obshcheniiu-bez-operatsii/

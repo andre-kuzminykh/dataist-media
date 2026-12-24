@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/lanceeliot/2026/09/09/employees-are-psychol
 has_cover: true
 cover_ref: 10581445887808624860
 translation: /news/two-experiments-find-ai-job-anxiety-needs-no-actual-job-threat/
+robots: max-image-preview:large
+topics:
+- vision
+- business
+- society
 related:
 - /news/ii-podrugi-dobiraiutsia-do-detei-pora-obsudit-chto-eto-mozhet-znachit-dlia-malch/
 - /news/data-tsentry-britanii-sozdadut-lish-25-rabochikh-mest-iz-prognoza-tekhsektora-an/

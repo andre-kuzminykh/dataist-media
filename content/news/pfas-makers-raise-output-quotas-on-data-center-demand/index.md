@@ -7,13 +7,9 @@ published_at: '2026-09-16T14:07:59.207851+00:00'
 cover: /news/data-tsentry-vyzyvaiut-ogromnyi-rost-sverkhtoksichnykh-khimikatov-zagriazniaiush/cover.jpg
 author: neuronium_gh
 translation: /news/data-tsentry-vyzyvaiut-ogromnyi-rost-sverkhtoksichnykh-khimikatov-zagriazniaiush/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 Nearly all of the world's ten largest producers of PFAS plan to raise their production quotas as data center construction accelerates, according to an investigation by The Guardian. The compounds, formally per- and polyfluoroalkyl substances, sit in the cooling systems, the AI chips, the printed circuit boards, the fire suppression systems and the coating on the thousands of miles of cable that connect a facility's components. They barely degrade in nature and they accumulate in the body. The AI buildout has handed a chemical class that does not break down a customer whose demand curve points up.

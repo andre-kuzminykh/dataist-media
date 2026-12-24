@@ -7,13 +7,9 @@ published_at: '2026-09-14T16:10:05.789857+00:00'
 cover: /news/tramp-schitaet-sebia-edinstvennym-ogranichitelem-ii-respublikantsy-protiv-novykh/cover.jpg
 author: neuronium_gh
 translation: /news/tramp-schitaet-sebia-edinstvennym-ogranichitelem-ii-respublikantsy-protiv-novykh/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Donald Trump has named the only oversight mechanism he thinks artificial intelligence requires: himself. "The only thing AI needs for control and to set up 'guardrails' is a strong and smart president with a high IQ," he wrote on Truth Social, adding that his administration has already stopped AI company executives from doing "bad or potentially bad" things. He offered no example of any abuse or violation the government has actually blocked.

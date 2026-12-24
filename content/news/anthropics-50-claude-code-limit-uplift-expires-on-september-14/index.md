@@ -7,13 +7,9 @@ published_at: '2026-08-30T19:17:03.169219+00:00'
 cover: /news/anthropic-meniaet-limity-claude-code-na-bumage-povyshenie-na-dele-sokrashchenie/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-meniaet-limity-claude-code-na-bumage-povyshenie-na-dele-sokrashchenie/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 Anthropic is reworking how usage limits behave in Claude Code, and the only hard number attached to the announcement is a deadline. The temporary 50% increase to limits holds until September 14. Past that date, the company says it is working on changes meant to give users more control and transparency over how their limits are spent, and to create the sense that they are getting more from Claude. No replacement figure comes with the date.

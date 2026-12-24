@@ -7,17 +7,11 @@ published_at: '2026-08-31T01:10:24.850854+00:00'
 cover: /news/musk-bystree-narastit-vypusk-gazovykh-turbin-no-est-problema-zagriazneniia/cover.jpg
 author: neuronium_gh
 translation: /news/musk-bystree-narastit-vypusk-gazovykh-turbin-no-est-problema-zagriazneniia/
-hub:
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- multimodal
+- society
+- medicine
 ---
 
 Elon Musk confirmed on Saturday that SpaceX is building a plant in Bastrop, Texas, after The Information published an investigation into it. The publication had found job postings that referred explicitly to a foundry for producing turbine blades and vanes. Corey Trinetti, a company-vetting specialist who publishes detailed reviews of AI infrastructure sites in his newsletter, added that SpaceX bought roughly 830 acres of land next to its existing Starlink factory in Bastrop between March and June. Musk's claim is that if SpaceX casts these parts itself, new gas turbines can start running up to 18 months earlier.

@@ -7,13 +7,9 @@ published_at: '2026-09-11T09:07:53.847657+00:00'
 cover: /news/knizhnoe-soglashenie-anthropic-na-15-mlrd-tonet-v-khaose-avtory-i-izdateli-spori/cover.jpg
 author: neuronium_gh
 translation: /news/knizhnoe-soglashenie-anthropic-na-15-mlrd-tonet-v-khaose-avtory-i-izdateli-spori/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 Anthropic's $1.5 billion book settlement has run into a problem that has nothing to do with Anthropic. Authors and publishers are sending the settlement administrator mutually exclusive claims to the same titles, the New York Times reports, because many publishers do not keep accurate records of which rights have reverted to authors — that is the assessment of Mary Rasenberger, head of the Authors Guild. Money a court ordered paid out for books cannot be distributed until the industry can establish who holds the rights to those books, and right now it cannot.

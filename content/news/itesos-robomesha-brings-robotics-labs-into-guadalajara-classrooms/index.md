@@ -9,6 +9,7 @@ score: 0.8
 source: https://spectrum.ieee.org/epics-in-ieee-portable-educational
 author: neuronium
 translation: /news/meksikanskaia-komanda-epics-in-ieee-sozdala-perenosnuiu-obrazovatelnuiu-platform/
+robots: max-image-preview:large
 ---
 
 ## A mobile lab without the lab

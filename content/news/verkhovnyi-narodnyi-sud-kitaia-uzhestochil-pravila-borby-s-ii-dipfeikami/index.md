@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/chinese-supreme-peoples-cou
 has_cover: true
 cover_ref: 812729478199027711
 translation: /news/chinas-top-court-issues-24-articles-on-ai-deepfake-disputes/
+robots: max-image-preview:large
+topics:
+- vision
+- multimodal
+- business
 related:
 - /news/advokata-iz-niu-meksiko-oshtrafovali-za-ii-zapisku-s-vydumannymi-pokazaniiami-po/
 - /news/oriol-vinials-eks-glava-deepmind-ii-uluchshit-sebia-no-vzryva-intellekta-ne-bude/

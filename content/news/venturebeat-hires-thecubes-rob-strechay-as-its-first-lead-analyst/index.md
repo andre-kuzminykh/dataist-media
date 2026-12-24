@@ -7,17 +7,11 @@ published_at: '2026-09-04T21:06:17.390476+00:00'
 cover: /news/venturebeat-naznachil-roba-strecheia-pervym-vedushchim-analitikom-i-narastit-iss/cover.jpg
 author: neuronium_gh
 translation: /news/venturebeat-naznachil-roba-strecheia-pervym-vedushchim-analitikom-i-narastit-iss/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- business
+- data
 ---
 
 VentureBeat has named Rob Strechay, until now managing director and chief analyst at theCUBE Research, as its first lead analyst and a founding member of VentureBeat Research. The publication is building the hire around an audience it says it already has — the directors, vice presidents, CIOs and CTOs who evaluate, buy and deploy enterprise AI — and around a claim that news coverage alone no longer answers the questions those people bring to work. Strechay starts with four beats: cloud infrastructure, modern data infrastructure, platform engineering with DevOps orchestration and observability, and the intersection of AI and enterprise security.

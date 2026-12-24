@@ -15,7 +15,7 @@ Manufacturers are moving beyond isolated robotics and AI projects toward systems
 
 ## From inspection tools to production systems
 
-P&G; first developed its deep-learning inspection system in-house and deployed it more than 150 times. It then partnered with Siemens to expand the system and scale its use across the company’s global manufacturing network.
+P&G first developed its deep-learning inspection system in-house and deployed it more than 150 times. It then partnered with Siemens to expand the system and scale its use across the company’s global manufacturing network.
 
 The jointly developed Visual Inspection Cockpit analyzes live camera images of products moving along production lines. It detects defects on flexible materials, textured surfaces and complex packaging—objects that can challenge conventional machine-vision systems. Processing happens on computing equipment near the machines, allowing the system to trigger an alert or remove defective products without stopping production.
 

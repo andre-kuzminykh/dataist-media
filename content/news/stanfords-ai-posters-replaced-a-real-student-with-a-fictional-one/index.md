@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/stanford-ai-fake-black-student
 author: neuronium
 translation: /news/stanford-university-ulichili-v-plakatakh-s-sozdannoi-ii-falshivoi-temnokozhei-st/
+robots: max-image-preview:large
 ---
 
 ## What the poster changed

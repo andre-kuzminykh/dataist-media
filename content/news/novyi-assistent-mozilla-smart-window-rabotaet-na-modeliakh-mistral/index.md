@@ -10,6 +10,8 @@ source: https://the-decoder.com/mozillas-new-smart-window-assistant-runs-on-mist
 has_cover: true
 cover_ref: 12008052579870467397
 translation: /news/mozilla-puts-mistrals-models-behind-its-smart-window-assistant/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/ii-i-pravda-vykashivaet-vakansii-dlia-nachinaiushchikh-spetsialistov-pokazyvaiut/
 - /news/data-tsentry-vyzyvaiut-ogromnyi-rost-sverkhtoksichnykh-khimikatov-zagriazniaiush/

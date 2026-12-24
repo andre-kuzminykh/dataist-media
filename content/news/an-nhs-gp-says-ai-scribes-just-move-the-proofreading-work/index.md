@@ -7,15 +7,10 @@ published_at: '2026-09-07T17:09:37.870633+00:00'
 cover: /news/ii-rasshifrovki-vovse-ne-ekonomiat-vracham-vremia/cover.jpg
 author: neuronium_gh
 translation: /news/ii-rasshifrovki-vovse-ne-ekonomiat-vracham-vremia/
-hub:
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- multimodal
+- medicine
 ---
 
 Two letters published in response to an NHS watchdog's warning about AI medical scribes go after the one claim the technology is sold on: that it saves clinicians time. Mary Gibbs, a GP working out-of-hours shifts in Manchester, argues that AI-generated consultation records are long, repetitive and sometimes self-contradictory, and that the checking they force on the doctor who produces them and the doctor who later reads them adds up to more work, not less. The report she was answering, published on 31 August, said AI secretaries used by doctors were recording medication names and diagnoses wrongly.

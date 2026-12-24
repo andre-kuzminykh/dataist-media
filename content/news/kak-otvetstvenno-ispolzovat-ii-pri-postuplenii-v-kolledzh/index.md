@@ -10,6 +10,8 @@ source: https://www.forbes.com/sites/lizdoestone/article/how-to-use-ai-in-your-c
 has_cover: true
 cover_ref: 12162055022825082271
 translation: /news/yale-can-rescind-an-offer-but-ai-detection-still-doesnt-work/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/stoit-li-ispolzovat-ii-dlia-esse-pri-postuplenii-v-kolledzh-vot-chto-govoriat-ek/
 - /news/openai-ukrala-matematicheskoe-dokazatelstvo-stoimostiu-1-mln-chetyre-voprosa-kaz/

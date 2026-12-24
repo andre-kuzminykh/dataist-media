@@ -9,6 +9,7 @@ score: 0.85
 source: https://spectrum.ieee.org/sustainability-robotics-barbara-mazzolai
 author: neuronium
 translation: /news/barbara-matstsolai-khochet-sozdat-novoe-napravlenie-v-robototekhnike/
+robots: max-image-preview:large
 ---
 
 ```figure

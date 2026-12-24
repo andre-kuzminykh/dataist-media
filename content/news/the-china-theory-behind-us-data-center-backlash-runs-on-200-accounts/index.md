@@ -7,13 +7,9 @@ published_at: '2026-09-06T10:08:51.795507+00:00'
 cover: /news/pochemu-kitai-strashilka-s-kotoroi-poklonniki-data-tsentrov-nikak-ne-rasstanutsi/cover.jpg
 author: neuronium_gh
 translation: /news/pochemu-kitai-strashilka-s-kotoroi-poklonniki-data-tsentrov-nikak-ne-rasstanutsi/
-hub:
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- data
 ---
 
 Two hundred accounts are carrying the weight of the argument that China turned Americans against data centers. X said in late August it had found them, linked to China, helping to spread anti-data-center talking points. X also found 200,000 accounts in the same botnet, which makes the data center portion a tenth of one percent of it. Over the same period, the share of Americans who say they would oppose a data center in their neighborhood went from 42% to 75%.

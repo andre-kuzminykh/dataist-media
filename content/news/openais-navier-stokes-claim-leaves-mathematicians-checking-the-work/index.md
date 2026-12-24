@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/commentisfree/2026/sep/20/the-guardian-view-on-ai-v-mathematicians-humans-are-still-vital-to-the-field-but-tech-firms-refuse-to-see-that
 author: neuronium
 translation: /news/the-guardian-liudi-po-prezhnemu-neobkhodimy-matematike-no-tekhnokompanii-etogo-n/
+robots: max-image-preview:large
 ---
 
 ## What OpenAI claimed

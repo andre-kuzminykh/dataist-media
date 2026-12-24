@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/technology/2026/sep/23/andy-burnham-national-centre-russian-disinformation-deepfakes
 author: neuronium
 translation: /news/bernem-novoe-britanskoe-vedomstvo-dast-otpor-informatsionnoi-voine-rossii-i-drug/
+robots: max-image-preview:large
 ---
 
 ```figure

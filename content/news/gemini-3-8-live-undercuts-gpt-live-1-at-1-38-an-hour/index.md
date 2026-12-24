@@ -6,17 +6,11 @@ published_at: '2026-09-15T19:09:35.607723+00:00'
 cover: /news/google-zapuskaet-gemini-3-8-live-vyzov-gpt-live-1-ot-openai-za-doliu-tseny/cover.jpg
 author: neuronium_gh
 translation: /news/google-zapuskaet-gemini-3-8-live-vyzov-gpt-live-1-ot-openai-za-doliu-tseny/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- evaluation
 ---
 
 Google DeepMind has launched Gemini 3.8 Live, a model it positions as the foundation for voice AI agents, priced at $0.005 per minute of audio input and $0.018 per minute of audio output. That works out to roughly $1.38 for an hour of voice conversation, against at least $3.00 an hour for OpenAI's GPT-Live-1. Example applications are published on GitHub.

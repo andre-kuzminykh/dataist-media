@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/data-center-backlash-rattle
 has_cover: true
 cover_ref: 15770074064071990685
 translation: /news/altman-acknowledges-the-data-center-backlash-as-openai-keeps-building/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
+- society
 related:
 - /news/timesfm-3-bazovaia-model-dlia-mnogomernogo-prognozirovaniia-bez-doobucheniia/
 - /news/tramp-protivniki-data-tsentrov-khotiat-ostatsia-otstalymi-i-bednymi/

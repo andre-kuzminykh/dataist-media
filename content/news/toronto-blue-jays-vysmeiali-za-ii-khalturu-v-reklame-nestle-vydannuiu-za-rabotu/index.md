@@ -10,6 +10,9 @@ source: https://futurism.com/future-society/toronto-blue-jays-roasted-posting-ai
 has_cover: true
 cover_ref: 12783940544579081262
 translation: /news/blue-jays-keep-insisting-a-human-drew-their-nestea-cartoon/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/sotni-chelovek-u-kholiruda-potrebovali-priostanovit-bum-data-tsentrov-v-shotland/
 - /news/openai-otkazalas-ot-klienta-na-milliard-dollarov-chtoby-ne-sviazyvatsia-s-ilonom/

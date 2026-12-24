@@ -10,6 +10,9 @@ source: https://www.theguardian.com/us-news/2026/sep/14/greg-abbott-texas-datace
 has_cover: true
 cover_ref: 3687191695438924105
 translation: /news/texas-ties-data-center-grid-access-to-water-disclosure/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/glava-nvidia-dzhensen-khuang-trampu-my-ne-dadim-razvitiiu-ii-zatormozit/
 - /news/microsoft-predlagaet-ogranichit-svoi-ii-kodeksom-povedeniia-na-fone-sporov-o-bez/

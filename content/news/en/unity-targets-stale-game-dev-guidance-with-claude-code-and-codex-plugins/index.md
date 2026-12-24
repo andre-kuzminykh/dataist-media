@@ -8,6 +8,7 @@ category: ai
 score: 0.8
 source: https://the-decoder.com/unity-launches-official-plugins-for-claude-code-and-openai-codex-to-stop-ai-agents-from-using-outdated-tutorials/
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 Unity Technologies has released plugins for Anthropic’s Claude Code and OpenAI’s Codex, giving programming agents Unity-specific guidance rather than leaving them to rely on forum posts and tutorials. The Codex version contains 31 skills covering major engine workflows, while both plugins support Unity 6 and later. The practical target is a familiar failure mode: code copied from material for older engine versions may compile yet behave incorrectly.

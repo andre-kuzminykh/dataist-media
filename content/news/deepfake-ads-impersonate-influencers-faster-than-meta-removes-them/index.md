@@ -7,17 +7,11 @@ published_at: '2026-09-12T12:09:21.485490+00:00'
 cover: /news/dipfeiki-podryvaiut-doverie-k-infliuenseram-odna-falshivaia-reklama-za-drugoi/cover.jpg
 author: neuronium_gh
 translation: /news/dipfeiki-podryvaiut-doverie-k-infliuenseram-odna-falshivaia-reklama-za-drugoi/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- society
+- medicine
 ---
 
 An AI-generated likeness of the influencer Schumann has been used to sell cosmetics for Meroda Cosmetics and blood testing for a company called Superpower, in campaigns she never agreed to. The first one, for a brand called Gala, was built from a selfie she had posted to Instagram years earlier; her own followers spotted it and started asking about the partnership, because the endorsement did not fit her personal brand. Surfshark's research team estimates that consumers worldwide could lose as much as $3.7 billion to deepfake fraud in 2026, about half of it through impersonation on social platforms. For creators the exposure is a different kind of problem: the forged asset is the only thing they sell.

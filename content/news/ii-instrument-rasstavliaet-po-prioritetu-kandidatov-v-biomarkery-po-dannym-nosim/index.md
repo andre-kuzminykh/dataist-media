@@ -10,6 +10,11 @@ source: https://research.google/blog/an-ai-tool-for-prioritizing-candidate-bioma
 has_cover: true
 cover_ref: 14040634036865123034
 translation: /news/googles-biomarker-agent-flags-41-mental-health-candidates/
+robots: max-image-preview:large
+topics:
+- agents
+- science
+- medicine
 related:
 - /news/ne-podpustit-kitai-k-oblachnoi-banke-s-pechenem/
 - /news/glucofm-bazovaia-model-dlia-nepreryvnogo-monitoringa-gliukozy/

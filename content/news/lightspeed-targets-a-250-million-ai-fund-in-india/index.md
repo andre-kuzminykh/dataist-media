@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/24/lightspeed-targets-250m-for-new-india-fund-focusing-on-early-stage-ai/
 author: neuronium
 translation: /news/lightspeed-planiruet-privlech-250-mln-v-novyi-fond-rannikh-ii-investitsii-v-indi/
+robots: max-image-preview:large
 ---
 
 ## What Lightspeed is raising

@@ -10,6 +10,7 @@ source: https://www.theguardian.com/business/2026/sep/22/nick-clegg-30m-windfall
 has_cover: true
 cover_ref: 2533012045992500025
 translation: /news/nick-cleggs-nscale-stake-could-reach-40-million-at-ipo/
+robots: max-image-preview:large
 related:
 - /news/snorkel-ai-utroila-otsenku-do-35-mlrd-na-fone-buma-sprosa-na-dannye-dlia-obuchen/
 - /news/c2c-zameniaet-tekstovuiu-peredachu-dannykh-mezhdu-ii-modeliami/

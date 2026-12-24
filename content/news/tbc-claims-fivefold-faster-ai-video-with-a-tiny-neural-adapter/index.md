@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/a-tiny-software-layer-from-lab-grown-neurons-promises-faster-cheaper-ai-video/
 author: neuronium
 translation: /news/kroshechnyi-sloi-po-na-osnove-laboratornykh-neironov-obeshchaet-uskorit-i-udeshe/
+robots: max-image-preview:large
 ---
 
 ## What TBC actually ships

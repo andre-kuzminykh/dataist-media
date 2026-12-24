@@ -9,6 +9,11 @@ source: https://techcrunch.com/2026/08/26/ex-meta-scientists-want-to-bring-visua
 has_cover: true
 cover_ref: 2975070179698444377
 translation: /news/perceptrons-isaac-0-5-is-open-its-video-sources-are-not/
+robots: max-image-preview:large
+topics:
+- reasoning
+- vision
+- safety
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

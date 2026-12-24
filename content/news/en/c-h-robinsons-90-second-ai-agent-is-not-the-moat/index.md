@@ -8,6 +8,7 @@ category: ai
 score: 0.9
 source: https://www.forbes.com/sites/johnsviokla/2026/09/19/ai-can-cut-your-costs-and-still-leave-you-behind/?ss=ai
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 C.H. Robinson says its AI agent can turn emailed freight requests into truckload orders in about 90 seconds, processing 5,500 orders a day and saving 600 hours of labor daily. The figures are the company’s own estimates, but the strategic point is broader: cheaper execution is not the same as a stronger business. If rivals use similar models to cut comparable costs, the advantage will go to the company that uses the savings to learn faster, test more ideas and change how it serves customers.

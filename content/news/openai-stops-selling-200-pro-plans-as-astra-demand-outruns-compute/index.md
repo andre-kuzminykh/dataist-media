@@ -7,17 +7,11 @@ published_at: '2026-09-10T21:11:40.437479+00:00'
 cover: /news/openai-priostanovila-novye-podpiski-pro-iz-za-sprosa-na-astra/cover.jpg
 author: neuronium_gh
 translation: /news/openai-priostanovila-novye-podpiski-pro-iz-za-sprosa-na-astra/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- reasoning
+- efficiency
 ---
 
 OpenAI has stopped selling new ChatGPT Pro subscriptions, its $200-a-month top tier, because demand for the Astra model is outrunning the compute behind it. Thibault Sottiaux, the OpenAI product lead who oversees Codex and ChatGPT, announced the pause on X, saying Pro puts the heaviest load on the company's systems and that registration had to be switched off temporarily. The API, Go and Plus are all still selling. A little over two weeks after shipping the model it called the beginning of the AGI era, OpenAI is refusing money from the customers who pay it the most.

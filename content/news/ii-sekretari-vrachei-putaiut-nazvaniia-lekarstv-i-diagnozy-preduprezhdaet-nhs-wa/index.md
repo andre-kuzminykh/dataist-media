@@ -10,6 +10,10 @@ source: https://www.theguardian.com/society/2026/aug/31/doctors-ai-scribes-get-n
 has_cover: true
 cover_ref: 9424305398328731953
 translation: /news/nhs-watchdog-finds-ai-scribes-misrecording-drugs-and-diagnoses/
+robots: max-image-preview:large
+topics:
+- safety
+- medicine
 related:
 - /news/kak-doobuchat-modeli-avtonomnogo-vozhdeniia-v-zamknutom-konture-s-nvidia-alpamay/
 - /news/kakie-navyki-raboty-s-ii-rabotodateli-deistvitelno-ishchut-v-2026-godu/

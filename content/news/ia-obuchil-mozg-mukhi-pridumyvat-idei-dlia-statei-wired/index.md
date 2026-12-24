@@ -10,6 +10,8 @@ source: https://www.wired.com/story/i-trained-a-fly-on-wired-story-ideas/
 has_cover: true
 cover_ref: 14080301995373784184
 translation: /news/a-fruit-fly-connectome-is-now-pitching-wired-story-ideas/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/fon-der-liaien-ii-agenty-vyrvavshiesia-iz-sredy-lish-predvestie-griadushchego/
 - /news/88-chasovoe-matematicheskoe-dokazatelstvo-openai-kuda-ukhodit-ekonomiia-biznesa/

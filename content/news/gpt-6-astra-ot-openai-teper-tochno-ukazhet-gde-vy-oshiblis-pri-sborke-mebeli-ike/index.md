@@ -10,6 +10,7 @@ source: https://the-decoder.com/openais-gpt-6-astra-can-now-tell-you-exactly-whe
 has_cover: true
 cover_ref: 3661645067024125132
 translation: /news/gpt-6-astra-scores-80-on-ikea-assembly-error-benchmark/
+robots: max-image-preview:large
 related:
 - /news/provosta-dartmuta-poimali-na-ispolzovanii-ii-dlia-statei-v-gazetakh-i-nauchnykh/
 - /news/odnogo-pisma-na-obshchedostupnyi-adres-nedostatochno-chtoby-zashchitit-avstralii/

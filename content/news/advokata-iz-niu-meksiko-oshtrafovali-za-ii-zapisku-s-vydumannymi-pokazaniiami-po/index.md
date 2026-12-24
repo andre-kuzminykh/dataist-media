@@ -10,6 +10,8 @@ source: https://www.theguardian.com/technology/2026/sep/11/new-mexico-lawyer-ai-
 has_cover: true
 cover_ref: 11501799920157234129
 translation: /news/new-mexico-lawyer-sanctioned-over-chatgpt-invented-testimony/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/oriol-vinials-eks-glava-deepmind-ii-uluchshit-sebia-no-vzryva-intellekta-ne-bude/
 - /news/nscale-dobavila-eks-rukovoditelnitsu-openai-fidzhi-simo-v-sovet-pered-vozmozhnym/

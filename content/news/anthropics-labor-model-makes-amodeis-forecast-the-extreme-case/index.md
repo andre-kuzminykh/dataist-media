@@ -7,13 +7,9 @@ published_at: '2026-09-09T20:08:01.967181+00:00'
 cover: /news/anthropic-sozdala-model-mrachnye-prognozy-ee-ceo-o-zaniatosti-lish-krainii-stsen/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-sozdala-model-mrachnye-prognozy-ee-ceo-o-zaniatosti-lish-krainii-stsen/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Anthropic has built a model of how AI reshapes the US labor market between 2026 and 2030, and the most revealing thing in it is where the company's own chief executive lands. In May 2025, Dario Amodei warned that up to half of all entry-level office jobs could disappear by 2030 and that unemployment could rise to 10–20%. Anthropic's model runs three scenarios — modest, moderate and extreme. Amodei's numbers sit in the extreme one.

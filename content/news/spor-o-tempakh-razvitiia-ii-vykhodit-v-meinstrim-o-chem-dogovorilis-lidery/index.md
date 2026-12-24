@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.forbes.com/sites/rahuldogra/2026/09/18/the-ai-pacing-debate-goes-mainstream-after-amodei-altman-and-musk-all-agree-to-slow-down/?ss=ai
 has_cover: true
 cover_ref: 8510776981949923907
+robots: max-image-preview:large
 related:
 - /news/kompanii-sozdaiushchie-modeli-mira-khraniat-nemalo-sekretov/
 - /news/muse-ot-meta-vyshel-na-mac-ii-mozhet-deistvovat-na-kompiutere/

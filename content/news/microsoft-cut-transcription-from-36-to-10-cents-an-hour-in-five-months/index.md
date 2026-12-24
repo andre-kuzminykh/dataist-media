@@ -7,15 +7,10 @@ published_at: '2026-09-05T01:11:28.721695+00:00'
 cover: /news/mai-transcribe-2-ot-microsoft-obkhodit-openai-google-i-elevenlabs-po-tsene-i-sko/cover.jpg
 author: neuronium_gh
 translation: /news/mai-transcribe-2-ot-microsoft-obkhodit-openai-google-i-elevenlabs-po-tsene-i-sko/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- multimodal
 ---
 
 Microsoft has released MAI-Transcribe-2, a speech-to-text model covering 60 languages at $0.10 per hour of audio. Five months ago the first model in the same line cost $0.36 and handled 25 languages. It is the third model in the line since the first shipped on April 2, and Microsoft claims first place on the FLEURS multilingual benchmark with a 5.2% word error rate, second place on the independent Artificial Analysis leaderboard, and inference ten times faster than OpenAI's GPT-Transcribe. The model is live in Microsoft Foundry, the company's model marketplace for developers, and in MAI Playground, its testing environment. The price is the announcement. The benchmarks are the argument for why Microsoft can charge it.

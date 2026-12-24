@@ -7,13 +7,9 @@ published_at: '2026-08-31T16:09:39.507150+00:00'
 cover: /news/sverkhchelovecheskii-ii-instrument-vyiavliaet-bolezni-serdtsa-menee-chem-za-2-se/cover.jpg
 author: neuronium_gh
 translation: /news/sverkhchelovecheskii-ii-instrument-vyiavliaet-bolezni-serdtsa-menee-chem-za-2-se/
-hub:
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- medicine
 ---
 
 A model that reads ordinary ECGs identified up to 81% of patients with heart failure and up to 90% of patients with valve disease in a 67,000-patient trial in the United States, returning a result in under two seconds. The work was funded by the British Heart Foundation, with the analysis led at Imperial College London, and was presented to thousands of delegates at the annual congress of the European Society of Cardiology in Munich, the largest cardiology conference in the world. The model does not diagnose anything. What it changes is the order of the queue.

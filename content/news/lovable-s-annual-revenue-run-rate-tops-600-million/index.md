@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/
 author: neuronium
 translation: /news/godovoi-temp-vyruchki-lovable-prevysil-600-mln-na-volne-vibe-coding/
+robots: max-image-preview:large
 ---
 
 ## From code to operating products

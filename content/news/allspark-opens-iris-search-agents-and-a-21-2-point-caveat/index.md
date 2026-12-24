@@ -7,17 +7,11 @@ published_at: '2026-09-13T13:09:25.416953+00:00'
 cover: /news/iris-mini-i-iris-pro-silneishie-poiskovye-agenty-s-otkrytymi-vesami-v-svoem-klas/cover.jpg
 author: neuronium_gh
 translation: /news/iris-mini-i-iris-pro-silneishie-poiskovye-agenty-s-otkrytymi-vesami-v-svoem-klas/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- memory
+- science
 ---
 
 AllSpark has published two open-weight search agents, Iris-mini at 35 billion parameters and Iris-pro at 397 billion, and alongside the scores an argument that search-agent benchmarks measure software as much as they measure models. The team ran every evaluation twice, once with context management and once without. On BrowseComp the gap reaches 21.2 points for the smaller model. That is wider than the margin separating most of the systems these numbers are used to rank against each other.

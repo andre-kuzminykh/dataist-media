@@ -7,11 +7,8 @@ published_at: '2026-09-04T10:10:58.949428+00:00'
 cover: /news/ii-na-rynke-truda-sozdaet-beskonechnyi-tsikl-bezyskhodnosti/cover.jpg
 author: neuronium_gh
 translation: /news/ii-na-rynke-truda-sozdaet-beskonechnyi-tsikl-bezyskhodnosti/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Daniel Chait, chief executive of Greenhouse, which builds applicant tracking systems, has a name for what AI has done to hiring: an "AI hopelessness loop." Both sides have a problem, each tries to solve it with AI, and the attempt makes the situation worse. Candidates believe machines are screening them, so they use machines to write their applications. Employers drowning in hundreds of near-identical submissions run those submissions through AI scoring to tell them apart. The sharpest evidence that the machinery is not working comes from a company that tested its own: at Doist, when closed roles were fed back through automated screening, the people the company had actually hired did not make the shortlist.

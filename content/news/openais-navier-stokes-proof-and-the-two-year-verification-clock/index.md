@@ -7,17 +7,11 @@ published_at: '2026-09-16T18:18:15.650202+00:00'
 cover: /news/88-chasovoe-matematicheskoe-dokazatelstvo-openai-kuda-ukhodit-ekonomiia-biznesa/cover.jpg
 author: neuronium_gh
 translation: /news/88-chasovoe-matematicheskoe-dokazatelstvo-openai-kuda-ukhodit-ekonomiia-biznesa/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- efficiency
 ---
 
 On 8 September OpenAI said 10,000 of its agents, running for 88 hours, produced a 166-page proof for the Navier-Stokes equations, a problem open since 1934 and one of the seven Millennium Prize Problems. The Clay Mathematics Institute, which set those problems in 2000, now says the problem appears to be solved while formal verification continues, and has marked it "active" on its site: no longer unsolved, not yet solved. The institute describes its own process as "deliberately unhurried." The distance between 88 hours of generation and a verification schedule measured in years is the part of this story that reaches companies that have never touched a partial differential equation.

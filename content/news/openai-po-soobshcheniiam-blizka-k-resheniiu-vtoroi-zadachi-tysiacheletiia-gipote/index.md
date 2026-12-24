@@ -10,6 +10,7 @@ source: https://the-decoder.com/openai-reportedly-closes-in-on-solving-the-hodge
 has_cover: true
 cover_ref: 7598473187731848536
 translation: /news/openai-is-reportedly-close-to-a-proof-of-the-hodge-conjecture/
+robots: max-image-preview:large
 related:
 - /news/base-labs-obedinilas-s-hugging-face-i-goodfire-radi-bezopasnosti-ii-s-otkrytymi/
 - /news/the-spin-robotam-eshche-daleko-do-idealnoi-dusry-no-ii-uzhe-meniaet-kriket/

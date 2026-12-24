@@ -7,17 +7,11 @@ published_at: '2026-09-10T22:09:26.823741+00:00'
 cover: /news/issledovateli-anthropic-preduprezhdaiut-ob-opasnostiakh-ii-mask-nazyvaet-strakhi/cover.jpg
 author: neuronium_gh
 translation: /news/issledovateli-anthropic-preduprezhdaiut-ob-opasnostiakh-ii-mask-nazyvaet-strakhi/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- science
+- society
 ---
 
 Four Anthropic researchers publicly endorsed a departing colleague's warning that the models their employer is building could end humanity within a decade. Jacob Coxon, who left Anthropic on Wednesday after earlier working at OpenAI, wrote in a post that went viral that neither company develops models responsibly and that both are "playing with our lives." Evan Hubinger, who describes himself as head of aligning models with human goals at Anthropic, put the probability of that outcome at more than 10% over the next ten years. Elon Musk's response was that the whole episode is staged.

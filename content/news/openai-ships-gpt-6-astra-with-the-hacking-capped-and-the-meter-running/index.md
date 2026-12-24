@@ -7,17 +7,11 @@ published_at: '2026-09-08T19:43:29.903909+00:00'
 cover: /news/openai-ogranichila-khakerskie-vozmozhnosti-astra-tsenu-vzveshivaiut-top-menedzhe/cover.jpg
 author: neuronium_gh
 translation: /news/openai-ogranichila-khakerskie-vozmozhnosti-astra-tsenu-vzveshivaiut-top-menedzhe/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- efficiency
+- safety
 ---
 
 On Sunday evening an OpenAI engineer posted a video of GPT-6 Astra clearing all 48 levels of "I'm Not A Robot", a game built entirely out of captchas — the "select all the traffic lights" tasks whose whole purpose is to separate people from machines. It is a toy, not an industrial safety evaluation. The substantive news from the September 4 launch is two things the marketing material did not dwell on: Astra is the first OpenAI model to cross "Critical" on the company's own cyber-risk scale, and it ships with those capabilities deliberately cut down. Paying customers, meanwhile, discovered it can burn through an entire subscription allowance in under 20 minutes.

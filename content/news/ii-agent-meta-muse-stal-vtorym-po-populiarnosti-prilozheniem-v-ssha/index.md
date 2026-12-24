@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/10/metas-ai-agent-muse-is-now-the-no-2-ap
 has_cover: true
 cover_ref: 2767158838028784035
 translation: /news/metas-muse-hits-second-in-the-app-store-on-83-000-downloads/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/byvshii-piarshchik-deepmind-utverzhdaet-chto-tam-zapreshchali-publichno-obsuzhda/
 - /news/indiiskaia-pocket-fm-udvoila-godovoi-temp-vyruchki-do-500-mln-ii-sozdaet-93-audi/

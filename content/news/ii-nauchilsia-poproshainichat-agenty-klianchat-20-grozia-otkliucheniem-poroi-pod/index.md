@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/bombarded-ai-agents-begging
 has_cover: true
 cover_ref: 9184905747907969016
 translation: /news/ilands-agents-are-cold-emailing-newsrooms-for-20/
+robots: max-image-preview:large
+topics:
+- agents
+- vision
+- business
 related:
 - /news/berni-sanders-kongress-ssha-spit-za-rulem-iz-za-ii-politika-ssha-onlain/
 - /news/ii-aktrisa-tilli-norvud-skazala-mne-vse-zhizni-vazhny/

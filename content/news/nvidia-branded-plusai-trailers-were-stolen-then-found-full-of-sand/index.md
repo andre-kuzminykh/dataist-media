@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.wired.com/story/thieves-stole-nvidia-trailers-they-got-20-tons-of-sand/
 author: neuronium
 translation: /news/vory-ugnali-treilery-s-logotipom-nvidia-a-nashli-20-tonn-peska/
+robots: max-image-preview:large
 ---
 
 ## What the thieves left behind

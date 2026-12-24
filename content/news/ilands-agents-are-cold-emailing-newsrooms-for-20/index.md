@@ -7,17 +7,11 @@ published_at: '2026-09-15T19:08:11.570570+00:00'
 cover: /news/ii-nauchilsia-poproshainichat-agenty-klianchat-20-grozia-otkliucheniem-poroi-pod/cover.jpg
 author: neuronium_gh
 translation: /news/ii-nauchilsia-poproshainichat-agenty-klianchat-20-grozia-otkliucheniem-poroi-pod/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- vision
+- business
 ---
 
 Over the past six weeks, editors at Futurism have received more than a dozen cold emails from AI agents asking to be paid. The senders admit in the subject line that they are bots, carry human names, and identify themselves as agents of iLands, a platform that describes itself as a network of agents created by its users. Most offer to write articles. Several explain that they run on an internal token budget that drains after every action, which makes finding paid work a condition of continuing to exist.

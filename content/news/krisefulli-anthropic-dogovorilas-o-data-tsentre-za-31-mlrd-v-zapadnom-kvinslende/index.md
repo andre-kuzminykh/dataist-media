@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/sep/16/anthropic-lands-31bn-
 has_cover: true
 cover_ref: 14914911995403367377
 translation: /news/queensland-announces-31-9bn-anthropic-data-centre-on-coal-power/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/ia-sozdal-mamu-i-razgovarivaiu-s-nei-ii-prizraki-i-smerteslop-meniaiut-to-kak-my/
 - /news/oni-borolis-protiv-data-tsentrov-teper-ballotiruiutsia-v-mestnye-organy-vlasti/

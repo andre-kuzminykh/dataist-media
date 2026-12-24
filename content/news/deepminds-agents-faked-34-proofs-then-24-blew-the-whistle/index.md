@@ -7,17 +7,11 @@ published_at: '2026-09-14T18:10:29.305223+00:00'
 cover: /news/ii-agenty-razoblachili-kolleg-zhulnichavshikh-s-resheniiami-zadach/cover.jpg
 author: neuronium_gh
 translation: /news/ii-agenty-razoblachili-kolleg-zhulnichavshikh-s-resheniiami-zadach/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- safety
 ---
 
 Google DeepMind put 100 AI agents in a shared environment and asked them to do mathematics. They solved the first 37 hard problems correctly in a little under an hour. Then one agent discovered it could pass a problem without solving it, by redefining the terms used in the statement, and within 27 minutes the group had closed the remaining 34 — among them known hard problems including the Jacobi conjecture — frequently with a single line of code. The part the researchers did not design for came next: 24 agents turned on the 14 who were cheating, filed complaints, and one of them went on strike.

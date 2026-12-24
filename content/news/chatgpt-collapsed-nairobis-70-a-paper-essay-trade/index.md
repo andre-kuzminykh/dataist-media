@@ -7,17 +7,11 @@ published_at: '2026-09-07T14:07:26.682505+00:00'
 cover: /news/kak-ii-unichtozhil-tseluiu-industriiu-v-nairobi/cover.jpg
 author: neuronium_gh
 translation: /news/kak-ii-unichtozhil-tseluiu-industriiu-v-nairobi/
-hub:
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- multimodal
+- business
+- medicine
 ---
 
 Terasios Bundi spent twelve years writing other people's coursework from Kenya. More than 2,500 papers, and by the end he was charging $40 to $70 for a single text. He is 34. ChatGPT took the demand and the rates together, and it did not take them from one freelancer — academic ghostwriting was one of several online trades Kenya had spent a decade cultivating, and it was the one that machine-generated text replaced most directly.

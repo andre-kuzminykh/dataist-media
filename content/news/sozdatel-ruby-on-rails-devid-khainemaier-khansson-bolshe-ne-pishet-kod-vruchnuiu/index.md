@@ -10,6 +10,7 @@ source: https://the-decoder.com/ruby-on-rails-creator-dhh-says-hes-done-writing-
 has_cover: true
 cover_ref: 7607858550426474343
 translation: /news/david-heinemeier-hansson-stops-coding-by-hand/
+robots: max-image-preview:large
 related:
 - /news/vse-znaiut-bez-dvizheniia-stradaet-telo-a-chto-zavisimost-ot-ii-delaet-s-mozgom/
 - /news/belyi-dom-trebuet-novye-modeli-openai-i-anthropic-snachala-ssha-potom-britantsam/

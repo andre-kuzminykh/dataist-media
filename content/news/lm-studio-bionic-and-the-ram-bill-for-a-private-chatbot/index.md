@@ -7,13 +7,9 @@ published_at: '2026-08-30T20:19:21.687163+00:00'
 cover: /news/kak-zapustit-chat-bota-na-sobstvennom-kompiutere/cover.jpg
 author: neuronium_gh
 translation: /news/kak-zapustit-chat-bota-na-sobstvennom-kompiutere/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
 ---
 
 A language model you run yourself is two things on your own disk: a program to load the file, and the file. Nothing you type goes to a cloud where another company could inspect or analyse it, the model answers with the internet disconnected, and there is no subscription to pay and no request limit to watch. On Windows and macOS the shortest route for a beginner is LM Studio Bionic, which is free. The part that decides whether any of this works is memory.

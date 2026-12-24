@@ -7,6 +7,7 @@ published_at: '2026-09-17T05:11:01.709499+00:00'
 cover: /news/islandskaia-treble-privlekla-18-mln-na-razvitie-platformy-simuliatsii-golosa/cover.jpg
 author: neuronium_gh_meta
 translation: /news/islandskaia-treble-privlekla-18-mln-na-razvitie-platformy-simuliatsii-golosa/
+robots: max-image-preview:large
 ---
 
 Treble, an Icelandic startup that simulates how sound behaves in physical space, has raised $18 million in a round led by Paladin Capital Group. That takes total funding past $40 million for a company founded in 2020 by two acoustic engineers, Finnur Pind and Jesper Pedersen, which sells synthetic audio data and virtual device testing to the labs building voice models and to the hardware makers building the things that listen. Amazon and Logitech are among its customers. Existing investors KOMPAS VC, Frumtak Ventures, EIC and Omega ehf also took part.

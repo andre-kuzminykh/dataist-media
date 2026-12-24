@@ -7,17 +7,11 @@ published_at: '2026-08-31T04:38:08.613719+00:00'
 cover: /news/sem-altman-i-meta-priznali-problemu-ii-fdes-ee-reshaiut/cover.jpg
 author: neuronium_gh
 translation: /news/sem-altman-i-meta-priznali-problemu-ii-fdes-ee-reshaiut/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- business
 ---
 
 Sam Altman said AI adoption has gone slower than he expected. There has been no "iPhone moment", in his words — no shift from treating the technology as one more tool to rebuilding the work around it — and he put the blame on economic inertia: people resist change. The next day it emerged that Meta had quietly abandoned a plan to reorganise its workforce around AI agents. The internal project, OT, short for office-work transformation, would have cut some teams by 60% and replaced them with small groups supervising AI systems. Mark Zuckerberg stopped it.

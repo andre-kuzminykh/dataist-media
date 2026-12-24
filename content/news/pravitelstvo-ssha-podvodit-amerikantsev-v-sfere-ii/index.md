@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/sep/16/us-government-failing
 has_cover: true
 cover_ref: 6294428544336988493
 translation: /news/trump-calls-ai-risk-overblown-as-altman-musk-and-amodei-ask-for-brakes/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/krisefulli-anthropic-dogovorilas-o-data-tsentre-za-31-mlrd-v-zapadnom-kvinslende/
 - /news/ia-sozdal-mamu-i-razgovarivaiu-s-nei-ii-prizraki-i-smerteslop-meniaiut-to-kak-my/

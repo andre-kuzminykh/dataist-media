@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.forbes.com/sites/ronschmelzer/2026/09/22/why-everyone-is-talking-about-jev-the-ai-that-doesnt-chat/?ss=ai
 author: neuronium
 translation: /news/pochemu-vse-govoriat-o-jev-ii-kotoryi-ne-vedet-dialogov/
+robots: max-image-preview:large
 ---
 
 ## What shipped

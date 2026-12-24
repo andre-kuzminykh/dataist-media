@@ -7,11 +7,8 @@ published_at: '2026-09-05T13:52:45.352923+00:00'
 cover: /news/uroki-dlia-top-menedzherov-posle-sboia-ii-zatronuvshego-chatgpt-claude-i-grok/cover.jpg
 author: neuronium_gh
 translation: /news/uroki-dlia-top-menedzherov-posle-sboia-ii-zatronuvshego-chatgpt-claude-i-grok/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 For about five hours on September 3, four of the largest AI providers went down at roughly the same time. ChatGPT stopped responding at 7:43 Pacific, according to Wired; within minutes Claude and Grok were failing too; services were working again by 12:38. Downdetector logged more than 37,000 complaints against ChatGPT, 1,324 against Claude and 1,365 against Grok. The downtime is not the story. What the five hours exposed is that companies which compete on models rent — and in some cases share — the compute underneath them, and that by the following morning no single cause had been established.

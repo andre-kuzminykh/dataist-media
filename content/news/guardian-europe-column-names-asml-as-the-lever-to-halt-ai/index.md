@@ -7,13 +7,9 @@ published_at: '2026-09-01T04:08:12.488881+00:00'
 cover: /news/ot-billa-geitsa-do-berni-sandersa-bolshinstvo-schitaet-gonku-ii-gubitelnoi-ostan/cover.jpg
 author: neuronium_gh
 translation: /news/ot-billa-geitsa-do-berni-sandersa-bolshinstvo-schitaet-gonku-ii-gubitelnoi-ostan/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 A columnist for Guardian Europe has put a name to the one thing that could actually stop the AI buildout, and it is not a treaty. Alexander Hurst, who writes from Paris and whose memoir Generation Desperation is out, argues that the European Union holds a single physical chokepoint over the entire industry — ASML, the Dutch maker of extreme ultraviolet lithography machines — and should close it while the closing still works. The argument arrives as calls for a slowdown spread well past activist circles, from Bernie Sanders to Bill Gates, who recently wrote that he would probably support a convincing global plan to slow AI development. Anthropic called for a brake pedal earlier this summer.

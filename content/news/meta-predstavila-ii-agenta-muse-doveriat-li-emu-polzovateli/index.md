@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/08/meta-debuts-its-muse-ai-agent-will-con
 has_cover: true
 cover_ref: 2362952676908472322
 translation: /news/metas-muse-asks-for-your-inbox-wallet-and-smart-home-at-20-a-month/
+robots: max-image-preview:large
+topics:
+- agents
+- society
 related:
 - /news/emili-oberg-ii-fotosemka-provalilas-emu-nikogda-ne-obresti-chelovecheskii-vkus/
 - /news/agent-hatch-ot-meta-na-ispytaniiakh-sam-menial-paroli-i-otpravlial-pisma/

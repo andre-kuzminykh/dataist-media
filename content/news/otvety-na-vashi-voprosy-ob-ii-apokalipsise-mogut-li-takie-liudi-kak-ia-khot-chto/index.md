@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/technology/2026/sep/20/your-ai-doomsday-questions-answered-could-ai-technology-really-end-humanity
 has_cover: true
 cover_ref: 13963241614446705674
+robots: max-image-preview:large
 related:
 - /news/ii-sokrashchaet-tsikl-razrabotki-chipov-do-neskolkikh-nedel/
 - /news/openai-protiv-anthropic-razryv-mezhdu-platformami-ii-agentov/

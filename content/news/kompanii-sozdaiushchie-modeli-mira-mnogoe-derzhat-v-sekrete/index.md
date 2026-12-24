@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/20/world-model-companies-are-keeping-a-lo
 has_cover: true
 cover_ref: 5857152077992306439
 translation: /news/ami-labs-and-world-labs-keep-world-model-plans-hidden/
+robots: max-image-preview:large
 related:
 - /news/koltso-vocci-dobavliaet-novyi-form-faktor-dlia-zametok-na-vstrechakh/
 - /news/deistvitelno-li-industriia-ii-gotova-sbavit-temp/

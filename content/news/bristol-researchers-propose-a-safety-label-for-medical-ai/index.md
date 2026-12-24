@@ -9,6 +9,7 @@ score: 0.85
 source: https://the-decoder.com/bristol-researchers-say-medicine-already-knows-how-to-handle-black-boxes-and-ai-could-learn-from-it/
 author: neuronium
 translation: /news/bristolskie-issledovateli-meditsina-uzhe-umeet-rabotat-s-chernymi-iashchikami-ii/
+robots: max-image-preview:large
 ---
 
 ## The package medical AI lacks

@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/24/google-tests-letting-gemini-make-phone
 has_cover: true
 cover_ref: 14178000354244365773
 translation: /news/google-tests-call-for-me-on-pixel-11/
+robots: max-image-preview:large
 related:
 - /news/muzyka-na-venchurnom-rynke-vse-eshche-igraet-vot-gde-ostalis-stulia/
 - /news/proekt-google-suncatcher-natselen-na-orbitalnye-data-tsentry-dlia-ii-na-solnechn/

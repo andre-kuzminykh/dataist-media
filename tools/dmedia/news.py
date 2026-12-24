@@ -91,9 +91,18 @@ def context(item, site):
         "pair_url": pair or ui["other_home"],
         "sources": sources,
         "related": related,
-        "hub": [{"url": u, "label": l} for u, l in fm.get("hub") or []],
+        "topics": topics_of(fm, ui, site),
+        "robots": fm.get("robots"),
     }
     return {"page": page, "ui": ui, "nav": site.data["nav"][lang], "body_html": Markup(body_html)}
+
+
+def topics_of(fm, ui, site):
+    """The line under the text: topics and two links; None when there is none."""
+    if "topics" not in fm:
+        return None
+    return {"topics": [{"url": f"{site.base}/topic/{t}", "label": ui["topics"][t]} for t in fm["topics"] or []],
+            "links": [{"url": site.base + p, "label": l} for p, l in ui["reference"]]}
 
 
 def news_date(item):
@@ -217,8 +226,14 @@ def migrate(src: str, rel: str, meta: dict | None, site):
     other = [h for l, h in s["alternates"] if l != lang]
     if other:
         fm["translation"] = other[0][len(site.base):]
-    if s.get("hub"):
-        fm["hub"] = [[u, l] for u, l in s["hub"]]
+    if m.get("robots"):
+        fm["robots"] = m["robots"]
+    if s["topics"]:
+        pre = site.base + "/topic/"
+        fm["topics"] = [u[len(pre):] for u, _ in s["topics"]["links"] if u.startswith(pre)]
+        t = topics_of(fm, ui, site)
+        if [(x["url"], x["label"]) for x in t["topics"] + t["links"]] != s["topics"]["links"]:
+            raise ValueError(f"topics: {s['topics']['links']}")
     if s["related"]:
         fm["related"] = [it["url"][len(site.base):] for it in s["related"]["items"]]
     # meta.json values that differ from the page
@@ -253,7 +268,7 @@ def migrate(src: str, rel: str, meta: dict | None, site):
         md = md.rstrip("\n") + "\n\n```html outside\n" + recent_raw + "\n```\n"
     order = ["lang", "title", "teaser", "description", "lead_html", "published_at", "listed_at", "date",
              "category", "score", "source", "sources", "recent_note", "cover", "has_cover",
-             "cover_from_source", "cover_ref", "author", "translation", "hub", "related", "meta"]
+             "cover_from_source", "cover_ref", "author", "translation", "robots", "topics", "related", "meta"]
     assert set(fm) <= set(order), set(fm) - set(order)
     fm = {k: fm[k] for k in order if k in fm}
     return fm, md, notes

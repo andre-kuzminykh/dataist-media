@@ -7,15 +7,10 @@ published_at: '2026-09-10T19:12:58.579931+00:00'
 cover: /news/indiiskaia-pocket-fm-udvoila-godovoi-temp-vyruchki-do-500-mln-ii-sozdaet-93-audi/cover.jpg
 author: neuronium_gh
 translation: /news/indiiskaia-pocket-fm-udvoila-godovoi-temp-vyruchki-do-500-mln-ii-sozdaet-93-audi/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- multimodal
 ---
 
 Pocket FM, the Indian serialized-audio platform, has doubled its annualized revenue run rate over the past year, from roughly $250 million to about $500 million. The company says AI now produces 93% of its catalog and 99% of everything new, and that the shift cut production costs by a factor of about 80. Work that once took a year — 100 hours of finished material — now takes a day. Co-founder and chief executive Rohan Nayak says people still supply the ideas and the stories; the models turn those concepts into episodes and push them out at volume.

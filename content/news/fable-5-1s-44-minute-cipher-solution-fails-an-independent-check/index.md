@@ -7,13 +7,9 @@ published_at: '2026-09-16T18:16:56.827547+00:00'
 cover: /news/ii-vzlomal-370-letnii-shifr/cover.jpg
 author: neuronium_gh
 translation: /news/ii-vzlomal-370-letnii-shifr/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 Vals AI said that Anthropic's Fable 5.1 broke a cipher from 1653 in 44 minutes of autonomous work, converting 64 numbers into a royalist message supporting Charles II on roughly 176,000 tokens and no human hints along the way. The next day, 1 September 2026, Reticuli Labs checked the published method against the surviving edition and could not reproduce it: by their account ten characters of the claimed plaintext cannot be produced by the stated rule at all. The claim and its refutation were twenty-four hours apart, which is fast by the standards of this field and still an order of magnitude slower than the claim itself.

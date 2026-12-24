@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/ai-job-interview-llm-prompt
 has_cover: true
 cover_ref: 2789618072747783826
 translation: /news/ai-recruiter-turns-sprucewood-and-richard-into-seven-years-of-experience/
+robots: max-image-preview:large
+topics:
+- vision
+- safety
 related:
 - /news/kak-figure-obiazalas-poluchit-ii-vychisleniia-na-35-mlrd-privlekaia-lish-19-mlrd/
 - /news/openai-priznala-ei-nuzhno-luchshe-raskryvat-vzlom-nemetskoi-viki-avtonomnymi-age/

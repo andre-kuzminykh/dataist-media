@@ -7,15 +7,10 @@ published_at: '2026-09-09T23:09:09.162227+00:00'
 cover: /news/openai-popolnila-sovet-direktorov-izvestnym-ii-pessimistom/cover.jpg
 author: neuronium_gh
 translation: /news/openai-popolnila-sovet-direktorov-izvestnym-ii-pessimistom/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 ---
 
 OpenAI said on Wednesday that Paul Christiano has joined the board of the OpenAI Foundation. Christiano works on keeping AI systems under human control and aligned with human interests, and his stated view of the field is that rapid acceleration could produce a catastrophic and irreversible loss of control in the near term. He also holds that the AI industry, OpenAI included, is not currently on a path to bring that risk down to an acceptable level. He took the seat, by his own account, hoping OpenAI can use the position it is in to reduce the threat substantially.

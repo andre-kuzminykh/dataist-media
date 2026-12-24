@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/18/andrew-hastie-says-ai
 has_cover: true
 cover_ref: 9481101631981792173
 translation: /news/australias-signals-agency-argues-for-letting-openai-and-anthropic-in/
+robots: max-image-preview:large
 related:
 - /news/pochemu-ii-vriad-li-unichtozhit-chelovechestvo-s-pomoshchiu-biologicheskogo-oruz/
 - /news/zhestoko-sidneiskii-brend-zaiavil-o-krazhe-tysiach-dizainov-futbolok-na-temu/

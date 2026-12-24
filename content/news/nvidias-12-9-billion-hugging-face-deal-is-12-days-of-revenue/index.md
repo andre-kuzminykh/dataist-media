@@ -7,13 +7,9 @@ published_at: '2026-09-04T22:26:32.855914+00:00'
 cover: /news/moia-pervaia-istoriia-dlia-venturebeat-vudstok-ii-posledniaia-nvidia-pokupaet-hu/cover.jpg
 author: neuronium_gh
 translation: /news/moia-pervaia-istoriia-dlia-venturebeat-vudstok-ii-posledniaia-nvidia-pokupaet-hu/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 Nvidia agreed this week to buy Hugging Face for $12.9 billion. For most people that is a transaction. For Michael Nuñez it is a closing scene: he was VentureBeat's editorial director from 2023 to 2026, and his first big story for the publication was a party that Hugging Face's chief executive convened almost by accident three years ago. He leaves the beat in the same week the company that hosted the open-model movement agreed to be bought by the company whose hardware sits underneath all of it.

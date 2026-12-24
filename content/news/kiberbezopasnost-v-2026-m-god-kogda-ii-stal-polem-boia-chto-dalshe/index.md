@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/cognitiveworld/2026/09/03/cybersecurity-202
 has_cover: true
 cover_ref: 12195034168729730204
 translation: /news/securitys-2027-agenda-collides-with-a-4-7-million-hiring-gap/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
+- business
 related:
 - /news/anthropic-udeshevila-vychisleniia-dlia-ii-agentov-pered-vypuskom-fable-5-1/
 - /news/turistov-spasli-posle-provalnogo-pokhoda-splanirovannogo-s-pomoshchiu-google-gem/

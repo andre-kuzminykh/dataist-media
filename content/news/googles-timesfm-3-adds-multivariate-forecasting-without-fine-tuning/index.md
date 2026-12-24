@@ -7,13 +7,9 @@ published_at: '2026-08-31T17:42:40.290576+00:00'
 cover: /news/timesfm-3-bazovaia-model-dlia-mnogomernogo-prognozirovaniia-bez-doobucheniia/cover.jpg
 author: neuronium_gh
 translation: /news/timesfm-3-bazovaia-model-dlia-mnogomernogo-prognozirovaniia-bez-doobucheniia/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
 ---
 
 Google has released TimesFM-3, the first version of its time-series foundation model trained from the start for multivariate forecasting. It predicts several jointly moving series at once, accounts for the dependencies between them, and takes in outside variables — promotion calendars, weather forecasts, holidays — without task-specific fine-tuning. Every earlier model in the line, up to TimesFM-2.5 in September 2025, read one series at a time. The model is on GitHub and Hugging Face now; BigQuery integration is expected in the coming weeks.

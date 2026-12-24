@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/11/mecka-ai-nears-500m-valuation-in-sequo
 has_cover: true
 cover_ref: 107677354241
 translation: /news/mecka-ai-nears-500-million-valuation-three-months-after-60-million-round/
+robots: max-image-preview:large
+topics:
+- robotics
 related:
 - /news/konflikt-openai-s-matematikami-lish-obostriaetsia/
 - /news/detiam-nuzhno-obshchenie-a-ne-ii/

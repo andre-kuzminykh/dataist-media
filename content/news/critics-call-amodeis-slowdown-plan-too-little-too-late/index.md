@@ -7,15 +7,10 @@ published_at: '2026-09-13T17:09:31.574364+00:00'
 cover: /news/slishkom-malo-slishkom-pozdno-kritiki-nedoumevaiut-i-podozrevaiut-liderov-ii-pri/cover.jpg
 author: neuronium_gh
 translation: /news/slishkom-malo-slishkom-pozdno-kritiki-nedoumevaiut-i-podozrevaiut-liderov-ii-pri/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 Anthropic chief executive Dario Amodei spent the weekend proposing three ways to slow down the technology his own company builds: permanent embedded access for independent third-party evaluators at every American AI developer, shared safety standards across democratic countries, and coordination with autocracies, China first among them. Sam Altman of OpenAI and Elon Musk of SpaceX backed the plan quickly. The reception outside the industry was worse. The president's co-chair for science and technology called the implied bargain blackmail, one of the field's most senior academics said the plan has its order of operations backwards, and the former first director of Britain's AI Safety Institute called it too little and too late, and asked for an indefinite international moratorium instead.

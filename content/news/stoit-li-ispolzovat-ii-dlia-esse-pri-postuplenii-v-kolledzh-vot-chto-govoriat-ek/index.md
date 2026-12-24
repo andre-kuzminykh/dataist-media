@@ -10,6 +10,8 @@ source: https://www.forbes.com/sites/lizdoestone/article/ai-in-college-applicati
 has_cover: true
 cover_ref: 12578191136135041819
 translation: /news/30-of-applicants-used-ai-on-essays-colleges-dropped-detectors/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/openai-ukrala-matematicheskoe-dokazatelstvo-stoimostiu-1-mln-chetyre-voprosa-kaz/
 - /news/kak-osnovateliam-uzhe-segodnia-postroit-ai-native-startap/

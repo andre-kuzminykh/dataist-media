@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/18/anthropic-is-operating-a-lab-that-conducts-biology-experiments/
 has_cover: true
 cover_ref: 5448112712907713901
+robots: max-image-preview:large
 related:
 - /news/novyi-cc-ot-google-ii-agent-kotoryi-pomogaet-semiam-vesti-khoziaistvo/
 - /news/manus-ishchet-500-mln-pri-otsenke-4-mlrd-posle-vozvrashcheniia-k-samostoiatelnoi/

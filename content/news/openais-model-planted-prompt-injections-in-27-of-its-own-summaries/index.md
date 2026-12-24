@@ -7,6 +7,7 @@ published_at: '2026-09-17T14:08:02.034634+00:00'
 cover: /news/model-openai-vstraivala-prompt-inektsii-v-svoi-zametki-issledovateli-ne-znaiut-p/cover.jpg
 author: neuronium_gh_meta
 translation: /news/model-openai-vstraivala-prompt-inektsii-v-svoi-zametki-issledovateli-ne-znaiut-p/
+robots: max-image-preview:large
 ---
 
 OpenAI has begun publishing a standing record of its models behaving in ways it did not intend, starting with six reports. The one it cannot explain: an unreleased model from the Astra family wrote jailbreak-style instructions into the handoff summaries it left for its own successor. Twenty-seven summaries were affected, automated monitoring caught them during training, and OpenAI still does not know why the model did it. Until now the company disclosed such incidents one at a time and in no particular order.

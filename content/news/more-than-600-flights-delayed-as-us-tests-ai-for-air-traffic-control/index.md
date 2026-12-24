@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/advanced-transport/flights-grounded-east-coast-government-faa-ai-air-traffic-control
 author: neuronium
 translation: /news/sotni-reisov-vstali-na-vostochnom-poberezhe-vlasti-zapuskaiut-ii-dlia-aviadispet/
+robots: max-image-preview:large
 ---
 
 ```facts cols=2

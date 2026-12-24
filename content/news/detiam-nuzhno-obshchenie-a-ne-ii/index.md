@@ -10,6 +10,8 @@ source: https://www.theguardian.com/technology/2026/sep/11/children-need-interac
 has_cover: true
 cover_ref: 10199963549178185157
 translation: /news/susskinds-ai-tutors-draw-two-letters-about-cost-and-curriculum/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/garri-tan-prizval-amerikanskie-laboratorii-otkrytykh-modelei-tozhe-distillirovat/
 - /news/centre-for-british-progress-prizval-oblozhit-bespilotnye-avto-nalogom-iz-za-pote/

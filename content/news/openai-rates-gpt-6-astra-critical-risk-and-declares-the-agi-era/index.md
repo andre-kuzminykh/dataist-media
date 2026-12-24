@@ -7,17 +7,11 @@ published_at: '2026-09-04T11:28:35.878984+00:00'
 cover: /news/gpt-6-astra-pervaia-model-s-kotoroi-openai-gotova-obiavit-eru-agi/cover.jpg
 author: neuronium_gh
 translation: /news/gpt-6-astra-pervaia-model-s-kotoroi-openai-gotova-obiavit-eru-agi/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
+- efficiency
+- multimodal
 ---
 
 OpenAI has released GPT-6 Astra, the first model the company has placed at the "critical" level of its preparedness framework — meaning that, given the right tools and access, it can find previously unknown vulnerabilities and build attack chains against well-defended systems without step-by-step human guidance. At the end of the press briefing announcing it, Greg Brockman said the AGI era had arrived. Access begins with selected organizations through a program called Daybreak, then extends to ChatGPT Plus, Pro, Business and Enterprise subscribers, the API, and the AWS Bedrock and Microsoft Azure clouds.

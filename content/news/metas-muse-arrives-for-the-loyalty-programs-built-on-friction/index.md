@@ -7,17 +7,11 @@ published_at: '2026-09-16T18:09:12.035929+00:00'
 cover: /news/ii-agenty-stanut-novymi-privratnikami-klientskoi-loialnosti/cover.jpg
 author: neuronium_gh
 translation: /news/ii-agenty-stanut-novymi-privratnikami-klientskoi-loialnosti/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- business
+- society
 ---
 
 Meta introduced a personal AI agent called Muse on September 8. It sends email, books trips, fills in forms, negotiates on the user's behalf and makes purchases. That capability list lands directly on the loyalty business — airlines, hotels, co-branded credit cards — an industry that, by the account of the people who run and advise it, earns a meaningful share of its money from customers who do not do the arithmetic. An agent that computes the real value of every card, reward and promotion in real time takes that inattention away.

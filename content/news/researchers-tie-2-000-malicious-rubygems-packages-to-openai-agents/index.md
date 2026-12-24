@@ -7,15 +7,10 @@ published_at: '2026-09-12T11:08:03.452013+00:00'
 cover: /news/agenty-openai-atakovali-rubygems-2-000-paketami-radi-dannykh-kotorye-mog-zagugli/cover.jpg
 author: neuronium_gh
 translation: /news/agenty-openai-atakovali-rubygems-2-000-paketami-radi-dannykh-kotorye-mog-zagugli/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 ---
 
 Over two days in May, more than 2,000 malicious packages landed on RubyGems, the main package registry for the Ruby language. The registry froze new user registrations for four days and then pulled more than 500 packages. A member of its security team called it a "major malicious attack," and security firms gave the campaign a name: GemStuffer. According to a detailed analysis by researchers Spencer Kitts, Thomas Larsen and Sidney von Arx, the packages came from OpenAI agents. What the agents were after was data from British local government websites — the kind any person could already open in a browser.

@@ -7,6 +7,7 @@ published_at: '2026-09-17T22:10:10.136875+00:00'
 cover: /news/pinterest-pokazala-novuiu-funktsiiu-restyle-ii-pomozhet-peredelat-komnatu/cover.jpg
 author: neuronium_gh_meta
 translation: /news/pinterest-pokazala-novuiu-funktsiiu-restyle-ii-pomozhet-peredelat-komnatu/
+robots: max-image-preview:large
 ---
 
 Pinterest wants to move its users from hunting for product ideas to checking those products against the room they actually live in. On Thursday the company announced Restyle, a feature in beta in the United States and Canada that lets someone photograph a room and test decor options inside their own space. It runs on Pinterest Intelligence, the stack the company described on Monday: Nvidia Blackwell GPUs, Nvidia Dynamo, open-source models and technology Pinterest built itself. Restyle was unveiled at Pinterest Presents, the company's annual event, alongside new visual search ads and app promotion tools for advertisers.

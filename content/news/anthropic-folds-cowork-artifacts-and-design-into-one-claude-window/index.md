@@ -7,11 +7,8 @@ published_at: '2026-09-16T17:14:14.124208+00:00'
 cover: /news/anthropic-obedinila-chat-claude-i-cowork-v-odnom-interfeise/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-obedinila-chat-claude-i-cowork-v-odnom-interfeise/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Anthropic has collapsed Claude chat, Cowork, Artifacts and Claude Design into a single window, and handed the choice between them to the model. Users no longer pick a tab or switch windows for a given kind of work; Claude decides where the request goes. The company's stated aim is one interface as the entry point to every part of the app. Pro and Max subscribers get the change over the coming weeks on the web, desktop and mobile, with the free and team plans to follow later.

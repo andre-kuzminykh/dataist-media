@@ -10,6 +10,9 @@ source: https://the-decoder.com/class-action-lawsuit-accuses-anthropic-of-overse
 has_cover: true
 cover_ref: 12732934505291888310
 translation: /news/anthropic-moves-to-dismiss-class-action-over-claude-limits/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/knizhnoe-soglashenie-anthropic-na-15-mlrd-tonet-v-khaose-avtory-i-izdateli-spori/
 - /news/ekonomika-velikobritanii-udivila-prognozy-vyrosshi-v-iiule-na-04/

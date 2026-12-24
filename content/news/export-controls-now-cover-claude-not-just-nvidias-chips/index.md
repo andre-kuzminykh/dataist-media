@@ -7,15 +7,10 @@ published_at: '2026-09-16T18:11:14.207596+00:00'
 cover: /news/ii-voina-uzhe-nachalas-ee-posledstviia-pochuvstvuet-kazhdyi-biznes/cover.jpg
 author: neuronium_gh
 translation: /news/ii-voina-uzhe-nachalas-ee-posledstviia-pochuvstvuet-kazhdyi-biznes/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- science
 ---
 
 In June, three days after Anthropic released what were then its most powerful Claude models, the US Commerce Department banned their export to foreign nationals. Not chips — model access. That single decision is the cleanest marker of what has happened to the AI industry by 2026: the choices that determine which tools a company can use, at what price and in which country, are now made in Washington, Brussels and Beijing rather than in boardrooms and research labs.

@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/22/astroforge-is-putting-ai-in-command-of-its-next-spacecraft/
 author: neuronium
 translation: /news/astroforge-peredaet-ii-upravlenie-svoim-sleduiushchim-kosmicheskim-apparatom/
+robots: max-image-preview:large
 ---
 
 ## The economics of autonomy

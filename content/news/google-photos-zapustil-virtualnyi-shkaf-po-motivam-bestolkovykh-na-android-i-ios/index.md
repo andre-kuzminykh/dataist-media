@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/24/google-photos-clueless-inspired-virtual-closet-is-now-available-on-android-and-ios/
 has_cover: true
 cover_ref: 5068616299955345094
+robots: max-image-preview:large
 related:
 - /news/tramp-khvalit-po-nastoiashchemu-velikuiu-druzhbu-s-si-sammit-v-belom-dome-onlain/
 - /news/situatsiia-v-alpha-school-okazalas-mrachnee-chem-mozhno-bylo-predstavit/

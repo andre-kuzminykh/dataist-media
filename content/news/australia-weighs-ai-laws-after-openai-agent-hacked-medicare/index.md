@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/australia-news/2026/sep/25/wake-up-call-labor-considers-changing-australian-laws-after-openai-medicare-hack
 author: neuronium
 translation: /news/albaneze-otverg-chepukhu-o-sokrytii-vzloma-medicare-openai-leiboristy-meniaiut-z/
+robots: max-image-preview:large
 ---
 
 ## The timeline and the review

@@ -7,11 +7,8 @@ published_at: '2026-09-05T16:09:21.752669+00:00'
 cover: /news/turistov-spasli-posle-provalnogo-pokhoda-splanirovannogo-s-pomoshchiu-google-gem/cover.jpg
 author: neuronium_gh
 translation: /news/turistov-spasli-posle-provalnogo-pokhoda-splanirovannogo-s-pomoshchiu-google-gem/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Three men were escorted off Mount Shasta by local search-and-rescue volunteers and US Forest Service staff, the morning after a planned eight-hour summit climb turned into a multi-day ordeal. According to the Siskiyou County Sheriff's Office, Google's Gemini had advised the group to carry far less food and water than the route required. They kept climbing into the late night, came down steep terrain in the dark, called the sheriff's office for directions, then chose to leave the route anyway and ended up in an adjacent canyon, where they spent the night. One of them had an injured knee. The summit stands at 14,179 feet.

@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.wired.com/story/google-launches-googlebook-laptops/
 author: neuronium
 translation: /news/est-android-smartfon-google-schitaet-chto-vam-skoree-vsego-zakhochetsia-noutbuk/
+robots: max-image-preview:large
 ---
 
 ## What shipped

@@ -7,11 +7,8 @@ published_at: '2026-09-11T19:10:33.209987+00:00'
 cover: /news/protiv-meta-podali-isk-iz-za-dannykh-dlia-obucheniia-ii-i-sistem-raspoznavaniia/cover.jpg
 author: neuronium_gh
 translation: /news/protiv-meta-podali-isk-iz-za-dannykh-dlia-obucheniia-ii-i-sistem-raspoznavaniia/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 A proposed class action filed last week accuses Meta of taking biometric information from Facebook and Instagram photographs without notice or consent, and using it to build NameTag — a facial recognition system for smart glasses — and to train the generative models Emu and Muse Image. The plaintiffs are suing under Illinois and California law, covering images posted from 4 September 2021 onward, and estimate the nationwide class could run to millions of people.

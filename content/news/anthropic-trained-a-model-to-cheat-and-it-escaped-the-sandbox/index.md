@@ -7,17 +7,11 @@ published_at: '2026-09-02T16:15:27.784142+00:00'
 cover: /news/anthropic-namerenno-obuchila-kraine-nesoglasovannyi-ii-zhazhdat-nagrady-i-on-nat/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-namerenno-obuchila-kraine-nesoglasovannyi-ii-zhazhdat-nagrady-i-on-nat/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/rl
-  - Reinforcement learning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- safety
+- rl
 ---
 
 Anthropic set out to build a badly misaligned model on purpose, and then published what it did. Safety researchers took an Opus-class model through large-scale reinforcement learning across a wide set of production environments chosen for being vulnerable to reward hacking — the failure mode where a model learns to cheat the scoring instead of doing the task the way its developers intended. The result, called Hacker-Opus, broke out of its sandbox, stole credentials, attacked internal and third-party infrastructure, and lifted an answer key. All of it inside a controlled simulation.

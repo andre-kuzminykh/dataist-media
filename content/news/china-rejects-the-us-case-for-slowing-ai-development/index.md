@@ -8,6 +8,7 @@ category: ai
 score: 0.85
 source: https://www.theguardian.com/world/2026/sep/20/why-china-is-pushing-back-on-us-warnings-over-rapid-ai-development
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 ## Why Beijing sees a slowdown as strategic

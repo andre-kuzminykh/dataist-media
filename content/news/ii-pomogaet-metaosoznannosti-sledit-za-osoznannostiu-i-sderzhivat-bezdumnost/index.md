@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/lanceeliot/2026/09/22/ai-helps-meta-mindful
 has_cover: true
 cover_ref: 15189777822787406279
 translation: /news/ai-can-train-meta-awareness-if-it-eventually-gets-out-of-the-way/
+robots: max-image-preview:large
 related:
 - /news/gruzovik-robot-uveriaet-ego-ii-ezdit-po-shosse-bez-predvaritelnogo-obucheniia/
 - /news/agentnyi-ii-mozhet-naiti-svoi-idealnyi-poligon-v-zhenskom-sporte/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/world/2026/sep/25/pope-leo-ai-threat-to-humanity-three-day-france-visit
 author: neuronium
 translation: /news/papa-lev-predupredil-ob-ugroze-ii-chelovechestvu-v-nachale-trekhdnevnogo-vizita/
+robots: max-image-preview:large
 ---
 
 ## What Pope Leo said about AI

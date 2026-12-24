@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/01/fambot-introduces-an-ai-chief-of-staff
 has_cover: true
 cover_ref: 14544888318095214555
 translation: /news/fambot-raises-3-5m-for-an-ai-that-reads-the-school-emails/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/universitet-makkuori-zamenil-ochnye-zaniatiia-po-psikhologii-ii-chat-botom-na-dv/
 - /news/utekla-trassirovka-pomoev-nvidia-ii-priukrashivaet-igry-rezultat-uzhasnee-myslim/

@@ -7,11 +7,8 @@ published_at: '2026-09-03T18:39:24.563718+00:00'
 cover: /news/perenos-obucheniia-dlia-genomnogo-prognozirovaniia-v-nedopredstavlennykh-populia/cover.jpg
 author: neuronium_gh
 translation: /news/perenos-obucheniia-dlia-genomnogo-prognozirovaniia-v-nedopredstavlennykh-populia/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Borrowed European genomes stop helping a Japanese polygenic risk score once the local sample reaches about 15,000 people, and past that point they can make the prediction worse. That is the finding of a Google Research study run with Biobank Japan, RIKEN and the Institute of Medical Science at the University of Tokyo, which trained risk models on UK Biobank data, tested them on held-out Biobank Japan participants, and shrank both sample sizes systematically to find where the trade flips. It cuts against the working assumption that underrepresented populations should wait for the large European cohorts to be generalised to them.

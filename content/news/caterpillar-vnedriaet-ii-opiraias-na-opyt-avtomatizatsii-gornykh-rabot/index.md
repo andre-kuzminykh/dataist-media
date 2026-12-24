@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/08/30/caterpillar-is-bringing-to-ai-deployme
 has_cover: true
 cover_ref: 16797225917227291613
 translation: /news/caterpillar-puts-100m-into-ai-training-for-118-000-workers/
+robots: max-image-preview:large
+topics:
+- robotics
+- business
 related:
 - /news/glava-banka-anglii-predupredil-g20-ii-mozhet-vyzvat-mirovoi-ekonomicheskii-spad/
 - /news/openai-i-konkurenty-zakupaiut-desiatki-tysiach-mac-mini-dlia-obucheniia-kompiute/

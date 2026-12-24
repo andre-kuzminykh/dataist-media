@@ -9,6 +9,9 @@ source: https://www.theguardian.com/technology/2026/aug/29/uk-risk-falling-behin
 has_cover: true
 cover_ref: 11656754118119952721
 translation: /news/uk-ranks-57th-on-mobile-networks-as-operators-warn-about-ai/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

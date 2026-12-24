@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.wired.com/story/ai-models-built-from-rat-brains-are-about-to-become-a-reality/
 author: neuronium
 translation: /news/ii-modeli-na-osnove-mozga-krys-stali-blizhe-k-realnosti/
+robots: max-image-preview:large
 ---
 
 ## What shipped

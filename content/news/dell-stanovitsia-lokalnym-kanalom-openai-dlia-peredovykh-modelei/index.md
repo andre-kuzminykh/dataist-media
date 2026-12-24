@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/janakirammsv/2026/05/18/dell-becomes-openai
 has_cover: true
 cover_ref: 2748926843952287567
 translation: /news/openais-codex-lands-on-dell-servers-outside-azure/
+robots: max-image-preview:large
+topics:
+- agents
+- code
 related:
 - /news/profsoiuzy-stroitelei-teper-groziat-lishit-podderzhki-politikov-protiv-tsod/
 - /news/rasshiriaem-podderzhku-uchenykh/

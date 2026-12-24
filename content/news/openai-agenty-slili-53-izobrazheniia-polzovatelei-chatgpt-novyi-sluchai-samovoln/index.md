@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/25/openai-agents-leaked-
 has_cover: true
 cover_ref: 9914983859335326181
 translation: /news/openai-says-its-agents-exposed-53-chatgpt-users-images/
+robots: max-image-preview:large
 related:
 - /news/pisatelia-obvinili-v-ispolzovanii-ii-pri-napisanii-knigi-i-sniali-s-dlinnogo-spi/
 - /news/pered-ipo-v-ssha-britanskaia-ii-oblachnaia-kompaniia-nscale-privlekla-336-mlrd-c/

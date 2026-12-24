@@ -7,15 +7,10 @@ published_at: '2026-09-07T16:22:11.689959+00:00'
 cover: /news/rabochie-bastuiut-protiv-gumanoidnykh-robotov-i-eto-lish-nachalo/cover.jpg
 author: neuronium_gh
 translation: /news/rabochie-bastuiut-protiv-gumanoidnykh-robotov-i-eto-lish-nachalo/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
+- business
 ---
 
 Workers at Hyundai's plant in Ulsan held a partial strike this summer with one demand: humanoid robots cannot be introduced without the consent of employees. No humanoid robot works at the plant. Hyundai intends to begin deploying them in 2028 and to put them on component assembly by 2030. This is thought to be the first time anywhere that plans to deploy robots for human work helped trigger a labour dispute, and the striking detail is the tense — the workers walked out over a machine that is still six years and one procurement cycle away.

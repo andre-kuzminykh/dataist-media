@@ -10,6 +10,7 @@ source: https://the-decoder.com/openais-gpt-6-astra-decrypts-a-nazi-radio-messag
 has_cover: true
 cover_ref: 11014554569723492018
 translation: /news/gpt-6-astra-helps-break-an-enigma-message-unread-for-83-years/
+robots: max-image-preview:large
 related:
 - /news/krupnye-ii-kompanii-khotiat-kontrolirovat-put-k-trudoustroistvu-universitetam-ne/
 - /news/el-gor-realnyi-risk-ii-ne-data-tsentry/

@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/software-update-samsung-ai-
 has_cover: true
 cover_ref: 472471788074210966
 translation: /news/samsungs-ai-refrigerators-bricked-by-a-bad-software-update/
+robots: max-image-preview:large
 related:
 - /news/enveda-privlekla-311-mln-dlia-ispytanii-preparatov-naidennykh-ii-v-prirode/
 - /news/ia-skuchaiu-po-staromu-google-chitateli-rasskazyvaiut-kak-ishchut-v-internete-v/

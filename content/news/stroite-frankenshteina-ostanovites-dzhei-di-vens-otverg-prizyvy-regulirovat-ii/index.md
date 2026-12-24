@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/16/building-frankenstein
 has_cover: true
 cover_ref: 1813025444506540313
 translation: /news/vance-rebuffs-amodeis-call-for-coordinated-ai-safety-rules/
+robots: max-image-preview:large
 related:
 - /news/sotni-sotrudnikov-openai-chitaiut-lichnye-chaty-polzovatelei/
 - /news/sovet-meta-velel-udalit-britanskie-dipfeiki-nazvav-mery-nedostatochnymi/

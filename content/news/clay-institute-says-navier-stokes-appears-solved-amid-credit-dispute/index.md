@@ -7,13 +7,9 @@ published_at: '2026-09-14T13:07:54.746341+00:00'
 cover: /news/institut-matematiki-kleia-zadacha-tysiacheletiia-nave-stoksa-po-vsei-vidimosti-r/cover.jpg
 author: neuronium_gh
 translation: /news/institut-matematiki-kleia-zadacha-tysiacheletiia-nave-stoksa-po-vsei-vidimosti-r/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 The Clay Mathematics Institute says the Navier–Stokes Millennium Problem appears to have been solved, and that it intends to take its time finding out. CMI said it hopes to see "waves of new human understanding" emerge once the innovations underlying the work have been analyzed and checked, and that the growing ability of new technologies to accelerate mathematical research had heightened anticipation around a possible solution. Verification will be slow by design; the institute says it will not rush and will report on the results. The claim also arrives attached to a fight over who produced it.

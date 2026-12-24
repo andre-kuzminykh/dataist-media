@@ -7,15 +7,10 @@ published_at: '2026-09-05T18:42:28.702314+00:00'
 cover: /news/genesys-vykhodit-za-predely-kontakt-tsentra-chtoby-koordinirovat-agentnyi-ii/cover.jpg
 author: neuronium_gh
 translation: /news/genesys-vykhodit-za-predely-kontakt-tsentra-chtoby-koordinirovat-agentnyi-ii/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- business
 ---
 
 Genesys wants to run the layer that coordinates enterprise AI agents, including agents built by Salesforce and ServiceNow — which are, at the same time, its investors, its partners and the two companies making the same claim. The contact-center vendor is pitching a four-part orchestration architecture in which its cloud platform holds customer context and decides what happens next across systems, workflows and people. Two of those parts, Navigator and Orchestrator, are scheduled for future releases. What ships now is a new action model from Scaled Cognition and an AI control plane.

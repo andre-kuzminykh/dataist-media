@@ -7,15 +7,10 @@ published_at: '2026-09-03T13:08:31.900339+00:00'
 cover: /news/nvidia-rtx-spark-superchip-pervye-ii-pk-uzhe-poiavilis/cover.jpg
 author: neuronium_gh
 translation: /news/nvidia-rtx-spark-superchip-pervye-ii-pk-uzhe-poiavilis/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- memory
 ---
 
 The first computers built around Nvidia's RTX Spark superchip have been shown, and the pitch attached to all of them is the same: run agentic AI on the machine in front of you rather than in someone else's data centre. Lenovo's Yoga 9n 2-in-1 headlined the launch, with RTX Spark laptops from Dell, Asus, Microsoft and HP due this autumn and Acer showing a mini PC on the same silicon. Demand for local agent workloads, OpenClaw among them, is what these designs are aimed at. Two numbers are missing from every one of the announcements: price and battery life.

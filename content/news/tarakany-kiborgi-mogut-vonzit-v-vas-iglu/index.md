@@ -10,6 +10,9 @@ source: https://spectrum.ieee.org/cyborg-rescue-roach
 has_cover: true
 cover_ref: 5419154653167021296
 translation: /news/queenslands-cyborg-cockroaches-injected-a-target-in-72-of-trials/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/sem-minut-s-chat-botom-luchshe-spravilis-so-snizheniem-very-v-teorii-zagovora-ch/
 - /news/muzhchina-pritvoriaetsia-chto-galliutsiniruet-na-sobesedovanii-s-ii-botom-i-tot/

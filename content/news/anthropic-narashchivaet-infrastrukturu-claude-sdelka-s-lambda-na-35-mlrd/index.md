@@ -10,6 +10,8 @@ source: https://the-decoder.com/anthropic-ramps-up-claude-infrastructure-with-35
 has_cover: true
 cover_ref: 9857478872977952424
 translation: /news/anthropic-adds-a-35-billion-lambda-deal-to-its-pre-ipo-compute-book/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/zapad-s-likovaniem-predskazyval-krakh-kitaia-a-tot-tem-vremenem-sozdaval-revoliu/
 - /news/pervye-londonskie-bespilotnye-taksi-vyshli-na-liniiu-ikh-uzhe-mozhno-zakazat/

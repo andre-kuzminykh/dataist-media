@@ -10,6 +10,11 @@ source: https://venturebeat.com/orchestration/frontier-models-can-recover-up-to-
 has_cover: true
 cover_ref: 8019586451839344195
 translation: /news/gpt-5-and-gemini-3-encode-facts-they-cannot-recall-without-reasoning/
+robots: max-image-preview:large
+topics:
+- code
+- reasoning
+- safety
 related:
 - /news/meta-muse-voice-transcribe-018-ch-za-diarizatsiiu-20-govoriashchikh-vygodno-li-b/
 - /news/neuzheli-ii-i-pravda-sposoben-shantazhirovat-vas-ili-vzlomat/

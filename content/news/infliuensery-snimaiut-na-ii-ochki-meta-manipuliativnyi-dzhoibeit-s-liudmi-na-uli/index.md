@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/influencers-using-meta-ai-g
 has_cover: true
 cover_ref: 505418671533016837
 translation: /news/meta-glasses-and-face-search-turn-a-stranger-into-60m-views/
+robots: max-image-preview:large
 related:
 - /news/dazhe-korolia-anglii-odolevaiut-somneniia-po-povodu-ii/
 - /news/gospodstvo-ii-ne-predopredeleno-my-mozhem-izmenit-situatsiiu-k-luchshemu/

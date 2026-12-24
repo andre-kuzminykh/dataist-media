@@ -10,6 +10,8 @@ source: https://www.theguardian.com/news/2026/sep/10/weatherwatch-ai-model-beats
 has_cover: true
 cover_ref: 8339034984275675569
 translation: /news/googles-weathernext-beats-standard-methods-at-cyclone-forecasts/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/raskhody-na-ii-na-sotrudnika-v-avguste-upali-letnee-zatishe-ili-trevozhnyi-signa/
 - /news/shipt-stala-ocherednym-servisom-dostavki-s-ii-pomoshchnikom-dlia-pokupok/

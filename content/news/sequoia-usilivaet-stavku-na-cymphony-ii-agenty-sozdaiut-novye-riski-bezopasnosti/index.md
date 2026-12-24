@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/09/sequoia-doubles-down-on-cymphony-as-ai
 has_cover: true
 cover_ref: 14358931540686694496
 translation: /news/cymphony-raises-25m-as-sequoia-bets-again-on-agent-identity/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 related:
 - /news/unichtozhit-li-ii-chelovechestvo-uchenye-i-politiki-sporiat-o-ego-riskakh/
 - /news/facebook-zapolonili-zhutkie-ii-video-s-nasiliem-nad-detmi-meta-pochti-ne-udaliae/

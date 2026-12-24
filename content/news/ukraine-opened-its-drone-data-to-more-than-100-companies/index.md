@@ -7,13 +7,9 @@ published_at: '2026-09-04T10:08:12.565263+00:00'
 cover: /news/dannye-ukrainskikh-dronov-podpityvaiut-novyi-rynok-po-zakonam-dikogo-zapada/cover.jpg
 author: neuronium_gh
 translation: /news/dannye-ukrainskikh-dronov-podpityvaiut-novyi-rynok-po-zakonam-dikogo-zapada/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 In January, Ukraine's defence ministry said it would hand military contractors and commercial firms millions of data points gathered across tens of thousands of drone flights. More than 100 companies and the British government have since been given access. The American company Enabled Intelligence, which prepares data for AI training, says it has opened more than half a million hours of Ukrainian drone video for the next generation of models, and points to both military and commercial uses. A country fighting for its survival is now setting the terms of a new market in machine combat experience, and no regulator anywhere has jurisdiction over what happens to that data once a model absorbs it.

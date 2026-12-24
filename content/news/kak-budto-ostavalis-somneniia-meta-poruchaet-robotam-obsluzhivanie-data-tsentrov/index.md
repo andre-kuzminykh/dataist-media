@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/meta-deploying-robots-data-
 has_cover: true
 cover_ref: 1532016862415400141
 translation: /news/meta-tests-abb-kinova-and-watney-robots-in-its-data-centers/
+robots: max-image-preview:large
+topics:
+- robotics
+- business
 related:
 - /news/openai-zapustila-gpt-6-astra-v-topovykh-tarifakh-chatgpt-limit-vdvoe-nizhe-gpt-5/
 - /news/pokhozhe-my-blizki-k-cherte-sbyvaiutsia-li-preduprezhdeniia-o-neupravliaemom-ii/

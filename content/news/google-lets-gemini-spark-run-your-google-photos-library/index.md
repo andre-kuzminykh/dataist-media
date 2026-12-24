@@ -7,15 +7,10 @@ published_at: '2026-09-04T15:19:50.951461+00:00'
 cover: /news/gemini-spark-ot-google-teper-umeet-upravliat-bibliotekoi-google-photos/cover.jpg
 author: neuronium_gh
 translation: /news/gemini-spark-ot-google-teper-umeet-upravliat-bibliotekoi-google-photos/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- vision
 ---
 
 Google has given its Gemini Spark agent control of Google Photos. Shimrit Ben-Yair, the head of Google Photos, announced the change on Thursday evening in a post on X: Spark can now edit images, pick photos and assemble albums, create shared albums of favourite shots on its own, turn a photograph of a concert poster into a calendar entry, and run workflows inside Google Photos. Google did not say whether the feature will reach other markets, or when.

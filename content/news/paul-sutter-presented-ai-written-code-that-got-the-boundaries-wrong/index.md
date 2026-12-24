@@ -7,15 +7,10 @@ published_at: '2026-08-30T20:16:28.946689+00:00'
 cover: /news/uchenyi-predstavlial-novuiu-rabotu-s-vaib-kodingom-poka-kollega-ne-zametil-proma/cover.jpg
 author: neuronium_gh
 translation: /news/uchenyi-predstavlial-novuiu-rabotu-s-vaib-kodingom-poka-kollega-ne-zametil-proma/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
+- society
 ---
 
 In February, the astrophysicist and science communicator Paul Sutter stood in front of a group of colleagues and presented a rebuilt version of his algorithm for finding cosmic voids — the near-empty regions between galaxies. The new version ran ten times faster than the old one, handled the quirks of a real dataset far more carefully, and could process surveys a hundred times larger. About ten minutes in, a colleague stopped him: something about the algorithm looked wrong. It was. The code was mishandling the boundaries of the observational surveys. Much of the update had come out of extended sessions with an AI coding assistant, and Sutter wrote up what happened in Nautilus earlier this month.

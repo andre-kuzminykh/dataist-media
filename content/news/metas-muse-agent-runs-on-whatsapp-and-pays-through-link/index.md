@@ -7,15 +7,10 @@ published_at: '2026-09-10T15:11:50.615948+00:00'
 cover: /news/muse-mozhet-pokupat-pisat-pisma-i-torgovatsia-za-polzovatelei-vse-cherez-whatsap/cover.jpg
 author: neuronium_gh
 translation: /news/muse-mozhet-pokupat-pisat-pisma-i-torgovatsia-za-polzovatelei-vse-cherez-whatsap/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- society
 ---
 
 Meta has launched Muse, an agent that lives in its own cloud virtual machine, takes instructions through WhatsApp, and can spend money without the user touching a checkout page. It books trips, sends email, fills in forms, and — according to Meta — negotiates on the user's behalf: selling a car for more, talking down a bill, reshaping a training plan. Payments go through Link, the service built by Stripe, which issues a single-use card for each transaction. Muse ships first in the United States on iOS and Android, with a free allowance that refills and subscriptions above it.

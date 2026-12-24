@@ -10,6 +10,8 @@ source: https://www.theguardian.com/technology/2026/sep/15/ai-grief-bot-death-is
 has_cover: true
 cover_ref: 8536159149818250851
 translation: /news/dolly-partons-ai-afterlife-and-the-consent-gap-in-grief-tech/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/oni-borolis-protiv-data-tsentrov-teper-ballotiruiutsia-v-mestnye-organy-vlasti/
 - /news/k-2035-godu-data-tsentry-ssha-mogut-potrebliat-bolshe-gaza-chem-germaniia-i-iapo/

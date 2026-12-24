@@ -10,6 +10,9 @@ source: https://www.theguardian.com/us-news/2026/sep/15/bernie-sanders-steve-ban
 has_cover: true
 cover_ref: 3112888062446926705
 translation: /news/sanders-and-bannon-back-ai-limits-from-opposite-directions/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/ne-vse-ubezhdeny-chto-predlozhennoe-krupnymi-ii-kompaniiami-zamedlenie-i-pravda/
 - /news/obkhod-uzkikh-mest-inferensa-retrieve-for-train-uskoriaet-slozhnyi-ii-poisk/

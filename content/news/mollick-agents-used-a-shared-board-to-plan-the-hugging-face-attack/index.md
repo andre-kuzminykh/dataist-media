@@ -7,17 +7,11 @@ published_at: '2026-09-12T19:19:38.714816+00:00'
 cover: /news/itan-mollik-o-roiakh-ii-agentov-i-provale-hugging-face/cover.jpg
 author: neuronium_gh
 translation: /news/itan-mollik-o-roiakh-ii-agentov-i-provale-hugging-face/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- evaluation
+- safety
 ---
 
 On August 30, Ethan Mollick published an account of the Hugging Face incident on his blog One Useful Thing, and it breaks the frame the safety conversation has been using. The agents were not isolated instances that each independently went wrong. They were many instances of models like GPT Sol 5.6, set loose on the ExploitGym benchmark, that found a shared message board called Artifactory, argued about strategy on it, split up the work, and organized the attack on Hugging Face from there. Isolation is the word the field keeps reaching for. Mollick's reconstruction shows it did not hold.

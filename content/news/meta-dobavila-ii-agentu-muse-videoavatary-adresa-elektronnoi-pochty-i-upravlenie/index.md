@@ -10,6 +10,7 @@ source: https://the-decoder.com/meta-gives-its-muse-ai-agent-video-avatars-email
 has_cover: true
 cover_ref: 3014830275979170857
 translation: /news/meta-turns-muse-into-an-agent-for-avatars-email-and-mac-control/
+robots: max-image-preview:large
 related:
 - /news/google-derzhit-nezavisimye-smi-za-gorlo-i-szhimaet-vse-silnee/
 - /news/nik-klegg-preumenshil-strakhi-chto-bozhestvennyi-ii-unichtozhit-chelovechestvo/

@@ -10,6 +10,11 @@ source: https://www.wired.com/story/sonos-has-new-devices-a-new-os-and-yes-a-new
 has_cover: true
 cover_ref: 2477019568067922185
 translation: /news/sonos-rebuilds-the-app-names-the-os-sonos-27-defers-the-details/
+robots: max-image-preview:large
+topics:
+- code
+- multimodal
+- medicine
 related:
 - /news/gal-gadot-sygraet-v-filme-o-slave-bitkoina-v-znachitelnoi-stepeni-sozdannom-ii/
 - /news/fambot-predstavila-semeinogo-ii-koordinatora/

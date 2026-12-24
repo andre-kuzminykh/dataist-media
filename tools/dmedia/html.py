@@ -146,11 +146,16 @@ class _Builder(HTMLParser):
     def handle_data(self, data):
         self._text(data)
 
+    def _ref(self, ref):
+        # «S&P 500»: a bare ampersand comes here as well, and it has no ";"
+        end = self._off() + len(ref)
+        self._text(ref + (";" if self.src[end:end + 1] == ";" else ""))
+
     def handle_entityref(self, name):
-        self._text(f"&{name};")
+        self._ref("&" + name)
 
     def handle_charref(self, name):
-        self._text(f"&#{name};")
+        self._ref("&#" + name)
 
     def handle_comment(self, data):
         off = self._off()

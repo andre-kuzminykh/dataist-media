@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/anthropic-surveillance-pred
 has_cover: true
 cover_ref: 15416783914110534531
 translation: /news/anthropics-threat-network-watches-protesters-and-claude-chats/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/maven-robotics-khochet-otobrat-u-vas-kontrakt-na-vnedrenie-robotov/
 - /news/sleduiushchee-ispytanie-ii-v-zdravookhranenii-integratsiia/

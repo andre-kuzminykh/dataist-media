@@ -10,6 +10,9 @@ source: https://the-decoder.com/google-deepminds-new-chief-says-frontier-ai-lead
 has_cover: true
 cover_ref: 3732530633412758579
 translation: /news/google-deepminds-new-head-offers-flash-details-not-frontier-proof/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/vyshedshaia-iz-inkubatora-sequoia-empirik-zapustilas-s-21-mln-predskazyvat-sboi/
 - /news/alexa-teper-soobshchit-o-novinkakh-kotorye-mogut-podtolknut-vas-k-pokupke/

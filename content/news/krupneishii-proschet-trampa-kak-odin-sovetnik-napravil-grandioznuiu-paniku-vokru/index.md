@@ -10,6 +10,7 @@ source: https://www.theguardian.com/us-news/2026/sep/20/david-sacks-trump-ai-cza
 has_cover: true
 cover_ref: 9808902906349173041
 translation: /news/trumps-ai-policy-is-increasingly-a-bet-on-david-sacks/
+robots: max-image-preview:large
 related:
 - /news/tsifrovye-ucheniki-s-realistichnymi-oshibkami-pomogaiut-ii-repetitoram-uchitsia/
 - /news/belyi-dom-prikryvaet-ii-bum-semia-trampa-i-soiuzniki-bogateiut-pochti-bez-ograni/

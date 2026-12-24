@@ -7,15 +7,10 @@ published_at: '2026-08-31T07:14:29.142189+00:00'
 cover: /news/vstraivaite-fizicheskii-ii-v-sushchestvuiushchie-prilozheniia-biblioteki-nvidia/cover.jpg
 author: neuronium_gh
 translation: /news/vstraivaite-fizicheskii-ii-v-sushchestvuiushchie-prilozheniia-biblioteki-nvidia/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- world-models
 ---
 
 Nvidia has taken Omniverse apart. At GTC 2026 the company put three of the platform's core components — RTX rendering, PhysX simulation and data storage pipelines — into standalone C libraries with C++ and Python bindings, named ovrtx, ovphysx and ovstorage. They are in early access now on GitHub and NGC, with a production release carrying a stable API and long-term support planned for later this year. The practical effect is that a robotics or CAD team no longer has to adopt the full containerized Omniverse runtime to put physically accurate simulation inside its own product.

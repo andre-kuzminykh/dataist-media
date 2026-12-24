@@ -10,6 +10,9 @@ source: https://the-decoder.com/anthropics-1-5-billion-book-settlement-descends-
 has_cover: true
 cover_ref: 9259436585794412608
 translation: /news/anthropics-1-5-billion-book-settlement-snags-on-who-owns-what/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/ekonomika-velikobritanii-udivila-prognozy-vyrosshi-v-iiule-na-04/
 - /news/deepseek-v4-1-flash-vyshla-0003-za-1-mln-keshirovannykh-vkhodnykh-tokenov-vne-pi/

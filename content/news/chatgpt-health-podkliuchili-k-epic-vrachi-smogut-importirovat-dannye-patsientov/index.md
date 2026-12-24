@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/01/chatgpt-health-adds-epic-integration-f
 has_cover: true
 cover_ref: 4943437872059257868
 translation: /news/openai-connects-chatgpt-to-epic-with-read-only-access-to-charts/
+robots: max-image-preview:large
+topics:
+- medicine
 related:
 - /news/otvet-google-canva-ii-instrument-gde-vmesto-dizaina-zadaiut-zaprosy/
 - /news/fbr-muzhchina-otravil-obzory-ii-google-i-ubedil-zhenshchin-chto-on-igrok-nfl/

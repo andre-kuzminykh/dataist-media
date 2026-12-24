@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/ai-alpha-school-education-h
 has_cover: true
 cover_ref: 7576808505559967033
 translation: /news/alpha-school-ties-admission-to-heart-rate-and-unpaid-cleaning-work/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/cognition-otsenili-v-48-mlrd-investory-ne-zhdut-odnogo-pobeditelia-v-ii-razrabot/
 - /news/khakery-kradut-tokeny-claude-u-podpischikov/

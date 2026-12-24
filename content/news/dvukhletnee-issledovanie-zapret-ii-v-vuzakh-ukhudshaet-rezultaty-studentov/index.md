@@ -10,6 +10,9 @@ source: https://the-decoder.com/two-year-university-study-finds-banning-ai-from-
 has_cover: true
 cover_ref: 13164419642175990682
 translation: /news/two-year-trial-finds-students-banned-from-ai-finish-last/
+robots: max-image-preview:large
+topics:
+- evaluation
 related:
 - /news/altman-mask-i-khassabis-podderzhali-prizyv-amodei-vvesti-nezavisimyi-nadzor/
 - /news/sem-altman-openai-ne-provedet-ipo-v-2026-godu-iz-za-riskov-dlia-bezopasnosti-ii/

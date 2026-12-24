@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/draftkings-ai-problem-gambl
 has_cover: true
 cover_ref: 2622567276634411531
 translation: /news/draftkings-built-a-model-to-target-high-loss-bettors/
+robots: max-image-preview:large
 related:
 - /news/kak-uk-aisi-i-evaleval-delaiut-rezultaty-benchmarkov-vosproizvodimymi/
 - /news/astroforge-peredaet-ii-upravlenie-svoim-sleduiushchim-kosmicheskim-apparatom/

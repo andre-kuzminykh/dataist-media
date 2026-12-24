@@ -10,6 +10,9 @@ source: https://the-decoder.com/claude-fable-5-1s-language-is-less-load-bearing-
 has_cover: true
 cover_ref: 12007245682064643270
 translation: /news/claude-fable-5-1-hedges-36-less-and-flatters-a-third-less-often/
+robots: max-image-preview:large
+topics:
+- reasoning
 related:
 - /news/ii-agenty-zavalivaiut-gossluzhby-novymi-obrashcheniiami/
 - /news/salesforce-enterprise-ai-harness-sviazhet-modeli-agentov-i-zadachi-obshchim-kont/

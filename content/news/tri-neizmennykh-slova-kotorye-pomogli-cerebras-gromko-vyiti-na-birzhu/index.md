@@ -10,6 +10,8 @@ source: https://www.forbes.com/sites/carminegallo/2026/05/18/the-three-consisten
 has_cover: true
 cover_ref: 901078662107583058
 translation: /news/cerebras-took-three-words-to-the-ipo-worlds-largest-chip/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/mama-razezzhaiushchaia-po-rabote-sozdala-ii-klona-chtoby-sostavit-kompaniiu-synu/
 - /news/u-fable-5-uluchshili-zashchitnye-mekhanizmy/

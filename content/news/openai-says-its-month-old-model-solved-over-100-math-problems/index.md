@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/openai-says-its-internal-model-solved-over-100-long-standing-math-problems-after-just-a-month-of-training/
 author: neuronium
 translation: /news/openai-vnutrenniaia-model-za-mesiats-obucheniia-reshila-bolee-100-davnikh-matema/
+robots: max-image-preview:large
 ---
 
 ## What OpenAI actually announced

@@ -9,6 +9,10 @@ source: https://the-decoder.com/openai-cuts-off-cursor-after-spacex-acquisition-
 has_cover: true
 cover_ref: 3084073855409769507
 translation: /news/openai-ends-cursors-gpt-access-on-november-12-over-spacex-deal/
+robots: max-image-preview:large
+topics:
+- code
+- safety
 related:
 - /news/uchenye-dali-12-letnim-ii-repetitora-naverniaka-vy-znaete-chto-oni-s-nim-delali/
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/

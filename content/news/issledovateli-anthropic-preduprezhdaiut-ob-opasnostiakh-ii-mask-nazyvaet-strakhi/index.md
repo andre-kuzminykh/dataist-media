@@ -10,6 +10,11 @@ source: https://www.theguardian.com/technology/2026/sep/10/anthropic-researchers
 has_cover: true
 cover_ref: 13014449254396955081
 translation: /news/anthropic-researchers-back-extinction-warning-musk-calls-it-a-psyop/
+robots: max-image-preview:large
+topics:
+- business
+- science
+- society
 related:
 - /news/roboty-uchatsia-chuvstvovat-mir-na-oshchup/
 - /news/openai-priostanovila-novye-podpiski-pro-iz-za-sprosa-na-astra/

@@ -59,7 +59,7 @@ I think the distinction between faster diagnosis and faster resolution matters h
 
 ## A launch, and a longer-term bet
 
-Innovation Endeavors led the seed round, and its representative Harpinder Singh joined Autoheal’s board. The company also named Emergent Ventures, U&I; Ventures, Darkmode Ventures, Batch Ventures and Param Hansa Values as investors.
+Innovation Endeavors led the seed round, and its representative Harpinder Singh joined Autoheal’s board. The company also named Emergent Ventures, U&I Ventures, Darkmode Ventures, Batch Ventures and Param Hansa Values as investors.
 
 Chowdhury said Autoheal has 13 engineers in Silicon Valley and Bengaluru, began selling the platform three months ago, and expects revenue to reach seven figures by year-end. He provided those figures in written responses. The company has not disclosed current annual recurring revenue, margins or cash flow.
 

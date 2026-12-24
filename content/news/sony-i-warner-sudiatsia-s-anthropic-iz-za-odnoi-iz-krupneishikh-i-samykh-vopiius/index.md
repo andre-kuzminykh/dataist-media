@@ -9,6 +9,8 @@ source: https://the-decoder.com/sony-and-warner-sue-anthropic-over-one-of-the-la
 has_cover: true
 cover_ref: 7246455107549531545
 translation: /news/sony-and-warner-sue-anthropic-over-lyrics-and-synthetic-training-data/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

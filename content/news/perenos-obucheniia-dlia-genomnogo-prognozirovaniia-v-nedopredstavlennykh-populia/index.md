@@ -10,6 +10,8 @@ source: https://research.google/blog/transfer-learning-for-genomic-prediction-in
 has_cover: true
 cover_ref: 7956325775692034153
 translation: /news/uk-biobank-data-starts-hurting-japanese-risk-scores-at-15-000/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/toronto-blue-jays-vysmeiali-za-ii-khalturu-v-reklame-nestle-vydannuiu-za-rabotu/
 - /news/sotni-chelovek-u-kholiruda-potrebovali-priostanovit-bum-data-tsentrov-v-shotland/

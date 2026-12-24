@@ -7,13 +7,9 @@ published_at: '2026-09-09T13:07:52.642640+00:00'
 cover: /news/desiatki-gumanoidnykh-robotov-sobralis-na-protest-marshirovali-i-razmakhivali-pl/cover.jpg
 author: neuronium_gh
 translation: /news/desiatki-gumanoidnykh-robotov-sobralis-na-protest-marshirovali-i-razmakhivali-pl/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
 ---
 
 Dozens of humanoid robots gathered outside Poland's Ministry of Digital Affairs in Warsaw, marching and waving flags calling for stricter AI rules to be introduced soon. The demonstration was staged by a Polish group called Democratism and first reported by Agence France-Presse. One of the robots, an Agibot A3 with built-in speech recognition wired to a large language model, answered on the organisers' behalf. It is, as far as anyone has recorded, the first time humanoid robots have been used in a political demonstration.

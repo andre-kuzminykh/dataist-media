@@ -7,11 +7,8 @@ published_at: '2026-09-11T22:07:56.434765+00:00'
 cover: /news/detiam-nuzhno-obshchenie-a-ne-ii/cover.jpg
 author: neuronium_gh
 translation: /news/detiam-nuzhno-obshchenie-a-ne-ii/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Daniel Susskind's argument for AI tutors has drawn two letters in reply, and neither of them disputes what the software can do. The Peel and Galia Collective in London goes after one sentence — that human mentors are too expensive to provide for everyone — and answers it with a question of its own: expensive compared with what? Jane Roland Martin, who starts by agreeing with Susskind, gets stuck on a different sentence: his assumption that the basic skills of the past will still be the basic skills of the future. Between them the two letters mark the places where the case for machine tutoring is load-bearing.

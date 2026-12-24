@@ -10,6 +10,10 @@ source: https://www.wired.com/story/pangram-has-emerged-as-the-gold-standard-of-
 has_cover: true
 cover_ref: 1118598252777387950
 translation: /news/substack-embeds-pangram-the-ai-detector-tuned-to-say-human/
+robots: max-image-preview:large
+topics:
+- business
+- society
 related:
 - /news/novyi-agentnyi-analiz-video-v-google-gemini-sokrashchaet-raskhod-tokenov-do-88/
 - /news/s-nas-khvatit-tysiachi-sotrudnikov-sidneiskogo-universiteta-bastuiut-iz-za-ii-i/

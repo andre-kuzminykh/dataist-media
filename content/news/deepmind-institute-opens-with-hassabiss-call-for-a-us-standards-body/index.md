@@ -7,6 +7,7 @@ published_at: '2026-09-18T06:11:03.764898+00:00'
 cover: /news/google-deepmind-zapuskaet-institut-dlia-rasshireniia-diskussii-ob-agi/cover.jpg
 author: neuronium_gh_meta
 translation: /news/google-deepmind-zapuskaet-institut-dlia-rasshireniia-diskussii-ob-agi/
+robots: max-image-preview:large
 ---
 
 Google DeepMind has launched an institute to widen the debate about AGI, and its first collection of essays goes straight at regulation. Demis Hassabis proposes a US-regulated standards body to assess the most advanced AI models, starting with developers voluntarily submitting them for review no later than 30 days before release. In a separate essay, DeepMind safety researchers Rohin Shah and Anca Dragan argue that the window into a model's step-by-step reasoning is narrowing, and that nothing about this is inevitable.

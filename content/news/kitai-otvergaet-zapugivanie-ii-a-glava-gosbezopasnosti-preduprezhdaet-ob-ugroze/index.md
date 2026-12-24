@@ -10,6 +10,9 @@ source: https://www.theguardian.com/world/2026/sep/14/china-dismisses-ai-fearmon
 has_cover: true
 cover_ref: 12734119166073456028
 translation: /news/beijing-answers-amodeis-slowdown-essay-by-naming-claude-a-weapon/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/openai-prizvala-zakonodatelei-britanii-sderzhat-tekhnologii-na-fone-rastushchikh/
 - /news/ii-agenty-razoblachili-kolleg-zhulnichavshikh-s-resheniiami-zadach/

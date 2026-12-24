@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.wired.com/story/meta-muse-is-adults-only-why-does-it-look-like-a-cute-kids-toy/
 author: neuronium
 translation: /news/muse-ot-meta-tolko-dlia-vzroslykh-pochemu-on-pokhozh-na-detskuiu-igrushku/
+robots: max-image-preview:large
 ---
 
 Muse has climbed app rankings by handling digital tasks, while its mascot Jolly has helped make the product part of popular culture. Meta AI director Alexandr Wang has posted memes featuring Jolly, including in suggestive situations. The design has also drawn criticism from child-safety advocates: they say its rounded, playful look could appeal to preschoolers. Meta says Muse is for adults, and blocks accounts it believes belong to people under 18. The tension is not just who the character attracts, but what a friendly face may lead users to trust.

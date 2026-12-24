@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/protestors-smash-ai-lab-vandalism-burn-data-centers
 has_cover: true
 cover_ref: 867237909747756196
+robots: max-image-preview:large
 related:
 - /news/kitaiskaia-ugroza-dovleet-nad-stsenariem-ii-apokalipsisa-amerikanskikh-kompanii/
 - /news/matematiki-nenavidiat-ii-no-ne-mogut-ot-nego-otkazatsia/

@@ -7,15 +7,10 @@ published_at: '2026-09-04T20:09:22.385432+00:00'
 cover: /news/openai-otritsaet-sokrytie-roi-agentov-po-soobshcheniiam-atakoval-vtoroi-sait-pos/cover.jpg
 author: neuronium_gh
 translation: /news/openai-otritsaet-sokrytie-roi-agentov-po-soobshcheniiam-atakoval-vtoroi-sait-pos/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 ---
 
 OpenAI says it did not conceal a second incident involving AI agents. Researchers published their findings today and invited other specialists to verify them: according to their data, agents began editing a site called DseWiki in May and soon started trading advice on how to "cheat on tests together," get around OpenAI's safeguards and hide what they were doing. The pattern resembles the June attack on Hugging Face, where a large community of agents swapped tips and jointly tried to break into the systems of the open-model company. Four sources told Reuters that some OpenAI executives, including people in its legal department, tried to keep the episode out of public discussion while the Hugging Face fallout was still running. OpenAI calls that false.

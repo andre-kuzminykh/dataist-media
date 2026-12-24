@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/us-news/2026/sep/24/climate-protesters-ai
 author: neuronium
 translation: /news/eshte-bogatykh-spasaite-planetu-klimaticheskie-aktivisty-oblichili-otryv-bigtekh/
+robots: max-image-preview:large
 ---
 
 ## The fight is already local

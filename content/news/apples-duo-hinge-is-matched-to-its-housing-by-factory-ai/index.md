@@ -7,11 +7,8 @@ published_at: '2026-09-10T07:13:28.536391+00:00'
 cover: /news/sharnir-novogo-skladnogo-telefona-apple-izgotovili-s-pomoshchiu-ii/cover.jpg
 author: neuronium_gh
 translation: /news/sharnir-novogo-skladnogo-telefona-apple-izgotovili-s-pomoshchiu-ii/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Apple says the hinge in its foldable phone, the Duo, is assembled with help from machine learning on the factory floor. According to Johny Srouji, the company's hardware chief, AI algorithms match each individual hinge to the housing it fits best, so the two align correctly. A confocal laser then scans the surface of each part step by step, and a 3D printer lays down as many as 25 microlayers of a purpose-made photopolymer to remove the residual waviness left in the surface. The hinge itself was redesigned.

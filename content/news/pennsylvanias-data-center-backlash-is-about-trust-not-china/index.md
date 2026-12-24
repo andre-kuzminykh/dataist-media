@@ -9,6 +9,7 @@ score: 0.85
 source: https://techcrunch.com/2026/09/22/everyone-can-find-a-reason-to-dislike-data-center-construction/
 author: neuronium
 translation: /news/u-kazhdogo-naidetsia-prichina-ne-liubit-stroitelstvo-data-tsentrov/
+robots: max-image-preview:large
 ---
 
 ## What residents are pushing back against

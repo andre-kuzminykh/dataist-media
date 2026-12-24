@@ -7,13 +7,9 @@ published_at: '2026-09-05T15:09:12.716529+00:00'
 cover: /news/openai-vypustila-gpt-6-astra-posle-kureznogo-falstarta/cover.jpg
 author: neuronium_gh
 translation: /news/openai-vypustila-gpt-6-astra-posle-kureznogo-falstarta/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 OpenAI presented GPT-6 Astra on September 3, 2026, and for the first time classified one of its own models as "critical" on cyber capability. Given the right tools and access, the company says, Astra can find unknown vulnerabilities and build chains of exploitation. It reports 100% on ExploitBench, 99.9% on ARC-AGI-3 and 97.6% on FrontierMath Tier 4 v2. API pricing starts at $10 per million input tokens and $50 per million output. Access goes to a limited number of organizations first, then to ChatGPT Plus, Pro, Business and Enterprise users, and through the API and AWS.

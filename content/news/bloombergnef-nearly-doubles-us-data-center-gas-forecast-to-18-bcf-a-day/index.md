@@ -7,11 +7,8 @@ published_at: '2026-09-16T02:09:03.304685+00:00'
 cover: /news/k-2035-godu-data-tsentry-ssha-mogut-potrebliat-bolshe-gaza-chem-germaniia-i-iapo/cover.jpg
 author: neuronium_gh
 translation: /news/k-2035-godu-data-tsentry-ssha-mogut-potrebliat-bolshe-gaza-chem-germaniia-i-iapo/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 BloombergNEF now expects US data centers to burn roughly 18 billion cubic feet of natural gas a day by 2035, almost double what the same firm projected nine months ago. That makes data centers the second-largest driver of gas demand growth over the next decade, behind only LNG exports. At 18 billion cubic feet a day, American data centers alone would consume more gas than Germany and Japan combined. The revised figure is not a count of announcements: BloombergNEF built it assuming that not every announced project gets finished.

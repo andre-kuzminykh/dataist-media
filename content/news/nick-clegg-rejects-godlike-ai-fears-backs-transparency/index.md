@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/technology/2026/sep/24/nick-clegg-plays-down-fears-godlike-ai-could-exterminate-humanity
 author: neuronium
 translation: /news/nik-klegg-preumenshil-strakhi-chto-bozhestvennyi-ii-unichtozhit-chelovechestvo/
+robots: max-image-preview:large
 ---
 
 ## The threats worth discussing

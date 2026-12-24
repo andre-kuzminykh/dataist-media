@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/ai-actor-tilly-norwood-chinese
 has_cover: true
 cover_ref: 8244519072069935170
+robots: max-image-preview:large
 related:
 - /news/domashnie-data-tsentry-kak-vychislitelnaia-moshchnost-mozhet-obogret-vash-dom/
 - /news/zabudte-o-zamedlenii-ii-vzryv-uiazvimostei-uzhe-nachalsia/

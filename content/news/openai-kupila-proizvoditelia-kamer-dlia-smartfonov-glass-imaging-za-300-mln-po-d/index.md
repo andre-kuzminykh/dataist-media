@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/14/openai-buys-smartphone-camera-maker-gl
 has_cover: true
 cover_ref: 17940880548307370915
 translation: /news/openai-buys-camera-ai-startup-glass-imaging-for-a-reported-300m/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/lagard-iz-etsb-evrope-nuzhno-sozdat-svoi-ii-inache-ssha-ili-kitai-mogut-otrezat/
 - /news/v-plane-amodei-po-zamedleniiu-ii-net-ni-slova-ob-otkrytykh-vesakh/

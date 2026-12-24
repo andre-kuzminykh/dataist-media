@@ -10,6 +10,7 @@ source: https://www.wired.com/story/apollo-ai-model-ancient-greek-secrets-papyru
 has_cover: true
 cover_ref: 10143978790334165754
 translation: /news/apollo-brings-probabilistic-ai-to-damaged-greek-papyri/
+robots: max-image-preview:large
 related:
 - /news/kroshechnyi-sloi-po-na-osnove-laboratornykh-neironov-obeshchaet-uskorit-i-udeshe/
 - /news/novyi-ii-agent-meta-muse-mozhet-stat-samym-zhutkim-iz-kogda-libo-vypushchennykh/

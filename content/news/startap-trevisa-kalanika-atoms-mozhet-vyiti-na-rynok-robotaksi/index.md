@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/06/travis-kalanicks-atoms-might-be-gettin
 has_cover: true
 cover_ref: 7370751604474188619
 translation: /news/kalanicks-atoms-heads-for-robotaxis-via-levandowskis-pronto/
+robots: max-image-preview:large
+topics:
+- robotics
+- business
 related:
 - /news/novyi-ii-prizvan-zamenit-generalnykh-direktorov/
 - /news/razrabotchik-openai-astra-tak-povysila-produktivnost-chto-chast-planov-sdvinuli/

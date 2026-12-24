@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/technology/2026/sep/18/could-ai-pose-a-serious-threat-to-our-existence
 has_cover: true
 cover_ref: 14522386454317667729
+robots: max-image-preview:large
 related:
 - /news/openai-natselilas-na-iuridicheskii-rynok-s-astra-for-law/
 - /news/esli-by-ii-industriia-prislushalas-k-sobstvennym-issledovaniiam-ona-uzhe-mogla-b/

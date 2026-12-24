@@ -7,17 +7,11 @@ published_at: '2026-09-04T15:22:19.985887+00:00'
 cover: /news/amerikanskaia-meditsinskaia-assotsiatsiia-osporila-vyvod-stati-ii-uzhe-prevoskho/cover.jpg
 author: neuronium_gh
 translation: /news/amerikanskaia-meditsinskaia-assotsiatsiia-osporila-vyvod-stati-ii-uzhe-prevoskho/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
+- world-models
+- medicine
 ---
 
 The chief executive of the American Medical Association is publicly disputing a paper published this month in the association's own journal. The paper, by bioethicist Ezekiel Emanuel and venture investor Vinod Khosla, synthesizes hundreds of studies of AI in medicine and concludes that AI has already become an essential support tool for physicians and in many cases has begun to outperform them. Its sharpest claim is not about the future: on cognitive medical tasks, the authors write, treatment by AI alone is likely to be more effective than a physician alone or a physician working with AI. John Whyte, the AMA's CEO, is among the loudest critics of the work his organization's journal just ran.

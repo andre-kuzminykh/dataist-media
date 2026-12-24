@@ -7,6 +7,7 @@ published_at: '2026-09-18T05:08:54.116039+00:00'
 cover: /news/plan-faa-po-uluchsheniiu-upravleniia-vozdushnym-dvizheniem-ii-za-875-mln/cover.jpg
 author: neuronium_gh_meta
 translation: /news/plan-faa-po-uluchsheniiu-upravleniia-vozdushnym-dvizheniem-ii-za-875-mln/
+robots: max-image-preview:large
 ---
 
 The FAA is preparing to launch SMART, a cloud platform that uses AI to forecast traffic flows and flag potential conflicts before they form. The Wall Street Journal reports it was built by Air Space Intelligence and will cost the government $875 million over 12 years, deployed first across the Washington metropolitan region and extended to other regions after that. The acronym stands for Strategic Management of Airspace, Routes, and Trajectories. It arrives after years of a nationwide controller shortage the agency has not closed — the problem the government keeps reaching for technology to relieve.

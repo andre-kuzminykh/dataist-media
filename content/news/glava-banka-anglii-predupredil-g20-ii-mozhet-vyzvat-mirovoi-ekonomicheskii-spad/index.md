@@ -10,6 +10,10 @@ source: https://www.theguardian.com/business/2026/aug/31/advanced-frontier-ai-fi
 has_cover: true
 cover_ref: 6617701640404267953
 translation: /news/bank-of-englands-bailey-warns-g20-that-ai-could-destabilize-finance/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 related:
 - /news/openai-i-konkurenty-zakupaiut-desiatki-tysiach-mac-mini-dlia-obucheniia-kompiute/
 - /news/kak-dannye-o-peremeshcheniiakh-pomogaiut-iazykovym-modeliam-glubzhe-ponimat-mest/

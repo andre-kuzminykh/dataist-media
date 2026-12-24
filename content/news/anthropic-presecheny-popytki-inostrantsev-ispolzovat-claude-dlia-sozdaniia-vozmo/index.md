@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/anthropic-stopped-bioweapon
 has_cover: true
 cover_ref: 12770358517857455911
 translation: /news/anthropic-says-five-users-slipped-past-claudes-bio-safeguards/
+robots: max-image-preview:large
+topics:
+- agents
+- multimodal
+- science
 related:
 - /news/novyi-agents-api-openai-daet-razrabotchikam-osnovu-na-kotoroi-rabotaiut-codex-i/
 - /news/my-dolzhny-postavit-riskovannye-issledovaniia-ii-na-pauzu-poka-eshche-mozhem-eto/

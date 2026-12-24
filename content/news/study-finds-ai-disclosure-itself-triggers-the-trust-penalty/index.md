@@ -7,15 +7,10 @@ published_at: '2026-09-16T18:06:58.200810+00:00'
 cover: /news/psikhologiia-doveriia-k-ii-sbivaetsia-iz-za-kovarnogo-paradoksa-raskrytiia/cover.jpg
 author: neuronium_gh
 translation: /news/psikhologiia-doveriia-k-ii-sbivaetsia-iz-za-kovarnogo-paradoksa-raskrytiia/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- society
 ---
 
 Telling a user they are talking to an AI is the thing that makes them trust the conversation less. That is the finding at the centre of "The AI Penalty and the Disclosure Paradox: Trust, Authenticity and Knowledge Assimilation in AI-Mediated Communication," by Siavosh Sahebi, Paul Formosa and Sarah Bankins, published in March 2026 in Computers In Human Behavior: Artificial Humans. People judge communication involving AI as less trustworthy and less genuine than communication between people — but the downgrade is triggered by the disclosure itself. Undisclosed, the same exchange usually passes without the extra bias. Honesty, which may be an ethical obligation and in several US states is already a legal one, carries a measurable cost.

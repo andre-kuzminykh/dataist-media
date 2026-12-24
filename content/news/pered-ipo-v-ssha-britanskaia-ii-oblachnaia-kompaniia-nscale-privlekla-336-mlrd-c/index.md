@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/25/ahead-of-u-s-ipo-british-ai-neocloud-n
 has_cover: true
 cover_ref: 11238966880404037868
 translation: /news/nscale-raises-3-36-billion-ahead-of-planned-us-ipo/
+robots: max-image-preview:large
 related:
 - /news/vzlom-openai-pravitelstvennoi-sistemy-avstralii-obnazhil-trevogu-v-tsentre-globa/
 - /news/na-meta-connect-umnye-ochki-kompanii-byli-povsiudu/

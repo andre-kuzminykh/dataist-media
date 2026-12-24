@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/runway-wants-to-turn-ai-video-generation-into-a-live-stream-you-control-in-real-time/
 author: neuronium_gh
 translation: /news/runway-khochet-prevratit-generatsiiu-video-s-ii-v-upravliaemuiu-transliatsiiu-v/
+robots: max-image-preview:large
 ---
 
 ## From finished clips to live control

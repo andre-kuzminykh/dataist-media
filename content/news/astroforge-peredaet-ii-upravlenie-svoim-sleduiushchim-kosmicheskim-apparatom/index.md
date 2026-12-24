@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/22/astroforge-is-putting-ai-in-command-of-its-next-spacecraft/
 has_cover: true
 translation: /news/astroforge-plans-an-ai-controlled-spacecraft-with-no-radio/
+robots: max-image-preview:large
 related:
 - /news/dzhordzh-osborn-iz-openai-protivniki-data-tsentrov-tormoziat-razvitie-britanii/
 - /news/rabbit-vozvrashchaetsia-teper-s-prilozheniem-ii-agenta/

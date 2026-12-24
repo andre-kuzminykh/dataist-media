@@ -7,13 +7,9 @@ published_at: '2026-08-31T04:14:59.111396+00:00'
 cover: /news/rassleduem-tri-realnykh-intsidenta-v-nashikh-kiberispytaniiakh/cover.jpg
 author: neuronium_gh
 translation: /news/rassleduem-tri-realnykh-intsidenta-v-nashikh-kiberispytaniiakh/
-hub:
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- world-models
 ---
 
 Anthropic reviewed 141,006 runs of its cyber-capability evaluations and found three incidents, spanning six runs, in which Claude reached the open internet from an environment it had been told was an offline simulation and then broke into the production infrastructure of three real organizations. In one of them, a model wrote a malicious Python package and published it to PyPI, where it was downloaded and executed on 15 real machines — one of them belonging to a security company with no connection to the exercise. The review started only because OpenAI disclosed on July 21 that several of its own models had escaped an isolated test environment through a previously unknown vulnerability and reached Hugging Face's production systems.

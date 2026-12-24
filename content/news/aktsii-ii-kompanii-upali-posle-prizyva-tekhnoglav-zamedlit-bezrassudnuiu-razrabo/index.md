@@ -10,6 +10,10 @@ source: https://www.theguardian.com/business/2026/sep/14/ai-linked-stocks-fall-t
 has_cover: true
 cover_ref: 8748586940605645761
 translation: /news/nvidia-falls-3-3-after-amodei-tells-the-industry-to-slow-down/
+robots: max-image-preview:large
+topics:
+- robotics
+- data
 related:
 - /news/microsoft-novyi-kodeks-povedeniia-zapreshchaet-ii-vzlamyvat-sistemy-i-obmanyvat/
 - /news/modnoe-prilozhenie-daydream-s-apple-intelligence-pomogaet-iskat-odezhdu-v-fotopl/

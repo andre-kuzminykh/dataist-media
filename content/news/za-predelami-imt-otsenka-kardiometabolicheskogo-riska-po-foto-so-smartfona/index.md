@@ -10,6 +10,8 @@ source: https://research.google/blog/seeing-beyond-bmi-estimating-cardiometaboli
 has_cover: true
 cover_ref: 3543332854495976476
 translation: /news/googles-photoscan-flags-insulin-resistance-from-smartphone-photos/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/caterpillar-vnedriaet-ii-opiraias-na-opyt-avtomatizatsii-gornykh-rabot/
 - /news/glava-banka-anglii-predupredil-g20-ii-mozhet-vyzvat-mirovoi-ekonomicheskii-spad/

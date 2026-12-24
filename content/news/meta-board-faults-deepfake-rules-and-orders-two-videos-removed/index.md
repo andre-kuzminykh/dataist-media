@@ -7,6 +7,7 @@ published_at: '2026-09-17T16:08:00.101250+00:00'
 cover: /news/sovet-meta-velel-udalit-britanskie-dipfeiki-nazvav-mery-nedostatochnymi/cover.jpg
 author: neuronium_gh_meta
 translation: /news/sovet-meta-velel-udalit-britanskie-dipfeiki-nazvav-mery-nedostatochnymi/
+robots: max-image-preview:large
 ---
 
 Meta's Oversight Board ordered the company to take two AI-generated videos off Facebook, one of a Labour councillor in Scotland and one of a young Muslim campaigner, and said Meta's existing defenses against synthetic media are "consistently and fundamentally insufficient." The board, which Meta created in 2020 as an independent arbiter of content on its platforms, published the rulings in a blog post on Thursday along with nine recommended policy changes. Meta has been asked for comment.

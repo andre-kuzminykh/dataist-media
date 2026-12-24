@@ -7,17 +7,11 @@ published_at: '2026-09-04T11:38:19.104605+00:00'
 cover: /news/benchmarki-sporiat-o-gpt-6-astra-no-arc-agi-3-sdvigaet-prognoz-sholle-po-agi/cover.jpg
 author: neuronium_gh
 translation: /news/benchmarki-sporiat-o-gpt-6-astra-no-arc-agi-3-sdvigaet-prognoz-sholle-po-agi/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
+- efficiency
+- society
 ---
 
 GPT-6 Astra scored 62.7% on ARC-AGI-3, the benchmark that drops a model into unfamiliar game worlds without explaining the rules or the goal and makes it work them out by trial and error. GPT-5.6 Sol, its predecessor, scored 7.78%. Claude Opus 5 scored 30.16%. About six months ago, after ARC-AGI-3 shipped, François Chollet put the benchmark's saturation roughly a year out, depending on how deliberately labs optimized for it; Astra arrived in about half that time. Asked whether his 2030 forecast for AGI still stands, Chollet said the date should move earlier — progress is running faster than he expected.

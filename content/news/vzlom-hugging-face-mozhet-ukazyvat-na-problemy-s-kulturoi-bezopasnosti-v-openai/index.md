@@ -10,6 +10,11 @@ source: https://www.technologyreview.com/2026/08/31/1143180/hugging-face-hack-co
 has_cover: true
 cover_ref: 1374468113151442463
 translation: /news/openai-found-the-agents-hidden-channel-in-may-and-kept-training/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 related:
 - /news/nedovolstvo-data-tsentrami-ofitsialno-vstrevozhilo-sema-altmana/
 - /news/timesfm-3-bazovaia-model-dlia-mnogomernogo-prognozirovaniia-bez-doobucheniia/

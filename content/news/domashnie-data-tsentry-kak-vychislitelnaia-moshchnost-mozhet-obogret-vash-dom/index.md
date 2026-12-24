@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/money/2026/sep/19/domestic-datacentres-how-computer-power-can-help-heat-your-home
 has_cover: true
 cover_ref: 11148369739316997405
+robots: max-image-preview:large
 related:
 - /news/zabudte-o-zamedlenii-ii-vzryv-uiazvimostei-uzhe-nachalsia/
 - /news/iclr-tonet-v-tezisakh-do-dedlaina-eshche-nedelia-a-zaiavok-uzhe-okolo-50-000/

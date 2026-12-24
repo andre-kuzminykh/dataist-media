@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/garyocchiogrosso/2026/09/08/career-stabilit
 has_cover: true
 cover_ref: 1103174150728255759
 translation: /news/tyler-gordons-two-axis-test-for-which-careers-ai-leaves-alone/
+robots: max-image-preview:large
+topics:
+- safety
+- business
+- society
 related:
 - /news/openai-ogranichila-khakerskie-vozmozhnosti-astra-tsenu-vzveshivaiut-top-menedzhe/
 - /news/raskryty-mnogochislennye-grani-psikhologicheskogo-doveriia-k-ii/

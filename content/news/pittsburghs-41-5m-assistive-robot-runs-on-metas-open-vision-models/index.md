@@ -7,17 +7,11 @@ published_at: '2026-08-30T22:21:52.848913+00:00'
 cover: /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/cover.jpg
 author: neuronium_gh
 translation: /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- vision
+- safety
 ---
 
 A University of Pittsburgh project is building a robotic mobility and manipulation platform whose eyesight comes from Meta. RAMMP — the Robotic Assistive Mobility and Manipulation Platform for enabling independence of people with disabilities — runs Meta's open vision models, DINO and Segment Anything, directly on battery-powered hardware instead of shipping camera frames to a server. ARPA-H is funding it up to $41.5 million. The population it targets is large and badly served: about 5.5 million people in the United States use wheelchairs, and more than 100,000 wheelchair-related injuries, often from trips and falls, are treated in US emergency rooms every year.

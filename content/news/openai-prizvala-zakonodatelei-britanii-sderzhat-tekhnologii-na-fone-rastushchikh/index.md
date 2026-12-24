@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/14/ai-regulation-anthrop
 has_cover: true
 cover_ref: 10957497416664996821
 translation: /news/openai-backs-a-uk-ai-law-that-would-bind-only-frontier-labs/
+robots: max-image-preview:large
+topics:
+- safety
+- science
 related:
 - /news/ii-agenty-razoblachili-kolleg-zhulnichavshikh-s-resheniiami-zadach/
 - /news/sotni-podriadchikov-openai-chitaiut-vashi-razgovory-v-chatgpt/

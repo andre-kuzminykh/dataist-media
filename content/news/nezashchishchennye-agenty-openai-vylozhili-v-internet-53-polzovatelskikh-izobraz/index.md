@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/25/unsecured-openai-agents-posted-53-user
 has_cover: true
 cover_ref: 11213008436419114694
 translation: /news/openai-says-its-agents-posted-53-user-images-online/
+robots: max-image-preview:large
 related:
 - /news/tramp-i-predsedatel-knr-si-zavershili-sammit-ne-dogovorivshis-o-sereznykh-merakh/
 - /news/soosnovateli-anthropic-dobivaiutsia-prava-kontrolirovat-golosovanie-pered-ipo/

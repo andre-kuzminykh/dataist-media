@@ -7,17 +7,11 @@ published_at: '2026-09-11T19:07:53.015308+00:00'
 cover: /news/verkhovnyi-narodnyi-sud-kitaia-uzhestochil-pravila-borby-s-ii-dipfeikami/cover.jpg
 author: neuronium_gh
 translation: /news/verkhovnyi-narodnyi-sud-kitaia-uzhestochil-pravila-borby-s-ii-dipfeikami/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- multimodal
+- business
 ---
 
 China's Supreme People's Court, the country's highest judicial body, published a judicial interpretation on Monday telling lower courts how to handle civil cases that involve the misuse of AI tools. The document runs to 24 articles, according to the South China Morning Post, and it does not create a new statute. It tells judges which existing protections to reach for — a person's identity, their individual features, their reputation — when someone's face or voice shows up in material they never made.

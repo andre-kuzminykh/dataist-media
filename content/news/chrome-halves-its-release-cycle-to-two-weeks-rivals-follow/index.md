@@ -7,15 +7,10 @@ published_at: '2026-09-08T19:09:28.169450+00:00'
 cover: /news/chrome-teper-vypuskaet-obnovleniia-raz-v-dve-nedeli-ii-meniaet-podkhod-k-bezopas/cover.jpg
 author: neuronium_gh
 translation: /news/chrome-teper-vypuskaet-obnovleniia-raz-v-dve-nedeli-ii-meniaet-podkhod-k-bezopas/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 ---
 
 Google has halved Chrome's release cycle, from one update every four weeks to one every two. The reason it gives is volume: automated AI tooling and bug reports from the community have increased the number of patches and updates it has to ship, and a shorter cycle makes security fixes easier to manage. The target is the N-day gap — the stretch between a vulnerability becoming known and being fixed. The less time that passes between a fix landing in the public code base and reaching end users, the faster the hole closes. Mozilla, Microsoft and Brave have already started moving to a two-week cadence behind Chrome.

@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/google-independent-media-journalism-choking-search-ai-overview
 author: neuronium
 translation: /news/google-derzhit-nezavisimye-smi-za-gorlo-i-szhimaet-vse-silnee/
+robots: max-image-preview:large
 ---
 
 ```compare

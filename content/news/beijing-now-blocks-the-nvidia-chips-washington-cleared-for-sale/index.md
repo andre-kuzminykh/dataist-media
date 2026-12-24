@@ -7,15 +7,10 @@ published_at: '2026-09-14T16:10:40.975115+00:00'
 cover: /news/kak-eksportnye-ogranicheniia-ssha-nauchili-kitaiskie-ii-kompanii-nakhodit-novye/cover.jpg
 author: neuronium_gh
 translation: /news/kak-eksportnye-ogranicheniia-ssha-nauchili-kitaiskie-ii-kompanii-nakhodit-novye/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
+- science
 ---
 
 Nvidia's share of China's AI chip market has gone from about 95% before American export controls to zero, CEO Jensen Huang said in a May 2026 interview, warning that the policy "has already largely backfired." The controls, in force since October 2022 and tightened repeatedly since, were meant to deny Chinese labs the compute needed to build frontier systems. What they produced is a Chinese industry organized around needing less of it — and, as of January 2026, a Chinese customs service that freezes Nvidia shipments Washington has just approved.

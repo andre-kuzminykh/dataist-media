@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/14/a-vinyl-bar-in-shibuya-is-a-startup-of
 has_cover: true
 cover_ref: 5764845948627583176
 translation: /news/a-vinyl-bar-in-shibuya-raises-5-5m-for-music-apps-with-no-prompts/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/kitai-otvetil-na-preduprezhdeniia-ssha-ob-opasnostiakh-ii-eto-zapugivanie-radi-a/
 - /news/profsoiuzy-dolzhny-obedinitsia-protiv-data-tsentrov-dlia-ii/

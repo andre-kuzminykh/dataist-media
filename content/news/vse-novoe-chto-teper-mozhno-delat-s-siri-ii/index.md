@@ -10,6 +10,8 @@ source: https://www.wired.com/story/everything-new-you-can-do-with-siri-ai/
 has_cover: true
 cover_ref: 9666711682525498655
 translation: /news/apple-gives-siri-its-own-app-and-an-on-device-index-of-your-iphone/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/panika-vokrug-bezopasnosti-ii-vyshla-v-meinstrim-preduprezhdeniia-anthropic-proz/
 - /news/clearview-ai-testiruet-ii-instrument-kotoryi-pozvolit-politsii-raskopat-vashu-zh/

@@ -10,6 +10,11 @@ source: https://www.theguardian.com/education/2026/sep/12/ai-computer-science-gr
 has_cover: true
 cover_ref: 7376436672598532961
 translation: /news/uk-computer-science-graduates-in-coding-roles-fall-from-40-to-28/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- efficiency
 related:
 - /news/chuvstvuiut-li-chat-boty-ili-dazhe-vidiat-sny-vot-kto-boretsia-za-prava-ii/
 - /news/ii-agenty-kotorykh-testirovala-openai-zagruzili-vredonosnoe-po-na-drugoi-servis/

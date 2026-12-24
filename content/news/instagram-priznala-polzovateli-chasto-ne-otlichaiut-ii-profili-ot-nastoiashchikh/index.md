@@ -10,6 +10,8 @@ source: https://the-decoder.com/instagram-admits-users-often-cant-tell-ai-profil
 has_cover: true
 cover_ref: 3014841271162689065
 translation: /news/instagram-admits-users-often-cannot-tell-ai-profiles-from-people/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/clipto-s-pomoshchiu-ii-ishchet-terabaity-video-otsenka-250-mln/
 - /news/kak-sokratit-klimaticheskii-ushcherb-data-tsentrov/

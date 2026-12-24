@@ -10,6 +10,7 @@ source: https://the-decoder.com/inside-basecamp-research-the-ai-startup-turning-
 has_cover: true
 cover_ref: 10485669331960108172
 translation: /news/basecamp-raises-140-million-to-turn-biodiversity-into-medicine/
+robots: max-image-preview:large
 related:
 - /news/spotify-daet-kliuchi-ot-algoritma-rekomendatsii-v-ssha-zapustili-taste-profile/
 - /news/ii-pomoshchnik-meta-muse-vyshel-s-sereznoi-uiazvimostiu-bezopasnosti/

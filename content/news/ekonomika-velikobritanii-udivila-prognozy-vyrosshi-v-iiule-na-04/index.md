@@ -10,6 +10,10 @@ source: https://www.theguardian.com/business/2026/sep/11/uk-economy-defies-forec
 has_cover: true
 cover_ref: 2034709064423257401
 translation: /news/uk-gdp-rose-0-4-in-july-with-programming-the-largest-driver/
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
 related:
 - /news/deepseek-v4-1-flash-vyshla-0003-za-1-mln-keshirovannykh-vkhodnykh-tokenov-vne-pi/
 - /news/openai-khochet-vyiasnit-budet-li-voobshche-zakonnym-zamedlenie-razvitiia-ii-otra/

@@ -9,6 +9,7 @@ score: 0.9
 source: https://futurism.com/space/high-traffic-space-news-site-fake-nasa-engineer-slop
 author: neuronium
 translation: /news/populiarnyi-kosmicheskii-sait-vydumal-inzhenera-nasa-i-publikoval-ii-shlak-pod-e/
+robots: max-image-preview:large
 ---
 
 ## A publication turned into a content mill

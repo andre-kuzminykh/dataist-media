@@ -10,6 +10,7 @@ source: https://the-decoder.com/alibabas-open-weight-qwen-image-2-1-claims-to-be
 has_cover: true
 cover_ref: 2856399163809305563
 translation: /news/alibabas-qwen-image-2-1-challenges-closed-models-at-7-billion-parameters/
+robots: max-image-preview:large
 related:
 - /news/gander-ot-tencent-stremitsia-ne-zamolkat-rabotaia-v-fone/
 - /news/britanskii-startap-privlek-20-mln-chtoby-vossozdavat-kontserty-s-giperrealistich/

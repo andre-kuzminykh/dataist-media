@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/technology/better-than-deepseek-xiaomis-mimo-v2-6-pro-debuts-as-the-top-open-weights-model-in-the-world-alongside-cheaper-v2-6-flash
 author: neuronium
 translation: /news/luchshe-deepseek-xiaomi-vyvela-mimo-v2-6-pro-v-lidery-otkrytykh-modelei-i-vypust/
+robots: max-image-preview:large
 ---
 
 ## What Xiaomi shipped

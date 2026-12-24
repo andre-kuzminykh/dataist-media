@@ -7,11 +7,8 @@ published_at: '2026-09-10T01:10:41.528352+00:00'
 cover: /news/instacart-zapustila-ii-pomoshchnika-dlia-pokupok-produktov-clementine/cover.jpg
 author: neuronium_gh
 translation: /news/instacart-zapustila-ii-pomoshchnika-dlia-pokupok-produktov-clementine/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Instacart has launched Clementine, a conversational assistant that turns a request like "find me simple, high-protein dinners for two" into a filled grocery cart. It is available now in the United States and Canada. Clementine writes personal recipes and pulls matching ones from vetted publishers, filters for dietary requirements including gluten-free, vegetarian, nut-free and organic, surfaces applicable discounts and promotions, and suggests cheaper alternatives when a basket runs long. Uber Eats and DoorDash already operate assistants that do much of the same.

@@ -7,11 +7,8 @@ published_at: '2026-08-31T02:07:46.470960+00:00'
 cover: /news/dron-pauk-tsepliaetsia-za-krutye-ledniki-kroshechnymi-ledianymi-shipami/cover.jpg
 author: neuronium_gh
 translation: /news/dron-pauk-tsepliaetsia-za-krutye-ledniki-kroshechnymi-ledianymi-shipami/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 A drone called Ice Dart can set down on a steep iceberg and stay attached to it. Shock-absorbing legs take the arrival and claws do the rest, biting into the surface with tiny ice spikes — which is why it gets called a spider drone rather than an aircraft with landing gear. What it is shown doing is perching on Arctic icebergs, the hard version of a problem most perching machines solve on branches and ledges.

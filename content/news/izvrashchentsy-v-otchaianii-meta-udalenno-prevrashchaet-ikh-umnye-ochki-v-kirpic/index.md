@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/meta-bricks-perv-smart-glas
 has_cover: true
 cover_ref: 14668091511746991013
 translation: /news/meta-remotely-disables-up-to-7-000-modified-smart-glasses/
+robots: max-image-preview:large
+topics:
+- vision
+- multimodal
+- devices
 related:
 - /news/sheptat-zhaloby-v-telefon-vozmozhno-budushchee-otzyvov-klientov/
 - /news/dizaineram-ne-stoit-boiatsia-chto-ii-ikh-zamenit-schitaiut-lidery-otrasli/

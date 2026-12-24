@@ -7,13 +7,9 @@ published_at: '2026-09-08T22:09:04.107237+00:00'
 cover: /news/cognition-otsenili-v-48-mlrd-investory-ne-zhdut-odnogo-pobeditelia-v-ii-razrabot/cover.jpg
 author: neuronium_gh
 translation: /news/cognition-otsenili-v-48-mlrd-investory-ne-zhdut-odnogo-pobeditelia-v-ii-razrabot/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 Cognition has raised $2 billion at a $48 billion valuation, a sharp step up over four months. The company puts its annualized revenue at $900 million, against $492 million previously, and has not explained how it arrives at that number; the usual convention is a single month's revenue multiplied by twelve. Taken at face value, the round prices Cognition at roughly 53 times revenue. It was led again by a16z, a major backer of rival Cursor that booked a large profit when Cursor sold to SpaceX.

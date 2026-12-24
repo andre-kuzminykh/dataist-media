@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/sandycarter/2026/09/15/the-cpu-is-back-than
 has_cover: true
 cover_ref: 12682562629286857145
 translation: /news/nvidias-first-cpu-arrives-as-agent-jobs-hit-142-000-tokens/
+robots: max-image-preview:large
+topics:
+- agents
+- efficiency
 related:
 - /news/teper-ii-agenty-mogut-upravliat-ustroistvami-google-home/
 - /news/ii-voina-uzhe-nachalas-ee-posledstviia-pochuvstvuet-kazhdyi-biznes/

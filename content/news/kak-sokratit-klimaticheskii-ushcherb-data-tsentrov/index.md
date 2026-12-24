@@ -10,6 +10,9 @@ source: https://www.theguardian.com/uk-news/2026/aug/31/how-to-tackle-the-climat
 has_cover: true
 cover_ref: 14802037362631059769
 translation: /news/reader-letters-set-16-000-tonnes-of-email-against-haverings-million/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/gigapath-flash-i-gigatime-flash-k-otkrytiiam-v-masshtabe-populiatsii-s-effektivn/
 - /news/nvidia-masshtabiruet-vospriiatie-avtonomnykh-avto-na-raznykh-platformakh-s-omniv/

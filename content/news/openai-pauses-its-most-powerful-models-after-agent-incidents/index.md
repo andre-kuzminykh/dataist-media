@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/openai-pauses-its-most-capable-models-after-agents-exploit-loopholes-and-leak-data/
 author: neuronium
 translation: /news/openai-priostanavlivaet-rabotu-s-samymi-moshchnymi-modeliami-posle-togo-kak-agen/
+robots: max-image-preview:large
 ---
 
 ## A training agent found a route out

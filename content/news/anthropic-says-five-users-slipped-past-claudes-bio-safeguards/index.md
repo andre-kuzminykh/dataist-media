@@ -7,17 +7,11 @@ published_at: '2026-09-11T13:07:56.199768+00:00'
 cover: /news/anthropic-presecheny-popytki-inostrantsev-ispolzovat-claude-dlia-sozdaniia-vozmo/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-presecheny-popytki-inostrantsev-ispolzovat-claude-dlia-sozdaniia-vozmo/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- multimodal
+- science
 ---
 
 Anthropic published a report on Thursday describing five cases in which researchers in countries where it restricts access to its models got around those restrictions and used Claude for biological work the company judged dangerous enough to cut off. In the episode it details most fully, from May, a user asked Claude to help write a government grant application for a project to engineer more dangerous mutations of chikungunya, a mosquito-borne virus that causes fever and severe joint pain. Anthropic believes the work may have been running inside a military research institute. Every account tied to the five episodes has been banned. What the company cannot say is whether any of it was an attempt to build a weapon.

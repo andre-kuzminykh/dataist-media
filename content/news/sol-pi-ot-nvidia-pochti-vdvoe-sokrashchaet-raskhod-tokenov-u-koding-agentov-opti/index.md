@@ -10,6 +10,7 @@ source: https://the-decoder.com/nvidias-sol-pi-system-cuts-coding-agent-token-us
 has_cover: true
 cover_ref: 11854530735783107379
 translation: /news/nvidias-sol-pi-cuts-coding-agent-tokens-by-optimizing-the-pipeline/
+robots: max-image-preview:large
 related:
 - /news/gpt-6-astra-ot-openai-teper-tochno-ukazhet-gde-vy-oshiblis-pri-sborke-mebeli-ike/
 - /news/provosta-dartmuta-poimali-na-ispolzovanii-ii-dlia-statei-v-gazetakh-i-nauchnykh/

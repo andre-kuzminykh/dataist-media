@@ -10,6 +10,8 @@ source: https://www.wired.com/story/new-york-seizes-a-dozen-celebrity-deepfake-w
 has_cover: true
 cover_ref: 3879241869767078354
 translation: /news/manhattan-da-seizes-12-deepfake-sites-showing-1-200-people/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/anthropic-metit-na-nasdaq-vtoroi-pribylnyi-kvartal-kozyr-dlia-investorov-pered-m/
 - /news/gumanoidnye-roboty-i-kiborgicheskoe-budushchee-integratsii-cheloveka-i-mashin/

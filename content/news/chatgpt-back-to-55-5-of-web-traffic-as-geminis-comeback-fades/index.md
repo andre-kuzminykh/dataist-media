@@ -7,11 +7,8 @@ published_at: '2026-09-07T17:07:42.289676+00:00'
 cover: /news/chatgpt-otvoeval-555-veb-trafika-a-kambek-gemini-skhodit-na-net/cover.jpg
 author: neuronium_gh
 translation: /news/chatgpt-otvoeval-555-veb-trafika-a-kambek-gemini-skhodit-na-net/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 ChatGPT has won back 55.5% of web traffic among AI assistants, ending a twelve-month slide in its share. Gemini and Claude both gained ground over the same period while the rest of the field stayed flat, and Gemini's recent push at closing the gap has run out of momentum. The figure carries a heavy asterisk: it counts visits to websites, at a moment when both Google and OpenAI are routing a growing share of their usage through channels a web traffic panel cannot see.

@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/simulated-students-that-make-realistic-mistakes-help-ai-tutors-learn-faster/
 author: neuronium_gh
 translation: /news/tsifrovye-ucheniki-s-realistichnymi-oshibkami-pomogaiut-ii-repetitoram-uchitsia/
+robots: max-image-preview:large
 ---
 
 ## What StudentSim models

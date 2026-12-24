@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/15/openai-anthropic-google-have-been-in-t
 has_cover: true
 cover_ref: 17142369162828375803
 translation: /news/openai-confirms-weeks-of-safety-talks-with-anthropic-and-google/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/kollektivnyi-isk-meta-stroit-universalnuiu-sistemu-raspoznavaniia-lits-na-foto-p/
 - /news/vash-agent-blestiashche-spravilsia-s-zadachei-povtorit-li-on-uspekh/

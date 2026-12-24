@@ -7,11 +7,8 @@ published_at: '2026-09-03T10:12:03.013987+00:00'
 cover: /news/uvlechenie-billa-simmonsa-chatgpt-predaet-tvorcheskii-dukh-ego-saita/cover.jpg
 author: neuronium_gh
 translation: /news/uvlechenie-billa-simmonsa-chatgpt-predaet-tvorcheskii-dukh-ego-saita/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 ChatGPT is now a sponsor of the Bill Simmons Podcast, and Simmons delivered the read himself. He told listeners ChatGPT is the "AI sponsor of the Bill Simmons Podcast," said he had asked it to name Russell Westbrook's defining game, called the answer pretty good, and recommended the audience go use it. Simmons built Grantland inside ESPN and then The Ringer on the proposition that distinctive writers are worth paying for. Large language models have cut traffic to sites across the internet and accelerated the decline of media and creative industries that were already fragile. He is selling airtime to the category doing it.

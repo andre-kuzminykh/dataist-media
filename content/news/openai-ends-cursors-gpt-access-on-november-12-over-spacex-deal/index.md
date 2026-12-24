@@ -7,15 +7,10 @@ published_at: '2026-08-30T22:25:18.873618+00:00'
 cover: /news/openai-otkliuchaet-cursor-posle-sdelki-spacex-iz-za-prezhnikh-narushenii-dogovor/cover.jpg
 author: neuronium_gh
 translation: /news/openai-otkliuchaet-cursor-posle-sdelki-spacex-iz-za-prezhnikh-narushenii-dogovor/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- safety
 ---
 
 OpenAI will terminate its contract with Cursor on November 12, 2026, invoking a clause that lets it walk away within a limited window after a change of ownership. The trigger was SpaceX's acquisition of Cursor. OpenAI says it cannot be confident SpaceX will comply with its usage terms, and that November 12 is the longest notice the agreement permits. Cursor co-founder Michael Truell says GPT models accounted for only about 5% of the company's AI-related traffic. Anthropic moved to pick up the slack.

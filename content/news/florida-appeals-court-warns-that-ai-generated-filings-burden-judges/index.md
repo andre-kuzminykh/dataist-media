@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/judges-florida-court-warn-ai-law-slop-threatening-judicial
 author: neuronium
 translation: /news/sudi-preduprezhdaiut-sgenerirovannaia-ii-iuridicheskaia-khaltura-meshaet-sudam-r/
+robots: max-image-preview:large
 ---
 
 ## What the court objected to

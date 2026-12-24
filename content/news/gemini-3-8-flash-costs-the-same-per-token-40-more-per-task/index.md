@@ -7,17 +7,11 @@ published_at: '2026-09-02T17:08:31.375777+00:00'
 cover: /news/gemini-3-8-flash-tretia-biudzhetnaia-model-google-za-shest-nedel-a-peredovye-vse/cover.jpg
 author: neuronium_gh
 translation: /news/gemini-3-8-flash-tretia-biudzhetnaia-model-google-za-shest-nedel-a-peredovye-vse/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- reasoning
+- evaluation
 ---
 
 Google has shipped Gemini 3.8 Flash, its third budget model in six weeks, while Gemini 3.5 Pro and Gemini 4 remain unreleased. The new Flash scores 73.7% on DeepSWE v1.1, a benchmark for long-running software engineering work, against 74.0% for Claude Opus 5 — three tenths of a point separating a model priced at $0.75 per million input tokens from one priced at $5.00. Koray Kavukcuoglu, the new head of DeepMind, has indicated that Google is pushing on base capability and not only on price-performance. The shipping record points the other way.

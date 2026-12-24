@@ -9,6 +9,7 @@ score: 0.7
 source: https://www.theguardian.com/us-news/2026/sep/22/trump-says-relations-better-with-burnham-than-starmer-after-first-face-to-face-meeting
 author: neuronium
 translation: /news/tramp-posle-pervoi-lichnoi-vstrechi-otnosheniia-s-bernkhemom-luchshe-chem-so-sta/
+robots: max-image-preview:large
 ---
 
 ## A friendly meeting with difficult business

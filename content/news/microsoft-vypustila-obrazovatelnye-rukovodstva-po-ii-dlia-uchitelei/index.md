@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/johnwerner/2026/09/10/microsoft-comes-out-w
 has_cover: true
 cover_ref: 2893608026876480518
 translation: /news/microsofts-ai-guide-for-us-teachers-is-really-a-prompting-course/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/anthropic-vyiasnila-neposlushnye-ii-agenty-nenavidiat-kapchi-priamo-kak-vy/
 - /news/api-gpt-live-1-ot-openai-pozvoliaet-sozdavat-prilozheniia-kotorye-odnovremenno-s/

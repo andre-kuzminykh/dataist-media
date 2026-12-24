@@ -10,6 +10,11 @@ source: https://www.theguardian.com/education/2026/sep/14/futureproof-your-caree
 has_cover: true
 cover_ref: 4331363554181385509
 translation: /news/charlie-ball-names-six-career-fields-he-thinks-ai-will-spare/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 related:
 - /news/sem-altman-prizval-sbavit-temp-razvitiia-ii-no-poobeshchal-bystryi-progress/
 - /news/mne-nravitsia-moia-bolshaia-zhena-krysa-kto-pishet-personalnye-istorii-s-chat-bo/

@@ -7,17 +7,11 @@ published_at: '2026-08-31T08:40:54.563807+00:00'
 cover: /news/realnost-rushit-khaip-vokrug-gumanoidnykh-robotov/cover.jpg
 author: neuronium_gh
 translation: /news/realnost-rushit-khaip-vokrug-gumanoidnykh-robotov/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- robotics
+- data
 ---
 
 The humanoid robot industry has raised hundreds of millions of dollars at billion-dollar valuations on the promise that it will change the nature of work within a few years. The production targets match that promise: Tesla has said 5,000 Optimus units in 2025 and at least 50,000 in 2026, Figure expects to reach 100,000 robots a year by 2029, and Agility Robotics runs an Oregon plant rated above 10,000 a year. The deployment numbers do not match it. Even the industry's most successful companies have placed a handful of robots into tightly controlled pilots.

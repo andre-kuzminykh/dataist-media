@@ -9,6 +9,7 @@ score: 0.85
 source: https://futurism.com/artificial-intelligence/kalshi-admits-random-guy-video-ai-race-swap-ad
 author: neuronium
 translation: /news/kalshi-priznala-ii-sdelal-sluchainogo-parnia-vedushchim-reklamy-i-smenil-emu-ras/
+robots: max-image-preview:large
 ---
 
 ## What happened to the video

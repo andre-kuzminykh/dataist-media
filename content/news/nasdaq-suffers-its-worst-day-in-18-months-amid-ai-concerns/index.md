@@ -23,7 +23,7 @@ Neil Wilson, investment strategist at Saxo UK, called the sell-off a broad capit
 
 ## Losses on US and European markets
 
-The Dow Jones Industrial Average, which includes shares of 30 large US companies, lost more than 1,800 points, or 3.4%, by the end of the day, falling to 51,868. The S&P; 500 declined 4.3%.
+The Dow Jones Industrial Average, which includes shares of 30 large US companies, lost more than 1,800 points, or 3.4%, by the end of the day, falling to 51,868. The S&P 500 declined 4.3%.
 
 Among Dow Jones companies, Nvidia shares fell the most, dropping 9.2%. Goldman Sachs followed, down 3.7%.
 

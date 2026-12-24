@@ -10,6 +10,9 @@ source: https://www.theguardian.com/commentisfree/2026/sep/14/labor-unions-ai-da
 has_cover: true
 cover_ref: 9402760756545982285
 translation: /news/opeiu-president-asks-unions-to-stop-building-ai-data-centers/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/institut-matematiki-kleia-zadacha-tysiacheletiia-nave-stoksa-po-vsei-vidimosti-r/
 - /news/ia-rabotal-v-google-deepmind-k-preduprezhdeniiam-ob-ii-stoit-prislushatsia/

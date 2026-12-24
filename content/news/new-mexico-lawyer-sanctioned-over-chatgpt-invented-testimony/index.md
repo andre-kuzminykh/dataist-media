@@ -7,11 +7,8 @@ published_at: '2026-09-11T18:10:05.972648+00:00'
 cover: /news/advokata-iz-niu-meksiko-oshtrafovali-za-ii-zapisku-s-vydumannymi-pokazaniiami-po/cover.jpg
 author: neuronium_gh
 translation: /news/advokata-iz-niu-meksiko-oshtrafovali-za-ii-zapisku-s-vydumannymi-pokazaniiami-po/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 The New Mexico Supreme Court has sanctioned a defence lawyer whose appellate brief contained, in the court's words, "false testimony of entirely fabricated witnesses." The lawyer, Stephen Aarons of Santa Fe, says he used ChatGPT to summarise the trial record in an appeal he took on last year, and that he did not understand how readily the technology could hallucinate facts. The justices added that he had shown a lack of remorse and a lack of concern for his client — who is serving a life sentence for murder, and whose appeal is still pending.

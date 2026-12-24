@@ -10,6 +10,11 @@ source: https://the-decoder.com/gemini-3-8-flash-is-googles-third-budget-model-i
 has_cover: true
 cover_ref: 40734983957058193
 translation: /news/gemini-3-8-flash-costs-the-same-per-token-40-more-per-task/
+robots: max-image-preview:large
+topics:
+- code
+- reasoning
+- evaluation
 related:
 - /news/bogateishii-chelovek-indii-teper-khochet-sdelat-starye-pk-prigodnymi-dlia-ii/
 - /news/anthropic-namerenno-obuchila-kraine-nesoglasovannyi-ii-zhazhdat-nagrady-i-on-nat/

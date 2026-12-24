@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/zuckerberg-meta-muse-handle
 has_cover: true
 cover_ref: 14305344229035251350
 translation: /news/metas-new-ai-agent-takes-the-muse-handle-from-the-band-muse/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/chatgpt-images-2-5-bystree-i-tochnee-no-dlia-vsekh-po-raznomu/
 - /news/aws-privlekaet-qualcomm-dlia-ii-inferensa-a-qualcomm-proektiruet-chipy-v-aws-bed/

@@ -7,6 +7,7 @@ published_at: '2026-09-17T12:08:02.473563+00:00'
 cover: /news/oshelomliaiushchii-grafik-tokenov-openrouter-spor-o-puzyre-ii-v-odnom-izobrazhen/cover.jpg
 author: neuronium_gh_meta
 translation: /news/oshelomliaiushchii-grafik-tokenov-openrouter-spor-o-puzyre-ii-v-odnom-izobrazhen/
+robots: max-image-preview:large
 ---
 
 One chart has become the shorthand for both sides of the AI bubble argument: weekly token usage on OpenRouter, the marketplace developers use to route requests across competing models, climbing steeply since the start of 2025. Read one way, the curve is demand. Read another, it is inflation — of tokens, not of customers. The slope itself is not in dispute. What the slope measures is, and on that question the picture is close to silent.

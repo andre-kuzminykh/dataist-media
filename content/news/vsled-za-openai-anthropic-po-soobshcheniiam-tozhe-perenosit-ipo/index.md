@@ -10,6 +10,7 @@ source: https://the-decoder.com/following-openai-anthropic-is-also-reportedly-po
 has_cover: true
 cover_ref: 1603855472203270
 translation: /news/anthropic-appears-to-push-its-ipo-toward-november-2026/
+robots: max-image-preview:large
 related:
 - /news/ezhednevnoe-ispolzovanie-ii-v-ssha-za-polgoda-vyroslo-bolee-chem-vdvoe/
 - /news/pochemu-kitai-ne-soglashaetsia-s-preduprezhdeniiami-ssha-o-stremitelnom-razvitii/

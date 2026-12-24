@@ -10,6 +10,8 @@ source: https://futurism.com/future-society/zuckerberg-pervert-glasses-shamed-me
 has_cover: true
 cover_ref: 1082864383577493260
 translation: /news/meta-plans-camera-free-luna-glasses-keeps-six-microphones/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/laboratorii-ii-khotiat-vnutrennikh-auditorov-no-snachala-im-stoit-zaperet-vkhodn/
 - /news/ia-obuchil-mozg-mukhi-pridumyvat-idei-dlia-statei-wired/

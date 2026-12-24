@@ -7,13 +7,9 @@ published_at: '2026-08-31T01:12:23.461737+00:00'
 cover: /news/kitaiskie-avtoproizvoditeli-vsled-za-tesla-staviat-na-robotov-kak-na-novyi-istoc/cover.jpg
 author: neuronium_gh
 translation: /news/kitaiskie-avtoproizvoditeli-vsled-za-tesla-staviat-na-robotov-kak-na-novyi-istoc/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
 ---
 
 Xpeng's robotics arm raised more than $900 million earlier this week at a post-money valuation above $6.3 billion. IDG Capital led the round; Gaorong Ventures, Tencent and Alibaba joined. Xpeng calls it the largest single private financing stage in the history of China's embodied AI industry — AI systems built directly into physical machines. It is also the clearest evidence yet that Chinese carmakers have collectively decided humanoid robots are the next profit pool. BYD has shown a humanoid called Xiao Di. AiMOGA has reportedly begun preparing for a listing this month. Changan, GAC, Li Auto, SAIC and Seres are all developing their own.

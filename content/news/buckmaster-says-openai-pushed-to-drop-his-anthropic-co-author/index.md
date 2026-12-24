@@ -7,17 +7,11 @@ published_at: '2026-09-08T18:09:57.373762+00:00'
 cover: /news/issledovatel-openai-iakoby-davil-na-matematika-chtoby-tot-ubral-soavtora-iz-anth/cover.jpg
 author: neuronium_gh
 translation: /news/issledovatel-openai-iakoby-davil-na-matematika-chtoby-tot-ubral-soavtora-iz-anth/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- business
+- science
 ---
 
 Mathematician Tristan Buckmaster has published an open statement accusing OpenAI of pressuring him after word leaked that he and Levent Alpöge had used AI models to make progress on the Navier-Stokes equations. The central allegation is narrow and checkable: that OpenAI's Sébastien Bubeck twice pushed to strike Alpöge from the author list because Alpöge works at Anthropic, and that when Buckmaster refused, Bubeck asked why he was ruining his career. OpenAI has since published its own Navier-Stokes result, produced by roughly 10,000 coordinated AI agents over 88 hours. It denies the account.

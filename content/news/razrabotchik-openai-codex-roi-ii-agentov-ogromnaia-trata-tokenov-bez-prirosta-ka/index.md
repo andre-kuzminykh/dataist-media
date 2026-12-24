@@ -10,6 +10,7 @@ source: https://the-decoder.com/ai-agent-swarms-are-a-massive-waste-of-tokens-wi
 has_cover: true
 cover_ref: 7587954690429832553
 translation: /news/openai-codex-developer-calls-agent-swarms-a-coordination-tax/
+robots: max-image-preview:large
 related:
 - /news/gpt-6-astra-ot-openai-rasshifrovala-natsistskoe-radiosoobshchenie-za-10-chasov-s/
 - /news/krupnye-ii-kompanii-khotiat-kontrolirovat-put-k-trudoustroistvu-universitetam-ne/

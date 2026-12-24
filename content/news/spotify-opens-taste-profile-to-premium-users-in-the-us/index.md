@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/23/spotify-is-giving-you-the-keys-to-its-recommendation-algorithm-with-u-s-launch-of-taste-profile/
 author: neuronium
 translation: /news/spotify-daet-kliuchi-ot-algoritma-rekomendatsii-v-ssha-zapustili-taste-profile/
+robots: max-image-preview:large
 ---
 
 ```figure

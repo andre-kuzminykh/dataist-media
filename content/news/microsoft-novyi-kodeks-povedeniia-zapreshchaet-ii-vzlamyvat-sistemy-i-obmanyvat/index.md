@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/14/microsofts-new-ai-code-of-conduct-tell
 has_cover: true
 cover_ref: 12995782797805836637
 translation: /news/microsoft-bars-its-own-models-from-evading-human-oversight/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/modnoe-prilozhenie-daydream-s-apple-intelligence-pomogaet-iskat-odezhdu-v-fotopl/
 - /news/gubernator-tekhasa-prigrozil-shtrafami-data-tsentram-za-narushenie-vodnogo-zakon/

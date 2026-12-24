@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/openai-workers-read-private
 has_cover: true
 cover_ref: 2553417360359719475
 translation: /news/hundreds-of-openai-workers-read-user-chats-under-project-lily/
+robots: max-image-preview:large
 related:
 - /news/sovet-meta-velel-udalit-britanskie-dipfeiki-nazvav-mery-nedostatochnymi/
 - /news/google-nvidia-i-anthropic-khotiat-chtoby-emerald-ai-nashla-mesto-v-seti-dlia-nov/

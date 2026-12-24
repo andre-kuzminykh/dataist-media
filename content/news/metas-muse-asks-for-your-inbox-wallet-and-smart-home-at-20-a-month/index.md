@@ -7,15 +7,10 @@ published_at: '2026-09-08T20:11:57.643795+00:00'
 cover: /news/meta-predstavila-ii-agenta-muse-doveriat-li-emu-polzovateli/cover.jpg
 author: neuronium_gh
 translation: /news/meta-predstavila-ii-agenta-muse-doveriat-li-emu-polzovateli/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- society
 ---
 
 Meta's new agent Muse arrives at muse.ai, in iOS and Android apps and inside WhatsApp chats, with the company's smart glasses promised soon. The entry fee is not money at first — it is access. To be useful, Muse needs to be connected to the accounts that carry a person's daily life: email and calendars, payment services, health and fitness apps, smart home systems, and the services people use for restaurants, shopping, music and events. Two paid tiers open at launch, Power at $20 a month and Maximum at $100. Meta says it expects most people to stay on the free tier. It still asks for a payment card before you begin.

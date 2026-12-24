@@ -7,6 +7,7 @@ published_at: '2026-09-17T19:14:38.991126+00:00'
 cover: /news/dazhe-korolia-anglii-odolevaiut-somneniia-po-povodu-ii/cover.jpg
 author: neuronium_gh_meta
 translation: /news/dazhe-korolia-anglii-odolevaiut-somneniia-po-povodu-ii/
+robots: max-image-preview:large
 ---
 
 King Charles III spent about 20 minutes on Thursday telling a room that included Jensen Huang of Nvidia, the head of Britain's foreign intelligence service and the Pope's AI adviser that the industry needs to find a way to control AI before it is too late. The meeting was closed, held at Dumfries House, an 18th-century estate in Ayrshire owned by the King's charitable foundation. By constitutional convention, British royals keep clear of political subjects, and AI is currently one of the sharpest there is. That he spoke on it at all is part of the story. What he said was that the people building the technology now warn it may acquire the ability to take human lives.

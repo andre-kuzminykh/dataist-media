@@ -7,15 +7,10 @@ published_at: '2026-09-07T21:07:53.445991+00:00'
 cover: /news/v-rannem-ispytanii-sozdannyi-ii-preparat-pokhozhe-povernul-biologicheskie-chasy/cover.jpg
 author: neuronium_gh
 translation: /news/v-rannem-ispytanii-sozdannyi-ii-preparat-pokhozhe-povernul-biologicheskie-chasy/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
+- medicine
 ---
 
 Insilico Medicine says a drug its AI systems designed to treat scarred lungs also appears to have moved markers of biological aging. In a 42-patient trial of rentosertib, a candidate for idiopathic pulmonary fibrosis, six separately built aging clocks all scored treated patients as biologically younger than the placebo group — by three to four years at week four, and by as much as six years in one model. The finding, published in Nature Biotechnology, comes from a reanalysis of blood samples collected during a trial run last year to measure lung function, not lifespan.

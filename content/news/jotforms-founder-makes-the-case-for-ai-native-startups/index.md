@@ -7,15 +7,10 @@ published_at: '2026-09-10T17:35:46.109227+00:00'
 cover: /news/kak-osnovateliam-uzhe-segodnia-postroit-ai-native-startap/cover.jpg
 author: neuronium_gh
 translation: /news/kak-osnovateliam-uzhe-segodnia-postroit-ai-native-startap/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- society
 ---
 
 The founder of Jotform, who started the company two decades ago when AI still sounded like a technology from the future, has laid out five things he would do differently if he launched it today. His argument is not that founders should adopt AI tools faster. It is that the company itself — how work moves through it, who it hires, how fast it ships — should be assembled around human-AI collaboration before the first employee arrives. He cites a recently published Anthropic guide to building a startup around AI as evidence that the barrier to starting has already fallen.

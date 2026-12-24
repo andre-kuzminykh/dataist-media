@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/ai-conference-iclr-is-drowning-in-abstracts-with-roughly-50000-submissions-before-the-deadline/
 has_cover: true
 cover_ref: 12083495942302532152
+robots: max-image-preview:large
 related:
 - /news/protestuiushchie-razgromili-ii-laboratoriiu-i-ostavili-graffiti-szhech-data-tsen/
 - /news/kitaiskaia-ugroza-dovleet-nad-stsenariem-ii-apokalipsisa-amerikanskikh-kompanii/

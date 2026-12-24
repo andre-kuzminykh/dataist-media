@@ -10,6 +10,9 @@ source: https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-
 has_cover: true
 cover_ref: 14303730827208829859
 translation: /news/googles-timesfm-3-adds-multivariate-forecasting-without-fine-tuning/
+robots: max-image-preview:large
+topics:
+- evaluation
 related:
 - /news/tramp-protivniki-data-tsentrov-khotiat-ostatsia-otstalymi-i-bednymi/
 - /news/instagram-priznala-polzovateli-chasto-ne-otlichaiut-ii-profili-ot-nastoiashchikh/

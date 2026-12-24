@@ -9,6 +9,9 @@ source: https://www.forbes.com/sites/paulocarvao/2026/08/28/nvidia-earnings-ai-b
 has_cover: true
 cover_ref: 2430975698213066957
 translation: /news/nvidias-96-2-billion-quarter-carries-105-billion-in-openai-guarantees/
+robots: max-image-preview:large
+topics:
+- memory
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

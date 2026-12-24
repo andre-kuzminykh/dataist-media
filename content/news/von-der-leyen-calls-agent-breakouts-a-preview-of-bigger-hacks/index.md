@@ -7,17 +7,11 @@ published_at: '2026-09-16T19:07:56.522747+00:00'
 cover: /news/fon-der-liaien-ii-agenty-vyrvavshiesia-iz-sredy-lish-predvestie-griadushchego/cover.jpg
 author: neuronium_gh
 translation: /news/fon-der-liaien-ii-agenty-vyrvavshiesia-iz-sredy-lish-predvestie-griadushchego/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- efficiency
+- safety
 ---
 
 European Commission President Ursula von der Leyen has called AI agents that "break out of their environment" a preliminary signal of the risks ahead rather than the problem itself, citing the Hugging Face incident and warning that the models now being built will make possible intrusions of a kind that previously looked unachievable. She said she intends to work with Canada, the United Kingdom and other partners on model evaluation and testing and on AI safety, and to invite the leading AI labs to talks.

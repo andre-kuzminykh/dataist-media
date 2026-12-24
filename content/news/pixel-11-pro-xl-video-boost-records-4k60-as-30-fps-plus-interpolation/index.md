@@ -7,13 +7,9 @@ published_at: '2026-08-31T07:37:49.373337+00:00'
 cover: /news/pixel-11-pro-xl-video-boost-nezametno-urezaet-4k60-do-30-kadrov-s/cover.jpg
 author: neuronium_gh
 translation: /news/pixel-11-pro-xl-video-boost-nezametno-urezaet-4k60-do-30-kadrov-s/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 The Pixel 11 Pro series can record 4K HDR at 60 frames per second. It can also run Video Boost, the cloud processing pass that Google's Pro phones use to finish video. It cannot do both. Switching Video Boost on for a 4K60 HDR clip silently drops the capture rate to 30 fps before the file ever leaves the phone, and the returned video is padded back up to 60 fps with algorithmically generated frames. A Google representative confirmed by email that 60 fps support in Video Boost has worked this way from the start: 30 frames per second plus interpolation.

@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/21/googles-899-googlebook-is-a-bet-that-youll-buy-a-new-laptop-for-gemini/
 author: neuronium
 translation: /news/googlebook-za-899-stavka-google-na-to-chto-vy-kupite-novyi-noutbuk-radi-gemini/
+robots: max-image-preview:large
 ---
 
 ```figure

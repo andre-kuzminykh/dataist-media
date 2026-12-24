@@ -10,6 +10,8 @@ source: https://the-decoder.com/mistral-ai-raises-3-billion-euros-in-europes-lar
 has_cover: true
 cover_ref: 618847572057298644
 translation: /news/mistral-ai-raises-3-billion-with-models-that-trail-qwen-and-kimi/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/ugroza-dipfeikov-i-vyzovy-dlia-nashei-tsifrovoi-ekosistemy/
 - /news/v-rannem-ispytanii-sozdannyi-ii-preparat-pokhozhe-povernul-biologicheskie-chasy/

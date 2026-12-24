@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.anthropic.com/features/ebola-response
 author: neuronium
 translation: /news/situatsionnyi-otchet/
+robots: max-image-preview:large
 ---
 
 The difference matters because nearly half of roughly 8,000 confirmed BDBV patients have died. A field worker’s notebook may be the first record of when someone became ill, whom they met and where they traveled. If that information moves faster from households to laboratories and ministries, patients can be found before their condition becomes critical, and future vaccine supplies can be directed toward exposed communities.

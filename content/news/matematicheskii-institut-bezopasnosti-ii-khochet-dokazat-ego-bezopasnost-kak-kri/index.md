@@ -10,6 +10,10 @@ source: https://the-decoder.com/the-mathematical-ai-safety-institute-wants-to-pr
 has_cover: true
 cover_ref: 16631449203300001382
 translation: /news/maisi-wants-to-prove-ai-safe-the-way-cryptography-proves-ciphers/
+robots: max-image-preview:large
+topics:
+- safety
+- science
 related:
 - /news/anthropic-presecheny-popytki-inostrantsev-ispolzovat-claude-dlia-sozdaniia-vozmo/
 - /news/novyi-agents-api-openai-daet-razrabotchikam-osnovu-na-kotoroi-rabotaiut-codex-i/

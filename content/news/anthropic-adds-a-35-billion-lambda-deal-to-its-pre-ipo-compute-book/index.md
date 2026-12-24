@@ -6,11 +6,8 @@ published_at: '2026-09-03T08:37:39.408919+00:00'
 cover: /news/anthropic-narashchivaet-infrastrukturu-claude-sdelka-s-lambda-na-35-mlrd/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-narashchivaet-infrastrukturu-claude-sdelka-s-lambda-na-35-mlrd/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Anthropic has signed a $35 billion deal with Lambda, a week after committing $45 billion to Nscale for a data centre in West Virginia. That is roughly $80 billion in announced compute obligations inside a single week, from a company preparing a public listing. The stated purpose is capacity: meeting rising demand for the Claude model and for Claude Code, the company's coding tool.

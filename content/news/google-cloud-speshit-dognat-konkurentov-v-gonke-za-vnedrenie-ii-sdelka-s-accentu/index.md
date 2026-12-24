@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/08/google-cloud-races-to-catch-up-in-the-
 has_cover: true
 cover_ref: 4496643608362707303
 translation: /news/google-trains-1-000-accenture-engineers-holding-6-of-enterprise-ai/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/zaiavlenie-dzhensena-khuanga-ob-agi-biznes-argument-a-ne-ustanovlennyi-fakt/
 - /news/endriu-garfild-igraet-sema-altmana-v-zhutkom-pervom-tizere-artificial/

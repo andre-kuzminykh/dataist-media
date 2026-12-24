@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/16/snap-tries-to-make-the-case-again-for-
 has_cover: true
 cover_ref: 11391467121986949665
 translation: /news/snap-answers-the-2-200-specs-backlash-with-enterprise-deals/
+robots: max-image-preview:large
 related:
 - /news/ii-modeli-obshchaiutsia-na-siurrealisticheskom-dialekte-smeshivaia-poeziiu-i-tek/
 - /news/poka-politiki-dogoniaiut-tekhnobossy-skhodiatsia-nam-mozhet-ostatsia-lish-desiat/

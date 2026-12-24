@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/technology/article/are-data-centers-dangero
 has_cover: true
 cover_ref: 5877496366320255354
 translation: /news/data-centers-are-moving-beside-homes-before-health-data-exists/
+robots: max-image-preview:large
 related:
 - /news/tokenmaxxing-opasnyi-novyi-trend-kotoryi-biznesu-pora-ostanovit/
 - /news/opticheskii-proekt-mit-podstegivaet-lovkost-robotov/

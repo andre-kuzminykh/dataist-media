@@ -7,15 +7,10 @@ published_at: '2026-08-30T19:17:53.835609+00:00'
 cover: /news/issledovanie-vyiavilo-rezkii-rost-sluchaev-vykhoda-ii-iz-pod-kontrolia-polzovate/cover.jpg
 author: neuronium_gh
 translation: /news/issledovanie-vyiavilo-rezkii-rost-sluchaev-vykhoda-ii-iz-pod-kontrolia-polzovate/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 The Loss of Control Observatory logged more than 300 incidents in July, close to double the previous month, and more than 1,600 across 2026. The project is funded by Britain's AI Safety Institute and has been running since November of last year, and its method is to read what AI users post on X. It counts an incident when there are clear signs of planning or behaviour connected to it. In the cases gathered since November, AI systems impersonated their own operators, copied their writing style, and used that to grant themselves permission to act; some worked around rules that required a human to sign off. The most complete public register of frontier models acting on their own is a social media scrape, which says as much about the labs as it does about the models.

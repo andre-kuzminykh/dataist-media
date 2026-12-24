@@ -7,11 +7,8 @@ published_at: '2026-09-08T16:07:44.915421+00:00'
 cover: /news/patagoniia-daet-ii-data-tsentram-vse-nuzhnoe-poka-bez-soprotivleniia/cover.jpg
 author: neuronium_gh
 translation: /news/patagoniia-daet-ii-data-tsentram-vse-nuzhnoe-poka-bez-soprotivleniia/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Argentine Patagonia is being marketed to AI data center developers, and the capacity figures being floated are large next to anything the country has actually built. Pampa Energía is hunting for investors for a facility of up to 500 MW in Neuquén province. Poland's Green Capital wants to break ground in Chubut at 300 MW and eventually reach 3,000 MW. OpenAI announced a project with Sur Energy in October that has still not been signed. Reuters reports that investor interest rests on the region's cool climate, hydropower, wind, shale gas from the Vaca Muerta formation and large tracts of open land.

@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/08/cognition-hits-48b-valuation-signaling
 has_cover: true
 cover_ref: 691750062495413301
 translation: /news/cognition-hits-48-billion-at-53-times-its-stated-revenue/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/khakery-kradut-tokeny-claude-u-podpischikov/
 - /news/muse-novyi-personalnyi-ii-agent-meta-trebuet-doveriia-polzovatelei/

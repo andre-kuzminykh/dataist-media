@@ -7,13 +7,9 @@ published_at: '2026-09-15T18:10:43.750313+00:00'
 cover: /news/ii-aktrisa-tilli-norvud-skazala-mne-vse-zhizni-vazhny/cover.jpg
 author: neuronium_gh
 translation: /news/ii-aktrisa-tilli-norvud-skazala-mne-vse-zhizni-vazhny/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
 ---
 
 Particle 6 put its AI "actress" Tilly Norwood on sale this week. From 16 to 19 September the digital character took video calls from the public: the first two minutes free, another fifteen minutes for $14, another thirty for $25, with the revenue going to charity, according to the company, which did not name one. Ahead of that, Particle 6 emailed journalists to say Norwood was ready for absolutely anything and offered unsupervised interviews with no handler on the line. One journalist took the offer and found a character who could not give a release date for her own film, refused to say who started the war in Ukraine, and answered a question about whether black lives matter by saying that all lives matter.

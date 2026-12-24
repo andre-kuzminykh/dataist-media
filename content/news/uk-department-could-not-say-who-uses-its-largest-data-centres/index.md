@@ -7,11 +7,8 @@ published_at: '2026-09-02T14:08:07.341356+00:00'
 cover: /news/zapros-o-svobode-informatsii-vlasti-britanii-ne-znaiut-dlia-chego-ispolzuiut-dat/cover.jpg
 author: neuronium_gh
 translation: /news/zapros-o-svobode-informatsii-vlasti-britanii-ne-znaiut-dlia-chego-ispolzuiut-dat/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 The UK government cannot say what its largest data centres are for. Asked under freedom of information law who uses the biggest sites and what those sites are meant to do, the Department for Science, Innovation and Technology replied that it does not hold the information. The department has since been abolished. The request came from Global Action Plan, an environmental group, at a moment when hundreds of data centres are waiting on planning permission and another 315 sit in the queue for a connection to the national grid.

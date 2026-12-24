@@ -7,13 +7,9 @@ published_at: '2026-08-30T21:25:39.389955+00:00'
 cover: /news/robotov-dostavshchikov-ubrali-s-ulits-sheffilda-posle-okonchaniia-ispytanii/cover.jpg
 author: neuronium_gh
 translation: /news/robotov-dostavshchikov-ubrali-s-ulits-sheffilda-posle-okonchaniia-ispytanii/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
 ---
 
 Starship Technologies has taken its delivery robots off the streets of Sheffield five months after putting them there. The low machines, built to carry supermarket groceries and cafe orders and deployed in parts of the city in March as a joint project with Uber Eats, are gone. Starship says it has "paused the service" because the trial reached its natural end, and the company went out of its way to add that the vandalism the robots met along the way had nothing to do with the decision.

@@ -7,15 +7,10 @@ published_at: '2026-09-05T13:38:07.656010+00:00'
 cover: /news/prospekt-ipo-anthropic-proverit-predpolozheniia-na-kotorykh-derzhitsia-bum-ii/cover.jpg
 author: neuronium_gh
 translation: /news/prospekt-ipo-anthropic-proverit-predpolozheniia-na-kotorykh-derzhitsia-bum-ii/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- science
 ---
 
 Anthropic has raised more than $125 billion privately, pays its operating costs out of its own revenue, and holds large cash reserves. In about three weeks it intends to be a public company. The Information reports the sequence: the prospectus after Labor Day, an investor day in mid-September, the shares placed in late September or early October. Three weeks ago, when the number under discussion was a $2 trillion valuation, every version of the timeline pointed to October. It moved forward because the prospectus has to be on file at least 15 days before investor presentations, which turns the post-Labor Day filing into a deadline rather than a choice.

@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/hamiltonmann/2026/09/12/coxons-ai-warning-i
 has_cover: true
 cover_ref: 1232096791613821473
 translation: /news/coxsons-warning-went-mainstream-the-counter-power-did-not/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/gpt-6-astra-pokhozhe-demonstriruet-skachok-v-prostranstvennom-rassuzhdenii-ranni/
 - /news/stareiushchii-kongress-sovershenno-ne-gotov-regulirovat-ii-pokhozhe-dazhe-poniat/

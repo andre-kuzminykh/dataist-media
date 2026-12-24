@@ -7,15 +7,10 @@ published_at: '2026-09-02T13:08:19.714619+00:00'
 cover: /news/zhestkii-isk-ii-ochki-meta-narushili-soglasie-millionov-prokhozhikh/cover.jpg
 author: neuronium_gh
 translation: /news/zhestkii-isk-ii-ochki-meta-narushili-soglasie-millionov-prokhozhikh/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/devices
-  - Devices and interfaces
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- devices
 ---
 
 A class action against Meta now speaks for people who never bought anything from it. Amended claims filed this week add plaintiffs who do not own the company's AI glasses but say they were recorded when someone near them switched on the AI features, and that the resulting material could then be used to train Meta's models without their consent. Some of those bystanders are minors. The suit says "millions" of consumers may have been affected, and that people caught on camera were never given anywhere to agree to their faces, bodies, voices and personal data being recorded, reviewed, labelled and embedded in Meta's AI systems.

@@ -7,15 +7,10 @@ published_at: '2026-09-10T07:11:21.258501+00:00'
 cover: /news/openai-reshila-davniuiu-zadachu-roem-iz-10-000-agentov-no-ne-iskliuchaet-pomoshc/cover.jpg
 author: neuronium_gh
 translation: /news/openai-reshila-davniuiu-zadachu-roem-iz-10-000-agentov-no-ne-iskliuchaet-pomoshc/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- science
 ---
 
 OpenAI says a swarm of roughly 10,000 agents produced a proof that solutions to the forced Navier-Stokes equations can blow up in finite time, arriving at the result on 5 September, about 88 hours after the first agents were launched. The claim came attached to a dispute. Two mathematicians who had spent months on the same narrow approach, feeding unpublished drafts into private Codex sessions, want to know whether OpenAI's model learned anything from them. OpenAI says its researchers and its agents never saw that work — and, in the same statement, that it cannot rule out that de-identified data derived from researchers' use of its products helped improve its models.

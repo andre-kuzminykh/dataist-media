@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/provost-dartmouth-busted-ai-newspapers-academic-journals
 author: neuronium
 translation: /news/provosta-dartmuta-poimali-na-ispolzovanii-ii-dlia-statei-v-gazetakh-i-nauchnykh/
+robots: max-image-preview:large
 ---
 
 ## What the detector found

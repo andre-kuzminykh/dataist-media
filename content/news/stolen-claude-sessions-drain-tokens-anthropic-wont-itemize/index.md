@@ -7,11 +7,8 @@ published_at: '2026-09-08T21:11:47.032499+00:00'
 cover: /news/khakery-kradut-tokeny-claude-u-podpischikov/cover.jpg
 author: neuronium_gh
 translation: /news/khakery-kradut-tokeny-claude-u-podpischikov/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 On 4 August, Grant de Swardt, an independent AI consultant in East Sussex, England, watched his Claude Max 20x account burn tokens on a day he was not working. The next day he disconnected everything attached to Claude and used the service not at all; consumption climbed again, from 45% to 55% in the cleanest window he could construct. Anthropic eventually told him the cause was a compromised Claude key-session, used by someone else to issue unauthorised Claude Code OAuth tokens. The company suspended his paid account, revoked every active session and Claude Code server token, and refunded £44.49 of a $200-a-month subscription. What it never gave him was the thing he asked for first: a breakdown of where the tokens had gone.

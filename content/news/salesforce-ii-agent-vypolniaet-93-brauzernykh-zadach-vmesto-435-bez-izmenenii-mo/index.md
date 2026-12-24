@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/orchestration/salesforce-researchers-took-an-ai-agent-from-finishing-43-5-of-browser-tasks-to-93-without-touching-the-model
 has_cover: true
 cover_ref: 13865682537051679052
+robots: max-image-preview:large
 related:
 - /news/anthropic-svorachivaet-claude-cowork-v-chat-claude-i-zapuskaet-claude-docs-i-cla/
 - /news/microsoft-vypustila-novyi-ii-pleibuk-dlia-biznesa-neozhidannyi-rov-uzhe-mozhet-b/

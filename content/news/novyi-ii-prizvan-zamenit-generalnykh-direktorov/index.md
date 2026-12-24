@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/new-ai-designed-replace-ceo
 has_cover: true
 cover_ref: 16933137600567209582
 translation: /news/openexecutive-runs-eight-claude-agents-as-one-virtual-ceo/
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
 related:
 - /news/razrabotchik-openai-astra-tak-povysila-produktivnost-chto-chast-planov-sdvinuli/
 - /news/zhutko-i-neappetitno-appetit-propadaet-kogda-ii-zapolniaet-meniu/

@@ -10,6 +10,10 @@ source: https://www.wired.com/story/nvidia-rtx-spark-laptops-first-look/
 has_cover: true
 cover_ref: 5677853423561002476
 translation: /news/nvidias-first-rtx-spark-laptops-arrive-with-no-price-named/
+robots: max-image-preview:large
+topics:
+- agents
+- memory
 related:
 - /news/luchshii-sposob-issledovat-lunnye-kratery-gigantskii-robot-shar/
 - /news/meta-s-muse-spark-1-3-podbiraetsia-k-vershine-i-obkhodit-konkurentov-po-tsene/

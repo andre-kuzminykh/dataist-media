@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/bernardmarr/2026/09/21/tokenmaxxing-the-dangerous-new-ai-trend-businesses-need-to-stop/
 author: neuronium
 translation: /news/tokenmaxxing-opasnyi-novyi-trend-kotoryi-biznesu-pora-ostanovit/
+robots: max-image-preview:large
 ---
 
 ## How token-maximization works

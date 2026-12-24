@@ -7,17 +7,11 @@ published_at: '2026-08-30T23:26:56.794105+00:00'
 cover: /news/planetarnyi-dvizhok-prognozirovaniia-earth-ai-avtomatiziruet-globalnye-modeli/cover.jpg
 author: neuronium_gh
 translation: /news/planetarnyi-dvizhok-prognozirovaniia-earth-ai-avtomatiziruet-globalnye-modeli/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
+- society
 ---
 
 Google has handed the whole geospatial modelling pipeline to a language model. The Planetary Prediction Engine, released as an experimental capability inside Google Earth AI, takes a question in plain language, finds planetary-scale datasets that bear on it, cleans them, builds features, trains and scores models, and writes the report. On 21 CDC health indicators it reached a mean R² of 76.8% against 60.0% for a hand-built expert pipeline — the work that currently occupies a specialist team for weeks.

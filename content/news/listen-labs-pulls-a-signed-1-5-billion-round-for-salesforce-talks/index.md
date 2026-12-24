@@ -7,11 +7,8 @@ published_at: '2026-09-10T00:08:58.099895+00:00'
 cover: /news/ii-startap-listen-labs-svernul-raund-s-otsenkoi-15-mlrd-radi-peregovorov-s-sales/cover.jpg
 author: neuronium_gh
 translation: /news/ii-startap-listen-labs-svernul-raund-s-otsenkoi-15-mlrd-radi-peregovorov-s-sales/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Listen Labs has withdrawn a signed financing agreement that valued the three-year-old AI startup at $1.5 billion, according to several people familiar with the situation. Walking away from a signed round is rare in venture capital and investors generally take a dim view of it. The likely reason is on the other side of the ledger: Salesforce has been in talks to buy the company outright for roughly $2 billion, as Business Insider reported earlier. Those talks are not finished and may not produce a deal.

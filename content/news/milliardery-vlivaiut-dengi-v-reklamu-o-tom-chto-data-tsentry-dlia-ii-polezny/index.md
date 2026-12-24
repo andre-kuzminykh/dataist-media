@@ -10,6 +10,8 @@ source: https://futurism.com/future-society/billionaires-tech-executives-ai-data
 has_cover: true
 cover_ref: 438590428174039955
 translation: /news/andreessen-and-brockman-fund-pro-data-center-ads-in-three-states/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/pochemu-kitai-strashilka-s-kotoroi-poklonniki-data-tsentrov-nikak-ne-rasstanutsi/
 - /news/google-dobavila-v-prilozhenie-gemini-generatsiiu-muzyki-s-ii-na-novoi-modeli-lyr/

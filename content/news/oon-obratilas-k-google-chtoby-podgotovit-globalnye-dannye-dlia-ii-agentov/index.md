@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/un-turns-to-google-to-make-its-global-
 has_cover: true
 cover_ref: 11647501110641695748
 translation: /news/un-moves-its-statistics-to-google-data-commons-after-a-21-2-accuracy-test/
+robots: max-image-preview:large
 related:
 - /news/proekt-pravil-ii-smozhet-sobirat-vse-chto-publikuiut-avstraliitsy-kak-vas-eto-za/
 - /news/anthropic-priblizhaet-claude-code-k-avtonomnomu-kodingu-s-novymi-parallelnymi-ag/

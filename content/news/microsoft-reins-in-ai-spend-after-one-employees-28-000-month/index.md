@@ -7,13 +7,9 @@ published_at: '2026-08-31T01:47:51.699123+00:00'
 cover: /news/microsoft-korol-tokenmaksinga-spustil-28-000-na-ii-za-mesiats-raskhody-pora-umer/cover.jpg
 author: neuronium_gh
 translation: /news/microsoft-korol-tokenmaksinga-spustil-28-000-na-ii-za-mesiats-raskhody-pora-umer/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 One employee in Microsoft's customer and partner organization reported $28,000 of AI tool spending over 28 days. The median across the roughly 350 people who filled in the same field was about $300. The number sits in an internal employee compensation spreadsheet that Business Insider published earlier, which in 2026 gained a new column for monthly AI spend; Gadget Review picked the outlier out of it. The timing is unkind to whoever wrote it down: in early August, CoreAI executive vice president Jay Parikh sent staff a memo telling them to moderate excessive AI use, 404 Media reported.

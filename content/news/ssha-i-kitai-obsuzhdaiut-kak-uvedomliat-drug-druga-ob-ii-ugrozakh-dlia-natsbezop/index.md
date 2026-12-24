@@ -10,6 +10,7 @@ source: https://www.wired.com/story/us-and-china-discuss-alerting-each-other-to-
 has_cover: true
 cover_ref: 14766367128056154826
 translation: /news/us-and-china-discuss-a-warning-system-for-ai-threats/
+robots: max-image-preview:large
 related:
 - /news/glava-nvidia-shans-chto-ii-unichtozhit-mir-k-2030-godu-0/
 - /news/komanda-robototekhnikov-shkoly-folkestone-khochet-vdokhnovit-novoe-pokolenie/

@@ -9,6 +9,10 @@ source: https://techcrunch.com/2026/08/25/robotics-startup-generalist-reaches-3b
 has_cover: true
 cover_ref: 9251548232455054004
 translation: /news/generalist-hits-3-billion-on-a-200-million-series-b-extension/
+robots: max-image-preview:large
+topics:
+- vision
+- robotics
 related:
 - /news/neocloud-lambda-privlekla-1-mlrd-dolgovogo-finansirovaniia-na-novye-chipy/
 - /news/ii-zastavliaet-vrachei-sprashivat-chto-nam-ostaetsia/

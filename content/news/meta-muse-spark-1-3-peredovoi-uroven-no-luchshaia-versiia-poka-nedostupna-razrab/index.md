@@ -10,6 +10,11 @@ source: https://venturebeat.com/technology/meta-says-muse-spark-1-3-has-frontier
 has_cover: true
 cover_ref: 474771367335468559
 translation: /news/metas-top-muse-spark-1-3-scores-come-from-a-configuration-you-cant-buy/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- evaluation
 related:
 - /news/nscale-provaider-vychislenii-dlia-ii-ishchet-35-mlrd-pered-ipo/
 - /news/dobro-pozhalovat-v-eru-agi-openai-predstavila-gpt-6-astra/

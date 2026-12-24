@@ -10,6 +10,11 @@ source: https://the-decoder.com/ai-labs-have-a-data-trust-problem-that-their-pol
 has_cover: true
 cover_ref: 13362700838899186019
 translation: /news/nvidia-palantir-and-booz-allen-curb-use-of-anthropics-fable/
+robots: max-image-preview:large
+topics:
+- code
+- safety
+- science
 related:
 - /news/meta-usilivaet-stavku-na-podpiski-novymi-tarifami-s-uporom-na-ii/
 - /news/openai-anthropic-i-google-uzhe-neskolko-nedel-obsuzhdaiut-bezopasnost-ii/

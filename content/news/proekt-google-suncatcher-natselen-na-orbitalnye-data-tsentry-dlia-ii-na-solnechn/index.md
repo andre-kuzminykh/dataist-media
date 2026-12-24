@@ -10,6 +10,7 @@ source: https://the-decoder.com/googles-suncatcher-project-aims-to-put-ai-data-c
 has_cover: true
 cover_ref: 18159990710048413266
 translation: /news/googles-suncatcher-targets-ai-data-centers-in-orbit/
+robots: max-image-preview:large
 related:
 - /news/novosti-avstralii-paterson-o-vzlome-ii-obiavili-nesluchaino-zumery-kopiat-na-dom/
 - /news/stoimost-dostizheniia-rezultata-v-ii-padaet-bystree-chem-u-liuboi-prezhnei-tekhn/

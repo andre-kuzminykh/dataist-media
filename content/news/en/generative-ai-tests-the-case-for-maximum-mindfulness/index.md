@@ -8,6 +8,7 @@ category: ai
 score: 0.7
 source: https://www.forbes.com/sites/lanceeliot/2026/09/19/ai-and-the-maximization-versus-optimization-of-human-cognitive-mindfulness/?ss=ai
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 A new column argues that mindfulness should be tuned rather than maximized. Using generative AI and large language models as a testing tool, the author simulates a persona that notices everything and finds that perfect attention quickly becomes noise. The proposed alternative is “mindfulness flexibility”: raise attention when circumstances demand it, lower it when exhaustive observation adds no value, and use AI to practice that judgment without making the system a permanent cognitive support.

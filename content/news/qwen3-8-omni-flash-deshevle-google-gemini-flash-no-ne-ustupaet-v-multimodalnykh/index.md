@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/qwen3-8-omni-flash-undercuts-gemini-flash-pricing-while-matching-its-multimodal-benchmarks/
 has_cover: true
 cover_ref: 3589030896949046865
+robots: max-image-preview:large
 related:
 - /news/politiki-obeikh-partii-boiatsia-vystupit-protiv-ii-khotia-podavliaiushchee-bolsh/
 - /news/gpt-6-astra-i-claude-fable-prevrashchaiut-roboruki-v-komichnykh-robotov-ubiits-n/

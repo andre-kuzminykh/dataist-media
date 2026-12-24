@@ -10,6 +10,11 @@ source: https://the-decoder.com/gpt-6-astra-gives-mathematicians-a-breather-and-
 has_cover: true
 cover_ref: 5821099272748189904
 translation: /news/gpt-6-astra-tops-erdosbench-and-openai-says-math-wasnt-the-point/
+robots: max-image-preview:large
+topics:
+- code
+- evaluation
+- business
 related:
 - /news/mat-v-uzhase-ii-instagram-vyiskivaet-v-sotssetiakh-lichnye-dannye-o-ee-malenkikh/
 - /news/openai-ne-dvizhetsia-k-snizheniiu-riska-katastroficheskoi-poteri-kontrolia-chlen/

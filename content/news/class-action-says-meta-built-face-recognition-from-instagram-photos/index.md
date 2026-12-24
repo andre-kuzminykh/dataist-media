@@ -7,11 +7,8 @@ published_at: '2026-09-15T16:10:22.664129+00:00'
 cover: /news/kollektivnyi-isk-meta-stroit-universalnuiu-sistemu-raspoznavaniia-lits-na-foto-p/cover.jpg
 author: neuronium_gh
 translation: /news/kollektivnyi-isk-meta-stroit-universalnuiu-sistemu-raspoznavaniia-lits-na-foto-p/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Families in Illinois and California are preparing a class action against Meta, accusing the company of unlawfully collecting photos from Facebook and Instagram to build a large facial recognition system, Wired reports. The claim aims at the company's most exposed product line: camera glasses that already carry an insulting nickname, perv glasses, earned from their reputation as a tool for filming strangers without consent. In June, Wired reported that Meta had quietly added facial recognition code to those glasses.

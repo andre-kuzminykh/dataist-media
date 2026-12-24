@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/15/former-tiktok-execs-built-an-app-that-
 has_cover: true
 cover_ref: 12840842905076691634
 translation: /news/superpose-raises-2-2m-to-tell-you-how-to-stand-in-photos/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/posle-preduprezhdenii-ob-opasnosti-ii-bill-geits-stavit-1-mlrd-na-ego-polzu/
 - /news/pochemu-za-desiat-let-preduprezhdeniia-o-kontse-sveta-ne-zamedlili-gonku-ii/

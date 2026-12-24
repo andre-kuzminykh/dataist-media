@@ -10,6 +10,7 @@ source: https://www.technologyreview.com/2026/09/21/1144161/border-towers-survei
 has_cover: true
 cover_ref: 225476875936010006
 translation: /news/mit-maps-nearly-4000-deaths-near-the-u-s-virtual-wall/
+robots: max-image-preview:large
 related:
 - /news/ssha-i-kitai-zapustiat-dialog-po-ii-s-mekhanizmom-bezopasnosti-pered-sammitom-tr/
 - /news/est-android-smartfon-google-schitaet-chto-vam-skoree-vsego-zakhochetsia-noutbuk/

@@ -7,15 +7,10 @@ published_at: '2026-09-12T19:15:19.466034+00:00'
 cover: /news/preduprezhdenie-koksona-ob-ii-stalo-meinstrimom-chto-teper/cover.jpg
 author: neuronium_gh
 translation: /news/preduprezhdenie-koksona-ob-ii-stalo-meinstrimom-chto-teper/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 Jacob Coxson, after working at OpenAI and Anthropic, put it about as plainly as it can be put: do not underestimate the power of this technology. The line travelled, as such lines do. It is also roughly the seventy-fifth year in which a version of it has travelled. Norbert Wiener and Alan Turing got there first; the warning has been reissued since by I. J. Good, Stephen Hawking, Nick Bostrom, Stuart Russell, Eliezer Yudkowsky, Geoffrey Hinton, Yoshua Bengio, Paul Christiano, Joseph Carlsmith, Max Tegmark, Steve Wozniak, Ilya Sutskever, Demis Hassabis, Dario Amodei, Leahy and Bill Gates. The case made in Trias Algorithmica: What Code Rules is that the reissue rate is the story — the warning propagates at close to the speed of light, and the answer to it does not propagate at all.

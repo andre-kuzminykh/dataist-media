@@ -7,11 +7,8 @@ published_at: '2026-09-01T20:10:28.061370+00:00'
 cover: /news/anthropic-razrabatyvaet-korporativnye-peredovye-mery-zashchity-vmeste-s-klientam/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-razrabatyvaet-korporativnye-peredovye-mery-zashchity-vmeste-s-klientam/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Anthropic is building a package of enterprise controls it calls enterprise frontier safeguards, or EFS, and it designed the thing with the customers who will have to operate it. The central concession is unusual for a model provider: the abuse monitoring runs fully automatically, and no Anthropic employee reviews the data. Detected signals go straight to the customer, whose own staff decide what to investigate. EFS will be available in Claude Code, Claude Enterprise, Claude Platform, Amazon Bedrock, Claude Platform on AWS, Google's agent platform and Microsoft Foundry. Anthropic will not charge for it.

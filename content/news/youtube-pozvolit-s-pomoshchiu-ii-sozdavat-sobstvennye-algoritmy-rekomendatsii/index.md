@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/23/youtube-will-let-you-build-your-own-al
 has_cover: true
 cover_ref: 3484280384984248560
 translation: /news/youtube-lets-viewers-build-ai-powered-recommendation-feeds/
+robots: max-image-preview:large
 related:
 - /news/sem-altman-i-dario-amodei-vystupili-v-sovete-bezopasnosti-oon/
 - /news/goriachaia-liniia-ssha-i-kitaia-po-ii-budet-gotova-eshche-neskoro/

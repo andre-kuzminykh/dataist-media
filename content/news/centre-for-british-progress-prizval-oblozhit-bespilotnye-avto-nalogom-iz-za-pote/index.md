@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/11/self-driving-cars-sho
 has_cover: true
 cover_ref: 18308271917089531853
 translation: /news/centre-for-british-progress-wants-88p-a-mile-from-driverless-cars/
+robots: max-image-preview:large
+topics:
+- code
+- business
 related:
 - /news/moonshot-ai-sozdatel-kimi-rasschityvaet-vyiti-na-2-mlrd-godovoi-vyruchki/
 - /news/the-guardian-o-kontrole-nad-ii-chelovechestvo-ne-mozhet-otdavat-vyzhivanie-na-ot/

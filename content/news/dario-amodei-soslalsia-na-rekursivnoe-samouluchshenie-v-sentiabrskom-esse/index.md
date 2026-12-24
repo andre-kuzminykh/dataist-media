@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.forbes.com/sites/johnwerner/2026/09/17/amodei-cites-recursive-self-improvement-in-september-essay/?ss=ai
 has_cover: true
 cover_ref: 2606500231787196721
+robots: max-image-preview:large
 related:
 - /news/predprinimateli-zanovo-otsenivaiut-chelovecheskii-kapital-v-epokhu-ii/
 - /news/amerika-lidiruet-v-ii-kitai-stroit-robotov/

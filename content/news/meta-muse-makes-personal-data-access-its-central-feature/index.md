@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/meta-muse-ai-agent-creepy
 author: neuronium
 translation: /news/novyi-ii-agent-meta-muse-mozhet-stat-samym-zhutkim-iz-kogda-libo-vypushchennykh/
+robots: max-image-preview:large
 ---
 
 ## What Muse can reach

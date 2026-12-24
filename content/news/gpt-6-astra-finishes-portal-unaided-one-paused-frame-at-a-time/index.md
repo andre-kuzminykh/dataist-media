@@ -7,15 +7,10 @@ published_at: '2026-09-07T18:07:31.522118+00:00'
 cover: /news/gpt-6-astra-proshla-portal-ot-nachala-do-kontsa-bez-pomoshchi-cheloveka-menee-ch/cover.jpg
 author: neuronium_gh
 translation: /news/gpt-6-astra-proshla-portal-ot-nachala-do-kontsa-bez-pomoshchi-cheloveka-menee-ch/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- society
 ---
 
 An agent running on GPT-6 Astra played Portal from start to finish with no human help, in under 24 hours. The mechanism is a pause loop: the game stops, the agent receives screenshots, reads the character's position and the camera angle, selects its actions, and play resumes. Every one of those pauses was cut out of the recording. The code and documentation are on GitHub, published by the developer, Cozyblaze.

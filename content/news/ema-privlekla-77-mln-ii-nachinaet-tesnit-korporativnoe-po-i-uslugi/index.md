@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/23/ema-raises-77m-as-ai-starts-eating-int
 has_cover: true
 cover_ref: 2742173621809078864
 translation: /news/ema-raises-77-million-to-replace-layers-of-enterprise-software/
+robots: max-image-preview:large
 related:
 - /news/kak-ustroen-basecamp-research-ii-startap-prevrashchaiushchii-evoliutsiiu-v-danny/
 - /news/spotify-daet-kliuchi-ot-algoritma-rekomendatsii-v-ssha-zapustili-taste-profile/

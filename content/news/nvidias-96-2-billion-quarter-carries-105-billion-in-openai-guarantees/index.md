@@ -7,13 +7,9 @@ published_at: '2026-08-30T19:18:49.626159+00:00'
 cover: /news/otchet-nvidia-podtverdil-vysokii-spros-na-ii-no-raskryl-gde-nakaplivaiutsia-risk/cover.jpg
 author: neuronium_gh
 translation: /news/otchet-nvidia-podtverdil-vysokii-spros-na-ii-no-raskryl-gde-nakaplivaiutsia-risk/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
 ---
 
 Nvidia booked $96.2 billion in revenue for the quarter, up 106% from a year earlier, with $89 billion of it from data centers. Jensen Huang broke his own practice of declining to comment on future demand and guided to 70% data center revenue growth in fiscal 2028, a year that unusually starts at the end of January 2027. Chip supply is short of what buyers want, and the near-term worry about demand cooling is dead. The disclosures worth reading sit further into the 10-Q, where Nvidia's own balance sheet has become part of how the AI buildout gets financed.

@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/17/the-fix-for-rogue-ai-agents-could-be-more-ai/
 has_cover: true
 cover_ref: 8451909275845138065
+robots: max-image-preview:large
 related:
 - /news/budushchee-uchebnoi-praktiki-uchitelia-sozdaiut-interaktivy-s-generativnym-inter/
 - /news/metriki-dlia-otsenki-tempov-razvitiia-ii-v-peredovykh-laboratoriiakh/

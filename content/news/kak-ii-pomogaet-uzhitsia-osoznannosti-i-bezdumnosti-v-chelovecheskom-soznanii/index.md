@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/lanceeliot/2026/09/10/using-ai-to-regulate-
 has_cover: true
 cover_ref: 8747049291533697507
 translation: /news/mindful-and-mindless-at-once-with-ai-tuning-the-ratio/
+robots: max-image-preview:large
+topics:
+- reasoning
+- society
 related:
 - /news/meta-zapustila-personalnogo-ii-agenta-muse-sotrudniki-vyiavili-problemy-s-bezopa/
 - /news/platforma-dlia-robotov-pri-podderzhke-nvidia-ii-napisal-80-koda-i-sokratil-obuch/

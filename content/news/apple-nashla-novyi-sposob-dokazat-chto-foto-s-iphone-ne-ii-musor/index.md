@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/09/apple-has-a-new-way-prove-your-iphone-
 has_cover: true
 cover_ref: 2696331580584830059
 translation: /news/apple-reference-image-signs-iphone-18-pro-photos-at-capture/
+robots: max-image-preview:large
+topics:
+- code
+- vision
 related:
 - /news/besxar-stroit-orbitalnuiu-fabriku-poluprovodnikov-raketa-spacex-za-raketoi/
 - /news/alphagenome-atlas-ot-deepmind-kartiruet-vse-vozmozhnye-izmeneniia-dnk-v-genome-c/

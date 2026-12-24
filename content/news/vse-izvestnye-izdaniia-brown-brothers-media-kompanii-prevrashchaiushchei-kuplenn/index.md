@@ -9,6 +9,7 @@ score: 0.9
 source: https://futurism.com/artificial-intelligence/every-brown-brothers-media-publication
 has_cover: true
 cover_ref: 10562309755042579880
+robots: max-image-preview:large
 related:
 - /news/anthropic-i-accenture-obediniaiutsia-dlia-nezavisimoi-otsenki-ii-modelei/
 - /news/lish-6-kompanii-poluchaiut-otdachu-ot-ii-vot-chto-oni-delaiut-inache/

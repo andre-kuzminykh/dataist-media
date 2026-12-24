@@ -10,6 +10,11 @@ source: https://www.wired.com/story/ai-agents-are-thirsty-for-power/
 has_cover: true
 cover_ref: 5859894943348677356
 translation: /news/ai-agents-break-the-per-query-math-behind-data-center-power/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- science
 related:
 - /news/dvukhletnee-issledovanie-zapret-ii-v-vuzakh-ukhudshaet-rezultaty-studentov/
 - /news/altman-mask-i-khassabis-podderzhali-prizyv-amodei-vvesti-nezavisimyi-nadzor/

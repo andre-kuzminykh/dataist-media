@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/fear-of-ai-destroying-human
 has_cover: true
 cover_ref: 4990382528778605395
 translation: /news/ai-doom-talk-hit-chipmakers-while-microsoft-google-and-meta-rose/
+robots: max-image-preview:large
+topics:
+- agents
+- society
 related:
 - /news/krestnyi-otets-ii-schitaet-chto-regulirovanie-tekhnologii-blizko-k-povorotu-po-s/
 - /news/novyi-assistent-mozilla-smart-window-rabotaet-na-modeliakh-mistral/

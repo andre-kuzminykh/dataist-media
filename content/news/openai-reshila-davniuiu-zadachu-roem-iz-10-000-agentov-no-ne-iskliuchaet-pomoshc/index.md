@@ -10,6 +10,10 @@ source: https://venturebeat.com/technology/openai-solves-longstanding-math-probl
 has_cover: true
 cover_ref: 4984094237771002225
 translation: /news/openais-10-000-agent-navier-stokes-proof-runs-into-a-codex-data-fight/
+robots: max-image-preview:large
+topics:
+- agents
+- science
 related:
 - /news/gendirektor-apple-dzhon-ternus-luchshim-ustroistvom-dlia-ii-po-prezhnemu-ostaets/
 - /news/populiarnyi-ii-assistent-instinct-poluchil-sobstvennyi-adres-elektronnoi-pochty/

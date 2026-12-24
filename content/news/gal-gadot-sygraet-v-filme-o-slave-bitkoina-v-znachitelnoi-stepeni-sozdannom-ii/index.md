@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/gal-godot-ai-movie-bitcoin
 has_cover: true
 cover_ref: 10579747803398128579
 translation: /news/gal-gadot-defends-ai-in-bitcoin-after-six-months-of-lawyers/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/fambot-predstavila-semeinogo-ii-koordinatora/
 - /news/universitet-makkuori-zamenil-ochnye-zaniatiia-po-psikhologii-ii-chat-botom-na-dv/

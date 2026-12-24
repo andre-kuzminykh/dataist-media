@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/10/anthropic-report-deta
 has_cover: true
 cover_ref: 14914911995403367377
 translation: /news/anthropic-reports-five-biology-misuse-cases-and-names-no-institution/
+robots: max-image-preview:large
+topics:
+- business
+- science
 related:
 - /news/toolgrad-datasety-dlia-raboty-s-instrumentami-generiruiut-s-tekstovymi-gradienta/
 - /news/dzhensen-khuang-obiasnil-pochemu-nvidia-vyrastet-na-oshelomitelnye-70-v-sleduius/

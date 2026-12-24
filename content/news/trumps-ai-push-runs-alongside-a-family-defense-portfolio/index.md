@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/us-news/2026/sep/20/trump-ai-policy-financial-interest
 author: neuronium_gh
 translation: /news/belyi-dom-prikryvaet-ii-bum-semia-trampa-i-soiuzniki-bogateiut-pochti-bez-ograni/
+robots: max-image-preview:large
 ---
 
 ## What Washington is backing

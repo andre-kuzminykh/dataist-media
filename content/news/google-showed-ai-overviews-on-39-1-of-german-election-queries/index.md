@@ -7,11 +7,8 @@ published_at: '2026-09-01T13:08:00.240149+00:00'
 cover: /news/obzory-ii-google-o-vyborakh-neprozrachny-ispolzuiut-malo-istochnikov-i-inogda-pr/cover.jpg
 author: neuronium_gh
 translation: /news/obzory-ii-google-o-vyborakh-neprozrachny-ispolzuiut-malo-istochnikov-i-inogda-pr/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 AlgorithmWatch ran 4,480 election-related searches through Google and found the company generates an AI Overview on 39.1% of them, against 65.3% for non-political queries — and will not say what makes the summary appear. When it does appear, the sources are narrow: nearly half of all links came from ten domains, and the single most-cited was Google's own YouTube. The queries covered three eastern German contests: the 2026 state parliament elections in Saxony-Anhalt and Mecklenburg-Western Pomerania, and the Berlin House of Representatives election. The group got the data through the Google Search Researcher Result API under research access granted by Article 40(12) of the EU Digital Services Act.

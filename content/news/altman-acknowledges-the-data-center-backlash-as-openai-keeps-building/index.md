@@ -7,17 +7,11 @@ published_at: '2026-08-31T17:46:05.074411+00:00'
 cover: /news/nedovolstvo-data-tsentrami-ofitsialno-vstrevozhilo-sema-altmana/cover.jpg
 author: neuronium_gh
 translation: /news/nedovolstvo-data-tsentrami-ofitsialno-vstrevozhilo-sema-altmana/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
+- society
 ---
 
 Sam Altman has started talking about the backlash. In an interview with Time, the OpenAI chief executive said people now view data centers and artificial intelligence negatively — an acknowledgement that lands while protesters organize against $130 billion of data center investment and while his own company keeps signing infrastructure contracts across several states. The objections are specific: the gains go to a small number of rich people, while the construction threatens water supplies, pushes up the cost of living and produces enormous volumes of pollution.

@@ -8,6 +8,7 @@ category: ai
 score: 0.9
 source: https://futurism.com/artificial-intelligence/microsoft-executive-doom-loop
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 Microsoft executives, including CEO Satya Nadella, acknowledged in recently unsealed court documents that the company’s AI models take from media businesses while returning little, according to statements cited by The New York Times’ lawyers. The warning is unusually blunt: this one-way arrangement could become a “death loop” that degrades Microsoft’s models, weakens the publishers supplying their raw material, and eventually consumes the web. The disclosures surfaced in The Times’ ongoing lawsuit against OpenAI, with Microsoft involved as OpenAI’s largest shareholder.

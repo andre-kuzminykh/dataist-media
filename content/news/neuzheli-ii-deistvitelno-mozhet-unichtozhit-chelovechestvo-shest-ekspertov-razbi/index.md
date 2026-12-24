@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/15/could-ai-really-wipe-
 has_cover: true
 cover_ref: 12857613527408854349
 translation: /news/amodei-says-12-months-his-co-founder-says-20-years/
+robots: max-image-preview:large
 related:
 - /news/snap-vnov-pytaetsia-opravdat-svoi-umnye-ochki-za-2200/
 - /news/ii-modeli-obshchaiutsia-na-siurrealisticheskom-dialekte-smeshivaia-poeziiu-i-tek/

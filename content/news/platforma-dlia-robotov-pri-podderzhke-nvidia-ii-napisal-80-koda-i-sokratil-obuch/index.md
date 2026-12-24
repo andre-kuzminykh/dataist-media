@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/johnkoetsier/2026/09/09/nvidia-backed-robot
 has_cover: true
 cover_ref: 14829747021703878985
 translation: /news/general-robotics-says-grid-cuts-robot-setup-time-by-99-7/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- vision
 related:
 - /news/cnn-tolko-chto-vydal-odin-iz-khudshikh-v-zhizni-khvalebnykh-siuzhetov-ob-ii-aktr/
 - /news/u-claude-fable-5-1-menshe-nesushchikh-konstruktsii-chem-u-predshestvennika/

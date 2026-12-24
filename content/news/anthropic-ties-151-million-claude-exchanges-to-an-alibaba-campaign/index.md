@@ -7,17 +7,11 @@ published_at: '2026-09-10T23:13:35.674779+00:00'
 cover: /news/anthropic-raskryla-kampanii-po-distilliatsii-alibaba-moonshot-ai-i-deepseek/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-raskryla-kampanii-po-distilliatsii-alibaba-moonshot-ai-i-deepseek/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- reasoning
 ---
 
 Anthropic says it has found nearly 200 million message exchanges belonging to five separate distillation campaigns run against Claude by China-based labs. The largest, which the company attributes to Alibaba, accounted for 151 million of them between May and July 2026, peaking at almost 3 million a day across 3,500 accounts that all sent the same fixed prompt. Anthropic, which published the findings Thursday, calls it the largest mass distillation campaign it has ever observed.

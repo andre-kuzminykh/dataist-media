@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/23/youtube-will-let-you-build-your-own-algorithm-with-ai/
 author: neuronium
 translation: /news/youtube-pozvolit-s-pomoshchiu-ii-sozdavat-sobstvennye-algoritmy-rekomendatsii/
+robots: max-image-preview:large
 ---
 
 ## What shipped

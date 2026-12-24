@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/23/ema-raises-77m-as-ai-starts-eating-into-enterprise-software-and-services/
 author: neuronium
 translation: /news/ema-privlekla-77-mln-ii-nachinaet-tesnit-korporativnoe-po-i-uslugi/
+robots: max-image-preview:large
 ---
 
 ## What Ema is selling

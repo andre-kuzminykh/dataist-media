@@ -10,6 +10,9 @@ source: https://www.theguardian.com/australia-news/2026/sep/09/labor-australians
 has_cover: true
 cover_ref: 8848877031118895161
 translation: /news/australias-social-media-bill-offers-an-algorithm-opt-out-with-no-default/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/meta-ubrala-ispolzovanie-ii-iz-attestatsii-inzhenerov-posle-provala-tokenmaxxing/
 - /news/zhurnalistka-obvinila-gazetu-ogaio-ii-statiu-podpisali-ee-imenem-bez-vedoma-poka/

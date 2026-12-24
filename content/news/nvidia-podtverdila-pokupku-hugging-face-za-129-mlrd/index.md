@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-fa
 has_cover: true
 cover_ref: 10414742296339200
 translation: /news/nvidia-confirms-12-9-billion-hugging-face-deal-86-times-revenue/
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
 related:
 - /news/john-lewis-zapustit-na-youtube-tok-shou-chtoby-chashche-popadat-v-poisk-ii/
 - /news/nvidia-rtx-spark-superchip-pervye-ii-pk-uzhe-poiavilis/

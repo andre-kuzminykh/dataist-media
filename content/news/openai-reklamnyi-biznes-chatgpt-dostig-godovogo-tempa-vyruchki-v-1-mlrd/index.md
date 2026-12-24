@@ -10,6 +10,10 @@ source: https://the-decoder.com/openai-says-its-chatgpt-ad-business-hits-a-1-bil
 has_cover: true
 cover_ref: 7595645778550732438
 translation: /news/openai-puts-its-200-day-old-ads-business-at-1-billion-a-year/
+robots: max-image-preview:large
+topics:
+- business
+- society
 related:
 - /news/trevozhnoe-issledovanie-predpolagaet-ii-delaet-liudei-bolee-robotizirovannymi/
 - /news/pugaet-kak-dezinformatsiia-i-galliutsinatsii-ii-pronikaiut-v-parlament-avstralii/

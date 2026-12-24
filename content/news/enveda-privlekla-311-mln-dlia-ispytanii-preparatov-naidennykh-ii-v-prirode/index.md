@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/23/enveda-secures-311m-to-bring-more-natu
 has_cover: true
 cover_ref: 16229228463022476309
 translation: /news/enveda-raises-311-million-to-test-nature-derived-drugs/
+robots: max-image-preview:large
 related:
 - /news/ia-skuchaiu-po-staromu-google-chitateli-rasskazyvaiut-kak-ishchut-v-internete-v/
 - /news/nscale-pri-podderzhke-nvidia-ne-ukazala-krupneishego-klienta-bytedance-v-zaiavke/

@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/09/instacart-launches-an-ai-grocery-shopp
 has_cover: true
 cover_ref: 1667310283721777039
 translation: /news/instacart-launches-clementine-to-keep-meal-planning-in-its-app/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/zakonodateli-obrushilis-na-ii-kompanii-posle-preduprezhdeniia-o-vymiranii-chelov/
 - /news/ii-startap-listen-labs-svernul-raund-s-otsenkoi-15-mlrd-radi-peregovorov-s-sales/

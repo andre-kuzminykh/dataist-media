@@ -10,6 +10,11 @@ source: https://www.theguardian.com/australia-news/2026/sep/15/australias-outdat
 has_cover: true
 cover_ref: 6355197465379827049
 translation: /news/australias-signals-chief-says-counting-ai-agents-is-near-impossible/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 related:
 - /news/a-vinyl-bar-in-shibuya-startap-s-veselymi-muzykalnymi-prilozheniiami-bez-ii-prom/
 - /news/kitai-otvetil-na-preduprezhdeniia-ssha-ob-opasnostiakh-ii-eto-zapugivanie-radi-a/

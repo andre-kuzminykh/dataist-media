@@ -10,6 +10,7 @@ source: https://www.technologyreview.com/2026/09/21/1144166/border-towers-survei
 has_cover: true
 cover_ref: 18387972641864344359
 translation: /news/the-us-borders-ai-towers-watched-people-die-nearby/
+robots: max-image-preview:large
 related:
 - /news/bytedance-zapustila-dramagic-ii-platformu-dlia-korotkikh-serialov-ot-stsenariia/
 - /news/kak-retrochimera-uluchshaet-prognozirovanie-sinteza-malykh-molekul-v-bolshikh-ma/

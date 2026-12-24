@@ -9,6 +9,7 @@ score: 0.86
 source: https://the-decoder.com/following-openai-anthropic-is-also-reportedly-postponing-its-ipo/
 author: neuronium_gh_meta
 translation: /news/vsled-za-openai-anthropic-po-soobshcheniiam-tozhe-perenosit-ipo/
+robots: max-image-preview:large
 ---
 
 ## What the numbers say

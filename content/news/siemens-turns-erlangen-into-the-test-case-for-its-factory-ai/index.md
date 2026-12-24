@@ -7,15 +7,10 @@ published_at: '2026-09-05T14:41:19.091346+00:00'
 cover: /news/kak-siemens-vnedriaet-generativnyi-ii-na-proizvodstve/cover.jpg
 author: neuronium_gh
 translation: /news/kak-siemens-vnedriaet-generativnyi-ii-na-proizvodstve/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- business
 ---
 
 Siemens has set out plans to turn its Erlangen Electronics Factory into what it describes as the world's first fully AI-run adaptive production site, with its Industrial Copilot working the floor around the clock. The plans were presented in 2026, and 2026 is the date attached to the site. In parallel the company launched Digital Twin Composer, a simulation platform built on Nvidia's AI technology that lets manufacturers build complete virtual copies of factories, lines and plants and test changes before touching anything physical. PepsiCo ran its US facilities through it, catching up to 90% of potential problems before they appeared in the real world and raising productivity 20% in three months. Both products are aimed at one figure: a shortage of skilled specialists scaled at $8.5 trillion.

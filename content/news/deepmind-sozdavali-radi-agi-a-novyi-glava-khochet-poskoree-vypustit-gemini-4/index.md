@@ -10,6 +10,7 @@ source: https://the-decoder.com/deepmind-was-built-to-chase-agi-but-its-new-chie
 has_cover: true
 cover_ref: 624468508600601088
 translation: /news/google-pushes-gemini-4-as-deepmind-leaves-agi-behind/
+robots: max-image-preview:large
 related:
 - /news/startap-feather-sozdaet-dlia-razrabotchikov-android-robototekhniki/
 - /news/oracle-napravila-uvedomlenie-o-fors-mazhore-po-data-tsentru-stargate-v-niu-meksi/

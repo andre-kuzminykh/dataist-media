@@ -7,13 +7,9 @@ published_at: '2026-09-04T15:10:56.892233+00:00'
 cover: /news/bezumie-ii-nastupaet-chelovecheskaia-sviaz-nuzhna-kak-nikogda-za-nee-pridetsia-b/cover.jpg
 author: neuronium_gh
 translation: /news/bezumie-ii-nastupaet-chelovecheskaia-sviaz-nuzhna-kak-nikogda-za-nee-pridetsia-b/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Van Badham, a columnist at Guardian Australia, has written that human connection now has to be fought for — and she argues it almost entirely with consumption data rather than sentiment. The sharpest number in the piece comes from the French streaming service Deezer: fully AI-generated music accounts for up to 18% of daily uploads and roughly 0.5% of listens. By the Guardian's account, up to 70% of those listens may have been fraudulent.

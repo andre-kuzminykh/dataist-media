@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/provost-dartmouth-busted-ai
 has_cover: true
 cover_ref: 17148294502138227631
 translation: /news/dartmouth-provost-acknowledges-using-ai-on-published-articles/
+robots: max-image-preview:large
 related:
 - /news/odnogo-pisma-na-obshchedostupnyi-adres-nedostatochno-chtoby-zashchitit-avstralii/
 - /news/openai-priostanavlivaet-rabotu-s-samymi-moshchnymi-modeliami-posle-togo-kak-agen/

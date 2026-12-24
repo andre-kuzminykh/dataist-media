@@ -10,6 +10,8 @@ source: https://futurism.com/future-society/meta-instagram-users-photos-facial-r
 has_cover: true
 cover_ref: 1808569998530812827
 translation: /news/class-action-says-meta-built-face-recognition-from-instagram-photos/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/vash-agent-blestiashche-spravilsia-s-zadachei-povtorit-li-on-uspekh/
 - /news/byvshie-rukovoditeli-tiktok-sozdali-prilozhenie-kotoroe-uchit-pozirovat-dlia-fot/

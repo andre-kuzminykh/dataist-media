@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/building-trade-workers-unio
 has_cover: true
 cover_ref: 14492035379661479275
 translation: /news/steamfitters-local-602-turns-data-centers-into-a-voting-test/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/rasshiriaem-podderzhku-uchenykh/
 - /news/razrabotka-meditsinskoi-robototekhniki-s-gpu-nativnoi-simuliatsiei-fiziki/

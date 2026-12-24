@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/02/palo-alto-networks-paid-500m-for-thriv
 has_cover: true
 cover_ref: 3973870453958088583
 translation: /news/palo-alto-networks-pays-500m-for-console-last-valued-at-157m/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/novaia-tekhnika-rassuzhdeniia-openai-vstrevozhila-ekspertov-po-bezopasnosti-ii/
 - /news/rossiiskie-matematiki-nauchili-ii-modeli-obshchatsia-drug-s-drugom-bez-slov/

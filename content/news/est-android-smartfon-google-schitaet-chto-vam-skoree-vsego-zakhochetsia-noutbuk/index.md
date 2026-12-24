@@ -10,6 +10,7 @@ source: https://www.wired.com/story/google-launches-googlebook-laptops/
 has_cover: true
 cover_ref: 18148056216591516979
 translation: /news/googlebook-turns-androids-missing-laptop-link-into-a-899-platform/
+robots: max-image-preview:large
 related:
 - /news/populiarnyi-kosmicheskii-sait-vydumal-inzhenera-nasa-i-publikoval-ii-shlak-pod-e/
 - /news/ssha-i-kitai-obsuzhdaiut-kak-uvedomliat-drug-druga-ob-ii-ugrozakh-dlia-natsbezop/

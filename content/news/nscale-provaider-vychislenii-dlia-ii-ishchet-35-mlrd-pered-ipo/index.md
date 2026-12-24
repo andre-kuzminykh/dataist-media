@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/04/ai-compute-provider-nscale-is-looking-
 has_cover: true
 cover_ref: 16272283517399327729
 translation: /news/nscale-seeks-3-5b-before-ipo-with-2b-coming-from-nvidia/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/dobro-pozhalovat-v-eru-agi-openai-predstavila-gpt-6-astra/
 - /news/hydrafusion-ot-github-snizhaet-raskhody-no-ustupaet-v-kachestve/

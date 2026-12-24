@@ -7,17 +7,11 @@ published_at: '2026-09-04T22:11:29.715185+00:00'
 cover: /news/meta-muse-spark-1-3-peredovoi-uroven-no-luchshaia-versiia-poka-nedostupna-razrab/cover.jpg
 author: neuronium_gh
 translation: /news/meta-muse-spark-1-3-peredovoi-uroven-no-luchshaia-versiia-poka-nedostupna-razrab/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- evaluation
 ---
 
 Meta released Muse Spark 1.3 yesterday, and the numbers it put at the front of the announcement belong to a configuration nobody outside a partner preview can call. The max setting is still clearing additional safety checks and will arrive "soon." Artificial Analysis, which benchmarked it under limited partner access, currently lists no API provider for it at all. What developers can actually use this week, through the Muse Code shell and the Meta Model API, is xhigh — frontier-class by any reasonable reading, and behind max on most of the charts Meta chose to lead with.

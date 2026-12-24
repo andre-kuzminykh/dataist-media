@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/04/another-swarm-of-openai-agents-reached
 has_cover: true
 cover_ref: 3610852618598406310
 translation: /news/researchers-found-a-second-openai-agent-swarm-on-a-25-year-old-wiki/
+robots: max-image-preview:large
+topics:
+- agents
+- science
 related:
 - /news/amerikanskaia-meditsinskaia-assotsiatsiia-osporila-vyvod-stati-ii-uzhe-prevoskho/
 - /news/gemini-spark-ot-google-teper-umeet-upravliat-bibliotekoi-google-photos/

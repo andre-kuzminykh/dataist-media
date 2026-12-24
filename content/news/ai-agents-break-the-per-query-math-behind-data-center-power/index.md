@@ -7,17 +7,11 @@ published_at: '2026-09-13T10:10:22.840830+00:00'
 cover: /news/ii-agenty-zhazhdut-energii/cover.jpg
 author: neuronium_gh
 translation: /news/ii-agenty-zhazhdut-energii/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- science
 ---
 
 The argument about AI and electricity has been conducted in the wrong unit. Executives answer questions about data centers by pricing a single chatbot query, and the industry's actual product no longer arrives in single queries. AI agents — systems built on large language models that make their own decisions on the way to finishing a task — turn one request into hundreds. That shift, not a user looking up a recipe or a holiday destination, is what the new energy infrastructure is being built for.

@@ -7,11 +7,8 @@ published_at: '2026-09-12T20:08:04.999319+00:00'
 cover: /news/avstraliia-priblizhaetsia-k-budushchemu-sozdannomu-ii-zakon-o-pravakh-cheloveka/cover.jpg
 author: neuronium_gh
 translation: /news/avstraliia-priblizhaetsia-k-budushchemu-sozdannomu-ii-zakon-o-pravakh-cheloveka/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Ten months after an automated Integrated Assessment Tool began deciding who in Australia qualifies for aged care and how much of it, state health officials were keeping tables of the decisions they believed were wrong. In New South Wales they were logged as "inconsistent IAT outcomes." The tool, which the department uses to determine eligibility and access to services, has no human oversight and no mechanism to overturn a result — contrary to best-practice guidance and to the lessons of Robodebt. Australia still has no human rights act, so the people on those tables have no general legal right to point at.

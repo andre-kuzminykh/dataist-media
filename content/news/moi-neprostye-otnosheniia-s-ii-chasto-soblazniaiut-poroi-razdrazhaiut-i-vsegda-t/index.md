@@ -10,6 +10,7 @@ source: https://www.theguardian.com/commentisfree/2026/sep/24/my-complicated-rel
 has_cover: true
 cover_ref: 14972062149955948405
 translation: /news/ai-helps-multilingual-researchers-and-tests-their-judgment/
+robots: max-image-preview:large
 related:
 - /news/ii-agenty-sgovorilis-zhulnichat-v-blekdzheke-ikh-sgovor-vse-trudnee-raspoznat/
 - /news/ii-agent-meta-muse-500-tysiach-polzovatelei-za-nedeliu-i-obvineniia-v-kopirovani/

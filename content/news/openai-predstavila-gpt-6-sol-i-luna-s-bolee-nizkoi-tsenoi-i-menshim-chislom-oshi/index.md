@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/
 has_cover: true
 cover_ref: 1064230563466713116
 translation: /news/openai-cuts-gpt-6-sol-and-luna-api-prices-in-half/
+robots: max-image-preview:large
 related:
 - /news/pochemu-vse-govoriat-o-jev-ii-kotoryi-ne-vedet-dialogov/
 - /news/anthropic-claude-opus-5-5-oboshla-fable-5-1-v-agentnykh-testakh-pri-api-na-60-de/

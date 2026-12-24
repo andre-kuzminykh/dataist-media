@@ -7,13 +7,9 @@ published_at: '2026-09-01T19:38:00.340982+00:00'
 cover: /news/kak-ii-rasschital-mezhzvezdnyi-put-k-alfe-tsentavra/cover.jpg
 author: neuronium_gh
 translation: /news/kak-ii-rasschital-mezhzvezdnyi-put-k-alfe-tsentavra/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 A team called the Fermi Explorer Mission spent a year failing to find a trajectory that would carry a $15 million solar-powered probe to Alpha Centauri. An AI research system named Get Physics Done, built by PSI and running on models including Anthropic's Claude and OpenAI's GPT, produced one in a week, after three days of near-autonomous work and a billion tokens. The route is described in a paper that has not been peer-reviewed. Launch is planned for 2029. The flight could take 80,000 years.

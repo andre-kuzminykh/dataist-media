@@ -11,7 +11,7 @@ author: dataist_x_photo
 translation: /news/aktsii-tekhnologicheskikh-kompanii-ssha-otygrali-poteri-posle-rasprodazhi-iz-za/
 ---
 
-On Tuesday, U.S. technology stocks recovered after a sell-off triggered by investors’ concerns about AI spending. The S&P; 500 rose 0.37%, the Nasdaq gained 0.83%, and the Dow Jones fell 0.38%. The midterm elections to Congress appeared to have little effect on the market. Investors expect Democrats to win at least a majority in the House of Representatives and possibly add seats in the Senate, which could lead to tighter AI regulation.
+On Tuesday, U.S. technology stocks recovered after a sell-off triggered by investors’ concerns about AI spending. The S&P 500 rose 0.37%, the Nasdaq gained 0.83%, and the Dow Jones fell 0.38%. The midterm elections to Congress appeared to have little effect on the market. Investors expect Democrats to win at least a majority in the House of Representatives and possibly add seats in the Senate, which could lead to tighter AI regulation.
 
 ## U.S. tech stocks recouped some losses amid concerns over AI spending
 
@@ -27,7 +27,7 @@ A brief sell-off in technology and AI-related stocks that began last week ended 
 
 A slight drop in oil prices, amid the possibility of new talks with Iran and Russia, also eased investors’ concerns. On Tuesday, Brent, the global oil benchmark, fell to $103 a barrel from $117 at the end of October.
 
-Many Americans consider the rising cost of living one of the main factors in Tuesday’s vote. Meanwhile, the stock market continued to climb, driven by investment in AI, particularly in chips and infrastructure for the technology. Since the start of the year, the S&P; 500 has gained 10%, the Nasdaq 9%, and the Dow Jones 7%.
+Many Americans consider the rising cost of living one of the main factors in Tuesday’s vote. Meanwhile, the stock market continued to climb, driven by investment in AI, particularly in chips and infrastructure for the technology. Since the start of the year, the S&P 500 has gained 10%, the Nasdaq 9%, and the Dow Jones 7%.
 
 A CNBC analysis of market performance after midterm elections from 1980 to 2024 found that stocks typically rise after the vote. Investors are often nervous about uncertainty over the results beforehand, but the market recovers once the outcome is clear.
 

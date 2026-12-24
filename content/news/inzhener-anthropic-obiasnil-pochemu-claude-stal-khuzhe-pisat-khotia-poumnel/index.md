@@ -10,6 +10,7 @@ source: https://the-decoder.com/anthropic-engineer-explains-why-claudes-writing-
 has_cover: true
 cover_ref: 17974256425456067466
 translation: /news/anthropic-engineer-says-smarter-claude-learned-to-write-for-ai/
+robots: max-image-preview:large
 related:
 - /news/agenty-openai-reshili-odnu-iz-slozhneishikh-zadach-matematiki-ne-ponimaiut-ikh-d/
 - /news/situatsionnyi-otchet/

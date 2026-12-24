@@ -10,6 +10,7 @@ source: https://the-decoder.com/softbank-to-borrow-over-11-billion-in-risky-bond
 has_cover: true
 cover_ref: 288249399854827785
 translation: /news/softbank-turns-to-risky-debt-for-its-openai-stake/
+robots: max-image-preview:large
 related:
 - /news/kak-my-sozdali-pervuiu-podrobnuiu-kartu-smertei-u-virtualnoi-steny-na-granitse-s/
 - /news/ssha-i-kitai-zapustiat-dialog-po-ii-s-mekhanizmom-bezopasnosti-pered-sammitom-tr/

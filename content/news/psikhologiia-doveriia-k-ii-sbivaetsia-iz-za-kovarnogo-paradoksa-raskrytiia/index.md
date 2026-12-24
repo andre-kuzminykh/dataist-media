@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/petercohan/2026/09/16/prime-time-paranoia-w
 has_cover: true
 cover_ref: 16151075074145175076
 translation: /news/study-finds-ai-disclosure-itself-triggers-the-trust-penalty/
+robots: max-image-preview:large
+topics:
+- code
+- society
 related:
 - /news/kak-rynki-reagiruiut-na-vsplesk-zagolovkov-o-gibeli-chelovechestva-iz-za-ii/
 - /news/anthropic-obedinila-chat-claude-i-cowork-v-odnom-interfeise/

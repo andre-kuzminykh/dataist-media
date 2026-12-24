@@ -10,6 +10,7 @@ source: https://the-decoder.com/ai-performance-costs-are-falling-faster-than-tho
 has_cover: true
 cover_ref: 290592282558341795
 translation: /news/ai-benchmark-prices-are-collapsing-but-the-best-models-still-cost-more/
+robots: max-image-preview:large
 related:
 - /news/liudi-uzhe-vozhdeleiut-novogo-ii-assistenta-meta-muse/
 - /news/ando-khochet-potesnit-slack-messendzherom-gde-liudi-i-agenty-rabotaiut-vmeste/

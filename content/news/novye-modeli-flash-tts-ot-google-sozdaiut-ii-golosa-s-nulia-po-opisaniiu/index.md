@@ -10,6 +10,7 @@ source: https://the-decoder.com/googles-new-flash-tts-models-let-you-design-ai-v
 has_cover: true
 cover_ref: 8102088301443311744
 translation: /news/google-puts-controllable-voices-into-gemini-flash-tts/
+robots: max-image-preview:large
 related:
 - /news/obnovlenie-po-prevrashchaet-kholodilniki-s-ii-samsung-v-bespoleznye-kirpichi/
 - /news/enveda-privlekla-311-mln-dlia-ispytanii-preparatov-naidennykh-ii-v-prirode/

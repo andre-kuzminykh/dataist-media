@@ -10,6 +10,7 @@ source: https://www.anthropic.com/news/life-sciences-verification-program
 has_cover: true
 cover_ref: 1744340366659958040
 translation: /news/anthropic-unblocks-biology-for-vetted-labs-logs-it-for-30-days/
+robots: max-image-preview:large
 related:
 - /news/konkuriruiushchie-ii-agenty-instinct-i-muse-ot-meta-poluchili-vozmozhnost-zvonit/
 - /news/stroite-frankenshteina-ostanovites-dzhei-di-vens-otverg-prizyvy-regulirovat-ii/

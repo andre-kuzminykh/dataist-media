@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/19/ai-safety-conversations-have-gotten-unbelievable/
 has_cover: true
 cover_ref: 3488425392102140905
+robots: max-image-preview:large
 related:
 - /news/qwen3-8-omni-flash-deshevle-google-gemini-flash-no-ne-ustupaet-v-multimodalnykh/
 - /news/politiki-obeikh-partii-boiatsia-vystupit-protiv-ii-khotia-podavliaiushchee-bolsh/

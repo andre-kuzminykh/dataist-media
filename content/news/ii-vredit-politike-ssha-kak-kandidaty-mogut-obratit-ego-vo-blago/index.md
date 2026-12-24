@@ -10,6 +10,8 @@ source: https://www.theguardian.com/commentisfree/2026/aug/31/ai-politics-voters
 has_cover: true
 cover_ref: 859408842024361751
 translation: /news/schneier-and-sanders-point-us-campaigns-to-team-mirais-ai-interviews/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/razryv-v-skorosti-kiberatak-s-ispolzovaniem-ii-perekroit-korporativnuiu-ameriku/
 - /news/openclaw-2-0-uproshchaet-nastroiku-obnovliaet-brauzernoe-prilozhenie-i-dobavliae/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/bernardmarr/2026/09/18/who-really-controls-your-ai-and-data-why-every-business-should-care/?ss=ai
 has_cover: true
 cover_ref: 92762240189412164
+robots: max-image-preview:large
 related:
 - /news/obuchenie-s-podkrepleniem-dlia-kalibrovannykh-reshenii-v-zagolovkakh-ob-ii-no-be/
 - /news/roi-iz-700-agentov-chemu-openai-i-hugging-face-nauchili-rukovoditelei-biznesa/

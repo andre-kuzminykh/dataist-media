@@ -7,17 +7,11 @@ published_at: '2026-09-16T13:08:14.674920+00:00'
 cover: /news/pochemu-preduprezhdenie-byvshego-issledovatelia-anthropic-ob-ii-apokalipsise-pro/cover.jpg
 author: neuronium_gh
 translation: /news/pochemu-preduprezhdenie-byvshego-issledovatelia-anthropic-ob-ii-apokalipsise-pro/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- safety
 ---
 
 A resignation post on X has been viewed 171 million times. Jacob Coxon, a young researcher who left Anthropic less than a week ago, wrote that the people building AI seriously believe the technology could destroy all of us before the end of the decade. Researchers have been walking out with apocalyptic statements for years, and none of those statements traveled like this one, which unsettled Silicon Valley, Washington and Beijing.

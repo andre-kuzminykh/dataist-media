@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/technology/2026/sep/18/openai-hacked-anthropic-claude-chatbot
 has_cover: true
 cover_ref: 1672569642752367449
+robots: max-image-preview:large
 related:
 - /news/42-vedushchikh-matematika-preduprezhdaiut-ekzistentsialnyi-risk-ii-realen-i-treb/
 - /news/raskol-na-levom-flange-vokrug-ugrozy-gibeli-chelovechestva-ot-ii/

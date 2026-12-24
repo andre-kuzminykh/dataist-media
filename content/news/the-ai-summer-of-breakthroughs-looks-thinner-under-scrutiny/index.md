@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/
 author: neuronium
 translation: /news/ne-daite-sebia-obmanut-etoi-letnei-shumikhoi-vokrug-ii/
+robots: max-image-preview:large
 ---
 
 ## A summer of claims

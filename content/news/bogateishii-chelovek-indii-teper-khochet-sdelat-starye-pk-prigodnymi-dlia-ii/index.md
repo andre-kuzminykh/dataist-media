@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/02/indias-richest-man-now-wants-to-turn-a
 has_cover: true
 cover_ref: 8634980255483092261
 translation: /news/reliance-jio-bets-india-will-rent-compute-instead-of-buying-pcs/
+robots: max-image-preview:large
+topics:
+- memory
+- data
 related:
 - /news/anthropic-namerenno-obuchila-kraine-nesoglasovannyi-ii-zhazhdat-nagrady-i-on-nat/
 - /news/wonderful-menee-chem-za-6-mesiatsev-bolee-chem-vdvoe-uvelichila-otsenku-do-5-mlr/

@@ -7,15 +7,10 @@ published_at: '2026-09-02T16:37:57.145707+00:00'
 cover: /news/bogateishii-chelovek-indii-teper-khochet-sdelat-starye-pk-prigodnymi-dlia-ii/cover.jpg
 author: neuronium_gh
 translation: /news/bogateishii-chelovek-indii-teper-khochet-sdelat-starye-pk-prigodnymi-dlia-ii/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
+- data
 ---
 
 Reliance Jio, controlled by India's richest man, has opened JioPC to anyone with an internet connection, dropping the rule that limited it to the company's own broadband subscribers. The service streams a virtual machine out of Jio's cloud onto a computer the customer already owns — up to eight virtual CPUs, 16 GB of RAM and 1 TB of storage — and the company says it makes machines as much as eight years old capable of running modern AI applications, with no new device and no extra hardware to install. The top tier costs ₹5,000 a year, about $53.

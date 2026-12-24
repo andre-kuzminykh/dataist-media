@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/08/30/the-u-s-is-building-barriers-around-dr
 has_cover: true
 cover_ref: 10576580097627194510
 translation: /news/us-tariffs-hit-drones-as-china-ships-86-of-the-worlds-humanoids/
+robots: max-image-preview:large
+topics:
+- safety
+- robotics
+- data
 related:
 - /news/dell-stanovitsia-lokalnym-kanalom-openai-dlia-peredovykh-modelei/
 - /news/profsoiuzy-stroitelei-teper-groziat-lishit-podderzhki-politikov-protiv-tsod/

@@ -7,15 +7,10 @@ published_at: '2026-09-11T13:09:32.772835+00:00'
 cover: /news/matematicheskii-institut-bezopasnosti-ii-khochet-dokazat-ego-bezopasnost-kak-kri/cover.jpg
 author: neuronium_gh
 translation: /news/matematicheskii-institut-bezopasnosti-ii-khochet-dokazat-ego-bezopasnost-kak-kri/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- science
 ---
 
 The Mathematical AI Safety Institute wants to prove AI systems safe the way cryptographers prove a cipher unbreakable: by argument, not by trying every attack against it. In cryptography that shortcut exists — you can establish that a scheme holds without enumerating the ways it might not. For AI there is no equivalent. Safety is currently something that shows up in practice, or fails to, one deployment at a time. MAISI's harder claim sits underneath that one: it says the field does not yet possess even a clear theoretical definition of what AI safety is.

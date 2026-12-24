@@ -7,11 +7,8 @@ published_at: '2026-09-01T15:17:48.207394+00:00'
 cover: /news/gal-gadot-sygraet-v-filme-o-slave-bitkoina-v-znachitelnoi-stepeni-sozdannom-ii/cover.jpg
 author: neuronium_gh
 translation: /news/gal-gadot-sygraet-v-filme-o-slave-bitkoina-v-znachitelnoi-stepeni-sozdannom-ii/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Gal Gadot is defending her part in Bitcoin, the Doug Liman biographical thriller that plans to use AI to "adjust" some of its actors' performances. On the podcast Happy Sad Confused she said she is afraid of the technology but will not turn away from it, that she is studying it and trying to understand it, and that an actor who refuses to work with AI risks falling out of the industry altogether. She also said she and her lawyers spent six months going through every possible scenario for how AI could be used on the production, so that it would not affect her performance in any way. Variety reported that she had to mount the defense after her involvement became known.

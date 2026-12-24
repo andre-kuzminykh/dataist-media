@@ -10,6 +10,11 @@ source: https://the-decoder.com/openai-researcher-allegedly-pressured-mathematic
 has_cover: true
 cover_ref: 5572593909052626253
 translation: /news/buckmaster-says-openai-pushed-to-drop-his-anthropic-co-author/
+robots: max-image-preview:large
+topics:
+- agents
+- business
+- science
 related:
 - /news/sestra-dolli-parton-umoliaet-ne-postit-falshivyi-ii-musor-posle-ee-smerti/
 - /news/google-cloud-speshit-dognat-konkurentov-v-gonke-za-vnedrenie-ii-sdelka-s-accentu/

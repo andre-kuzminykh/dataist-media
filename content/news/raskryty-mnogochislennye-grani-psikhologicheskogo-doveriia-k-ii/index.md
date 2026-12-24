@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/lanceeliot/2026/09/08/revealing-the-many-di
 has_cover: true
 cover_ref: 72503570977344713
 translation: /news/trust-in-ai-has-seven-dimensions-not-the-two-usually-measured/
+robots: max-image-preview:large
+topics:
+- code
+- safety
+- society
 related:
 - /news/chrome-teper-vypuskaet-obnovleniia-raz-v-dve-nedeli-ii-meniaet-podkhod-k-bezopas/
 - /news/issledovatel-openai-iakoby-davil-na-matematika-chtoby-tot-ubral-soavtora-iz-anth/

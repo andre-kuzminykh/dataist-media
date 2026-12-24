@@ -7,13 +7,9 @@ published_at: '2026-09-11T22:10:10.107868+00:00'
 cover: /news/konflikt-openai-s-matematikami-lish-obostriaetsia/cover.jpg
 author: neuronium_gh
 translation: /news/konflikt-openai-s-matematikami-lish-obostriaetsia/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 OpenAI pulled out of sponsoring a mathematics event at CalTech on Thursday, after criticism from researchers at the university. It did so in the same week that Tristan Buckmaster, a professor at NYU, said the company had tried to persuade him not to credit a co-author employed by Anthropic when writing up the solution to an important mathematical problem. Both moves land alongside a new open letter in which mathematicians argue that AI-assisted results are being announced faster than anyone can check them, attribute them or build on them.

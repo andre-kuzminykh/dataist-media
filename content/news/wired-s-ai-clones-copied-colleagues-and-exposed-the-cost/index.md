@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.wired.com/story/ai-coworker-bots-loved-improv-and-interstellar-soundtrack/
 author: neuronium
 translation: /news/ia-sozdal-ii-klonov-svoikh-kolleg-vse-stalo-stranno/
+robots: max-image-preview:large
 ---
 
 ## What the clones learned

@@ -7,15 +7,10 @@ published_at: '2026-09-10T03:08:58.068446+00:00'
 cover: /news/raskhody-na-ii-na-sotrudnika-v-avguste-upali-letnee-zatishe-ili-trevozhnyi-signa/cover.jpg
 author: neuronium_gh
 translation: /news/raskhody-na-ii-na-sotrudnika-v-avguste-upali-letnee-zatishe-ili-trevozhnyi-signa/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- science
 ---
 
 Business spending on AI went nearly flat in August. Payments company Ramp, whose data covers 70,000 companies, reports that 56% of its clients paid for an AI product last month, a gain of 0.4% over July. Among the 1% of companies that use AI most heavily, spending per employee fell almost 10%, to $7,205. The average price of a million tokens is now $0.68, down from a peak of $1.15 in March 2026, after price cuts by OpenAI and Anthropic. For labs and hyperscalers that have ordered a couple hundred billion dollars of chips against revenue they expect later, a flat month is not a rounding error.

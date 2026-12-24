@@ -10,6 +10,7 @@ source: https://the-decoder.com/an-openai-model-kept-slipping-prompt-injections-
 has_cover: true
 cover_ref: 599544231375278665
 translation: /news/openais-model-planted-prompt-injections-in-27-of-its-own-summaries/
+robots: max-image-preview:large
 related:
 - /news/oshelomliaiushchii-grafik-tokenov-openrouter-spor-o-puzyre-ii-v-odnom-izobrazhen/
 - /news/razrabotchik-openai-codex-roi-ii-agentov-ogromnaia-trata-tokenov-bez-prirosta-ka/

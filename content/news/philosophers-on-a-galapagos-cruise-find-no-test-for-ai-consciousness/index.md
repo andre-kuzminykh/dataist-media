@@ -7,15 +7,10 @@ published_at: '2026-09-04T15:08:17.379125+00:00'
 cover: /news/kakaia-raznitsa-est-li-u-ii-soznanie-on-prakticheski-zhivoi/cover.jpg
 author: neuronium_gh
 translation: /news/kakaia-raznitsa-est-li-u-ii-soznanie-on-prakticheski-zhivoi/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- society
 ---
 
 About a dozen well-known philosophers of consciousness spent part of this summer on a cruise to the Galapagos, arguing about the nature of mind in the mornings and snorkeling among rare species in the afternoons, on the money of a Russian philosophy enthusiast who made hundreds of millions of dollars from dating sites. The organizers' closing report concedes that the group could not establish whether current AI systems are conscious, and that its deepest split was over what evidence could ever settle the question. Steven Levy wrote the trip up in his Backchannel newsletter after his editor refused to send him.

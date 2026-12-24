@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/even-the-king-of-england-has-his-hesit
 has_cover: true
 cover_ref: 7233982065075832390
 translation: /news/king-charles-tells-ai-leaders-to-find-controls-before-it-is-too-late/
+robots: max-image-preview:large
 related:
 - /news/gospodstvo-ii-ne-predopredeleno-my-mozhem-izmenit-situatsiiu-k-luchshemu/
 - /news/spor-o-zamedlenii-ii-omrachil-prazdnik-salesforce/

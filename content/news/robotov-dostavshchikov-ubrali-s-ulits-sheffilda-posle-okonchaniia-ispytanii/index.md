@@ -9,6 +9,9 @@ source: https://www.bbc.co.uk/news/articles/c93vprewwero?at_medium=RSS&at_campai
 has_cover: true
 cover_ref: 16228186234136617447
 translation: /news/starship-pulls-delivery-robots-off-sheffield-streets-after-five-months/
+robots: max-image-preview:large
+topics:
+- robotics
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

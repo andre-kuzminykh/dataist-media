@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/flock-crisis-employee-buyou
 has_cover: true
 cover_ref: 12017239356271371555
 translation: /news/flock-offers-employee-payouts-as-its-surveillance-network-shrinks/
+robots: max-image-preview:large
 related:
 - /news/s-tabby-byvshii-bukhgalter-s-pomoshchiu-ii-delaet-bukhgalterov-nenuzhnymi/
 - /news/postavshchikov-uslug-v-velikobritanii-prizvali-perestat-polagatsia-na-chat-botov/

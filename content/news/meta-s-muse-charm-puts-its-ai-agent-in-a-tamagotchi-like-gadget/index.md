@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/23/meta-made-a-tamagotchi-like-wearable-for-its-muse-ai-agent/
 author: neuronium
 translation: /news/meta-sozdala-nosimoe-ustroistvo-v-dukhe-tamagochi-dlia-ii-agenta-muse/
+robots: max-image-preview:large
 ---
 
 ## What shipped

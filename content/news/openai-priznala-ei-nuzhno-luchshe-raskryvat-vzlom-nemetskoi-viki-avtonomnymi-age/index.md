@@ -10,6 +10,9 @@ source: https://the-decoder.com/openai-admits-its-disclosure-practices-need-work
 has_cover: true
 cover_ref: 10936521755158858178
 translation: /news/openai-did-not-disclose-an-18-000-entry-wiki-flood-for-weeks/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/deepmind-sobrala-100-ii-agentov-te-razdelilis-na-moshennikov-perebezhchikov-i-ra/
 - /news/kak-budto-ostavalis-somneniia-meta-poruchaet-robotam-obsluzhivanie-data-tsentrov/

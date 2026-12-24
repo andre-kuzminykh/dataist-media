@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/02/psa-amazons-shopping-ai-can-now-tell-y
 has_cover: true
 cover_ref: 14810808143890435612
 translation: /news/amazon-hands-alexa-the-job-of-verifying-its-own-messages/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/niu-iork-zapretit-uchenikam-gosshkol-polzovatsia-ii-do-starshei-shkoly/
 - /news/u-burning-man-problema-s-umnymi-ochkami-meta/

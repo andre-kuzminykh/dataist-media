@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/15/syd-barrett-ai-chat-l
 has_cover: true
 cover_ref: 9915433820596908977
 translation: /news/emergence-finds-ai-agents-inventing-a-dialect-humans-cant-follow/
+robots: max-image-preview:large
 related:
 - /news/poka-politiki-dogoniaiut-tekhnobossy-skhodiatsia-nam-mozhet-ostatsia-lish-desiat/
 - /news/openai-sozdala-novyi-freimvork-dlia-raskrytiia-nezhelatelnogo-povedeniia-ii/

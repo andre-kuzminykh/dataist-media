@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/03/canberra-put-on-notic
 has_cover: true
 cover_ref: 13807417187845219105
 translation: /news/australian-senators-warn-of-fabricated-sources-in-ai-submissions/
+robots: max-image-preview:large
+topics:
+- safety
+- science
 related:
 - /news/rezhim-ii-google-obdiraet-pokupatelei-zavyshennymi-tsenami-utverzhdaet-issledova/
 - /news/intellekt-v-realnom-vremeni-modeli-vremennykh-riadov-ibm-v-confluent/

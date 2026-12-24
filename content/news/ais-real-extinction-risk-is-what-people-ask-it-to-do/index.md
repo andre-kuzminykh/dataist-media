@@ -9,6 +9,7 @@ score: 0.8
 source: https://venturebeat.com/technology/why-im-not-worried-about-ai-killing-us-all-and-you-shouldnt-be-either
 author: neuronium
 translation: /news/pochemu-ia-ne-boius-chto-ii-nas-vsekh-ubet-i-vam-tozhe-ne-stoit/
+robots: max-image-preview:large
 ---
 
 The case against extinction panic is not a case for complacency. It is a case for aiming at the right target.

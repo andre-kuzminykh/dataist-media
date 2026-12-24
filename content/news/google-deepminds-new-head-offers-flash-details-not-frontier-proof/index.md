@@ -7,13 +7,9 @@ published_at: '2026-09-01T17:07:38.874503+00:00'
 cover: /news/novyi-glava-google-deepmind-vazhnee-vsego-liderstvo-v-peredovom-ii/cover.jpg
 author: neuronium_gh
 translation: /news/novyi-glava-google-deepmind-vazhnee-vsego-liderstvo-v-peredovom-ii/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 Koray Kavukcuoglu, the new head of Google DeepMind, rejected the suggestion that Google may not be trying to win the model race at all — that user reach depends more on the price-performance ratio than on standing at the frontier. Nothing is more important to the company than being at the frontier, he said, and he is fully confident Google will stay there. He then supplied no evidence for it. On Gemini 4 he repeated what was already on the record: the most ambitious launch Google has attempted, and the work is progressing if all goes well. On Gemini 3.5 Pro he added nothing, and the model appears to still be in development, already several months past its expected timeline.

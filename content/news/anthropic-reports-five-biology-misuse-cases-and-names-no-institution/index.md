@@ -7,15 +7,10 @@ published_at: '2026-09-10T23:10:38.237661+00:00'
 cover: /news/anthropic-opisala-kak-zloumyshlenniki-pytalis-ispolzovat-ee-ii-dlia-biooruzhiia/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-opisala-kak-zloumyshlenniki-pytalis-ispolzovat-ee-ii-dlia-biooruzhiia/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- science
 ---
 
 Anthropic published a 154-page report Thursday describing attempts to use its models to design missiles and bombs, create deadly pathogens and track dissidents. The people behind them, the company says, included criminals, state-backed groups, spyware vendors, propagandists and working scientists. Five of the cases involve researchers using Claude for biological work. Anthropic blocked the accounts but named neither the institutions nor the countries, because it could not be sure what the researchers intended.

@@ -10,6 +10,9 @@ source: https://the-decoder.com/anthropic-reportedly-signs-517-billion-in-comput
 has_cover: true
 cover_ref: 4212795208176687066
 translation: /news/anthropic-reportedly-signs-517-billion-in-compute-contracts/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/gpt-6-astra-proshla-portal-ot-nachala-do-kontsa-bez-pomoshchi-cheloveka-menee-ch/
 - /news/ii-rasshifrovki-vovse-ne-ekonomiat-vracham-vremia/

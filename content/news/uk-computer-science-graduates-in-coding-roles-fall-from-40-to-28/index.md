@@ -7,17 +7,11 @@ published_at: '2026-09-12T07:07:57.162518+00:00'
 cover: /news/dannye-britanii-ii-mozhet-ukhudshat-perspektivy-vypusknikov-kompiuternykh-nauk/cover.jpg
 author: neuronium_gh
 translation: /news/dannye-britanii-ii-mozhet-ukhudshat-perspektivy-vypusknikov-kompiuternykh-nauk/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- efficiency
 ---
 
 The share of British computer science graduates who find professional work as coders or programmers fell from about 40% in earlier years to 28% last year. The share moving into any graduate-level job at all dropped from more than 60% to 50% over two years. The figures come from the Higher Education Statistics Agency, which collected responses from more than 350,000 former students 15 months after they finished their courses in 2024, and were compiled for the Guardian University Guide 2027, published Saturday. Computing and software development were the fields with the fastest-falling graduate employment of the year.

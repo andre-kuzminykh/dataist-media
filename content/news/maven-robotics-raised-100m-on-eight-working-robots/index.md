@@ -7,15 +7,10 @@ published_at: '2026-09-10T15:07:46.278526+00:00'
 cover: /news/maven-robotics-khochet-otobrat-u-vas-kontrakt-na-vnedrenie-robotov/cover.jpg
 author: neuronium_gh
 translation: /news/maven-robotics-khochet-otobrat-u-vas-kontrakt-na-vnedrenie-robotov/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
+- business
 ---
 
 Maven Robotics has raised $100 million from RoboStrategy, LocalGlobe, Vine Ventures and XTX Markets Ventures on the strength of eight robots in live operation. The machines do mixed palletizing — building a store-specific pallet out of boxes that arrived from different factories — and according to the company they run 16 hours a day at availability of 99% or better. The funding pays for 250 third-generation robots and the design work on a fourth-generation platform.

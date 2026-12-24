@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/10/maven-robotics-wants-to-steal-your-rob
 has_cover: true
 cover_ref: 237130319089954992
 translation: /news/maven-robotics-raised-100m-on-eight-working-robots/
+robots: max-image-preview:large
+topics:
+- robotics
+- business
 related:
 - /news/sleduiushchee-ispytanie-ii-v-zdravookhranenii-integratsiia/
 - /news/openai-gpt-6-astra-daet-matematikam-peredyshku-tak-zadumano/

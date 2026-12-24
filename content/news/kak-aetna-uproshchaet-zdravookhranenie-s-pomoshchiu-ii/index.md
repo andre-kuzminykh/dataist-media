@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/peterhigh/2026/08/30/how-aetna-is-making-he
 has_cover: true
 cover_ref: 1124372464237008341
 translation: /news/aetna-says-ai-gives-its-15-000-nurses-back-90-minutes-a-day/
+robots: max-image-preview:large
+topics:
+- efficiency
+- society
+- medicine
 related:
 - /news/razrabatyvaite-navyki-gumanoidnykh-robotov-ot-nachala-do-kontsa-s-nvidia-isaac-g/
 - /news/tri-neizmennykh-slova-kotorye-pomogli-cerebras-gromko-vyiti-na-birzhu/

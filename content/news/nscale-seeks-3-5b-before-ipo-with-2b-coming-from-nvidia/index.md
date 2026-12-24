@@ -7,11 +7,8 @@ published_at: '2026-09-04T21:44:24.796769+00:00'
 cover: /news/nscale-provaider-vychislenii-dlia-ii-ishchet-35-mlrd-pered-ipo/cover.jpg
 author: neuronium_gh
 translation: /news/nscale-provaider-vychislenii-dlia-ii-ishchet-35-mlrd-pered-ipo/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Nscale, a British AI infrastructure company founded two years ago, is trying to raise another $3.5 billion ahead of a public listing it says could come as soon as the end of this month, Bloomberg reported. The money arrives in two pieces: $1.5 billion in convertible bonds placed with a group of investors, and $2 billion from Nvidia. Nscale raised $155 million in its Series A in December 2024. It is now asking for more than twenty times that in a single round, weeks before it would have access to public markets anyway.

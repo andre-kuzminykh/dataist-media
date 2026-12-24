@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/05/seattle-times-and-newsday-are-the-late
 has_cover: true
 cover_ref: 13219105561422387448
 translation: /news/seattle-times-sues-openai-and-microsoft-its-journalism-funders/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/otkliuchit-algoritmy-nedostatochno-tekhnogigantam-nuzhna-obiazannost-zabotitsia/
 - /news/trevozhnaia-reklama-s-ii-zapolonila-sotsseti-pered-vyborami-v-viktorii-no-kto-za/

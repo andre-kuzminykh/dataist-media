@@ -10,6 +10,10 @@ source: https://the-decoder.com/gpt-6-astra-needs-leaner-prompts-and-fewer-guard
 has_cover: true
 cover_ref: 9822434682185732096
 translation: /news/openai-tells-codex-users-to-cut-the-rules-written-for-older-models/
+robots: max-image-preview:large
+topics:
+- agents
+- code
 related:
 - /news/shagi-rassuzhdenii-ii-modelei-sootvetstvuiut-raznym-vnutrennim-patternam-issledo/
 - /news/glava-anthropic-amodei-khochet-ogranichit-skorost-ii-poka-samouluchshenie-ne-ope/

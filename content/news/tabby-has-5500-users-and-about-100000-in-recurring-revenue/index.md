@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/21/with-tabby-a-former-accountant-is-using-ai-to-make-accountants-obsolete/
 author: neuronium
 translation: /news/s-tabby-byvshii-bukhgalter-s-pomoshchiu-ii-delaet-bukhgalterov-nenuzhnymi/
+robots: max-image-preview:large
 ---
 
 ## What Tabby is building

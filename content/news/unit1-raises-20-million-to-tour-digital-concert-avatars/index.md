@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/business/2026/sep/20/uk-startup-15m-investment-concerts-digital-versions-musicians
 author: neuronium
 translation: /news/britanskii-startap-privlek-20-mln-chtoby-vossozdavat-kontserty-s-giperrealistich/
+robots: max-image-preview:large
 ---
 
 ```figure

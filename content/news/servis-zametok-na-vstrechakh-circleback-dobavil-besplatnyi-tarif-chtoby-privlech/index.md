@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/08/31/meeting-notetaker-circleback-adds-a-fr
 has_cover: true
 cover_ref: 4847652562449551762
 translation: /news/circleback-adds-a-free-tier-and-cuts-entry-price-to-14-a-month/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/ii-vredit-politike-ssha-kak-kandidaty-mogut-obratit-ego-vo-blago/
 - /news/razryv-v-skorosti-kiberatak-s-ispolzovaniem-ii-perekroit-korporativnuiu-ameriku/

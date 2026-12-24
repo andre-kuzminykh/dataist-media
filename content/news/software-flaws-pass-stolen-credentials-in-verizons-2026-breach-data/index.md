@@ -7,17 +7,11 @@ published_at: '2026-09-16T18:14:27.890854+00:00'
 cover: /news/bolee-effektivnaia-kiberbezopasnost-dolzhna-sderzhivat-ugrozy-ii/cover.jpg
 author: neuronium_gh
 translation: /news/bolee-effektivnaia-kiberbezopasnost-dolzhna-sderzhivat-ugrozy-ii/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- vision
+- safety
 ---
 
 Verizon's 2026 breach report, drawn from more than 31,000 real incidents and over 22,000 confirmed breaches across 145 countries, produced a headline result that has nothing to do with AI. For the first time in the report's history, exploitation of software vulnerabilities passed stolen credentials as the leading route to initial access, accounting for 31% of breaches. Ransomware appeared in 48% of them. Generative AI is in the data too, used across several stages of real attacks. But the numbers that moved are the old ones, and that gap is the most useful thing in the report.

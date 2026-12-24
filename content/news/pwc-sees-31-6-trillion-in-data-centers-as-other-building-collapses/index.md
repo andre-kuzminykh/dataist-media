@@ -7,15 +7,10 @@ published_at: '2026-09-03T14:08:14.393587+00:00'
 cover: /news/poka-ostalnaia-ekonomika-rushitsia-obem-deneg-khlynuvshikh-v-data-tsentry-porazh/cover.jpg
 author: neuronium_gh
 translation: /news/poka-ostalnaia-ekonomika-rushitsia-obem-deneg-khlynuvshikh-v-data-tsentry-porazh/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- business
 ---
 
 PwC's central estimate for global data center spending is $31.6 trillion by 2050, with more than $15 trillion of that in the United States. If AI adoption runs hotter than the moderate pace that scenario assumes, the firm puts the figure at $50 trillion over the next 25 years. The forecast carries a caveat from PwC itself: the compute needs of a widening user base will require an enormous amount of financing, and capital is expected to be sufficient. That last clause is the assumption everything else rests on.

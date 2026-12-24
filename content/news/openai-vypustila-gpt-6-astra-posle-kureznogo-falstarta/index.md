@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/ronschmelzer/2026/09/03/openai-announces-gp
 has_cover: true
 cover_ref: 15628947741131033893
 translation: /news/openai-rates-gpt-6-astra-critical-on-cyber-and-ships-it-anyway/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/kak-siemens-vnedriaet-generativnyi-ii-na-proizvodstve/
 - /news/uroki-dlia-top-menedzherov-posle-sboia-ii-zatronuvshego-chatgpt-claude-i-grok/

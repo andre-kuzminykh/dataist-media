@@ -10,6 +10,10 @@ source: https://www.theguardian.com/society/2026/sep/07/mistrust-of-ai-palantir-
 has_cover: true
 cover_ref: 11212717950693575629
 translation: /news/60-000-nhs-data-opt-outs-and-the-palantir-mandate-quietly-drops/
+robots: max-image-preview:large
+topics:
+- society
+- medicine
 related:
 - /news/v-ubs-navyki-raboty-s-ii-stali-obiazatelnym-usloviem-pri-naime/
 - /news/arkhitektor-britanskoi-ii-politiki-ushel-posle-opasenii-konflikta-interesov-s-an/

@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/technology/2026/sep/18/europe-ai-safety-debate
 has_cover: true
 cover_ref: 1954310773778729801
+robots: max-image-preview:large
 related:
 - /news/vnutrennie-sistemy-openai-vzlomali-s-pomoshchiu-claude-ot-anthropic-menee-chem-z/
 - /news/pervyi-tekhnicheskii-direktor-disney-vozglavlial-startap-kotoryi-kompaniia-obvin/

@@ -7,13 +7,9 @@ published_at: '2026-09-15T16:08:24.151684+00:00'
 cover: /news/vash-agent-blestiashche-spravilsia-s-zadachei-povtorit-li-on-uspekh/cover.jpg
 author: neuronium_gh
 translation: /news/vash-agent-blestiashche-spravilsia-s-zadachei-povtorit-li-on-uspekh/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 The team behind ALTK-Evolve has published a method for a number that almost no agent benchmark prints: how often an agent succeeds every single time, rather than on average. On AppWorld's test_normal split, a ReAct agent running on GPT-4.1 completes tasks in 77.4% of runs across five repeats. Across all five runs it completes only 53.0% of them. The 24.4-point difference between those figures is what the authors call the consistency gap, and their new consistency guidelines cut it to 12.0 points. The full method and evaluation are in a technical report on arXiv.

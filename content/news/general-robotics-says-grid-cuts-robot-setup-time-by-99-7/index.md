@@ -7,17 +7,11 @@ published_at: '2026-09-10T17:28:03.937659+00:00'
 cover: /news/platforma-dlia-robotov-pri-podderzhke-nvidia-ii-napisal-80-koda-i-sokratil-obuch/cover.jpg
 author: neuronium_gh
 translation: /news/platforma-dlia-robotov-pri-podderzhke-nvidia-ii-napisal-80-koda-i-sokratil-obuch/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- vision
 ---
 
 General Robotics, the Nvidia-backed startup founded by former Microsoft robotics lead Ashish Kapoor, says its GRID platform cuts the time to put a robot into service by up to 99.7%, the time to import a new AI model by up to 99.5%, and the time to move a skill from one robot type to another — a robot arm to a humanoid, for instance — by up to 97.9%. The company describes GRID as an agentic training platform that improves its own procedures and teaches itself, and says more than 80% of GRID's own code was written by AI agents. It is already deployed at a major US automaker, the world's largest port operator, a leading oil and gas producer and several government agencies.

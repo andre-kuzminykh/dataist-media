@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/former-google-exec-ai-harm-minors
 author: neuronium
 translation: /news/byvshii-rukovoditel-google-preduprezhdaet-ii-mozhet-vredit-detiam-silnee-sotsset/
+robots: max-image-preview:large
 ---
 
 ## What changed

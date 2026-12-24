@@ -10,6 +10,7 @@ source: https://www.theguardian.com/australia-news/2026/sep/26/nsw-crackdown-on-
 has_cover: true
 cover_ref: 960189333857349101
 translation: /news/new-south-wales-mistook-a-real-mural-for-an-ai-rental-image/
+robots: max-image-preview:large
 related:
 - /news/astra-i-opus-proshli-eshche-odno-ispytanie-tiuringa/
 - /news/crusoe-otkazalas-ot-plana-na-125-mlrd-po-ispolzovaniiu-turbin-boom-v-ii-data-tse/

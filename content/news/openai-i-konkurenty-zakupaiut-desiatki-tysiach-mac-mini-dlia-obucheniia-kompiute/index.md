@@ -10,6 +10,11 @@ source: https://the-decoder.com/openai-and-rival-ai-labs-are-buying-tens-of-thou
 has_cover: true
 cover_ref: 6562441066185322794
 translation: /news/openai-and-rivals-buy-mac-minis-by-the-tens-of-thousands/
+robots: max-image-preview:large
+topics:
+- agents
+- memory
+- science
 related:
 - /news/kak-dannye-o-peremeshcheniiakh-pomogaiut-iazykovym-modeliam-glubzhe-ponimat-mest/
 - /news/realnost-rushit-khaip-vokrug-gumanoidnykh-robotov/

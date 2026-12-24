@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/michaelashley/2026/09/14/why-the-future-bel
 has_cover: true
 cover_ref: 3734551836757332541
 translation: /news/swarm-aero-unveils-gamera-but-legion-is-the-product/
+robots: max-image-preview:large
+topics:
+- robotics
+- medicine
 related:
 - /news/kak-eksportnye-ogranicheniia-ssha-nauchili-kitaiskie-ii-kompanii-nakhodit-novye/
 - /news/tramp-schitaet-sebia-edinstvennym-ogranichitelem-ii-respublikantsy-protiv-novykh/

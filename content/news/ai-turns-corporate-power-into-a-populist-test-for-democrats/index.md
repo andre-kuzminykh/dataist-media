@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/commentisfree/2026/sep/22/ai-economic-populism-tipping-point
 author: neuronium
 translation: /news/ii-porozhdaet-novuiu-volnu-populizma-v-ssha-eto-mozhet-stat-perelomnym-momentom/
+robots: max-image-preview:large
 ---
 
 ## AI becomes the target

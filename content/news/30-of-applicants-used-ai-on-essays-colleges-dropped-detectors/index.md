@@ -7,11 +7,8 @@ published_at: '2026-09-10T17:38:31.190003+00:00'
 cover: /news/stoit-li-ispolzovat-ii-dlia-esse-pri-postuplenii-v-kolledzh-vot-chto-govoriat-ek/cover.jpg
 author: neuronium_gh
 translation: /news/stoit-li-ispolzovat-ii-dlia-esse-pri-postuplenii-v-kolledzh-vot-chto-govoriat-ek/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Thirty percent of American teenagers who applied to college used generative AI somewhere in their application essay, according to a 2024 foundry10 survey of more than 500 of them. About half of that group used it to find ideas or to check spelling and grammar; nearly a third had a model write the first draft. The offices reading those essays have meanwhile mostly stopped using the software built to catch them, because false positives and other inaccuracies made AI detectors unreliable. What replaced the detectors is a human reader deciding whether an essay sounds like the person who submitted it.

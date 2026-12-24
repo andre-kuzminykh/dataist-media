@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/books/2026/sep/25/thelyson-orelien-goncourt-prize-france
 author: neuronium
 translation: /news/pisatelia-obvinili-v-ispolzovanii-ii-pri-napisanii-knigi-i-sniali-s-dlinnogo-spi/
+robots: max-image-preview:large
 ---
 
 ## The book and the allegation

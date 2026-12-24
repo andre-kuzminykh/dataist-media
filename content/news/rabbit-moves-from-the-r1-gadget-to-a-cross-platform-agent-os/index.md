@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.wired.com/story/rabbit-r1-os3-jesse-lyu/
 author: neuronium
 translation: /news/rabbit-vozvrashchaetsia-teper-s-prilozheniem-ii-agenta/
+robots: max-image-preview:large
 ---
 
 ## From hardware to access

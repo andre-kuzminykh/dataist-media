@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/majority-americans-terrified-ai
 has_cover: true
 cover_ref: 7803698043285204192
+robots: max-image-preview:large
 related:
 - /news/kriticheskii-moment-britaniia-ne-pospevaet-s-merami-protiv-riskov-ii/
 - /news/ii-super-paki-vlili-pochti-1-mln-v-maloizvestnuiu-gonku-v-senat/

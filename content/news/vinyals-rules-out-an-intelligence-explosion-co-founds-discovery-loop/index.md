@@ -7,15 +7,10 @@ published_at: '2026-09-11T18:08:05.751372+00:00'
 cover: /news/oriol-vinials-eks-glava-deepmind-ii-uluchshit-sebia-no-vzryva-intellekta-ne-bude/cover.jpg
 author: neuronium_gh
 translation: /news/oriol-vinials-eks-glava-deepmind-ii-uluchshit-sebia-no-vzryva-intellekta-ne-bude/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- science
 ---
 
 Days after leaving Google DeepMind, Oriol Vinyals used a talk at the Agentic AI Summit 2026 to argue that AI will improve itself slowly rather than suddenly, and to describe the startup he is building to speed that process up. Vinyals, who was vice president of research at DeepMind and worked on AlphaStar, AlphaCode and Gemini, said AI can already accelerate individual research and engineering tasks tenfold or more, but that a self-sustaining explosion of intelligence is unlikely. Progress on self-improvement is hard to measure, he said, and harder still to actually achieve.

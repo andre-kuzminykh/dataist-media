@@ -9,6 +9,11 @@ source: https://research.google/blog/planetary-prediction-engine-automating-glob
 has_cover: true
 cover_ref: 12297897017327897004
 translation: /news/googles-planetary-prediction-engine-automates-geospatial-forecasting/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
+- society
 related:
 - /news/generalist-dostigla-otsenki-v-3-mlrd-soobshchaiut-istochniki/
 - /news/neocloud-lambda-privlekla-1-mlrd-dolgovogo-finansirovaniia-na-novye-chipy/

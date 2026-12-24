@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/15/we-dont-need-ai-regulation-leave-safet
 has_cover: true
 cover_ref: 10349007027280841604
 translation: /news/jensen-huang-tells-dreamforce-that-ai-needs-no-new-regulation/
+robots: max-image-preview:large
+topics:
+- safety
 related:
 - /news/aeo-startap-profound-stal-edinorogom-i-privlek-180-mln-v-series-d-cherez-7-mesia/
 - /news/leiboristov-obvinili-v-tom-chto-oni-brosaiut-tvortsov-pod-avtobus-oslabliaia-zas/

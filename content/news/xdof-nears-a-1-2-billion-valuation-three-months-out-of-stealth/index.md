@@ -7,13 +7,9 @@ published_at: '2026-09-04T23:42:56.830843+00:00'
 cover: /news/xdof-spustia-3-mesiatsa-posle-vykhoda-iz-teni-obsuzhdaet-series-b-s-otsenkoi-12/cover.jpg
 author: neuronium_gh
 translation: /news/xdof-spustia-3-mesiatsa-posle-vykhoda-iz-teni-obsuzhdaet-series-b-s-otsenkoi-12/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
 ---
 
 XDOF is in late-stage talks for a Series B that would value the robotics data startup at $1.2 billion, about three months after it came out of stealth. The company was not looking for the money. People familiar with the deal told TechCrunch that XDOF had no plan to raise again so soon after its $70 million Series A in June, and that venture funds approached it after watching how quickly it grew. Terms can still move, and TechCrunch could not determine how much is being raised or whether the new capital sits inside the $1.2 billion figure. XDOF and 8VC did not respond to requests for comment.

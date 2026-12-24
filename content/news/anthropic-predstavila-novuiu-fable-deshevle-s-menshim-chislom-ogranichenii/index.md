@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/01/anthropics-new-fable-release-is-cheape
 has_cover: true
 cover_ref: 3906334234262317110
 translation: /news/anthropic-opens-fable-5-1-to-zero-data-retention-deployments/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 related:
 - /news/kuriruiushchii-voennyi-ii-chinovnik-pentagona-prodal-aktsii-ii-kompanii-na-milli/
 - /news/kak-ii-rasschital-mezhzvezdnyi-put-k-alfe-tsentavra/

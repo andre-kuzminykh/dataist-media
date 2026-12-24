@@ -10,6 +10,7 @@ source: https://www.theguardian.com/australia-news/2026/sep/17/everything-austra
 has_cover: true
 cover_ref: 1030859886227055473
 translation: /news/australias-leaked-copyright-plan-would-open-public-posts-to-ai-training/
+robots: max-image-preview:large
 related:
 - /news/anthropic-priblizhaet-claude-code-k-avtonomnomu-kodingu-s-novymi-parallelnymi-ag/
 - /news/infliuensery-snimaiut-na-ii-ochki-meta-manipuliativnyi-dzhoibeit-s-liudmi-na-uli/

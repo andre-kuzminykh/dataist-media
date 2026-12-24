@@ -43,7 +43,7 @@ Workers also need to check what AI produces, adapt it and take responsibility fo
 
 The World Economic Forum’s “Future of Jobs” report lists critical thinking, problem-solving, creativity, communication and writing, and resilience among skills gaining importance as AI changes work. The list also includes AI and big-data skills, networks and cybersecurity, technological literacy, continuous learning, leadership, talent management, analytical thinking and environmental responsibility.
 
-That mix of technical and human capabilities is the point: learning to use AI does not replace the need to reason, communicate or adapt. A PWC report says salaries in AI-related professions are 56% higher than in professions that do not use AI. E&Y; is investing $100 million to reward and recognize employees who show human qualities, including business acumen, judgment and adaptability.
+That mix of technical and human capabilities is the point: learning to use AI does not replace the need to reason, communicate or adapt. A PWC report says salaries in AI-related professions are 56% higher than in professions that do not use AI. E&Y is investing $100 million to reward and recognize employees who show human qualities, including business acumen, judgment and adaptability.
 
 For employers, the challenge is to make those expectations concrete. They should set clear rules for when staff may use AI and when a person must be involved, explain where the company does and does not use it, and provide opportunities for employees to develop their skills. The source also points to growing technology stress as AI use increases, including uncertainty and fear of job loss.
 

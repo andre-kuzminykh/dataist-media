@@ -7,13 +7,9 @@ published_at: '2026-09-16T01:09:19.533170+00:00'
 cover: /news/dzhensen-khuang-ii-ne-nuzhno-regulirovat-ostavte-bezopasnost-nam/cover.jpg
 author: neuronium_gh
 translation: /news/dzhensen-khuang-ii-ne-nuzhno-regulirovat-ostavte-bezopasnost-nam/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Jensen Huang used a Dreamforce stage on Tuesday to argue that artificial intelligence does not need new laws. Safety, the Nvidia chief said, belongs to engineering rather than to law: AI is hardware and software built by people, so people can control it, and the statutes already on the books cover it. He rejected the idea of AI as a new form of alien intelligence — a description used by at least one OpenAI safety researcher — and said market pressure alone will stop companies from shipping products that are not safe.

@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/01/googles-android-update-tackles-motion-
 has_cover: true
 cover_ref: 6985356218082551912
 translation: /news/googles-guided-vision-aims-gemini-at-what-blind-users-cant-see/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/anthropic-otkryla-proverku-ii-teksta-claude-reguliatoram-smi-faktchekeram-i-drug/
 - /news/anthropic-razrabatyvaet-korporativnye-peredovye-mery-zashchity-vmeste-s-klientam/

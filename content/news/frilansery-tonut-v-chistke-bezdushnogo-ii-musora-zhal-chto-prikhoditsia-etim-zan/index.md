@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/sep/02/ai-jobs-freelance-cle
 has_cover: true
 cover_ref: 12300160381584713898
 translation: /news/ai-cleanup-listings-hit-10-760-as-original-creative-work-shrinks/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/pangram-stala-zolotym-standartom-vyiavleniia-ii-tekstov-stoit-li-ei-doveriat/
 - /news/novyi-agentnyi-analiz-video-v-google-gemini-sokrashchaet-raskhod-tokenov-do-88/

@@ -10,6 +10,7 @@ source: https://www.technologyreview.com/2026/09/18/1144329/the-specter-of-ai-en
 has_cover: true
 cover_ref: 2249380111169586959
 translation: /news/anthropic-says-users-probed-its-models-for-bird-flu-and-chikungunya/
+robots: max-image-preview:large
 related:
 - /news/eksperty-ssha-i-kitaia-prizyvaiut-vmeste-zapretit-ii-upravliat-iadernym-oruzhiem/
 - /news/endriu-khasti-ii-posovetoval-napisat-pozdravliaiu-muzhchine-planirovavshemu-evta/

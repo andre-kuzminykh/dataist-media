@@ -7,15 +7,10 @@ published_at: '2026-09-03T05:07:51.526580+00:00'
 cover: /news/pervye-londonskie-bespilotnye-taksi-vyshli-na-liniiu-ikh-uzhe-mozhno-zakazat/cover.jpg
 author: neuronium_gh
 translation: /news/pervye-londonskie-bespilotnye-taksi-vyshli-na-liniiu-ikh-uzhe-mozhno-zakazat/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- business
 ---
 
 London's transport regulator has licensed 15 self-driving cars to carry paying passengers, and Uber has put them in its app. The vehicles are converted Ford Mustangs running software from Wayve, a British company, and under the terms of the licence a human driver still sits in the cabin and remains responsible for safety. It is the first city in the country where a robotaxi can be ordered as an ordinary service, and the first time Wayve has put its system in front of passengers anywhere.

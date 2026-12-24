@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/22/nscales-ipo-will-test-wall-streets-appetite-for-concentrated-ai-bets-once-again/
 author: neuronium
 translation: /news/ipo-nscale-vnov-proverit-gotovnost-uoll-strit-k-kontsentrirovannym-stavkam-na-ii/
+robots: max-image-preview:large
 ---
 
 ## Contracts with Microsoft and Anthropic

@@ -7,15 +7,10 @@ published_at: '2026-09-02T06:07:58.449375+00:00'
 cover: /news/s-nas-khvatit-tysiachi-sotrudnikov-sidneiskogo-universiteta-bastuiut-iz-za-ii-i/cover.jpg
 author: neuronium_gh
 translation: /news/s-nas-khvatit-tysiachi-sotrudnikov-sidneiskogo-universiteta-bastuiut-iz-za-ii-i/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- society
 ---
 
 About 500 people picketed the entrances to the University of Sydney from 7am with flags, placards and megaphones, and the university told students that "almost all" scheduled classes would move online; the rest were postponed or cancelled. The strike is over artificial intelligence, workloads and job security at what is the National Tertiary Education Union's largest branch in Australia, five months into bargaining. The substantive gap is narrower than the banners suggest. Management says it supports many of the union's demands. It wants them written into internal policy documents rather than into the enterprise agreement.

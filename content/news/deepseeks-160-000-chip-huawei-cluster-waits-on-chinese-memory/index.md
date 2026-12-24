@@ -7,13 +7,9 @@ published_at: '2026-09-04T14:37:43.317780+00:00'
 cover: /news/deepseek-planiruet-krupneishii-klaster-huawei-160-tys-chipov-vo-vnutrennei-mongo/cover.jpg
 author: neuronium_gh
 translation: /news/deepseek-planiruet-krupneishii-klaster-huawei-160-tys-chipov-vo-vnutrennei-mongo/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 DeepSeek is planning the largest Huawei-powered cluster yet: 160,000 Ascend 950DT chips in Inner Mongolia. Huawei probably cannot fill the order inside a year, held up by its own limited manufacturing capacity and by a shortage of memory chips. The order is part of a broader Chinese government program to build out a domestic semiconductor industry and keep the country's AI development moving at pace.

@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/02/hiddenlayer-nabs-100m-as-enterprises-r
 has_cover: true
 cover_ref: 3788982130237973026
 translation: /news/hiddenlayer-raises-100m-as-ai-security-becomes-a-budget-line/
+robots: max-image-preview:large
+topics:
+- agents
+- code
 related:
 - /news/kanberru-predupredili-ii-materialy-nesut-lozhnye-svedeniia-v-parlamentskie-rassl/
 - /news/rezhim-ii-google-obdiraet-pokupatelei-zavyshennymi-tsenami-utverzhdaet-issledova/

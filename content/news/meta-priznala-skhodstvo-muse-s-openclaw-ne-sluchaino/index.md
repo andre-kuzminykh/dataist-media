@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/22/meta-admits-muses-likeness-to-openclaw
 has_cover: true
 cover_ref: 2767158838028784035
 translation: /news/meta-admits-muse-was-built-under-openclaws-influence/
+robots: max-image-preview:large
 related:
 - /news/openai-vypustila-gpt-6-sol-i-luna-sniziv-stoimost-api-na-50-i-bolee/
 - /news/tramp-posle-pervoi-lichnoi-vstrechi-otnosheniia-s-bernkhemom-luchshe-chem-so-sta/

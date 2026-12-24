@@ -7,17 +7,11 @@ published_at: '2026-08-31T04:42:14.042019+00:00'
 cover: /news/predobucheny-voobrazhat-doobucheny-deistvovat-rastsvet-modelei-mira-i-deistvii/cover.jpg
 author: neuronium_gh
 translation: /news/predobucheny-voobrazhat-doobucheny-deistvovat-rastsvet-modelei-mira-i-deistvii/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- robotics
+- world-models
 ---
 
 A year ago the daily Scholar Inbox digest of robotics papers was almost entirely VLA — vision-language-action models built on a pretrained vision-language backbone. Now a second acronym turns up nearly every day: WAM, world-action models, which start from a pretrained video or world model instead and predict future states and robot actions together. In October 2025, in a piece called "The State of VLA", the same author who is now mapping the field called WAM a small corner inside VLA research, well behind VLM-based policies in popularity. Less than a year later, that author expects WAM to become the second major recipe for robot foundation models.

@@ -7,15 +7,10 @@ published_at: '2026-09-06T12:07:53.626828+00:00'
 cover: /news/chat-boty-sozdali-ekho-kameru-dlia-odnogo-psikhiatriia-reshaet-sushchestvuet-li/cover.jpg
 author: neuronium_gh
 translation: /news/chat-boty-sozdali-ekho-kameru-dlia-odnogo-psikhiatriia-reshaet-sushchestvuet-li/
-hub:
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- multimodal
+- medicine
 ---
 
 Researchers at King's College London, University College London, Western Eye Hospital and the Dev and Doc: AI For Healthcare initiative have taken up a question psychiatry has not settled: whether AI-associated psychosis should be recognised as a clinical diagnosis in its own right. Their position is that the classification systems can take their time and clinicians cannot. The evidence base is thin, and the authors say so — media reports, individual clinical cases, preliminary observational data. What they argue is that the response has to begin now, whether or not the label ever becomes official.

@@ -10,6 +10,8 @@ source: https://the-decoder.com/nvidia-and-palantir-team-up-to-run-supply-chains
 has_cover: true
 cover_ref: 13792760012222720
 translation: /news/nvidia-and-palantir-put-nemotron-into-foundry-for-supply-chains/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/microsoft-vypustila-obrazovatelnye-rukovodstva-po-ii-dlia-uchitelei/
 - /news/anthropic-vyiasnila-neposlushnye-ii-agenty-nenavidiat-kapchi-priamo-kak-vy/

@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/journalist-accuses-local-ne
 has_cover: true
 cover_ref: 4168492625042447590
 translation: /news/cleveland-com-ran-an-ai-story-under-a-reporters-byline/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/glava-arm-holdings-ii-pomozhet-naiti-lekarstvo-ot-raka-pri-nashei-zhizni/
 - /news/ii-predprinimatel-sozdaet-agentov-umeiushchikh-zaranee-planirovat-na-sluchai-neo/

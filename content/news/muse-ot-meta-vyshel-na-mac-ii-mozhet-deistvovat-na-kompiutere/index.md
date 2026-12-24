@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/18/metas-muse-hits-mac-letting-the-ai-take-actions-on-your-computer/
 has_cover: true
 cover_ref: 11472642093921599391
+robots: max-image-preview:large
 related:
 - /news/vot-kak-na-samom-dele-mozhno-budet-zamedlit-razvitie-ii/
 - /news/vse-izvestnye-izdaniia-brown-brothers-media-kompanii-prevrashchaiushchei-kuplenn/

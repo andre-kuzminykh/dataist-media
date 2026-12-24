@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/aytekintank/2026/09/10/how-to-build-a-start
 has_cover: true
 cover_ref: 14757695438560020814
 translation: /news/jotforms-founder-makes-the-case-for-ai-native-startups/
+robots: max-image-preview:large
+topics:
+- business
+- society
 related:
 - /news/kak-ii-pomogaet-uzhitsia-osoznannosti-i-bezdumnosti-v-chelovecheskom-soznanii/
 - /news/meta-zapustila-personalnogo-ii-agenta-muse-sotrudniki-vyiavili-problemy-s-bezopa/

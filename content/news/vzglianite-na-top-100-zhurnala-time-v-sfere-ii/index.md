@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/johnwerner/2026/08/28/look-at-the-time-maga
 has_cover: true
 cover_ref: 4730669505378367142
 translation: /news/time-puts-an-mit-lab-director-ahead-of-altman-in-its-ai-100/
+robots: max-image-preview:large
+topics:
+- code
+- robotics
+- science
 related:
 - /news/ii-instrument-rasstavliaet-po-prioritetu-kandidatov-v-biomarkery-po-dannym-nosim/
 - /news/ne-podpustit-kitai-k-oblachnoi-banke-s-pechenem/

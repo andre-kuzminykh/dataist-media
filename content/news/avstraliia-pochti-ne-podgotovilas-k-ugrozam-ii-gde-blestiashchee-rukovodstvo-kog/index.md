@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/commentisfree/2026/sep/20/australia-has-done-precious-little-to-prepare-for-the-dangers-of-ai-where-is-brilliant-leadership-when-you-need-it
 has_cover: true
 cover_ref: 5984736949989690831
+robots: max-image-preview:large
 related:
 - /news/tramp-predlagaet-dat-ii-novoe-imia-i-zaiavil-o-sozdanii-ii-sil/
 - /news/google-dream-rsi-sokrashchaet-vyzovy-agenta-dlia-poiska-do-162-raz-povtoriaia-sv/
@@ -113,7 +114,7 @@ source: "Источник: [theguardian.com](https://www.theguardian.com/comment
 
 Президент США Дональд Трамп, который на этой неделе встретится в Вашингтоне с председателем КНР Си Цзиньпином, говорит, что США опережают Китай в ИИ и хотят сохранить это положение: по его словам, тот, кто победит в ИИ, победит вообще.
 
-Сейчас более 30% индекса Standard and Poor’s 500 приходится на несколько технологических компаний. Доля одной только Nvidia составляет 8% индекса S&P.;
+Сейчас более 30% индекса Standard and Poor’s 500 приходится на несколько технологических компаний. Доля одной только Nvidia составляет 8% индекса S&P.
 
 OpenAI и Anthropic готовятся провести листинг на Nasdaq.
 

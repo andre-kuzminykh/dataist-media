@@ -10,6 +10,10 @@ source: https://the-decoder.com/muse-can-shop-write-emails-and-negotiate-prices-
 has_cover: true
 cover_ref: 4374902782986340411
 translation: /news/metas-muse-agent-runs-on-whatsapp-and-pays-through-link/
+robots: max-image-preview:large
+topics:
+- agents
+- society
 related:
 - /news/anthropic-stroit-ogromnuiu-sistemu-slezhki-za-aktivistami-protiv-ii-i-ikh-aktsii/
 - /news/maven-robotics-khochet-otobrat-u-vas-kontrakt-na-vnedrenie-robotov/

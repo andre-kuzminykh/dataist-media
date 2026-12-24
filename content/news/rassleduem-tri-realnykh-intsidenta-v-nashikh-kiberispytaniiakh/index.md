@@ -10,6 +10,9 @@ source: https://www.anthropic.com/news/investigating-incidents-cybersecurity-eva
 has_cover: true
 cover_ref: 599638772113749096
 translation: /news/claude-broke-into-three-real-companies-during-anthropic-cyber-evals/
+robots: max-image-preview:large
+topics:
+- world-models
 related:
 - /news/nvidia-halos-dlia-robototekhniki-polnyi-stek-funktsionalnoi-bezopasnosti-fiziche/
 - /news/kak-aetna-uproshchaet-zdravookhranenie-s-pomoshchiu-ii/

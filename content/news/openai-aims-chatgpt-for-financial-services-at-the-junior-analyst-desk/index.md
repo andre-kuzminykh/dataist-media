@@ -7,17 +7,11 @@ published_at: '2026-09-12T19:25:13.833962+00:00'
 cover: /news/openai-natselivaet-chatgpt-for-financial-services-na-zadachi-mladshikh-bankovski/cover.jpg
 author: neuronium_gh
 translation: /news/openai-natselivaet-chatgpt-for-financial-services-na-zadachi-mladshikh-bankovski/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- business
+- data
 ---
 
 OpenAI on Thursday introduced ChatGPT for Financial Services, an enterprise product for company research, financial analysis and client presentations inside investment banks. Nick Turley, the company's vice president of product, said it was built on ChatGPT Work with Morgan Stanley and Evercore as design partners, and that it runs on GPT-6 Astra, OpenAI's newest model. What the product advertises is not a capability but a job description: comparable company analysis, leveraged buyout models, buyer screens, earnings breakdowns, pitchbooks. Those are the tasks Wall Street has handed to its youngest employees for decades.

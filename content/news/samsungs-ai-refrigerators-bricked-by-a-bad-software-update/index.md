@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/software-update-samsung-ai-fridges-useless-bricks
 author: neuronium
 translation: /news/obnovlenie-po-prevrashchaet-kholodilniki-s-ii-samsung-v-bespoleznye-kirpichi/
+robots: max-image-preview:large
 ---
 
 ## What failed

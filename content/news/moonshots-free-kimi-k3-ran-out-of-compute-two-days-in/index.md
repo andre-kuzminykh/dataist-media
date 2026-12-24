@@ -7,13 +7,9 @@ published_at: '2026-09-03T07:08:08.746582+00:00'
 cover: /news/zapad-s-likovaniem-predskazyval-krakh-kitaia-a-tot-tem-vremenem-sozdaval-revoliu/cover.jpg
 author: neuronium_gh
 translation: /news/zapad-s-likovaniem-predskazyval-krakh-kitaia-a-tot-tem-vremenem-sozdaval-revoliu/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Moonshot released Kimi K3 as a free model, marketed as a peer to the leading American systems including the latest versions of OpenAI's ChatGPT. Two days after launch the company suspended new subscriptions, because it did not have the compute to serve the demand. A small operational failure, and also the sharpest piece of evidence yet for an argument now circulating in Western economic commentary: that after cheap goods and advanced manufacturing, China's third act is artificial intelligence.

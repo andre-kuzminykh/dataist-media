@@ -10,6 +10,10 @@ source: https://www.theguardian.com/uk-news/2026/sep/09/uk-datacentres-will-crea
 has_cover: true
 cover_ref: 17810852129
 translation: /news/uk-data-centres-to-add-10-400-jobs-a-quarter-of-techuks-number/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 related:
 - /news/what-should-my-children-do-deniela-sasskinda-retsenziia-za-tekhnologii-v-klasse/
 - /news/ii-shkola-podkliuchaet-detei-k-kardiomonitoru-pered-klassom-poka-zvuchit-kritika/

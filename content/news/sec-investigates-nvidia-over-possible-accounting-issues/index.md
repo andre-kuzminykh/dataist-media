@@ -17,7 +17,7 @@ The U.S. Securities and Exchange Commission (SEC) is investigating possible acco
 
 ## The market loses ground
 
-Two days after Anthropic became the first AI company to go public, the Nasdaq fell more than 4.5%. The S&P; 500 declined for the seventh day in a row.
+Two days after Anthropic became the first AI company to go public, the Nasdaq fell more than 4.5%. The S&P 500 declined for the seventh day in a row.
 
 Against this backdrop, investors are increasingly asking whether the money and debt invested in AI development will pay off. The source says years of concern about this is now intensifying.
 

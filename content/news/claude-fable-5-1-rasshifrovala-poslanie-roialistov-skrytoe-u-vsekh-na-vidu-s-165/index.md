@@ -10,6 +10,9 @@ source: https://the-decoder.com/claude-fable-5-1-decoded-a-centuries-old-royalis
 has_cover: true
 cover_ref: 13364810523278764434
 translation: /news/claude-fable-5-1-solves-a-1653-cipher-by-persistence-not-insight/
+robots: max-image-preview:large
+topics:
+- multimodal
 related:
 - /news/poka-ostalnaia-ekonomika-rushitsia-obem-deneg-khlynuvshikh-v-data-tsentry-porazh/
 - /news/nvidia-podtverdila-pokupku-hugging-face-za-129-mlrd/

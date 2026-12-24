@@ -10,6 +10,9 @@ source: https://huggingface.co/blog/ibm-research/real-time-intelligence
 has_cover: true
 cover_ref: 10851393188408712397
 translation: /news/ibm-puts-granite-time-series-models-inside-confluents-flink-sql/
+robots: max-image-preview:large
+topics:
+- data
 related:
 - /news/adobe-kupila-indiiskii-startap-marketingovoi-analitiki-rilo/
 - /news/zapros-o-svobode-informatsii-vlasti-britanii-ne-znaiut-dlia-chego-ispolzuiut-dat/

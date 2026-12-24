@@ -10,6 +10,11 @@ source: https://venturebeat.com/orchestration/companies-are-spending-millions-re
 has_cover: true
 cover_ref: 3110627400225474881
 translation: /news/ubers-1-500-cap-and-the-unproven-return-on-ai-tokens/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- business
 related:
 - /news/openai-soobshchaet-ob-ii-nauchnykh-stazherakh-i-preduprezhdaet-o-sobstvennom-tem/
 - /news/data-tsentr-poimali-na-polive-roskoshnogo-gazona-poka-sosediam-ogranichili-poliv/

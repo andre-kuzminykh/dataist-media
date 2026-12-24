@@ -7,11 +7,8 @@ published_at: '2026-09-07T20:07:27.437060+00:00'
 cover: /news/niu-iork-zapretil-ii-instrumenty-v-gosudarstvennykh-shkolakh-do-vosmogo-klassa/cover.jpg
 author: neuronium_gh
 translation: /news/niu-iork-zapretil-ii-instrumenty-v-gosudarstvennykh-shkolakh-do-vosmogo-klassa/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 New York City has barred AI tools from its public schools through eighth grade. The decision came out of City Hall rather than a curriculum committee: mayor Zohran Mamdani, according to The New York Times, said the technology industry is trying to present learning with AI as inevitable, and that the city does not intend to accept that approach. Alongside the ban, the education department recommends that middle-school students keep screen time to 45 minutes a day. A working group of teachers, politicians, experts and union representatives has until April 2027 to produce a report that will serve as the basis for the city's future AI policy in schools.

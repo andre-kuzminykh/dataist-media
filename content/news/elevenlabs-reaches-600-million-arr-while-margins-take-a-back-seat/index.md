@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/24/twenty-minutes-with-the-ceo-of-elevenlabs-now-reportedly-valued-at-22-billion/
 author: neuronium
 translation: /news/glava-elevenlabs-o-marzhe-srokakh-ipo-i-priznanii-klientam-oni-govoriat-s-botom/
+robots: max-image-preview:large
 ---
 
 ## The voice layer is becoming the product

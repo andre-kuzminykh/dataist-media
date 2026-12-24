@@ -7,17 +7,11 @@ published_at: '2026-08-31T02:40:51.897093+00:00'
 cover: /news/ssha-vozvodiat-barery-dlia-dronov-i-robotov-no-kitai-oboidet-ikh-masshtabom/cover.jpg
 author: neuronium_gh
 translation: /news/ssha-vozvodiat-barery-dlia-dronov-i-robotov-no-kitai-oboidet-ikh-masshtabom/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- robotics
+- data
 ---
 
 In July and August Washington tightened control over advanced foreign-made robotic systems and imposed steep tariffs on imported drones and drone components, both on national security grounds. The drone duties take effect this month; the additional tariffs on components arrive in 2027. Over the same half-year, Counterpoint counted 22,000 humanoid robots shipped worldwide, the overwhelming majority of them built by Chinese companies. The new barriers protect a slice of the American market. They leave untouched the manufacturing scale and the cost structure that produced those shipments.

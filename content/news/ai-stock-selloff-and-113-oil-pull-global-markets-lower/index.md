@@ -16,7 +16,7 @@ translation: /news/rezkoe-padenie-aktsii-ii-kompanii-obrushilo-mirovye-rynki-na-
 Lam Research reported summer-quarter revenue and profit slightly above analyst expectations. Its shares still fell 11.8%. Meta Platforms, which is developing the AI agent Muse, lost 7% even though quarterly revenue beat expectations; profit missed. Tesla fell 3.1% after profit topped forecasts but revenue came in below them.
 
 ```cards
-- Nvidia fell 4.4%. As the largest company on Wall Street by market value, it had more influence on the S&P; 500 than any other company, and its decline was the index’s biggest drag on Thursday.
+- Nvidia fell 4.4%. As the largest company on Wall Street by market value, it had more influence on the S&P 500 than any other company, and its decline was the index’s biggest drag on Thursday.
 - CoreWeave dropped 10.1% as investors focused on its debt. The company borrows to buy Nvidia chips, then rents computing capacity to customers through cloud services.
 ```
 
@@ -38,10 +38,10 @@ US Treasury yields moved in the opposite direction on Thursday, falling as inves
 
 ## The market is rewarding more than one kind of company
 
-Two-thirds of S&P; 500 companies finished Thursday higher, but gains outside technology were overwhelmed by the influence of big tech stocks. Procter & Gamble, Lockheed Martin and CSX all beat summer-quarter profit expectations in recent reports, helping limit the broader market’s decline.
+Two-thirds of S&P 500 companies finished Thursday higher, but gains outside technology were overwhelmed by the influence of big tech stocks. Procter & Gamble, Lockheed Martin and CSX all beat summer-quarter profit expectations in recent reports, helping limit the broader market’s decline.
 
 Procter & Gamble CEO Shailesh Jejurikar said the company expected geopolitical and economic challenges to continue, but kept its annual forecasts for revenue growth, profit and other measures. Shares of the owner of Crest, Olay and Oral-B rose 5.6%.
 
 I think the day’s split matters more than the broad index decline: investors were not selling everything indiscriminately, but strong results were not enough to shield several major technology companies. The harder question is whether AI spending can keep earning that confidence when financing data centers and buying chips is expensive, and even earnings beats are failing to reassure investors.
 
-The S&P; 500 fell 93.74 points to 7,663.43. The Dow Jones Industrial Average gained 11.89 points to 52,867.98, while the Nasdaq lost 694 points to 26,008.86.
+The S&P 500 fell 93.74 points to 7,663.43. The Dow Jones Industrial Average gained 11.89 points to 52,867.98, while the Nasdaq lost 694 points to 26,008.86.

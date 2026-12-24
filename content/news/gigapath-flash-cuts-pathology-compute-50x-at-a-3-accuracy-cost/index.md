@@ -7,15 +7,10 @@ published_at: '2026-08-31T16:16:32.148136+00:00'
 cover: /news/gigapath-flash-i-gigatime-flash-k-otkrytiiam-v-masshtabe-populiatsii-s-effektivn/cover.jpg
 author: neuronium_gh
 translation: /news/gigapath-flash-i-gigatime-flash-k-otkrytiiam-v-masshtabe-populiatsii-s-effektivn/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- efficiency
 ---
 
 Microsoft Research, the University of Washington and Providence have released GigaPath-Flash and GigaTIME-Flash, distilled versions of two pathology foundation models, with open weights and source code on Hugging Face under Apache 2.0. The tile encoder drops from a billion parameters to 22 million. On whole-slide classification benchmarks the smaller model lands within 3% of the original GigaPath while using roughly 50 times less compute. The target here is not the single slide. It is the study that runs across tens of thousands of patients and then runs again, for every hypothesis and every subgroup.

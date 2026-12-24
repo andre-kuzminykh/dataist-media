@@ -10,6 +10,8 @@ source: https://the-decoder.com/anthropic-eyes-nasdaq-listing-as-a-second-profit
 has_cover: true
 cover_ref: 9857478872977952424
 translation: /news/anthropic-takes-an-80-margin-and-a-2-trillion-ask-to-nasdaq/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/gumanoidnye-roboty-i-kiborgicheskoe-budushchee-integratsii-cheloveka-i-mashin/
 - /news/superhuman-kupila-podderzhannyi-y-combinator-servis-fathom-na-fone-gonki-za-ii-a/

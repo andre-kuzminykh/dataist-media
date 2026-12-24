@@ -1,5 +1,9 @@
-# Every hour: what the generators wrote to dataist becomes materials here
-# (tools/sync.py). Pictures and video are not downloaded except the new ones.
+# What the generators wrote to dataist becomes materials here (tools/sync.py).
+# Pictures and video are not downloaded except the new ones.
+#
+# GitHub skips most scheduled runs (with an hourly schedule one run took place
+# in ten hours), so there are four attempts an hour. A run with nothing new
+# takes half a minute and commits nothing. A delay loses nothing.
 #
 # Red run with a commit = there is something to look at: a page that could not
 # be imported exactly ("held") or an edit on both sides. It is reported once.
@@ -7,7 +11,7 @@ name: sync
 
 on:
   schedule:
-    - cron: '23 * * * *'
+    - cron: '8,23,38,53 * * * *'
   workflow_dispatch:
   push:
     branches: [main]

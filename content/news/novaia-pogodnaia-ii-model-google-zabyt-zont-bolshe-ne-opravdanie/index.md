@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/03/googles-latest-ai-weather-model-gives-
 has_cover: true
 cover_ref: 2795834373789453321
 translation: /news/weathernext-3-tops-operational-weatherbench-and-enters-google-search/
+robots: max-image-preview:large
+topics:
+- evaluation
+- prompting
 related:
 - /news/claude-fable-5-1-rasshifrovala-poslanie-roialistov-skrytoe-u-vsekh-na-vidu-s-165/
 - /news/poka-ostalnaia-ekonomika-rushitsia-obem-deneg-khlynuvshikh-v-data-tsentry-porazh/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/secret-reason-ai-slowdown
 author: neuronium
 translation: /news/est-li-skrytaia-prichina-obshchego-zamedleniia-razvitiia-ii/
+robots: max-image-preview:large
 ---
 
 ## Why the pause now

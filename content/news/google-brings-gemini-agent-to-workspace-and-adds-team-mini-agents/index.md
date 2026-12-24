@@ -61,7 +61,7 @@ Creating team mini-agents is disabled by default in organizations; an administra
 
 Google has also expanded its partnership with Salesforce. Gemini for business will get two-way integrations with Salesforce Data 360, Slack and Tableau. The company also announced more than 20 Google-verified partner plugins using the open Model Context Protocol (MCP).
 
-The launch announcement lists 25 partners: Adobe, Airtable, Atlassian, Box, Datadog, Dun & Bradstreet, GitHub, HubSpot, Linear, Lovable, monday.com, MongoDB, Neo4j, Oracle, Pendo, Quantum Metric, S&P; Global, ServiceNow, Slack, Smartsheet, Stripe, Supermetrics, Workday, Zendesk and ZoomInfo.
+The launch announcement lists 25 partners: Adobe, Airtable, Atlassian, Box, Datadog, Dun & Bradstreet, GitHub, HubSpot, Linear, Lovable, monday.com, MongoDB, Neo4j, Oracle, Pendo, Quantum Metric, S&P Global, ServiceNow, Slack, Smartsheet, Stripe, Supermetrics, Workday, Zendesk and ZoomInfo.
 
 ## Plans and rollout schedule
 

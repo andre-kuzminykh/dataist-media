@@ -9,6 +9,7 @@ score: 0.8
 source: https://huggingface.co/blog/omlx
 author: neuronium
 translation: /news/dzhun-kim-sozdatel-i-meinteiner-omlx-prisoedinilsia-k-hugging-face-dlia-podderzh/
+robots: max-image-preview:large
 ---
 
 ## What changes for oMLX

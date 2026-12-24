@@ -10,6 +10,7 @@ source: https://www.theguardian.com/commentisfree/2026/sep/25/exercise-bad-bodie
 has_cover: true
 cover_ref: 4584452727756255039
 translation: /news/devi-shridhar-warns-ai-could-create-a-cognitive-sedentary-lifestyle/
+robots: max-image-preview:large
 related:
 - /news/belyi-dom-trebuet-novye-modeli-openai-i-anthropic-snachala-ssha-potom-britantsam/
 - /news/albaneze-otverg-chepukhu-o-sokrytii-vzloma-medicare-openai-leiboristy-meniaiut-z/

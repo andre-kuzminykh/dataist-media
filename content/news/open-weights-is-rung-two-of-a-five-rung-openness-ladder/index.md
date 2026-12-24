@@ -7,15 +7,10 @@ published_at: '2026-09-12T19:22:26.428124+00:00'
 cover: /news/otkrytye-vesa-ne-otkrytyi-iskhodnyi-kod-teper-eto-vazhno-dlia-sovetov-direktorov/cover.jpg
 author: neuronium_gh
 translation: /news/otkrytye-vesa-ne-otkrytyi-iskhodnyi-kod-teper-eto-vazhno-dlia-sovetov-direktorov/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
 ---
 
 Open or closed has become a board-level question in enterprise AI, and the answer most of the industry has settled on is thinner than the word suggests. In a new analysis, an analyst at Moor Insights & Strategy argues that openness is not a binary but a five-rung ladder, running from a rented API at the bottom to weights, data, code and the checkpoints needed to rebuild a model at the top — and that almost everything marketed as open sits on the first two rungs. The letter more than 270 companies signed in July, "Open Weights and U.S. AI Leadership," organizes around rung two. The buyers who care most about where a model came from, regulated industries and governments, are routinely sold the least open option on the shelf.

@@ -7,13 +7,9 @@ published_at: '2026-09-14T23:11:07.466141+00:00'
 cover: /news/modnoe-prilozhenie-daydream-s-apple-intelligence-pomogaet-iskat-odezhdu-v-fotopl/cover.jpg
 author: neuronium_gh
 translation: /news/modnoe-prilozhenie-daydream-s-apple-intelligence-pomogaet-iskat-odezhdu-v-fotopl/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 Daydream, a fashion shopping app that launched last year, has added two features built on Apple Intelligence. Users can open a photo from the Photos app inside Daydream and have the service break the outfit into individual pieces and match them against its catalogue. And they can search Daydream through Siri, by voice or typed text, without opening the app at all. Both features move the moment of discovery off Daydream's own screen and onto Apple's.

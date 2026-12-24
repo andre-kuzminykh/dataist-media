@@ -76,9 +76,9 @@ source: "Source: [theguardian.com](https://www.theguardian.com/business/2026/nov
 
 Around 70% of purchases are still made in physical stores, with the share even higher in some categories. AI agents are therefore a long way from driving stores off the high street. Familiar brands, advertising, store presence and social media posts will continue to influence shoppers’ choices.
 
-Most people use AI at only particular stages of their search: for example, to compare prices on kitchen appliances, home electronics or groceries, or to get advice on a complex product such as electronics or supplements. Consulting firm OC&C; says AI still more often helps shoppers check a choice they have already made than form a new preference.
+Most people use AI at only particular stages of their search: for example, to compare prices on kitchen appliances, home electronics or groceries, or to get advice on a complex product such as electronics or supplements. Consulting firm OC&C says AI still more often helps shoppers check a choice they have already made than form a new preference.
 
-Mark Howell, Rithum’s director of retail for Europe, whose company works with Asos, M&S;, Aldi and Shein, says retailers are not ready to hand order processing over to bots until questions of responsibility are resolved. In his view, AI-agent commerce is already developing, but there is a lot of exaggeration around it, and the legal and commercial arrangements are more complicated than commonly assumed. Retailers, particularly in Europe, want to know who is responsible if an agent makes a mistake.
+Mark Howell, Rithum’s director of retail for Europe, whose company works with Asos, M&S, Aldi and Shein, says retailers are not ready to hand order processing over to bots until questions of responsibility are resolved. In his view, AI-agent commerce is already developing, but there is a lot of exaggeration around it, and the legal and commercial arrangements are more complicated than commonly assumed. Retailers, particularly in Europe, want to know who is responsible if an agent makes a mistake.
 
 ```figure
 src: fig_4.jpg

@@ -7,13 +7,9 @@ published_at: '2026-09-14T21:11:32.085648+00:00'
 cover: /news/openai-kupila-proizvoditelia-kamer-dlia-smartfonov-glass-imaging-za-300-mln-po-d/cover.jpg
 author: neuronium_gh
 translation: /news/openai-kupila-proizvoditelia-kamer-dlia-smartfonov-glass-imaging-za-300-mln-po-d/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 OpenAI has acquired Glass Imaging, a startup that uses neural networks to improve smartphone camera output, for $300 million, according to media reports. The company was founded by two former Apple engineers, Ziv Attar and Tom Bishop, who previously ran the team that built Portrait Mode for Apple devices. OpenAI has not responded to a request for comment, which means the price, like the deal's purpose, currently rests on reporting rather than confirmation.

@@ -7,6 +7,7 @@ published_at: '2026-09-17T21:10:14.402599+00:00'
 cover: /news/budushchee-uchebnoi-praktiki-uchitelia-sozdaiut-interaktivy-s-generativnym-inter/cover.jpg
 author: neuronium_gh_meta
 translation: /news/budushchee-uchebnoi-praktiki-uchitelia-sozdaiut-interaktivy-s-generativnym-inter/
+robots: max-image-preview:large
 ---
 
 Google Research has published a library of more than 30 AI-generated interactive learning simulations and opened a pilot that lets teachers commission their own. The materials target middle and high school students, and every one of them was built by a model and cleared by a teacher before it went into the library. Schools on Google Workspace for Education can apply to the Google for Education Pilot Program to request simulations built against their own curriculum and send feedback back. The bet underneath the project is not pedagogical but economic: interactive material has always worked, and almost nobody has been able to afford to make it.

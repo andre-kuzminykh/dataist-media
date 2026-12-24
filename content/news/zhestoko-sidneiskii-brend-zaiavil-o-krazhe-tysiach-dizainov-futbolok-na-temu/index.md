@@ -10,6 +10,7 @@ source: https://www.theguardian.com/australia-news/2026/sep/18/ai-copyright-t-sh
 has_cover: true
 cover_ref: 9547702377175240525
 translation: /news/sydney-brand-cleared-temu-copies-with-a-trademark-not-copyright/
+robots: max-image-preview:large
 related:
 - /news/google-deepmind-zapuskaet-institut-dlia-rasshireniia-diskussii-ob-agi/
 - /news/voennye-i-studenty-vmeste-izuchaiut-tekhnologii-dronov/

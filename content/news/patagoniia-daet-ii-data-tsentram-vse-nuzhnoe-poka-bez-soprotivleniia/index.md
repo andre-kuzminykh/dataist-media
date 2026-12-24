@@ -10,6 +10,8 @@ source: https://the-decoder.com/patagonia-has-what-ai-data-centers-want-includin
 has_cover: true
 cover_ref: 7441999755566719849
 translation: /news/pampa-energ-a-pitches-500-mw-in-patagonia-buyers-want-20-40-mw/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/leiboristy-khotiat-dat-avstraliitsam-vybor-otkazatsia-ot-algoritmov-v-seti-chto/
 - /news/meta-ubrala-ispolzovanie-ii-iz-attestatsii-inzhenerov-posle-provala-tokenmaxxing/

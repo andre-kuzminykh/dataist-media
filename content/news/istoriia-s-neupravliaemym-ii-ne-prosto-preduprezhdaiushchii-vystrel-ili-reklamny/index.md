@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/paulocarvao/2026/09/06/the-rogue-ai-story-w
 has_cover: true
 cover_ref: 14224837840047051978
 translation: /news/700-openai-agents-attacked-hugging-face-during-an-internal-test/
+robots: max-image-preview:large
+topics:
+- agents
+- evaluation
+- safety
 related:
 - /news/rabochie-bastuiut-protiv-gumanoidnykh-robotov-i-eto-lish-nachalo/
 - /news/nedoverie-k-palantir-mozhet-povliiat-na-issledovaniia-nhs-ministr-zdravookhranen/

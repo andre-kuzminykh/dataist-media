@@ -10,6 +10,10 @@ source: https://www.theguardian.com/tv-and-radio/2026/sep/15/no-big-deal-review-
 has_cover: true
 cover_ref: 15783721522551139757
 translation: /news/ai-sitcom-no-big-deal-launches-on-youtube-to-376-viewers/
+robots: max-image-preview:large
+topics:
+- business
+- society
 related:
 - /news/anthropic-obediniaet-claude-chat-cowork-i-drugie-servisy-v-odnom-produkte/
 - /news/ochki-tsukerberga-dlia-izvrashchentsev-zakleimili-meta-po-soobshcheniiam-gotovit/

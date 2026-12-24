@@ -10,6 +10,7 @@ source: https://www.microsoft.com/en-us/research/blog/improving-synthesis-predic
 has_cover: true
 cover_ref: 8084038602977281991
 translation: /news/retrochimera-combines-two-retrosynthesis-models-at-scale/
+robots: max-image-preview:large
 related:
 - /news/4-sposoba-ustranit-vyiavlennye-nami-sboi-u-virtualnoi-steny-na-granitse-ssha/
 - /news/softbank-planiruet-zaniat-bolee-11-mlrd-cherez-riskovannye-obligatsii-radi-doli/

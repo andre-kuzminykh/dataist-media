@@ -7,17 +7,11 @@ published_at: '2026-08-31T08:12:23.159581+00:00'
 cover: /news/ii-instrument-rasstavliaet-po-prioritetu-kandidatov-v-biomarkery-po-dannym-nosim/cover.jpg
 author: neuronium_gh
 translation: /news/ii-instrument-rasstavliaet-po-prioritetu-kandidatov-v-biomarkery-po-dannym-nosim/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- science
+- medicine
 ---
 
 Researchers at Google Research have built an agent system that takes raw wearable-sensor data and ranks candidate digital biomarkers out of it, and the design choice that matters is what they refused to let the language model do. Statistics stay deterministic; the model proposes hypotheses and explains them. Run across three cohorts totalling 9,279 participant observations, the system produced 41 candidate digital biomarkers for mental health and 25 for metabolic outcomes, recovered known clinical signals, and improved downstream prediction when its features were added to demographics.

@@ -7,15 +7,10 @@ published_at: '2026-09-13T11:07:54.113809+00:00'
 cover: /news/sem-altman-teper-pytaetsia-vziat-pod-kontrol-energoseti/cover.jpg
 author: neuronium_gh
 translation: /news/sem-altman-teper-pytaetsia-vziat-pod-kontrol-energoseti/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 ---
 
 Sam Altman has spent the past two months meeting the people who run America's electricity. Politico reports that OpenAI's conversations with executives at Duke Energy, Exelon, Southern Co and NextEra Energy began in July and were held out of public view, with protection of the power grid as the central subject. The most recent took place on Wednesday in Colorado, at the Edison Electric Institute's annual gathering. In the same conversations, according to Politico, Altman was offering those executives OpenAI's own cybersecurity services.

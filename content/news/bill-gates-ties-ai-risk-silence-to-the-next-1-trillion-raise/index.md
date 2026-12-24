@@ -7,15 +7,10 @@ published_at: '2026-08-31T06:40:12.227403+00:00'
 cover: /news/bill-geits-obiavil-sebia-pervym-v-istorii-chelovekom-obespokoennym-posledstviiam/cover.jpg
 author: neuronium_gh
 translation: /news/bill-geits-obiavil-sebia-pervym-v-istorii-chelovekom-obespokoennym-posledstviiam/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- society
 ---
 
 Bill Gates has published an essay of nearly 6,000 words and sat for a run of interviews arguing that AI's consequences are being underweighted — including, deliberately, by the people building it. His sharpest claim went to The New York Times: those who understand the technology's capabilities and the speed at which it is improving are privately very worried, say none of it publicly, and urge each other to stay quiet because talking would damage attempts to raise the next $1 trillion. Gates is not arguing against AI. He is arguing that its sellers have a priced reason not to describe it accurately, which is a different and more serious accusation.

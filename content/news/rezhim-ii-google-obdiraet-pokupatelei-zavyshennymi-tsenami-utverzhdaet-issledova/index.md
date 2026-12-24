@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/google-ai-mode-higher-price
 has_cover: true
 cover_ref: 18374686272707886975
 translation: /news/google-ai-mode-prices-ran-21-6-above-search-in-a-small-test/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/intellekt-v-realnom-vremeni-modeli-vremennykh-riadov-ibm-v-confluent/
 - /news/adobe-kupila-indiiskii-startap-marketingovoi-analitiki-rilo/

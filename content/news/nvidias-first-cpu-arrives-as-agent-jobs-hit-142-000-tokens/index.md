@@ -7,15 +7,10 @@ published_at: '2026-09-16T18:13:40.984525+00:00'
 cover: /news/cpu-snova-v-igre-blagodaria-ii-agentam-chto-eto-znachit-dlia-vas/cover.jpg
 author: neuronium_gh
 translation: /news/cpu-snova-v-igre-blagodaria-ii-agentam-chto-eto-znachit-dlia-vas/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- efficiency
 ---
 
 At the AI Infra Summit in Santa Clara, Nvidia's Ian Buck and Intel's Lip-Bu Tan spoke one after the other, and both kept returning to the same component: the CPU. For three years the AI infrastructure conversation has been a GPU conversation. Now the company that created the GPU boom and the largest maker of general-purpose processors are describing the same shift, in the same week, from the same stage — AI agents are creating enormous new demand for the chip the industry had stopped talking about.

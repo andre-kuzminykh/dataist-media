@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/21/the-man-who-built-apples-stores-doesnt
 has_cover: true
 cover_ref: 7066590970290987809
 translation: /news/apple-store-creator-says-ai-shopping-cannot-replace-seeing-the-product/
+robots: max-image-preview:large
 related:
 - /news/muse-ot-meta-obgoniaet-chatgpt-na-starte-mobilnogo-prilozheniia/
 - /news/grok-4-7-koding-luchshe-pri-toi-zhe-dostupnoi-tsene-no-raskhod-tokenov-ugrozhaet/

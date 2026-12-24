@@ -7,15 +7,10 @@ published_at: '2026-09-14T07:08:02.147235+00:00'
 cover: /news/aktsii-ii-kompanii-padaiut-investorov-trevozhit-prizyv-zamedlit-razrabotku-bizne/cover.jpg
 author: neuronium_gh
 translation: /news/aktsii-ii-kompanii-padaiut-investorov-trevozhit-prizyv-zamedlit-razrabotku-bizne/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- business
 ---
 
 Asian markets opened by repricing the AI trade. South Korea's KOSPI fell 3.7%, with the chipmaker SK Hynix down 5.75%; Taiwan Semiconductor Manufacturing Company lost 1.2%; SoftBank, one of the largest investors in the sector, dropped as much as 13% in Tokyo. The cause was not an earnings miss or a supply problem. Anthropic chief executive Dario Amodei called on the industry to "slow down", Sam Altman and Elon Musk backed him shortly afterwards, and investors began marking down the companies building the infrastructure on the assumption that the people who order it may want less of it.

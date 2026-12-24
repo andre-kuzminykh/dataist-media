@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/mother-horrified-meta-ai-fa
 has_cover: true
 cover_ref: 10851030343224038034
 translation: /news/meta-ai-built-a-dossier-on-two-children-from-family-posts/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/openai-ne-dvizhetsia-k-snizheniiu-riska-katastroficheskoi-poteri-kontrolia-chlen/
 - /news/novaia-model-deepseek-v4-1-flash-snizhaet-potrebnost-ii-agentov-v-pamiati/

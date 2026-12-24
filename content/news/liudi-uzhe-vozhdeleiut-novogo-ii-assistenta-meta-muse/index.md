@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/people-are-already-lusting-
 has_cover: true
 cover_ref: 11357117916523697815
 translation: /news/meta-turns-muse-s-jolly-mascot-into-an-ai-marketing-asset/
+robots: max-image-preview:large
 related:
 - /news/ando-khochet-potesnit-slack-messendzherom-gde-liudi-i-agenty-rabotaiut-vmeste/
 - /news/nuzhen-li-biznesu-svoi-ii-freimvork-inkitt-sozdala-ego-dlia-videoservisa-5-vyvod/

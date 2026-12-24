@@ -7,6 +7,7 @@ published_at: '2026-09-17T18:12:43.650381+00:00'
 cover: /news/base-labs-obedinilas-s-hugging-face-i-goodfire-radi-bezopasnosti-ii-s-otkrytymi/cover.jpg
 author: neuronium_gh_meta
 translation: /news/base-labs-obedinilas-s-hugging-face-i-goodfire-radi-bezopasnosti-ii-s-otkrytymi/
+robots: max-image-preview:large
 ---
 
 Base Labs, the research group Baseten stood up earlier this year, has partnered with Hugging Face and Goodfire to build safety into open-weight models, and has invited developers from the wider community to help construct the framework. What the three will actually do together is not public: none of them has disclosed the technical scheme. The backdrop is abliteration, a technique for stripping guardrails out of open model weights that has gone from fringe to routine. Hugging Face's own catalog now lists more than 6,000 models that have been through it.

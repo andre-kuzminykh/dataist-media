@@ -9,6 +9,7 @@ score: 0.85
 source: https://venturebeat.com/technology/should-your-enterprise-build-a-custom-ai-harness-inkitt-did-for-ai-video-5-key-takeaways
 author: neuronium
 translation: /news/nuzhen-li-biznesu-svoi-ii-freimvork-inkitt-sozdala-ego-dlia-videoservisa-5-vyvod/
+robots: max-image-preview:large
 ---
 
 ## What Inkitt actually built

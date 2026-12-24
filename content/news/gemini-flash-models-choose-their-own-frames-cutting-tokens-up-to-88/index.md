@@ -7,17 +7,11 @@ published_at: '2026-09-02T08:38:10.923019+00:00'
 cover: /news/novyi-agentnyi-analiz-video-v-google-gemini-sokrashchaet-raskhod-tokenov-do-88/cover.jpg
 author: neuronium_gh
 translation: /news/novyi-agentnyi-analiz-video-v-google-gemini-sokrashchaet-raskhod-tokenov-do-88/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- vision
+- efficiency
 ---
 
 Google has given its Flash models a video mode in which the model decides what to watch. Gemini 3.7 Flash, 3.6 Flash and 3.5 Flash-Lite can now loop over a clip and pull frames, audio or a transcript only from the stretches that matter, instead of ingesting the whole thing at a fixed one frame per second. On Google's long-video evaluations the change cuts token consumption by up to 88% while accuracy rises slightly. It is available through the Gemini API in Google AI Studio and the Gemini Enterprise Agent Platform, for uploaded video and YouTube clips, billed at standard Gemini API token rates with no surcharge.

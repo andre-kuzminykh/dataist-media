@@ -7,11 +7,8 @@ published_at: '2026-09-05T08:07:46.683441+00:00'
 cover: /news/openai-zapustila-gpt-6-astra-v-topovykh-tarifakh-chatgpt-limit-vdvoe-nizhe-gpt-5/cover.jpg
 author: neuronium_gh
 translation: /news/openai-zapustila-gpt-6-astra-v-topovykh-tarifakh-chatgpt-limit-vdvoe-nizhe-gpt-5/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 OpenAI has put GPT-6 Astra into its paid ChatGPT tiers, and the most precise thing published about the model is how little of it a customer gets. Astra draws on the same subscription quotas as before, and the standard version consumes them roughly twice as fast: in each five-hour window a subscriber gets about half the messages GPT-5.6 Sol allowed, a ratio that holds on every plan. Free and Go subscribers get no access to either frontier model at all.

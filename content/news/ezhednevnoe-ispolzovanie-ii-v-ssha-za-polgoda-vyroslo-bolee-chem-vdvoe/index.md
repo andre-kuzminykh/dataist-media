@@ -9,6 +9,7 @@ score: 0.85
 source: https://the-decoder.com/daily-ai-usage-in-the-u-s-has-more-than-doubled-in-just-six-months/
 has_cover: true
 cover_ref: 9269693921174868690
+robots: max-image-preview:large
 related:
 - /news/pochemu-kitai-ne-soglashaetsia-s-preduprezhdeniiami-ssha-o-stremitelnom-razvitii/
 - /news/vse-bolshe-avstraliitsev-dozhivut-do-90-s-lishnim-let-prodolzhitelnost-zhizni-vy/

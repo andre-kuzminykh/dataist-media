@@ -7,17 +7,11 @@ published_at: '2026-09-10T23:08:28.156773+00:00'
 cover: /news/toolgrad-datasety-dlia-raboty-s-instrumentami-generiruiut-s-tekstovymi-gradienta/cover.jpg
 author: neuronium_gh
 translation: /news/toolgrad-datasety-dlia-raboty-s-instrumentami-generiruiut-s-tekstovymi-gradienta/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- evaluation
+- efficiency
 ---
 
 A method presented at ACL 2026 builds tool-use training data backwards: assemble a working chain of API calls first, then write the user request it answers. The approach, called ToolGrad, produced a 500-example dataset that was enough to fine-tune a 12B Gemma-3 to 83.1 on the Berkeley Function Calling Leaderboard — against 83.2 for gemini-2.5-pro, 82.8 for claude-4.5 Opus and 74.4 for gpt-5. The benchmark runs on a different set of APIs from the ones the training data was built from.

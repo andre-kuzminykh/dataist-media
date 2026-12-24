@@ -7,15 +7,10 @@ published_at: '2026-09-07T12:08:57.775945+00:00'
 cover: /news/data-tsentr-poimali-na-polive-roskoshnogo-gazona-poka-sosediam-ogranichili-poliv/cover.jpg
 author: neuronium_gh
 translation: /news/data-tsentr-poimali-na-polive-roskoshnogo-gazona-poka-sosediam-ogranichili-poliv/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- multimodal
 ---
 
 A video circulating on social media shows a bank of sprinklers running across a data center's lawn in Denver's Elyria-Swansea neighborhood. The resident who shot it, and who has not been named, said the water was coming down hard enough to leave a large pond standing on the grass. Denver's Board of Water Commissioners put the city on the first stage of drought restrictions in March, during one of the driest stretches in decades. Residents and businesses were asked to cut usage; lawns may now be watered two days a week, with the days assigned by address, and never between 10am and 6pm even on a permitted day. Roughly 1.5 million customers are complying. One large customer, on the evidence of the video, is not obviously among them.

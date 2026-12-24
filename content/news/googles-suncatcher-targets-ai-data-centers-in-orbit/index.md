@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/googles-suncatcher-project-aims-to-put-ai-data-centers-in-orbit-powered-by-solar-energy/
 author: neuronium
 translation: /news/proekt-google-suncatcher-natselen-na-orbitalnye-data-tsentry-dlia-ii-na-solnechn/
+robots: max-image-preview:large
 ---
 
 ## The scale of the proposal

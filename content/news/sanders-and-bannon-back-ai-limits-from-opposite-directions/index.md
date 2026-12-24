@@ -7,13 +7,9 @@ published_at: '2026-09-15T20:12:00.765659+00:00'
 cover: /news/berni-sanders-i-stiv-bennon-prizvali-ogranichit-ii-na-sammite-za-cheloveka/cover.jpg
 author: neuronium_gh
 translation: /news/berni-sanders-i-stiv-bennon-prizvali-ogranichit-ii-na-sammite-za-cheloveka/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Bernie Sanders and Steve Bannon spoke one after the other in Washington on Tuesday, not on the same stage, and made the same demand: hard limits on AI and on the Silicon Valley "oligarchs" building it. Sanders, the independent senator from Vermont, said he will introduce a bill next week that would permanently ban the development of artificial superintelligence — an AI mind surpassing any human — and impose an immediate pause on frontier AI work until clear safety rules exist. The event, the Pro-Human Assembly, also drew members of Congress, union leaders and religious figures.

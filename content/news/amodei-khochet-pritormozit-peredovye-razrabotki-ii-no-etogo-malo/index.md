@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.forbes.com/sites/moorinsights/2026/09/18/amodei-wants-to-pace-the-ai-frontier---but-hes-not-going-far-enough/?ss=ai
 has_cover: true
 cover_ref: 872320758215023388
+robots: max-image-preview:large
 related:
 - /news/kak-osnovateliam-polzovatsia-ii-ne-stanovias-ot-nego-zavisimymi/
 - /news/novyi-tip-ii-modeli-ot-odnogo-iz-sozdatelei-chatgpt-privodit-razrabotchikov-v-vo/
@@ -44,7 +45,7 @@ related:
 
 Представитель МИД Китая Го Цзякунь назвал инициативу нагнетанием страха, которое «не отвечает ничьим интересам». Государственная газета Global Times высказалась жёстче: по её мнению, документ содержит множество положений, направленных на сдерживание Китая, и фактически представляет собой «сценарий холодной войны» для ИИ-индустрии.
 
-Автор отдельно уточняет, что Microsoft и Google, но не DeepMind, входят в число консультируемых его фирмой Moor Insights & Strategy. У MI&S; нет финансовых отношений с Anthropic и OpenAI.
+Автор отдельно уточняет, что Microsoft и Google, но не DeepMind, входят в число консультируемых его фирмой Moor Insights & Strategy. У MI&S нет финансовых отношений с Anthropic и OpenAI.
 
 Поскольку автор подробно следит за агентными системами, друзья, клиенты и несколько журналистов спросили его мнение о происходящем. Его вывод: реакция отрасли лучше полного бездействия, но всё равно недостаточна. Лаборатории передовых моделей пытаются представить структурную проблему как проблему коммуникации, а общество не верит заверениям. И не обязано им верить.
 

@@ -7,17 +7,11 @@ published_at: '2026-09-08T19:48:15.775630+00:00'
 cover: /news/karernaia-stabilnost-v-epokhu-ii-predprinimatelstva-i-franchaizinga/cover.jpg
 author: neuronium_gh
 translation: /news/karernaia-stabilnost-v-epokhu-ii-predprinimatelstva-i-franchaizinga/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- business
+- society
 ---
 
 Tyler Gordon, co-chairman of BaseCamp Franchising — the parent company of the Uptown Cheapskate and Kid to Kid resale franchises — argues that career stability no longer means finding a profession that holds still. It means picking an environment where AI raises human output instead of removing the need for it. In an interview he laid out a two-axis test for any career path, and made the case that location-bound service businesses, franchises among them, may hold up better than white-collar roles long treated as safe. Coming from a franchising executive, that conclusion is convenient. The framework under it is still the most usable thing said about AI and careers in a while.

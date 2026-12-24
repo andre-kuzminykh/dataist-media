@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/06/ai-food-menu-images
 has_cover: true
 cover_ref: 2748949333529079197
 translation: /news/restaurants-swap-designers-for-chatgpt-and-diners-recoil/
+robots: max-image-preview:large
+topics:
+- vision
+- business
 related:
 - /news/novaia-audiomodel-meta-v-realnom-vremeni-osnova-ii-pomoshchnikov-kotorye-ne-pere/
 - /news/chat-boty-sozdali-ekho-kameru-dlia-odnogo-psikhiatriia-reshaet-sushchestvuet-li/

@@ -10,6 +10,11 @@ source: https://venturebeat.com/orchestration/many-models-many-agents-many-tasks
 has_cover: true
 cover_ref: 4775795041115682713
 translation: /news/salesforce-previews-an-ai-harness-that-starts-shipping-in-february-2027/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 related:
 - /news/muse-mozhet-pokupat-pisat-pisma-i-torgovatsia-za-polzovatelei-vse-cherez-whatsap/
 - /news/anthropic-stroit-ogromnuiu-sistemu-slezhki-za-aktivistami-protiv-ii-i-ikh-aktsii/

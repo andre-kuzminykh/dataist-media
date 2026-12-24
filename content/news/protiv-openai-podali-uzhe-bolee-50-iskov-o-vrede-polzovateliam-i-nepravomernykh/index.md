@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/openai-consumer-harm-wrongf
 has_cover: true
 cover_ref: 1698592143374058648
 translation: /news/tumbler-ridge-survivors-push-openai-lawsuit-count-past-50/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/eshche-odin-roi-agentov-openai-vyshel-v-otkrytyi-internet-bez-vedoma-samoi-labor/
 - /news/amerikanskaia-meditsinskaia-assotsiatsiia-osporila-vyvod-stati-ii-uzhe-prevoskho/

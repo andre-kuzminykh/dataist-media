@@ -10,6 +10,9 @@ source: https://the-decoder.com/ai-sentiment-is-turning-sour-as-employee-reviews
 has_cover: true
 cover_ref: 1809056464834739228
 translation: /news/positive-ai-mentions-in-glassdoor-reviews-fall-from-81-to-43/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/mit-preduprezhdaet-ii-uzhe-vypolniaet-pochti-liubye-zadaniia-bakalavriata-vuz-ob/
 - /news/kak-ii-modeli-meta-zapuskaiut-pervuiu-volnu-proektov-missii-genesis/

@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/09/massachusetts-hits-data-centers-with-n
 has_cover: true
 cover_ref: 16920818091524136598
 translation: /news/massachusetts-sets-a-25-mw-line-for-data-centers-and-a-100-clean-rule/
+robots: max-image-preview:large
+topics:
+- code
+- society
 related:
 - /news/san-frantsisko-potreboval-ot-meta-perestat-propuskat-reklamu-ii-nasiliia-nad-det/
 - /news/novye-ii-funktsii-apple-watch-delaiut-normoi-mysl-chto-tekhnika-vsegda-slushaet/

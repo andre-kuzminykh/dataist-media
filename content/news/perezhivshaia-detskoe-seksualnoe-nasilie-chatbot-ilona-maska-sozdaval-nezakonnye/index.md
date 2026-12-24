@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/sep/03/elon-musk-ai-grok-chi
 has_cover: true
 cover_ref: 1372348737722638833
 translation: /news/xai-sued-over-ai-images-made-from-a-known-child-abuse-series/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/anthropic-narashchivaet-infrastrukturu-claude-sdelka-s-lambda-na-35-mlrd/
 - /news/zapad-s-likovaniem-predskazyval-krakh-kitaia-a-tot-tem-vremenem-sozdaval-revoliu/

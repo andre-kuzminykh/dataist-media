@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/openai-hires-patreon-co-founder-sam-yam-to-lead-a-new-creator-product-division/
 author: neuronium
 translation: /news/openai-naniala-soosnovatelia-patreon-sema-iama-vo-glave-novogo-podrazdeleniia-cr/
+robots: max-image-preview:large
 ---
 
 ## The team taking shape

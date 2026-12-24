@@ -10,6 +10,7 @@ source: https://futurism.com/advanced-transport/flights-grounded-east-coast-gove
 has_cover: true
 cover_ref: 967441414546745135
 translation: /news/more-than-600-flights-delayed-as-us-tests-ai-for-air-traffic-control/
+robots: max-image-preview:large
 related:
 - /news/ii-poshliny-i-redkie-mineraly-chego-zhdat-ot-sammita-trampa-i-si-tszinpina/
 - /news/amazon-zablokirovala-ii-agenta-meta-muse-v-onlain-magazine/

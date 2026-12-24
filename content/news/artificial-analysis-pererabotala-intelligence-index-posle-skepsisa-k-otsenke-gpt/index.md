@@ -10,6 +10,10 @@ source: https://the-decoder.com/artificial-analysis-overhauls-its-intelligence-i
 has_cover: true
 cover_ref: 9349710327453855794
 translation: /news/artificial-analysis-reworks-its-index-and-gpt-6-astra-gains-four-points/
+robots: max-image-preview:large
+topics:
+- evaluation
+- society
 related:
 - /news/openai-podtverzhdaet-intsident-s-viki-i-rabotaet-nad-sistemoi-bolee-polnogo-rask/
 - /news/kogda-ii-obediniaetsia-s-kvantovymi-vychisleniiami/

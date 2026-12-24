@@ -7,11 +7,8 @@ published_at: '2026-08-31T07:41:02.599945+00:00'
 cover: /news/glucofm-bazovaia-model-dlia-nepreryvnogo-monitoringa-gliukozy/cover.jpg
 author: neuronium_gh
 translation: /news/glucofm-bazovaia-model-dlia-nepreryvnogo-monitoringa-gliukozy/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Researchers have built GlucoFM, a self-supervised foundation model for continuous glucose monitoring that splits every recording into two streams — a slow-moving baseline and the short deviations layered on top of it — rather than pushing the signal through the single representation stream that earlier CGM models use. Across four cohorts and seven clinical tasks, its frozen representations averaged 58.8 PR-AUC, against 54.7 for the strongest specialized CGM model retrained on the same data. Pretraining used 109,066 hours of unlabeled CGM data drawn from 477 participant and session records.

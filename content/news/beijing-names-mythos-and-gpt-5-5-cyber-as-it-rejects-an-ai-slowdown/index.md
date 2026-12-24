@@ -7,11 +7,8 @@ published_at: '2026-09-14T14:07:57.106359+00:00'
 cover: /news/kitai-otvetil-na-preduprezhdeniia-ssha-ob-opasnostiakh-ii-eto-zapugivanie-radi-a/cover.jpg
 author: neuronium_gh
 translation: /news/kitai-otvetil-na-preduprezhdeniia-ssha-ob-opasnostiakh-ii-eto-zapugivanie-radi-a/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 China's minister of state security has named two American frontier models — Anthropic's Mythos and OpenAI's GPT-5.5-Cyber — as systems capable of finding vulnerabilities and building malware, while the state-run Global Times accused Anthropic chief executive Dario Amodei of waging a "quiet AI cold war." The two messages arrived together: the models are dangerous, and the Americans who say the models are dangerous are doing it to hold China back. Both land days before Donald Trump and Xi Jinping are scheduled to meet on September 24.

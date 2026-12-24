@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/commentisfree/2026/sep/25/exercise-bad-bodies-ai-brains-students-tech-health
 author: neuronium
 translation: /news/vse-znaiut-bez-dvizheniia-stradaet-telo-a-chto-zavisimost-ot-ii-delaet-s-mozgom/
+robots: max-image-preview:large
 ---
 
 ## From screen time to thinking time

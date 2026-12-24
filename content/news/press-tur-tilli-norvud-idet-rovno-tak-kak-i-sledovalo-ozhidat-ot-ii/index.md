@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/18/tilly-norwoods-press-tour-is-going-about-as-well-as-youd-expect-for-an-ai/
 has_cover: true
 cover_ref: 7649986527802832435
+robots: max-image-preview:large
 related:
 - /news/indiia-obiazala-prilozheniia-dlia-opredeleniia-nomerov-peredavat-operatoram-zhal/
 - /news/google-model-gemini-vzlomala-sistemy-eshche-trekh-kompanii/

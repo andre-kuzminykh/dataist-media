@@ -7,11 +7,8 @@ published_at: '2026-09-16T19:09:37.078092+00:00'
 cover: /news/ia-obuchil-mozg-mukhi-pridumyvat-idei-dlia-statei-wired/cover.jpg
 author: neuronium_gh
 translation: /news/ia-obuchil-mozg-mukhi-pridumyvat-idei-dlia-statei-wired/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 A WIRED writer has hooked a fruit fly's brain up to a headline generator. PitchFly runs the open-source connectome of a male Drosophila — 166,000 neurons and the 125 million synapses linking them, mapped by researchers at Google and several academic institutions — and feeds it a year of WIRED's best-performing headlines so that a simulated insect can propose story ideas. It is a joke with a working pipeline underneath, and the pipeline is the part worth looking at.

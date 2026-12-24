@@ -7,6 +7,7 @@ published_at: '2026-09-17T23:10:11.784889+00:00'
 cover: /news/vot-kak-mozhet-vygliadet-apokalipsis-ii/cover.jpg
 author: neuronium_gh_meta
 translation: /news/vot-kak-mozhet-vygliadet-apokalipsis-ii/
+robots: max-image-preview:large
 ---
 
 The hosts of WIRED's Uncanny Valley spent an episode refusing the abstract question — could AI destroy humanity — in favor of the concrete one: by what mechanism. Editors Zoë Schiffer and Brian Barrett, with policy and science director Leah Feiger, sorted the case into three scenarios: AI breaking into systems, AI building a pathogen, AI slipping human control. The first already has case files. The conversation landed in the same week Sam Altman, Dario Amodei and Nvidia's Jensen Huang each spoke about safety at a Salesforce event, and shortly after a researcher left Anthropic and wrote that the people building AI seriously believe humanity could die by the end of the decade.

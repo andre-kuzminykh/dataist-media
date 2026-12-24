@@ -7,13 +7,9 @@ published_at: '2026-08-31T09:43:46.582862+00:00'
 cover: /news/pustye-polki-ili-poteriannye-kliuchi-uzkoe-mesto-izvlechenie-faktov/cover.jpg
 author: neuronium_gh
 translation: /news/pustye-polki-ili-poteriannye-kliuchi-uzkoe-mesto-izvlechenie-faktov/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
 ---
 
 A group of researchers has pulled apart two failure modes that accuracy benchmarks have been quietly averaging together: a model that never learned a fact, and a model that learned it and cannot reach it. In a paper titled "Empty Shelves or Lost Keys? Retrieval Is the Bottleneck of Factual Knowledge in Model Parameters," they profile 13 language models against 2,150 Wikipedia facts. Gemini-3-Pro and GPT-5 encode 95-98% of those facts in their parameters. Asked to recall them directly, with reasoning switched off, both miss 26-34%. The shelves are stocked. The keys are lost.

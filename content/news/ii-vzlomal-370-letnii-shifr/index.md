@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/ronschmelzer/2026/09/15/did-ai-crack-a-370-
 has_cover: true
 cover_ref: 11588282948277833989
 translation: /news/fable-5-1s-44-minute-cipher-solution-fails-an-independent-check/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/bolee-effektivnaia-kiberbezopasnost-dolzhna-sderzhivat-ugrozy-ii/
 - /news/cpu-snova-v-igre-blagodaria-ii-agentam-chto-eto-znachit-dlia-vas/

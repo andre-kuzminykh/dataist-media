@@ -47,6 +47,6 @@ Plurai compares the use of AI in digital environments with robotics. General-pur
 
 Kadar believes that even more capable models from OpenAI and Anthropic will not know the internal rules of a particular company.
 
-Plurai’s $13 million seed round was led by Team8. U&I;, Velocity and Mercer also participated.
+Plurai’s $13 million seed round was led by Team8. U&I, Velocity and Mercer also participated.
 
 Dataist’s take: Plurai is betting that an agent’s reliability depends not only on the capabilities of its base model, but also on training with a specific company’s data and rules. For now, the claimed advantage of cheaper models is based on joint tests with Nvidia and Nebius; the source provides no information about the scale of those tests.

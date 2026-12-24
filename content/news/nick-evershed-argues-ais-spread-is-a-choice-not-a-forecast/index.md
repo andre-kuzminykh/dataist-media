@@ -7,6 +7,7 @@ published_at: '2026-09-17T19:11:11.488618+00:00'
 cover: /news/gospodstvo-ii-ne-predopredeleno-my-mozhem-izmenit-situatsiiu-k-luchshemu/cover.jpg
 author: neuronium_gh_meta
 translation: /news/gospodstvo-ii-ne-predopredeleno-my-mozhem-izmenit-situatsiiu-k-luchshemu/
+robots: max-image-preview:large
 ---
 
 Nick Evershed, data and interactives editor at Guardian Australia, has written an argument against a premise rather than against a product. His claim is that the spread of generative AI is not predetermined, and that treating it as predetermined is itself a choice, one that happens to serve the companies building it. His evidence is not technological. It is the Nuclear Non-Proliferation Treaty, the seventy countries that ban heritable human gene editing outright, and the belated regulation of social media: three cases where a technology that looked unstoppable was stopped, slowed or fenced off.

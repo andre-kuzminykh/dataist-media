@@ -7,13 +7,9 @@ published_at: '2026-09-16T10:08:17.662075+00:00'
 cover: /news/pravitelstvo-ssha-podvodit-amerikantsev-v-sfere-ii/cover.jpg
 author: neuronium_gh
 translation: /news/pravitelstvo-ssha-podvodit-amerikantsev-v-sfere-ii/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 Sam Altman, Elon Musk and Dario Amodei spent the weekend asking for the same thing: a brake on the technology all three of them are building. Donald Trump answered on Sunday that "very negative forces" are exaggerating the threat. House Speaker Mike Johnson made clear that Congress will not move soon, because in his view the companies can watch themselves and write their own rules. That is the whole standoff. The people closest to the frontier models are requesting binding limits, and the people with the power to impose them are declining on the grounds that the industry has it covered.

@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/victordey/2026/09/02/genesys-is-moving-beyo
 has_cover: true
 cover_ref: 7171856024344316681
 translation: /news/genesys-claims-the-agent-orchestration-layer-it-has-not-shipped-yet/
+robots: max-image-preview:large
+topics:
+- agents
+- business
 related:
 - /news/artificial-analysis-pererabotala-intelligence-index-posle-skepsisa-k-otsenke-gpt/
 - /news/openai-podtverzhdaet-intsident-s-viki-i-rabotaet-nad-sistemoi-bolee-polnogo-rask/

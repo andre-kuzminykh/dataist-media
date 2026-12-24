@@ -10,6 +10,11 @@ source: https://the-decoder.com/not-everyone-is-convinced-that-big-ais-proposed-
 has_cover: true
 cover_ref: 12080185900141359704
 translation: /news/amodeis-slowdown-plan-draws-fire-over-its-antitrust-carve-out/
+robots: max-image-preview:large
+topics:
+- safety
+- multimodal
+- science
 related:
 - /news/obkhod-uzkikh-mest-inferensa-retrieve-for-train-uskoriaet-slozhnyi-ii-poisk/
 - /news/google-zapuskaet-gemini-3-8-live-vyzov-gpt-live-1-ot-openai-za-doliu-tseny/

@@ -7,11 +7,8 @@ published_at: '2026-09-14T22:10:41.636465+00:00'
 cover: /news/glava-nvidia-dzhensen-khuang-trampu-my-ne-dadim-razvitiiu-ii-zatormozit/cover.jpg
 author: neuronium_gh
 translation: /news/glava-nvidia-dzhensen-khuang-trampu-my-ne-dadim-razvitiiu-ii-zatormozit/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Donald Trump called Jensen Huang on Monday morning while the Nvidia chief executive was on stage at the All-In summit in Los Angeles, and Huang put him on speaker so the room could hear. The president's message was that the people asking the industry to slow down are working for whoever wants American AI stopped — political forces, he said, or China — and that the United States would not believe them or let progress be halted. Huang told him he was right and that they would not allow it. The audience applauded.

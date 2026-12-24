@@ -28,7 +28,7 @@ It remains unclear whether agents will become a familiar tool for ordinary shopp
 
 Giving an AI model access to a wallet raises privacy and security concerns. There is another barrier, too: not everyone is ready to automate shopping. People enjoy the process; some even role-play shopping in fake virtual stores for the experience.
 
-Brian McDonald, marketing director at agency PB&J;, says shopping does not necessarily need to be automated: AI agents may be able to handle it, but for many people it is not a problem that needs solving.
+Brian McDonald, marketing director at agency PB&J, says shopping does not necessarily need to be automated: AI agents may be able to handle it, but for many people it is not a problem that needs solving.
 
 Ernie Tedeschi, head of economic research at Stripe, noted that the technology has existed for only three months and still accounts for a small share of the business. At the same time, he said, users like the agents: people return to them, and Stripe is pleased with the growth rate.
 

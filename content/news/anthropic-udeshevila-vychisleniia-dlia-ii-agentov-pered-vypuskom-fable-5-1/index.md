@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/jonmarkman/2026/09/03/anthropic-ships-fable
 has_cover: true
 cover_ref: 5700877661846768972
 translation: /news/anthropic-cuts-fable-5-1-cache-reads-75-headline-price-unchanged/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- efficiency
 related:
 - /news/turistov-spasli-posle-provalnogo-pokhoda-splanirovannogo-s-pomoshchiu-google-gem/
 - /news/openai-vypustila-gpt-6-astra-posle-kureznogo-falstarta/

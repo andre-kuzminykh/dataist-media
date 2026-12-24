@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/hikers-rescued-google-ai-pl
 has_cover: true
 cover_ref: 370255503381208347
 translation: /news/three-hikers-rescued-on-mount-shasta-after-a-gemini-planned-climb/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/openai-vypustila-gpt-6-astra-posle-kureznogo-falstarta/
 - /news/kak-siemens-vnedriaet-generativnyi-ii-na-proizvodstve/

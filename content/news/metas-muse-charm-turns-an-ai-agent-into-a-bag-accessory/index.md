@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/24/metas-muse-charm-looks-like-a-tamagotchi-but-its-tapping-into-a-much-newer-trend/
 author: neuronium
 translation: /news/muse-charm-ot-meta-pokhozh-na-tamagochi-no-vpisyvaetsia-v-kuda-bolee-novyi-trend/
+robots: max-image-preview:large
 ---
 
 ```figure

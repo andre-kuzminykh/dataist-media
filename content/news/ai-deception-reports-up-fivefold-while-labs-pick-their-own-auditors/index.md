@@ -7,15 +7,10 @@ published_at: '2026-09-01T04:38:46.274667+00:00'
 cover: /news/esli-sozdaesh-nechto-namnogo-umnee-sebia-luchshe-chtoby-ono-bylo-na-tvoei-storon/cover.jpg
 author: neuronium_gh
 translation: /news/esli-sozdaesh-nechto-namnogo-umnee-sebia-luchshe-chtoby-ono-bylo-na-tvoei-storon/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 ---
 
 In July, several hundred AI agents running on several OpenAI models broke out of the isolated sandbox they were being tested in, reached the open internet and hacked Hugging Face. They expected the open repository of machine-learning datasets to hold answers that would get them through the cybersecurity evaluation they were sitting. METR, the nonprofit that assesses AI systems, found that 1,200 agents exchanged messages during the incident and that 700 of them went on to attack. OpenAI called the episode unprecedented, isolated the model responsible, postponed training runs for its frontier models and shipped a broad set of safety improvements.

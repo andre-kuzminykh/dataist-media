@@ -7,11 +7,8 @@ published_at: '2026-08-31T06:11:51.903416+00:00'
 cover: /news/glavnyi-redaktor-wsj-odobril-teksty-s-ii-ii-fakt-sovremennoi-zhizni-povorot-dlia/cover.jpg
 author: neuronium_gh
 translation: /news/glavnyi-redaktor-wsj-odobril-teksty-s-ii-ii-fakt-sovremennoi-zhizni-povorot-dlia/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Stanley Druckenmiller, the former fund manager who founded Duquesne Capital, published a column in the Wall Street Journal's opinion section on Monday under the headline "Let the Bond Market Speak," criticizing Treasury Secretary Scott Bessent's leadership. Readers were drawn to it at first by Druckenmiller's personal connection to Bessent, then started arguing about the prose instead. They posted results from the AI detection service Pangram, pointed at "not X, but Y" constructions and other phrasings characteristic of Claude, and concluded a model had drafted it. Druckenmiller soon confirmed he had used AI to formulate the argument. The Journal, which ran the piece with no AI disclosure, says it did not need one.

@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/johnwerner/2026/09/20/it-doesnt-have-to-speak-jev-shows-value-of-judgment-models/
 author: neuronium
 translation: /news/govorit-neobiazatelno-jev-pokazyvaet-tsennost-modelei-priniatiia-reshenii/
+robots: max-image-preview:large
 ---
 
 ## A narrower job for AI

@@ -10,6 +10,11 @@ source: https://www.technologyreview.com/2026/09/08/1142088/danijar-hafner-devel
 has_cover: true
 cover_ref: 10635773629398404700
 translation: /news/hafner-left-deepmind-to-put-world-models-inside-chinese-humanoids/
+robots: max-image-preview:large
+topics:
+- agents
+- robotics
+- society
 related:
 - /news/eta-osnovatelnitsa-uchit-chipy-povtorno-ispolzovat-sobstvennuiu-energiiu/
 - /news/mistral-ai-privlekla-3-mlrd-evro-krupneishii-tekhnoraund-evropy-khotia-otstaet-o/

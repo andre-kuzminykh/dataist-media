@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/technology/microsoft-revamps-its-copilot-ai-with-a-persistent-autopilot-agent-and-hosting-for-ai-generated-apps
 author: neuronium
 translation: /news/microsoft-obnovila-copilot-postoiannyi-agent-autopilot-i-khosting-prilozhenii-so/
+robots: max-image-preview:large
 ---
 
 ## What Microsoft is actually shipping

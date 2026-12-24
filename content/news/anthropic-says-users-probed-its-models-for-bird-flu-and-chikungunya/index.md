@@ -7,6 +7,7 @@ published_at: '2026-09-18T10:09:33.547473+00:00'
 cover: /news/prizrak-biologicheskogo-oruzhiia-s-pomoshchiu-ii-trevozhnyi-zvonok-dlia-biotekhn/cover.jpg
 author: neuronium_gh_meta
 translation: /news/prizrak-biologicheskogo-oruzhiia-s-pomoshchiu-ii-trevozhnyi-zvonok-dlia-biotekhn/
+robots: max-image-preview:large
 ---
 
 Anthropic disclosed in a report last week that people had tried to use its models to make the chikungunya virus more infectious, to produce a strain of bird flu more dangerous to humans, and to assemble what the report calls an "atlas of venom toxin peptides," along with other attempts to misuse biological knowledge. The disclosure arrived in the middle of a stretch in which the people running the largest AI companies began describing their own products as a threat to human survival — and it is the most concrete thing any of them has put on the table.

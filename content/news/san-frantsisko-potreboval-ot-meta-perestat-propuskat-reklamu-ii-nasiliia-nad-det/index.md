@@ -10,6 +10,9 @@ source: https://www.wired.com/story/san-francisco-orders-meta-to-stop-allowing-a
 has_cover: true
 cover_ref: 17416318830271613193
 translation: /news/san-francisco-gives-meta-28-days-on-350-ai-child-abuse-ads/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/novye-ii-funktsii-apple-watch-delaiut-normoi-mysl-chto-tekhnika-vsegda-slushaet/
 - /news/apple-predstavila-skladnoi-iphone-duo-novyi-gendirektor-v-tsentre-vnimaniia/

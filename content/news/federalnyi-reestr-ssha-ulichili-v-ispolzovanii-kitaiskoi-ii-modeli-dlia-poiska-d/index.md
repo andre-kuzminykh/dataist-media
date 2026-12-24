@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/us-federal-register-chinese
 has_cover: true
 cover_ref: 3687092763244310323
 translation: /news/federal-register-exposed-using-alibaba-clouds-qwen-model/
+robots: max-image-preview:large
 related:
 - /news/krupneishii-proschet-trampa-kak-odin-sovetnik-napravil-grandioznuiu-paniku-vokru/
 - /news/tsifrovye-ucheniki-s-realistichnymi-oshibkami-pomogaiut-ii-repetitoram-uchitsia/

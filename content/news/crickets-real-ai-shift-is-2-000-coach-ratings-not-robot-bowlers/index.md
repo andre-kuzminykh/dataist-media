@@ -7,6 +7,7 @@ published_at: '2026-09-17T18:09:52.538981+00:00'
 cover: /news/the-spin-robotam-eshche-daleko-do-idealnoi-dusry-no-ii-uzhe-meniaet-kriket/cover.jpg
 author: neuronium_gh_meta
 translation: /news/the-spin-robotam-eshche-daleko-do-idealnoi-dusry-no-ii-uzhe-meniaet-kriket/
+robots: max-image-preview:large
 ---
 
 The most consequential use of AI in cricket right now is not a machine that can bowl. It is a database. A platform called EquiPlay has gathered more than 2,000 coaching assessments of 300 young cricketers, filled in by 28 coaches inside one first-division club's player development programme, and turned them into a record of who gets rated well, by whom, and how those ratings move as a player ages. No cricketer is being replaced by anything. The coaches are the ones being measured.

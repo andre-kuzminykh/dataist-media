@@ -7,11 +7,8 @@ published_at: '2026-09-10T06:09:00.958924+00:00'
 cover: /news/gendirektor-apple-dzhon-ternus-luchshim-ustroistvom-dlia-ii-po-prezhnemu-ostaets/cover.jpg
 author: neuronium_gh
 translation: /news/gendirektor-apple-dzhon-ternus-luchshim-ustroistvom-dlia-ii-po-prezhnemu-ostaets/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 At an event in Cupertino, Apple CEO John Ternus set out a specification for the ideal AI device and called it an "intelligent personal hub." It has to understand the user's personal context, stay near them at all times, carry a processor strong enough to run models on the device itself, reach cloud models over the internet, have a large screen plus cameras and microphones good enough to see and hear what is happening around it, and go a long time between charges. Then he named the product that meets every line of it: the iPhone.

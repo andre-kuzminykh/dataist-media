@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/alanohnsman/2026/09/22/this-robotrucker-say
 has_cover: true
 cover_ref: 4072028744461378254
 translation: /news/waabi-says-its-truck-drove-300-miles-without-route-training/
+robots: max-image-preview:large
 related:
 - /news/agentnyi-ii-mozhet-naiti-svoi-idealnyi-poligon-v-zhenskom-sporte/
 - /news/doch-robina-uiliamsa-v-uzhase-ot-ii-rolikov-o-nem-s-teoriiami-zagovora-spustia-g/

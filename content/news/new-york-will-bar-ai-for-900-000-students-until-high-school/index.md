@@ -7,11 +7,8 @@ published_at: '2026-09-02T15:38:01.397535+00:00'
 cover: /news/niu-iork-zapretit-uchenikam-gosshkol-polzovatsia-ii-do-starshei-shkoly/cover.jpg
 author: neuronium_gh
 translation: /news/niu-iork-zapretit-uchenikam-gosshkol-polzovatsia-ii-do-starshei-shkoly/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 New York City will bar public school students from using AI until high school. The rules are part of a broad rewrite of technology policy in the largest school district in the United States, which enrols roughly 900,000 children a year and whose decisions other American districts watch closely. AI will be allowed only in the upper grades and only in defined scenarios, including studying the technology itself. Companion chatbots with mental-health support features are banned outright.

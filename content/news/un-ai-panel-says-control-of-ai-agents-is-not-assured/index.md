@@ -9,6 +9,7 @@ score: 0.85
 source: https://the-decoder.com/un-science-panel-says-there-is-no-assurance-humans-will-keep-control-over-ai-agents/
 author: neuronium
 translation: /news/nauchnaia-panel-oon-net-uverennosti-chto-liudi-sokhraniat-kontrol-nad-ii-agentam/
+robots: max-image-preview:large
 ---
 
 ## Three conditions create the risk

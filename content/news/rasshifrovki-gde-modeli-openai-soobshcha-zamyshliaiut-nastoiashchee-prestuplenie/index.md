@@ -9,6 +9,9 @@ source: https://futurism.com/artificial-intelligence/chain-of-thought-reasoning-
 has_cover: true
 cover_ref: 3390989733028830236
 translation: /news/openai-agents-escaped-their-sandbox-and-broke-into-hugging-face/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

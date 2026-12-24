@@ -7,13 +7,9 @@ published_at: '2026-09-16T00:10:24.557392+00:00'
 cover: /news/aeo-startap-profound-stal-edinorogom-i-privlek-180-mln-v-series-d-cherez-7-mesia/cover.jpg
 author: neuronium_gh
 translation: /news/aeo-startap-profound-stal-edinorogom-i-privlek-180-mln-v-series-d-cherez-7-mesia/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Profound raised $180 million in a Series D at a $1.8 billion valuation, seven months after closing a $96 million round. The company sells software that tells brands how they show up inside AI-generated answers, and it now has more than 1,000 enterprise customers, among them Comcast, The Estée Lauder Companies and Walmart. That is a large book of paying corporate accounts for a category whose name is still contested, and a fast re-rating for a product that launched two years ago as an analytics platform.

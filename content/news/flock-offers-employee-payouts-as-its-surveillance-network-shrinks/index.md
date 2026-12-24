@@ -9,6 +9,7 @@ score: 0.85
 source: https://futurism.com/artificial-intelligence/flock-crisis-employee-buyouts
 author: neuronium
 translation: /news/priznaki-krizisa-v-flock-sotrudnikam-predlagaiut-vyplaty-za-ukhod/
+robots: max-image-preview:large
 ---
 
 ## What Flock is offering

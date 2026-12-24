@@ -8,6 +8,7 @@ category: ai
 score: 0.8
 source: https://techcrunch.com/2026/09/19/petlibros-new-ai-powered-feeder-is-a-game-changer-for-multi-cat-homes/
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 Petlibro has released the Granary 2 line of smart feeders for dry food, adding built-in scales and, in some models, an AI camera that identifies individual cats. The range starts at $129.99 and extends to $249.99, with separate options for camera monitoring and two-animal households. The central change is not simply automated dispensing: Granary 2 measures what remains in the bowl, giving owners an estimate of what each cat actually ate. That makes the feeder more relevant to multi-cat homes, where a scheduled portion does not prove that the intended animal received it.

@@ -10,6 +10,10 @@ source: https://the-decoder.com/googles-ai-search-dropped-its-emergency-call-adv
 has_cover: true
 cover_ref: 4882676983336583360
 translation: /news/googles-ai-search-stopped-flagging-nationalities-but-not-facebook/
+robots: max-image-preview:large
+topics:
+- safety
+- multimodal
 related:
 - /news/solaris-ot-runway-ii-sistema-generiruiushchaia-interfeisy-programm-v-realnom-vre/
 - /news/v-instacart-gibridnyi-ii-reshaet-khronicheskuiu-problemu-nadezhnosti-ii/

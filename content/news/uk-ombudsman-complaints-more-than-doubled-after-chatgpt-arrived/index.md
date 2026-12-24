@@ -7,13 +7,9 @@ published_at: '2026-09-10T15:19:26.937576+00:00'
 cover: /news/ii-agenty-zavalivaiut-gossluzhby-novymi-obrashcheniiami/cover.jpg
 author: neuronium_gh
 translation: /news/ii-agenty-zavalivaiut-gossluzhby-novymi-obrashcheniiami/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 Complaints to the UK housing ombudsman more than doubled after ChatGPT arrived, from 2,600 in 2022 to just over 7,000 last year. At the US Consumer Financial Protection Bureau, complaints over the same period rose fivefold. Brazilian court petitions and German parliamentary petitions show comparable jumps. Chris Schmitz, who has been tracking the pattern, calls it agentic flooding, and in a paper he will present next month at the AI Ethics and Society conference he works through 84 possible instances of it across 11 jurisdictions.

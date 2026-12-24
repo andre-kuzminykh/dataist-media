@@ -7,6 +7,7 @@ published_at: '2026-09-17T18:07:49.721314+00:00'
 cover: /news/anthropic-predstavila-programmu-life-sciences-verification-program/cover.jpg
 author: neuronium_gh_meta
 translation: /news/anthropic-predstavila-programmu-life-sciences-verification-program/
+robots: max-image-preview:large
 ---
 
 Anthropic has opened a vetting programme that lets approved life sciences organisations past the safety classifiers that normally refuse biology questions. The Life Sciences Verification Program issues two kinds of grant after a review of an applicant's research credentials, security standards and ethical oversight: Standard Use, which covers a whole team and renews annually, and High-risk Use, which is tied to one research project, renews every six months, and lifts every restriction blocking life sciences requests. The trade underneath it is the real news. For LSVP traffic Anthropic stops refusing in real time and starts watching after the fact.

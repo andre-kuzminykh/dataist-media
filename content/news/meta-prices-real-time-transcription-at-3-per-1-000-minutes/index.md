@@ -7,15 +7,10 @@ published_at: '2026-09-06T13:07:55.390659+00:00'
 cover: /news/novaia-audiomodel-meta-v-realnom-vremeni-osnova-ii-pomoshchnikov-kotorye-ne-pere/cover.jpg
 author: neuronium_gh
 translation: /news/novaia-audiomodel-meta-v-realnom-vremeni-osnova-ii-pomoshchnikov-kotorye-ne-pere/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- multimodal
 ---
 
 Meta Superintelligence Labs has shipped its first real-time audio perception model. Muse Voice Transcribe writes down speech, separates the speakers and marks sentence boundaries while the conversation is still going, and Meta has priced it at $0.18 per hour of audio, or $3 per 1,000 minutes — against $4 for Cartesia Ink-2 and $6.50 for both ElevenLabs Scribe v2 Realtime and Deepgram Flux. It already powers voice input in Meta AI and Muse Code, and Meta is unusually direct about the destination: this is meant to be the hearing layer for assistants that run on glasses and never stop listening.

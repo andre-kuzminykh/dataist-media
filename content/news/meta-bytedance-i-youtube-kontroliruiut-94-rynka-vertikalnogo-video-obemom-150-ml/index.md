@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/maureenkerr/2026/08/25/three-companies-take
 has_cover: true
 cover_ref: 2241467897117868807
 translation: /news/three-companies-take-94-of-a-150-billion-vertical-video-market/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/samye-strashnye-katastrofy-ii-nagrianut-bez-preduprezhdeniia/
 - /news/pochemu-samye-goriachie-novinki-sredi-nosimykh-ustroistv-khotiat-chtoby-ikh-igno/

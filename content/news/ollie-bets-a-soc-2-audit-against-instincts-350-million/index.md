@@ -7,11 +7,8 @@ published_at: '2026-09-03T16:38:47.115713+00:00'
 cover: /news/ollie-rasschityvaet-chto-aktsent-na-privatnosti-pomozhet-emu-vyigrat-gonku-ii-po/cover.jpg
 author: neuronium_gh
 translation: /news/ollie-rasschityvaet-chto-aktsent-na-privatnosti-pomozhet-emu-vyigrat-gonku-ii-po/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Ollie, a family AI assistant based in San Diego, has become one of the first consumer-facing services of its kind to pass a SOC 2 audit — the standard under which an independent auditor confirms that a company has formal procedures for protecting customer data and operating its systems securely. Some corporate AI assistants already run data-protection measures; the audit is rare on the consumer side of this market. Co-founder and chief executive Bill Lennon told TechCrunch that trust and privacy are preconditions for the product, that Ollie charges a subscription precisely so the user understands the assistant works for him, and that the company does not hand user data to third parties.

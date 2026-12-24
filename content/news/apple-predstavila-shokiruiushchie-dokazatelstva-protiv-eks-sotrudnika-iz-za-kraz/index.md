@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/08/31/apple-shares-shocking-evidence-against
 has_cover: true
 cover_ref: 11489243176436967077
 translation: /news/apple-seeks-to-freeze-openai-hardware-work-over-ex-employees-laptop/
+robots: max-image-preview:large
+topics:
+- efficiency
+- business
 related:
 - /news/u-pentagona-poiavilis-sobstvennye-versii-chatgpt-i-grok/
 - /news/na-techbbq-snova-i-snova-sprashivali-kto-na-samom-dele-kontroliruet-ii-v-evrope/

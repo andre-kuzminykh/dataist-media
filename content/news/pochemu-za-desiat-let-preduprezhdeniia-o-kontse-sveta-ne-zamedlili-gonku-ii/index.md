@@ -10,6 +10,11 @@ source: https://www.theguardian.com/technology/2026/sep/15/ai-doomsday-warnings
 has_cover: true
 cover_ref: 1383565377634134377
 translation: /news/coxons-exit-from-anthropic-repeats-the-split-that-built-it/
+robots: max-image-preview:large
+topics:
+- safety
+- business
+- society
 related:
 - /news/ii-modeliam-ne-khvataet-dannykh-o-biologii-openai-platit-za-ikh-sozdanie/
 - /news/chatgpt-priamo-pytaetsia-ubedit-polzovatelia-chto-tot-neprav-khotia-sam-oshibsia/

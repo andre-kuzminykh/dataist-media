@@ -29,7 +29,7 @@ The examples are striking, but they are also vendor-reported findings. Other com
 
 ## A crowded market, a large round
 
-Investors are backing companies that promise to find and secure agents. Reco’s $55 million extension included existing investors Forestay and Quadrille Capital, as well as AT&T;, a customer investing through its venture arm. The round brings Reco’s total funding to $140 million.
+Investors are backing companies that promise to find and secure agents. Reco’s $55 million extension included existing investors Forestay and Quadrille Capital, as well as AT&T, a customer investing through its venture arm. The round brings Reco’s total funding to $140 million.
 
 Klein said Reco’s valuation has more than doubled since February and is now in the “hundreds of millions of dollars”; he declined to give an exact figure. The company says its annual recurring revenue is in the tens of millions of dollars and that it expects to triple it this year. It has more than 100 customers, with financial-services companies accounting for about 40% of its business.
 

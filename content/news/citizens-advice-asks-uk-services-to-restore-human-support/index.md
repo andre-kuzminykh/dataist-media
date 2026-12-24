@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/technology/2026/sep/21/stop-relying-on-chatbots-for-customer-care-uk-service-providers-urged
 author: neuronium
 translation: /news/postavshchikov-uslug-v-velikobritanii-prizvali-perestat-polagatsia-na-chat-botov/
+robots: max-image-preview:large
 ---
 
 ## When support becomes a barrier

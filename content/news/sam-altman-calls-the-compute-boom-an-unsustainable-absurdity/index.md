@@ -7,13 +7,9 @@ published_at: '2026-09-03T12:07:40.844305+00:00'
 cover: /news/glava-openai-sem-altman-bum-vychislitelnykh-moshchnostei-neustoichivaia-nelepost/cover.jpg
 author: neuronium_gh
 translation: /news/glava-openai-sem-altman-bum-vychislitelnykh-moshchnostei-neustoichivaia-nelepost/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Sam Altman has called the compute boom an "unsustainable absurdity," and the mechanism he describes for it unwinding is OpenAI's own progress. If the company cuts costs and improves efficiency fast enough, the expensive infrastructure projects being launched right now turn into bad investments. It is a warning about the industry's capital spending, delivered by a buyer who has already ordered capacity of his own.

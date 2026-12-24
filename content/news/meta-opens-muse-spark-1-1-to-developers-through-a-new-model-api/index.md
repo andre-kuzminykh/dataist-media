@@ -7,17 +7,11 @@ published_at: '2026-08-30T20:15:06.698155+00:00'
 cover: /news/predstavliaem-novuiu-model-muse-spark-1-1/cover.jpg
 author: neuronium_gh
 translation: /news/predstavliaem-novuiu-model-muse-spark-1-1/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- reasoning
 ---
 
 Meta has released Muse Spark 1.1, a multimodal model built for agentic work, and opened it to outside developers for the first time through a new Meta Model API now in public preview. The model manages a one-million-token context window on its own, runs as either the lead agent or a subagent inside parallel multi-agent setups, and operates a computer by switching between writing scripts and clicking through interfaces. Meta frames it, alongside the recent Muse Image launch, as a step toward what the company calls personal superintelligence — systems that help users reach goals, build what they have in mind, maintain relationships and act on their priorities. Evaluation details are published in a separate report.

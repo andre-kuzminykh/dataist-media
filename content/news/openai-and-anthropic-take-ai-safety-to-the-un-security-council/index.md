@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/world/2026/sep/23/unga-sam-altman-dario-amodei
 author: neuronium
 translation: /news/sem-altman-i-dario-amodei-vystupili-v-sovete-bezopasnosti-oon/
+robots: max-image-preview:large
 ---
 
 ## What Altman put on record

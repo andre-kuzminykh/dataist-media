@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/ruby-on-rails-creator-dhh-says-hes-done-writing-code-by-hand/
 author: neuronium
 translation: /news/sozdatel-ruby-on-rails-devid-khainemaier-khansson-bolshe-ne-pishet-kod-vruchnuiu/
+robots: max-image-preview:large
 ---
 
 ## The programmer’s job is moving up

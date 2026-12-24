@@ -10,6 +10,9 @@ source: https://futurism.com/science-energy/data-centers-surge-toxic-chemical-sp
 has_cover: true
 cover_ref: 4254510023229820475
 translation: /news/pfas-makers-raise-output-quotas-on-data-center-demand/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/pochemu-preduprezhdenie-byvshego-issledovatelia-anthropic-ob-ii-apokalipsise-pro/
 - /news/shotlandiia-vvodit-obiazatelnuiu-ekologicheskuiu-otsenku-dlia-novykh-data-tsentr/

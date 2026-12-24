@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-e
 has_cover: true
 cover_ref: 7739833198148701676
 translation: /news/supabase-data-exposure-puts-ai-built-apps-security-defaults-to-the-test/
+robots: max-image-preview:large
 related:
 - /news/apelliatsionnyi-sud-razreshil-pentagonu-priznat-anthropic-riskom-dlia-tsepochki/
 - /news/microsoft-snova-perekraivaet-copilot-dobavliaet-agenta-autopilot-i-oplatu-po-isp/

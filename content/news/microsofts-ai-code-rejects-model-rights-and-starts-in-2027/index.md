@@ -7,17 +7,11 @@ published_at: '2026-09-14T16:08:04.924599+00:00'
 cover: /news/microsoft-pravila-dlia-ii-poniatnye-rassuzhdeniia-nikakoi-vnutrennei-zhizni-i-pr/cover.jpg
 author: neuronium_gh
 translation: /news/microsoft-pravila-dlia-ii-poniatnye-rassuzhdeniia-nikakoi-vnutrennei-zhizni-i-pr/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- safety
+- society
 ---
 
 Microsoft has published a code of conduct for its own AI models — a top-level document meant to govern how its models are trained and operated, what values they hold, where their behavior stops, and what they do when goals conflict. It arrives with the company joining calls to slow AI development, days after Anthropic CEO Dario Amodei made that argument and Microsoft CEO Satya Nadella backed it over the weekend, alongside the heads of OpenAI, xAI and Meta. The code itself sets no limit on development speed, and Microsoft is not training anything on it yet: a six-week public consultation comes first, a revised version around the end of 2026, and use in model development from 2027.

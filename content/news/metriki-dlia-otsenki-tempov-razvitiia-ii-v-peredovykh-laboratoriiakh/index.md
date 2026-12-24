@@ -10,6 +10,7 @@ source: https://www.anthropic.com/institute/measuring-pace-of-ai-development
 has_cover: true
 cover_ref: 8160920483461121220
 translation: /news/anthropic-says-claude-leads-26-of-its-own-ai-research-work/
+robots: max-image-preview:large
 related:
 - /news/oon-obratilas-k-google-chtoby-podgotovit-globalnye-dannye-dlia-ii-agentov/
 - /news/proekt-pravil-ii-smozhet-sobirat-vse-chto-publikuiut-avstraliitsy-kak-vas-eto-za/
@@ -77,7 +78,7 @@ Anthropic планирует разместить внутри компании 
 
 ### Что измеряла Anthropic
 
-Компания собрала прототип индекса, который показывает, какую долю исследований и разработок ИИ в Anthropic выполняет Claude. Он получил название Anthropic R&D; Automation Index.
+Компания собрала прототип индекса, который показывает, какую долю исследований и разработок ИИ в Anthropic выполняет Claude. Он получил название Anthropic R&D Automation Index.
 
 Для его создания Anthropic:
 

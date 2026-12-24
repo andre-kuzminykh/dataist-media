@@ -7,17 +7,11 @@ published_at: '2026-09-01T17:10:30.166757+00:00'
 cover: /news/air-privlekla-50-mln-chtoby-kompanii-proveriali-navyki-i-dopolneniia-ii-agentov/cover.jpg
 author: neuronium_gh
 translation: /news/air-privlekla-50-mln-chtoby-kompanii-proveriali-navyki-i-dopolneniia-ii-agentov/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 ---
 
 AIR, a security startup founded by two veterans of Israel's 8200 intelligence unit, has raised $50 million across two seed rounds closed within weeks of each other. The product is narrower than the usual agent-security pitch: it watches what AI agents inside a company install. Skills, plugins, MCP servers and the software agents pull in get checked against an allowlist AIR maintains by continuously scanning what is published on the open internet, and anything that fails the check is blocked. About 27% of the extensions and skills AIR finds online are currently filtered out.

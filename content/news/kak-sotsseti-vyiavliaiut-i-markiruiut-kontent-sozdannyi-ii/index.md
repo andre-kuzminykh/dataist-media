@@ -10,6 +10,8 @@ source: https://www.forbes.com/sites/emmalynnellendt/2026/09/10/how-social-media
 has_cover: true
 cover_ref: 7775360100598572911
 translation: /news/linkedin-holds-62-of-the-ai-content-found-across-four-platforms/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/otkrytye-vesa-ne-otkrytyi-iskhodnyi-kod-teper-eto-vazhno-dlia-sovetov-direktorov/
 - /news/itan-mollik-o-roiakh-ii-agentov-i-provale-hugging-face/

@@ -10,6 +10,11 @@ source: https://venturebeat.com/orchestration/githubs-hydrafusion-cuts-ai-coding
 has_cover: true
 cover_ref: 15336539233667403084
 translation: /news/githubs-hydrafusion-cuts-cost-67-matches-opus-5-in-one-test-of-three/
+robots: max-image-preview:large
+topics:
+- code
+- evaluation
+- efficiency
 related:
 - /news/nvidia-pokupaet-hugging-face-posle-sdelki-stripe-po-openrouter-chto-delat-razrab/
 - /news/venturebeat-naznachil-roba-strecheia-pervym-vedushchim-analitikom-i-narastit-iss/

@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/technology/2026/sep/22/british-columbia-sues-openai-sam-altman-tumbler-ridge-school-shooting
 author: neuronium
 translation: /news/britanskaia-kolumbiia-podala-v-sud-na-openai-i-sema-altmana-iz-za-strelby-v-shko/
+robots: max-image-preview:large
 ---
 
 ## The claim against OpenAI

@@ -10,6 +10,9 @@ source: https://www.wired.com/story/whispering-complaints-into-your-phone-may-be
 has_cover: true
 cover_ref: 8949818102330872779
 translation: /news/voicebox-turns-spoken-complaints-into-a-public-review-catalog/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/dizaineram-ne-stoit-boiatsia-chto-ii-ikh-zamenit-schitaiut-lidery-otrasli/
 - /news/avtory-otbivaiutsia-izdateli-i-agenty-pretenduiut-na-doliu-vyplat-anthropic/

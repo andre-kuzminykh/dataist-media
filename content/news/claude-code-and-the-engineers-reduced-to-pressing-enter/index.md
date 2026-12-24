@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/software-engineer-ai-chaos-press-enter-all-day
 author: neuronium
 translation: /news/inzhener-ii-seet-khaos-kodery-ves-den-zhmut-enter-ne-dumaia-i-ne-ponimaia-kod/
+robots: max-image-preview:large
 ---
 
 ## What the engineer says

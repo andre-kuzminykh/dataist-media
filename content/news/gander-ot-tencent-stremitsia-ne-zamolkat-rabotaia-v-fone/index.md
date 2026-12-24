@@ -10,6 +10,7 @@ source: https://the-decoder.com/tencents-gander-aims-to-keep-talking-while-it-wo
 has_cover: true
 cover_ref: 6402685537025762962
 translation: /news/tencents-gander-targets-the-gap-between-talking-and-doing/
+robots: max-image-preview:large
 related:
 - /news/britanskii-startap-privlek-20-mln-chtoby-vossozdavat-kontserty-s-giperrealistich/
 - /news/federalnyi-reestr-ssha-ulichili-v-ispolzovanii-kitaiskoi-ii-modeli-dlia-poiska-d/

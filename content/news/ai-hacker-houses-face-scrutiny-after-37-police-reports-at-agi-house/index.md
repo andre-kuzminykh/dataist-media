@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/ai-community-linked-to-sexual-assault
 author: neuronium
 translation: /news/soobshchestvo-ii-sviazyvaiut-s-trevozhnoi-kulturoi-seksualnogo-nasiliia/
+robots: max-image-preview:large
 ---
 
 ## What happened at AGI House

@@ -44,7 +44,7 @@ The built-in financial dataset has been expanded with two sources. ChatGPT for F
 - **Grata Intelligence** provides private company profiles, ownership information and revenue estimates. The data helps corporate development teams find and compare potential acquisition targets.
 ```
 
-The ChatGPT directory has more than 10,000 plugins. Alongside its built-in financial data, OpenAI works with S&P; Global, MSCI, Moody’s and other companies so users can sign in through their ChatGPT account and access data available under their organisations’ subscriptions.
+The ChatGPT directory has more than 10,000 plugins. Alongside its built-in financial data, OpenAI works with S&P Global, MSCI, Moody’s and other companies so users can sign in through their ChatGPT account and access data available under their organisations’ subscriptions.
 
 An expanded integration with Datasite lets authorised deal participants open and analyse due diligence documents directly in ChatGPT through an MCP connection to Datasite. It preserves existing access permissions and keeps document contents within Datasite.
 

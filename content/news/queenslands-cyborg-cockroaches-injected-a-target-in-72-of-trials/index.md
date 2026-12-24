@@ -7,13 +7,9 @@ published_at: '2026-09-05T13:11:49.089208+00:00'
 cover: /news/tarakany-kiborgi-mogut-vonzit-v-vas-iglu/cover.jpg
 author: neuronium_gh
 translation: /news/tarakany-kiborgi-mogut-vonzit-v-vas-iglu/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 A lab at the University of Queensland has strapped a spring-loaded syringe to the back of a live cockroach, steered it across a floor by radio, and fired the needle into a silicone target. Over 25 runs the insect finished the course every time and delivered the injection in 72 percent of them. The animals are giant burrowing cockroaches, Macropanesthia rhinoceros, an Australian species that at about 40 grams is the heaviest cockroach there is. The researchers call the result a paraborg, and the job they have in mind is disaster medicine: reaching a person pinned under rubble hours before a rescue crew can, and giving them a drug in the meantime. The work was published last month in Advanced Science.

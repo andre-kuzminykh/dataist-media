@@ -7,15 +7,10 @@ published_at: '2026-09-05T00:41:01.734961+00:00'
 cover: /news/vashi-faily-ostaiutsia-na-meste-gibridnyi-ii-perplexity-ne-otpravliaet-konfident/cover.jpg
 author: neuronium_gh
 translation: /news/vashi-faily-ostaiutsia-na-meste-gibridnyi-ii-perplexity-ne-otpravliaet-konfident/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
 ---
 
 Perplexity has reversed the direction of its agent platform. Computer, the company's agentic product, now starts a task in the cloud and hands the parts that touch private files to a model running on the user's own Mac, without losing the context built up so far. An on-device classifier inspects everything headed for the cloud, looking for names, addresses, account numbers and secrets, and stops to ask before any of it leaves. Jon Staff, who leads Perplexity's macOS and iOS engineering teams, casts the approach as combining the accuracy of frontier models with the safety of local processing. The company says this is the first time an AI agent has started work in the cloud and then passed the confidential portion of the same task to a model on the user's computer without losing context.

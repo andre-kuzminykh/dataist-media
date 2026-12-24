@@ -9,6 +9,7 @@ score: 0.85
 source: https://techcrunch.com/2026/09/22/meta-admits-muses-likeness-to-openclaw-isnt-a-coincidence/
 author: neuronium
 translation: /news/meta-priznala-skhodstvo-muse-s-openclaw-ne-sluchaino/
+robots: max-image-preview:large
 ---
 
 ## What Meta borrowed

@@ -7,11 +7,8 @@ published_at: '2026-08-30T20:17:50.922469+00:00'
 cover: /news/sony-i-warner-sudiatsia-s-anthropic-iz-za-odnoi-iz-krupneishikh-i-samykh-vopiius/cover.jpg
 author: neuronium_gh
 translation: /news/sony-i-warner-sudiatsia-s-anthropic-iz-za-odnoi-iz-krupneishikh-i-samykh-vopiius/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Sony and Warner have sued Anthropic over song lyrics, sheet music and derivative works, in a 48-page complaint that reaches past the company to name Amodei personally: it alleges he directed, approved and oversaw the infringement carried out by Mann and other Anthropic employees. The publishers call it "one of the largest and most blatant ongoing thefts of intellectual property in history." The suit arrives roughly a year after Anthropic paid $1.5 billion to settle a near-identical claim from book authors, and it aims at the same weak point that settlement exposed: not what Anthropic trained on, but how it obtained the files.

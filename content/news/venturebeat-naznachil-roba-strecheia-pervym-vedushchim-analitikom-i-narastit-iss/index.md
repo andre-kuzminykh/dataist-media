@@ -10,6 +10,11 @@ source: https://venturebeat.com/ai/venturebeat-names-rob-strechay-as-its-first-l
 has_cover: true
 cover_ref: 7839664231637851157
 translation: /news/venturebeat-hires-thecubes-rob-strechay-as-its-first-lead-analyst/
+robots: max-image-preview:large
+topics:
+- safety
+- business
+- data
 related:
 - /news/openai-otritsaet-sokrytie-roi-agentov-po-soobshcheniiam-atakoval-vtoroi-sait-pos/
 - /news/kroshechnyi-startap-pomogaet-google-brosit-vyzov-nvidia-teper-on-stoit-18-mlrd/

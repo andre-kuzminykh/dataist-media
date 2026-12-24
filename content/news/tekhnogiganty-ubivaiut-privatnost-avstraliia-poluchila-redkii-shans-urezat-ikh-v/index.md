@@ -10,6 +10,8 @@ source: https://www.theguardian.com/commentisfree/2026/sep/02/tech-giants-austra
 has_cover: true
 cover_ref: 9270156491610402607
 translation: /news/australias-privacy-draft-shifts-the-burden-from-users-to-companies/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/istochniki-afterquery-stala-bystreishim-edinorogom-y-combinator-otsenka-32-mlrd/
 - /news/google-obnovila-android-menshe-ukachivaniia-bolshe-dostupnosti-i-ne-tolko/

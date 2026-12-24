@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/gpt-6-astra-and-claude-fable-turn-robot-arms-into-slapstick-killer-robots-in-new-safety-benchmark/
 has_cover: true
 cover_ref: 14833617509991666750
+robots: max-image-preview:large
 related:
 - /news/faa-s-ponedelnika-potratit-pochti-1-mlrd-chtoby-sdelat-ii-mozgom-dispetcherskikh/
 - /news/vals-pri-podderzhke-andreessen-horowitz-metit-v-zolotoi-standart-testirovaniia-i/

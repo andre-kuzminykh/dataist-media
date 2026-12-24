@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/world/2026/sep/20/why-china-is-pushing-back-on-us-warnings-over-rapid-ai-development
 has_cover: true
 cover_ref: 7798291965480090425
+robots: max-image-preview:large
 related:
 - /news/vse-bolshe-avstraliitsev-dozhivut-do-90-s-lishnim-let-prodolzhitelnost-zhizni-vy/
 - /news/korporativnyi-kod-i-protsessy-na-estestvennom-iazyke-g5-labs-schitaet-g5-vse-sde/

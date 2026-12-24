@@ -7,17 +7,11 @@ published_at: '2026-09-15T13:11:58.355877+00:00'
 cover: /news/rannii-sotrudnik-anthropic-i-eks-glava-operatsii-metr-nashli-kak-obuzdat-ii-agen/cover.jpg
 author: neuronium_gh
 translation: /news/rannii-sotrudnik-anthropic-i-eks-glava-operatsii-metr-nashli-kak-obuzdat-ii-agen/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 ---
 
 AIUC announced a $40 million Series A on Tuesday, led by Ribbit Capital with First Harmonic participating, to audit and certify AI agents against a standard the company wrote itself. The founders are Kvist, one of Anthropic's first employees, and Dattani, who was chief operating officer of METR from 2024 to 2025. Their argument is not that models are too weak to deploy. It is that banks, hospitals, government agencies and militaries promise their own customers what a system will and will not do, and right now nobody can guarantee it.

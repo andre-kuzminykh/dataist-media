@@ -7,15 +7,10 @@ published_at: '2026-08-31T02:38:02.704431+00:00'
 cover: /news/dell-stanovitsia-lokalnym-kanalom-openai-dlia-peredovykh-modelei/cover.jpg
 author: neuronium_gh
 translation: /news/dell-stanovitsia-lokalnym-kanalom-openai-dlia-peredovykh-modelei/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
 ---
 
 OpenAI is putting Codex on servers it does not run. Under a partnership announced with Dell, the coding agent — used by more than 4 million developers every week for code review, test coverage, incident response and analysis of large repositories — will run inside customer-owned infrastructure, wired into Dell's data platform for AI. For a company whose commercial architecture has been built around cloud inference and a close relationship with Azure, that is a structural change, not a feature. It gives OpenAI a consistent way to deliver products into infrastructure the buyer controls, and it gives Dell something more valuable: a claim to be the neutral channel through which frontier models reach the enterprise data center.

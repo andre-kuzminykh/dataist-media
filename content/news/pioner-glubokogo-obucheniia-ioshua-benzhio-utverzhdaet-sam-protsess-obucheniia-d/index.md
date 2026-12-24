@@ -10,6 +10,11 @@ source: https://the-decoder.com/deep-learning-pioneer-bengio-argues-the-training
 has_cover: true
 cover_ref: 3687167529701290803
 translation: /news/bengio-argues-the-danger-is-created-in-training-not-deployment/
+robots: max-image-preview:large
+topics:
+- agents
+- vision
+- safety
 related:
 - /news/verkhovnyi-narodnyi-sud-kitaia-uzhestochil-pravila-borby-s-ii-dipfeikami/
 - /news/advokata-iz-niu-meksiko-oshtrafovali-za-ii-zapisku-s-vydumannymi-pokazaniiami-po/

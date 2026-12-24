@@ -10,6 +10,7 @@ source: https://www.wired.com/story/napster-is-back-and-it-wants-to-digitally-cl
 has_cover: true
 cover_ref: 3995768022122588978
 translation: /news/napster-and-gems-education-to-build-digital-twins-of-teachers-in-dubai/
+robots: max-image-preview:large
 related:
 - /news/prizrak-biologicheskogo-oruzhiia-s-pomoshchiu-ii-trevozhnyi-zvonok-dlia-biotekhn/
 - /news/eksperty-ssha-i-kitaia-prizyvaiut-vmeste-zapretit-ii-upravliat-iadernym-oruzhiem/

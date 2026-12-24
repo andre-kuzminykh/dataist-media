@@ -10,6 +10,7 @@ source: https://the-decoder.com/openrouters-staggering-token-chart-is-the-ai-bub
 has_cover: true
 cover_ref: 3833742612516538929
 translation: /news/openrouters-token-chart-measures-verbosity-as-much-as-demand/
+robots: max-image-preview:large
 related:
 - /news/razrabotchik-openai-codex-roi-ii-agentov-ogromnaia-trata-tokenov-bez-prirosta-ka/
 - /news/gpt-6-astra-ot-openai-rasshifrovala-natsistskoe-radiosoobshchenie-za-10-chasov-s/

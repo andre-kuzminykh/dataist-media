@@ -9,6 +9,7 @@ score: 0.86
 source: https://www.forbes.com/sites/victordey/2026/09/17/alation-ceo-warns-that-smarter-ai-agents-can-still-get-your-business-wrong/?ss=ai
 has_cover: true
 cover_ref: 4265818915050070947
+robots: max-image-preview:large
 related:
 - /news/dario-amodei-soslalsia-na-rekursivnoe-samouluchshenie-v-sentiabrskom-esse/
 - /news/predprinimateli-zanovo-otsenivaiut-chelovecheskii-kapital-v-epokhu-ii/

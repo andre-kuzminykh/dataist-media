@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/australia-news/2026/sep/19/tasmania-justice-department-review-ai-artificial-intelligence-fake-citation-murderer-parole-decision-ntwnfb
 has_cover: true
 cover_ref: 14106357987271363021
+robots: max-image-preview:large
 related:
 - /news/anthropic-upravliaet-laboratoriei-gde-provodiat-biologicheskie-eksperimenty/
 - /news/novyi-cc-ot-google-ii-agent-kotoryi-pomogaet-semiam-vesti-khoziaistvo/

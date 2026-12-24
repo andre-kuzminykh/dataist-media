@@ -9,6 +9,10 @@ source: https://the-decoder.com/openai-shares-prompting-tips-for-gpt-6-astra-inc
 has_cover: true
 cover_ref: 5821099272748189904
 translation: /news/openais-gpt-6-astra-guide-is-a-list-of-defaults-to-override/
+robots: max-image-preview:large
+topics:
+- code
+- prompting
 related:
 - /news/liudi-rasskazyvaiut-ii-samye-temnye-mysli-ne-ponimaia-chto-ikh-legko-obnarodovat/
 - /news/tarakany-kiborgi-mogut-vonzit-v-vas-iglu/

@@ -7,6 +7,7 @@ published_at: '2026-09-17T05:08:18.824678+00:00'
 cover: /news/neuzheli-ii-deistvitelno-mozhet-unichtozhit-chelovechestvo-shest-ekspertov-razbi/cover.jpg
 author: neuronium_gh_meta
 translation: /news/neuzheli-ii-deistvitelno-mozhet-unichtozhit-chelovechestvo-shest-ekspertov-razbi/
+robots: max-image-preview:large
 ---
 
 On September 12, 2026, Anthropic CEO Dario Amodei said that within six to twelve months a swarm of AI agents could be capable of seizing the entire internet through a resilient botnet and causing hundreds of billions of dollars in damage. On Monday, Anthropic co-founder Jack Clark said AI would begin taking dangerous actions in roughly twenty years. Same company, same week, two forecasts about the same class of danger that differ by a factor of twenty. That gap, more than any single claim inside it, is what the week of AI risk statements actually established.

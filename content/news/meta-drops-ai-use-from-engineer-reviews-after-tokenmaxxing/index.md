@@ -7,13 +7,9 @@ published_at: '2026-09-08T15:07:39.279097+00:00'
 cover: /news/meta-ubrala-ispolzovanie-ii-iz-attestatsii-inzhenerov-posle-provala-tokenmaxxing/cover.jpg
 author: neuronium_gh
 translation: /news/meta-ubrala-ispolzovanie-ii-iz-attestatsii-inzhenerov-posle-provala-tokenmaxxing/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Meta has taken AI use out of the criteria it uses to rate engineers, after the metric did what metrics do. With adoption written into performance reviews, engineers began spending large volumes of tokens for no reason other than to rank high on internal leaderboards — tokenmaxxing. It was not cheap: Meta's spending on internal AI use in 2026 is approaching billions of dollars. From 2027 the company plans to issue AI budgets and put the spending on a single dashboard.

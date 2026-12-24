@@ -10,6 +10,7 @@ source: https://the-decoder.com/sakana-ai-hires-jurgen-schmidhuber-inventor-of-d
 has_cover: true
 cover_ref: 2644658301527169040
 translation: /news/sakana-ai-brings-jurgen-schmidhuber-into-its-self-improvement-push/
+robots: max-image-preview:large
 related:
 - /news/meksikanskaia-komanda-epics-in-ieee-sozdala-perenosnuiu-obrazovatelnuiu-platform/
 - /news/google-photos-zapustil-virtualnyi-shkaf-po-motivam-bestolkovykh-na-android-i-ios/

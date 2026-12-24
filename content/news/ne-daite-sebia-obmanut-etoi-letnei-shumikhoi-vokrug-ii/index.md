@@ -10,6 +10,7 @@ source: https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summe
 has_cover: true
 cover_ref: 6510616728281409005
 translation: /news/the-ai-summer-of-breakthroughs-looks-thinner-under-scrutiny/
+robots: max-image-preview:large
 related:
 - /news/nedorogaia-flagmanskaia-ii-model-xiaomi-vozglavila-reiting-otkrytykh-modelei-ant/
 - /news/ii-porozhdaet-novuiu-volnu-populizma-v-ssha-eto-mozhet-stat-perelomnym-momentom/

@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/25/some-supabase-customers-are-publicly-exposing-reams-of-peoples-data-to-the-web/
 author: neuronium
 translation: /news/nekotorye-klienty-supabase-otkryli-v-internete-dannye-tysiach-liudei/
+robots: max-image-preview:large
 ---
 
 ## The data behind the count

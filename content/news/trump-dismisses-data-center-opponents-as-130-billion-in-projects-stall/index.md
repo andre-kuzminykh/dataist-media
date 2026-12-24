@@ -7,13 +7,9 @@ published_at: '2026-08-31T17:39:40.988061+00:00'
 cover: /news/tramp-protivniki-data-tsentrov-khotiat-ostatsia-otstalymi-i-bednymi/cover.jpg
 author: neuronium_gh
 translation: /news/tramp-protivniki-data-tsentrov-khotiat-ostatsia-otstalymi-i-bednymi/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 President Trump wrote on Truth Social on Monday that a community can reject a data center only if it wants to stay "backward and poor", and that successful, wealthy regions will get lower taxes and plenty of jobs out of the projects. There are more than enough places willing to take them, he added, and if the cancellations continue Americans will have nobody to blame but themselves. The post arrives against a count from the research group Data Center Watch: in the first three months of 2026, local campaigns blocked or delayed at least 75 data centers with a combined value of roughly $130 billion.

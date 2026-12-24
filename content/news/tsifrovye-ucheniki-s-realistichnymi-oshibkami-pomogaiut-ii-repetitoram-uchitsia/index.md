@@ -10,6 +10,7 @@ source: https://the-decoder.com/simulated-students-that-make-realistic-mistakes-
 has_cover: true
 cover_ref: 14603683419006940058
 translation: /news/studentsim-uses-realistic-student-mistakes-to-train-ai-tutors/
+robots: max-image-preview:large
 related:
 - /news/belyi-dom-prikryvaet-ii-bum-semia-trampa-i-soiuzniki-bogateiut-pochti-bez-ograni/
 - /news/runway-khochet-prevratit-generatsiiu-video-s-ii-v-upravliaemuiu-transliatsiiu-v/

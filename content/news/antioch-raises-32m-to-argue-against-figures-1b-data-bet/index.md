@@ -7,17 +7,11 @@ published_at: '2026-09-08T19:51:02.092964+00:00'
 cover: /news/stavka-32-mln-robotam-ne-nuzhny-dannye-iz-realnogo-mira-na-milliard-dollarov/cover.jpg
 author: neuronium_gh
 translation: /news/stavka-32-mln-robotam-ne-nuzhny-dannye-iz-realnogo-mira-na-milliard-dollarov/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- efficiency
+- robotics
 ---
 
 Antioch, a New York startup that builds synthetic training data for robots, has raised $32 million in a Series A led by Greylock, on the argument that the robotics industry does not need to spend what Figure AI just committed to spending. Figure unveiled Index last week — a distributed collection system that has already gathered more than 16 million videos from 108 countries, paid $15 million to the people who shot them, and carries a pledge of over $1 billion on data and compute across the next 12 months. Antioch's counter-position is that simulated data is sufficient to train the next generation of humanoid robots.

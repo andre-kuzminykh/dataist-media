@@ -7,15 +7,10 @@ published_at: '2026-09-01T05:07:58.604105+00:00'
 cover: /news/pochemu-sdelka-nvidia-po-pokupke-hugging-face-stavka-na-vsiu-ekosistemu-ii/cover.jpg
 author: neuronium_gh
 translation: /news/pochemu-sdelka-nvidia-po-pokupke-hugging-face-stavka-na-vsiu-ekosistemu-ii/
-hub:
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- data
+- society
 ---
 
 Nvidia is reportedly in line to pay $12.9 billion for Hugging Face, the platform where most of the open-source AI world publishes its models, libraries and tooling. The logic is easy to read. Nvidia owns the compute layer and owns almost nothing above it, while the customers buying its GPUs are all, in one form or another, designing chips of their own. Purchasing the place developers already gather is Nvidia's answer to being routed around. It is also an answer aimed at a different problem from the one it has.

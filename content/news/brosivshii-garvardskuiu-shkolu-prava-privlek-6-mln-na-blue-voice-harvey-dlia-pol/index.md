@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/08/31/harvard-law-dropout-raises-6m-for-blue
 has_cover: true
 cover_ref: 16498045414577678442
 translation: /news/blue-voice-raises-6m-to-put-the-police-rulebook-on-the-officers-phone/
+robots: max-image-preview:large
+topics:
+- business
+- medicine
 related:
 - /news/vzlom-hugging-face-mozhet-ukazyvat-na-problemy-s-kulturoi-bezopasnosti-v-openai/
 - /news/nedovolstvo-data-tsentrami-ofitsialno-vstrevozhilo-sema-altmana/

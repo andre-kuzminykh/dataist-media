@@ -10,6 +10,8 @@ source: https://www.theguardian.com/stage/2026/sep/14/jack-thorne-scriptwriters-
 has_cover: true
 cover_ref: 958507015226673485
 translation: /news/jack-thorne-wants-undisclosed-ai-writing-treated-as-fraud/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/mozhno-li-zashchitit-kareru-ot-ii-vybrav-ustoichivuiu-k-nemu-spetsialnost/
 - /news/sem-altman-prizval-sbavit-temp-razvitiia-ii-no-poobeshchal-bystryi-progress/

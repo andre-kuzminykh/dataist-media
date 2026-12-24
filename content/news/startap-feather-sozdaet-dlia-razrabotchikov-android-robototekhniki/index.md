@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/24/meet-feather-the-startup-building-the-
 has_cover: true
 cover_ref: 10823112867028085707
 translation: /news/feather-pitches-a-30000-humanoid-platform-to-developers/
+robots: max-image-preview:large
 related:
 - /news/oracle-napravila-uvedomlenie-o-fors-mazhore-po-data-tsentru-stargate-v-niu-meksi/
 - /news/sakana-ai-naniala-iurgena-shmidkhubera-izobretatelia-glubokogo-obucheniia-i-vash/

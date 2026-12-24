@@ -7,6 +7,7 @@ published_at: '2026-09-17T03:09:07.419172+00:00'
 cover: /news/snap-vnov-pytaetsia-opravdat-svoi-umnye-ochki-za-2200/cover.jpg
 author: neuronium_gh_meta
 translation: /news/snap-vnov-pytaetsia-opravdat-svoi-umnye-ochki-za-2200/
+robots: max-image-preview:large
 ---
 
 Snap spent this week trying to make a $2,200 pair of glasses make sense. At an event in Los Angeles, CEO Evan Spiegel and other executives announced HBO Max and Spotify on Specs, a proactive AI system called Specs Intelligence, an enterprise program with Amazon, Salesforce and Nvidia as partners, a basketball training app built with the NBA and WNBA, and a cellular charging case sold through a Verizon deal. What the company did not announce was a lower price.

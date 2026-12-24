@@ -7,17 +7,11 @@ published_at: '2026-09-08T20:07:48.141083+00:00'
 cover: /news/emili-oberg-ii-fotosemka-provalilas-emu-nikogda-ne-obresti-chelovecheskii-vkus/cover.jpg
 author: neuronium_gh
 translation: /news/emili-oberg-ii-fotosemka-provalilas-emu-nikogda-ne-obresti-chelovecheskii-vkus/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- efficiency
+- business
 ---
 
 Emily Oberg put her brand's e-commerce photography through an AI image generator, looked at what came back, and threw it out. Writing on her Substack, Emily Loves, the founder of the clothing and lifestyle label Sporty & Rich said she is returning to shooting with a full team — models, photographers, editors — after the generated images came back with what she called "a certain lifelessness." The economics behind the experiment were not subtle: commercial imagery is one of the brand's largest expense lines, and a single shoot, run twice a year, costs more than $200,000.

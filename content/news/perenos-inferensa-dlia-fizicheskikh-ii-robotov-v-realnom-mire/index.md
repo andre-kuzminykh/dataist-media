@@ -10,6 +10,7 @@ source: https://www.microsoft.com/en-us/research/blog/offloaded-inference-for-re
 has_cover: true
 cover_ref: 6968075305463171495
 translation: /news/microsoft-moves-robot-inference-beyond-the-onboard-gpu/
+robots: max-image-preview:large
 related:
 - /news/youtube-music-stanet-bolee-razgovornym-blagodaria-novym-funktsiiam-ii/
 - /news/inzhener-anthropic-obiasnil-pochemu-claude-stal-khuzhe-pisat-khotia-poumnel/

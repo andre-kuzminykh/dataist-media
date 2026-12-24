@@ -10,6 +10,7 @@ source: https://www.technologyreview.com/2026/09/23/1144953/smart-glasses-havoc-
 has_cover: true
 cover_ref: 526668931501017954
 translation: /news/meta-s-smart-glasses-turn-covert-recording-into-a-public-threat/
+robots: max-image-preview:large
 related:
 - /news/openai-naniala-soosnovatelia-patreon-sema-iama-vo-glave-novogo-podrazdeleniia-cr/
 - /news/my-uzhe-srazhaemsia-v-bitve-vcherashnego-dnia-premer-gretsii-otkrovenno-ob-ii/

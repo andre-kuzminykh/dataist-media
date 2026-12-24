@@ -7,13 +7,9 @@ published_at: '2026-09-02T12:08:27.435908+00:00'
 cover: /news/frilansery-tonut-v-chistke-bezdushnogo-ii-musora-zhal-chto-prikhoditsia-etim-zan/cover.jpg
 author: neuronium_gh
 translation: /news/frilansery-tonut-v-chistke-bezdushnogo-ii-musora-zhal-chto-prikhoditsia-etim-zan/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 A freelance market has formed around cleaning up what AI produces, and it is now large enough to count. On Freelancer.com, which has more than 88 million registered users, listings containing the phrases "fix AI," "AI hallucination" and "AI error" rose 87% over ten months, reaching 10,760 worldwide. On Upwork, orders to repair AI content grew 70% in a year. On Fiverr, searches for "AI fixing" services are up more than twentyfold over three years. Graphic design is the biggest category, followed by video editing, proofreading and copywriting. The work exists because companies generate a first draft with ChatGPT or Claude and then discover they cannot ship it.

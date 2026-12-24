@@ -22,7 +22,7 @@ Huang’s return was overshadowed by his questioning in Congress, where lawmaker
 
 The biggest blow to the company came in the stock market. Since early October, when Nvidia shares closed at a record high of $239.24, their price has fallen 43%. The company’s market value has dropped by nearly $3 trillion.
 
-The decline continued on Tuesday: shares lost more than 4% after S&P; Global Ratings downgraded Nvidia’s credit rating by one notch, from AA to AA-. The agency said the company’s business and financial performance remained strong, but possible export-control violations and ongoing investigations created credit risks.
+The decline continued on Tuesday: shares lost more than 4% after S&P Global Ratings downgraded Nvidia’s credit rating by one notch, from AA to AA-. The agency said the company’s business and financial performance remained strong, but possible export-control violations and ongoing investigations created credit risks.
 
 ```compare
 Early October | $239.24 per share
@@ -33,4 +33,4 @@ After the decline | down 43%
 
 In the letter, Huang said the company was strengthening safeguards for its technology. Nvidia was adding further oversight from the board and making leadership changes in compliance, security and intelligence, he said. He acknowledged that the company had more to do and wrote that he was proud to work on it alongside employees.
 
-Dataist’s take: Huang’s apology came as pressure on Nvidia mounted from several directions at once: personal scandals involving its leader, investigations and a falling share price. The company says it is tightening oversight, but S&P; Global Ratings still sees risks tied to export restrictions and investigations.
+Dataist’s take: Huang’s apology came as pressure on Nvidia mounted from several directions at once: personal scandals involving its leader, investigations and a falling share price. The company says it is tightening oversight, but S&P Global Ratings still sees risks tied to export restrictions and investigations.

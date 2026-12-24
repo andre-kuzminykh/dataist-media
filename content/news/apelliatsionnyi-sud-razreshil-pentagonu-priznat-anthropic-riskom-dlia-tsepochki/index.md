@@ -10,6 +10,7 @@ source: https://www.wired.com/story/appeals-court-lets-the-pentagon-designate-an
 has_cover: true
 cover_ref: 1736157532015914361
 translation: /news/appeals-court-lets-pentagon-keep-blocking-anthropic/
+robots: max-image-preview:large
 related:
 - /news/microsoft-snova-perekraivaet-copilot-dobavliaet-agenta-autopilot-i-oplatu-po-isp/
 - /news/gendirektor-nvidia-ii-kompanii-zasudiat-esli-peredovye-modeli-prodolzhat-tvorit/

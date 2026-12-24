@@ -7,17 +7,11 @@ published_at: '2026-09-15T12:09:23.771946+00:00'
 cover: /news/novaia-model-rassuzhdeniia-salesforce-i-nvidia-vse-chego-ii-laboratoriiam-stoit/cover.jpg
 author: neuronium_gh
 translation: /news/novaia-model-rassuzhdeniia-salesforce-i-nvidia-vse-chego-ii-laboratoriiam-stoit/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
+- business
 ---
 
 Salesforce and Nvidia have built Koa, a reasoning model trained for sales and customer support, and it will sit inside Agentforce next to the models Salesforce already pays for. Until now, when an Agentforce agent hit a long or multi-step reasoning task, Salesforce's AI gateway routed the prompt out to a frontier model — Claude or ChatGPT. Koa is the in-house answer to that, and the pitch is not that it is smarter. It is that it should finish the same task on fewer tokens.

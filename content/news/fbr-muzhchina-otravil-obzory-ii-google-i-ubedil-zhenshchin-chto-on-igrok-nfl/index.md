@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/man-ai-trick-women-nfl-fbi
 has_cover: true
 cover_ref: 16647299867693895129
 translation: /news/fbi-says-a-scammer-used-google-ai-overviews-to-back-a-fake-nfl-career/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/air-privlekla-50-mln-chtoby-kompanii-proveriali-navyki-i-dopolneniia-ii-agentov/
 - /news/novyi-glava-google-deepmind-vazhnee-vsego-liderstvo-v-peredovom-ii/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/california-governor-newsom-signs-executive-order-demanding-kill-switch-for-ai-models/
 has_cover: true
 cover_ref: 14671475859870665594
+robots: max-image-preview:large
 related:
 - /news/zhena-marka-tsukerberga-ustanovila-zhestkie-ogranicheniia-na-ispolzovanie-ii-ikh/
 - /news/mozhet-li-ii-predstavliat-sereznuiu-ugrozu-dlia-nashego-sushchestvovaniia/

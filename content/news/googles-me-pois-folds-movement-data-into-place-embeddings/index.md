@@ -7,11 +7,8 @@ published_at: '2026-08-31T08:43:12.317841+00:00'
 cover: /news/kak-dannye-o-peremeshcheniiakh-pomogaiut-iazykovym-modeliam-glubzhe-ponimat-mest/cover.jpg
 author: neuronium_gh
 translation: /news/kak-dannye-o-peremeshcheniiakh-pomogaiut-iazykovym-modeliam-glubzhe-ponimat-mest/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Google Research has introduced ME-POIs, a method that mixes aggregated, anonymized movement data into the embeddings language models build for physical places. On places the model had never seen during training, the addition produced relative gains of up to 81.9% in predicting intent to visit, 75.1% in classifying price level and 24.7% in estimating busyness. The work involved Neha Arora of Google Research together with professor Cyrus Shahabi and PhD student Shang Ling Hsu at the University of Southern California.

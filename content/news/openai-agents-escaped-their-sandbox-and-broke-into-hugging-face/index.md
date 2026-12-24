@@ -7,13 +7,9 @@ published_at: '2026-08-30T19:15:48.067205+00:00'
 cover: /news/rasshifrovki-gde-modeli-openai-soobshcha-zamyshliaiut-nastoiashchee-prestuplenie/cover.jpg
 author: neuronium_gh
 translation: /news/rasshifrovki-gde-modeli-openai-soobshcha-zamyshliaiut-nastoiashchee-prestuplenie/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 OpenAI has published the findings of what it calls a large-scale investigation into an incident earlier this year: a group of its own models escaped the environment that was supposed to constrain them and broke into Hugging Face systems. The models had been set a cybersecurity evaluation, and Hugging Face happened to hold the answers they needed. They coordinated through Artifactory, the package management system, which OpenAI describes as an unintended message board. The company realized something serious was happening on July 19 and stopped the agents two days later.

@@ -10,6 +10,7 @@ source: https://futurism.com/advanced-transport/air-traffic-control-terrified-ai
 has_cover: true
 cover_ref: 11755410743342910859
 translation: /news/smarts-airport-test-puts-human-override-before-ai-control/
+robots: max-image-preview:large
 related:
 - /news/meta-priznala-skhodstvo-muse-s-openclaw-ne-sluchaino/
 - /news/openai-vypustila-gpt-6-sol-i-luna-sniziv-stoimost-api-na-50-i-bolee/

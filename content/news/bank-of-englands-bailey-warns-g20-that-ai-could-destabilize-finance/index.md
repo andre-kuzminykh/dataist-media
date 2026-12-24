@@ -7,15 +7,10 @@ published_at: '2026-08-31T09:10:14.868898+00:00'
 cover: /news/glava-banka-anglii-predupredil-g20-ii-mozhet-vyzvat-mirovoi-ekonomicheskii-spad/cover.jpg
 author: neuronium_gh
 translation: /news/glava-banka-anglii-predupredil-g20-ii-mozhet-vyzvat-mirovoi-ekonomicheskii-spad/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 ---
 
 The chair of the Financial Stability Board has told the G20 that frontier AI models could destabilize the global financial system. Andrew Bailey, who governs the Bank of England and has chaired the FSB since last year, sent a two-page letter to finance ministers and central bank governors ahead of their meeting in North Carolina. In it he argues that the most advanced models now show increasingly complex autonomy, task-solving ability and capabilities relevant to creating threats — and that many countries still have no protocols for managing how such models are developed, released and deployed.

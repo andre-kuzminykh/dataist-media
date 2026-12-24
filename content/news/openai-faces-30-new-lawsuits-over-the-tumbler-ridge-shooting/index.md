@@ -7,11 +7,8 @@ published_at: '2026-09-02T12:10:58.528155+00:00'
 cover: /news/openai-groziat-eshche-30-iskami-iz-za-strelby-v-tumbler-ridzh/cover.jpg
 author: neuronium_gh
 translation: /news/openai-groziat-eshche-30-iskami-iz-za-strelby-v-tumbler-ridzh/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 About 30 new lawsuits against OpenAI have been filed in a California court over the school shooting in Tumbler Ridge, British Columbia, where a teenager, Jesse Van Rootselaar, killed her mother and stepbrother at home, then drove to Tumbler Ridge Secondary School, killed six more people, wounded dozens of others and took her own life. The complaints are not about a chatbot saying the wrong thing. They allege that OpenAI employees saw her ChatGPT conversations, understood what they were looking at, and that the company chose not to tell Canadian police. Sam Altman is named as a defendant, as he was in seven earlier complaints.

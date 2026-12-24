@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/lanceeliot/2026/09/11/state-by-state-laws-g
 has_cover: true
 cover_ref: 455649346830693078
 translation: /news/illinois-nevada-and-utah-are-splitting-ai-models-by-state-line/
+robots: max-image-preview:large
+topics:
+- code
+- medicine
 related:
 - /news/chto-proiskhodit-kogda-vashi-ii-sotrudniki-vykhodiat-iz-pod-kontrolia/
 - /news/openai-natselivaet-chatgpt-for-financial-services-na-zadachi-mladshikh-bankovski/

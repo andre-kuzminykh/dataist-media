@@ -7,11 +7,8 @@ published_at: '2026-09-16T20:07:54.136746+00:00'
 cover: /news/ochki-tsukerberga-dlia-izvrashchentsev-zakleimili-meta-po-soobshcheniiam-gotovit/cover.jpg
 author: neuronium_gh
 translation: /news/ochki-tsukerberga-dlia-izvrashchentsev-zakleimili-meta-po-soobshcheniiam-gotovit/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Meta is preparing a version of its smart glasses with no camera, according to The Information, for release later this year. The project is called Luna and it may surface at Meta Connect next week. It arrives after a backlash severe enough that wearing the camera model in public has become something many owners now worry about — a problem for a company whose accessory was, until recently, disappearing from shelves. Mark Zuckerberg's answer to the complaint about the lens is to remove the lens.

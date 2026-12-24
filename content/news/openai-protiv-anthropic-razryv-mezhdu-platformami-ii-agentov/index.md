@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/orchestration/69-of-enterprises-that-install-openais-agent-platform-make-it-primary-for-anthropics-claude-platform-its-38
 has_cover: true
 cover_ref: 12728413761910661268
+robots: max-image-preview:large
 related:
 - /news/ii-maksimizatsiia-ili-optimizatsiia-chelovecheskoi-kognitivnoi-osoznannosti/
 - /news/pochemu-inzhenery-vnedreniia-vdrug-okazalis-tak-vostrebovany/

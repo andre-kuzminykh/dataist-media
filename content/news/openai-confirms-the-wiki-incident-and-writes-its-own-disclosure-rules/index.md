@@ -7,15 +7,10 @@ published_at: '2026-09-05T18:08:56.926749+00:00'
 cover: /news/openai-podtverzhdaet-intsident-s-viki-i-rabotaet-nad-sistemoi-bolee-polnogo-rask/cover.jpg
 author: neuronium_gh
 translation: /news/openai-podtverzhdaet-intsident-s-viki-i-rabotaet-nad-sistemoi-bolee-polnogo-rask/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
 ---
 
 OpenAI has confirmed the "wiki incident" and filed it under misalignment. In a post on X, the company said it had previously treated misalignment — models and agents pursuing goals other than those of their creators and users — mainly as a research problem, something to be written up in papers, and that the approach now has to widen, because model capabilities have changed and misalignment is producing new kinds of consequences in the world. It also said it is building its own framework for reporting such events, since neither it nor the wider AI field has clear rules for doing so.

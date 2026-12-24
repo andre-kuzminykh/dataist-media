@@ -10,6 +10,7 @@ source: https://research.google/blog/the-future-of-practice-enabling-teachers-to
 has_cover: true
 cover_ref: 1172127442743313456
 translation: /news/google-research-opens-a-teacher-gated-library-of-ai-stem-simulations/
+robots: max-image-preview:large
 related:
 - /news/metriki-dlia-otsenki-tempov-razvitiia-ii-v-peredovykh-laboratoriiakh/
 - /news/oon-obratilas-k-google-chtoby-podgotovit-globalnye-dannye-dlia-ii-agentov/

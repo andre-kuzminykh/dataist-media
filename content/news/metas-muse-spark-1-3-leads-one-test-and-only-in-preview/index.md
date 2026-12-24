@@ -7,15 +7,10 @@ published_at: '2026-09-03T12:37:56.629874+00:00'
 cover: /news/meta-s-muse-spark-1-3-podbiraetsia-k-vershine-i-obkhodit-konkurentov-po-tsene/cover.jpg
 author: neuronium_gh
 translation: /news/meta-s-muse-spark-1-3-podbiraetsia-k-vershine-i-obkhodit-konkurentov-po-tsene/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- efficiency
 ---
 
 Meta has shipped Muse Spark 1.3 through Muse Code and its model API, and the number at the top of the scorecard belongs to a tier customers cannot buy. The max variant scores 62 on Artificial Analysis's Intelligence Index, but it sits in limited preview for partners while it waits on additional safety checks. What users actually get is xhigh, at 61. Token pricing is unchanged from the previous release — $1.25 per million input, $4.25 per million output — and among models scoring 59 or above, nothing runs cheaper.

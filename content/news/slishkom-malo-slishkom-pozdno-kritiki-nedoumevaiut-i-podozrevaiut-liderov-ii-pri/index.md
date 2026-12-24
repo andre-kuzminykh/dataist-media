@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/13/too-little-too-late-c
 has_cover: true
 cover_ref: 6865294966128266185
 translation: /news/critics-call-amodeis-slowdown-plan-too-little-too-late/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/amazon-vnedriaet-ii-podstraivaiushchii-guby-akterov-pod-ozvuchku/
 - /news/obama-prizval-demokratov-razrabotat-plan-bezopasnosti-ii/

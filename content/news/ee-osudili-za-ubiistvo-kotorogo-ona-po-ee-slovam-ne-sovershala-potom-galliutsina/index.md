@@ -10,6 +10,7 @@ source: https://www.theguardian.com/australia-news/2026/sep/26/sue-neill-fraser-
 has_cover: true
 cover_ref: 8696610143635930477
 translation: /news/tasmania-lifted-an-ai-backed-media-ban-on-susan-neill-fraser/
+robots: max-image-preview:large
 related:
 - /news/funktsiia-google-pozvoni-za-menia-pozvoliaet-gemini-zvonit-v-kompanii-vmesto-vas/
 - /news/agent-muse-ot-meta-daet-kazhdomu-polzovateliu-polnotsennyi-oblachnyi-kompiuter-s/

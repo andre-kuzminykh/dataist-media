@@ -7,6 +7,7 @@ published_at: '2026-09-17T20:07:58.423390+00:00'
 cover: /news/infliuensery-snimaiut-na-ii-ochki-meta-manipuliativnyi-dzhoibeit-s-liudmi-na-uli/cover.jpg
 author: neuronium_gh_meta
 translation: /news/infliuensery-snimaiut-na-ii-ochki-meta-manipuliativnyi-dzhoibeit-s-liudmi-na-uli/
+robots: max-image-preview:large
 ---
 
 A prank video shot on Meta's AI glasses has passed 60 million views, and the technology that made it possible is not the glasses. Before approaching a stranger in a Walmart, the creator, a TikTok prankster who goes by Levese, photographed the man's face on his phone and ran the image through a facial-recognition site. The service returned the man's social accounts and identified him as an aspiring writer. Only then did Levese start recording. The encounter that millions watched as a warm coincidence was assembled from a face search, and it worked because it looked kind.

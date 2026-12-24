@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/24/metas-muse-charm-looks-like-a-tamagotc
 has_cover: true
 cover_ref: 10524940281426781587
 translation: /news/metas-muse-charm-turns-an-ai-agent-into-a-bag-accessory/
+robots: max-image-preview:large
 related:
 - /news/google-testiruet-kak-gemini-budet-zvonit-v-kompanii-vmesto-vas/
 - /news/muzyka-na-venchurnom-rynke-vse-eshche-igraet-vot-gde-ostalis-stulia/

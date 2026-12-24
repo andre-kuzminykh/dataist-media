@@ -7,15 +7,10 @@ published_at: '2026-09-15T22:08:16.711390+00:00'
 cover: /news/luiza-kheig-velikobritaniia-dolzhna-prislushatsia-k-preduprezhdeniiam-ekspertov/cover.jpg
 author: neuronium_gh
 translation: /news/luiza-kheig-velikobritaniia-dolzhna-prislushatsia-k-preduprezhdeniiam-ekspertov/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 Britain's government said on Tuesday that it will take the AI labs' warnings seriously. Louise Haigh, speaking to union delegates, said the government wants what the technology can deliver but has to reckon with public anxiety about jobs and about children's futures. The immediate prompt was a warning from three Anthropic researchers that AI could destroy humanity within the next decade. Separately, The Guardian has learned that Anthropic will face no sanctions after declining to submit its latest model to the AI Safety Institute for review before launch.

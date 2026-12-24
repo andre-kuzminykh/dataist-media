@@ -10,6 +10,7 @@ source: https://venturebeat.com/technology/anthropic-releases-claude-opus-5-5-be
 has_cover: true
 cover_ref: 3689058435361102125
 translation: /news/anthropic-cuts-opus-5-5-api-prices-as-openai-pushes-cheaper-agents/
+robots: max-image-preview:large
 related:
 - /news/kak-poluchit-svoiu-doliu-v-kompensatsii-apple-na-250-mln-po-delu-siri/
 - /news/govorit-neobiazatelno-jev-pokazyvaet-tsennost-modelei-priniatiia-reshenii/

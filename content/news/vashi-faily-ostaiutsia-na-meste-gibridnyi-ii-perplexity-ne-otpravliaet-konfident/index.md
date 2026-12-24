@@ -10,6 +10,10 @@ source: https://venturebeat.com/orchestration/your-files-stay-put-perplexitys-hy
 has_cover: true
 cover_ref: 9848295328149734288
 translation: /news/perplexity-puts-a-classifier-between-your-files-and-the-cloud/
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
 related:
 - /news/agenty-openai-prodolzhaiut-sbegat-a-formalnoi-protsedury-ikh-rassledovaniia-net/
 - /news/anthropic-vypustila-claude-fable-5-1-i-mythos-5-1-chtenie-kesha-fable-podeshevel/

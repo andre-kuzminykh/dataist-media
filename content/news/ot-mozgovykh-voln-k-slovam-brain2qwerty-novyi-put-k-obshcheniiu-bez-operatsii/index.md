@@ -10,6 +10,9 @@ source: https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication/
 has_cover: true
 cover_ref: 6947944365059118465
 translation: /news/brain2qwerty-v2-reaches-61-word-accuracy-with-no-implant/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/predstavliaem-claude-sonnet-5/
 - /news/generiruite-traektorii-tsepochki-rassuzhdenii-i-avtometki-s-nvidia-alpamayo-2-su/

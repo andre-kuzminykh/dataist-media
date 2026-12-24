@@ -10,6 +10,7 @@ source: https://www.wired.com/story/how-to-claim-your-cut-of-apple-250-million-s
 has_cover: true
 cover_ref: 3906366021785826099
 translation: /news/apples-250-million-siri-settlement-offers-up-to-95-per-iphone/
+robots: max-image-preview:large
 related:
 - /news/govorit-neobiazatelno-jev-pokazyvaet-tsennost-modelei-priniatiia-reshenii/
 - /news/naskolko-bezopasno-zhit-riadom-s-data-tsentrom-vozmozhnye-riski/

@@ -7,15 +7,10 @@ published_at: '2026-09-03T16:41:28.240714+00:00'
 cover: /news/mir-pogruzilsia-v-khaos-chatgpt-claude-i-grok-vnezapno-rukhnuli-nakonets-to-ia-v/cover.jpg
 author: neuronium_gh
 translation: /news/mir-pogruzilsia-v-khaos-chatgpt-claude-i-grok-vnezapno-rukhnuli-nakonets-to-ia-v/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- society
 ---
 
 ChatGPT, Claude and Grok failed within the same window. OpenAI's status page reported elevated error rates in ChatGPT and Codex, and the company said it had already applied a fix and was watching the recovery. Anthropic's status page said the problem by then reached only Opus 4.8 and Opus 5, with its other models back to normal error levels. Grok was seeing large-scale failures on X. One user on X summed the whole thing up as every AI service going out at once.

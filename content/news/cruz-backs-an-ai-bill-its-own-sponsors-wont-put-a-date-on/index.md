@@ -7,15 +7,10 @@ published_at: '2026-09-12T18:07:48.355119+00:00'
 cover: /news/stareiushchii-kongress-sovershenno-ne-gotov-regulirovat-ii-pokhozhe-dazhe-poniat/cover.jpg
 author: neuronium_gh
 translation: /news/stareiushchii-kongress-sovershenno-ne-gotov-regulirovat-ii-pokhozhe-dazhe-poniat/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- society
 ---
 
 Politico interviewed more than a dozen lawmakers and congressional staffers about regulating artificial intelligence and came back with a body that doubts its own competence. The people it spoke to question whether elected representatives understand the technology well enough to write law about it, or can get up to speed quickly enough to matter. Rep. Sam Liccardo (D-Calif.) said some of his colleagues are still trying to spell the abbreviation for AI correctly, and that Congress needs a sharp jump in baseline knowledge before it can pass anything substantive — a jump he does not expect to happen fast. The trigger for this round was Jacob Coxson, the researcher who left Anthropic and warned in a post that went viral that the companies building powerful AI models are "playing with our lives," because they understand those systems could destroy humanity.

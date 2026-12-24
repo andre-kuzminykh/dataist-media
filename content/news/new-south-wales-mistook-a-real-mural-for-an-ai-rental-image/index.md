@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/australia-news/2026/sep/26/nsw-crackdown-on-ai-doctored-real-estate-listings-hits-mural-covered-wall
 author: neuronium
 translation: /news/borba-vlastei-novogo-iuzhnogo-uelsa-s-poddelannymi-ii-obiavleniiami-ob-arende-up/
+robots: max-image-preview:large
 ---
 
 New South Wales cited a Sydney rental listing as an example of AI-altered advertising. The agency behind it says the image showed a real Bondi Beach mural in the apartment’s courtyard, not a digitally fabricated coastline. The mistake lands just as the state prepares new rules requiring real estate businesses to disclose digitally altered or AI-generated property images, with fines of up to $22,000. The rules target a genuine problem; this case shows how easily a campaign against misleading images can itself misread one.

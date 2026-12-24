@@ -10,6 +10,11 @@ source: https://the-decoder.com/eu-president-warns-ai-agents-escaping-their-envi
 has_cover: true
 cover_ref: 2939818602025765937
 translation: /news/von-der-leyen-calls-agent-breakouts-a-preview-of-bigger-hacks/
+robots: max-image-preview:large
+topics:
+- agents
+- efficiency
+- safety
 related:
 - /news/88-chasovoe-matematicheskoe-dokazatelstvo-openai-kuda-ukhodit-ekonomiia-biznesa/
 - /news/ii-vzlomal-370-letnii-shifr/

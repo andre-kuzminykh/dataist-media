@@ -10,6 +10,7 @@ source: https://the-decoder.com/gpt-6-astra-pokemon-champion-in-18-hours-potato-
 has_cover: true
 cover_ref: 4687059998350959979
 translation: /news/gpt-6-astra-wins-pokemon-in-18-hours-then-hides-in-a-potato-field/
+robots: max-image-preview:large
 related:
 - /news/tri-brata-prevratili-kuplennye-smi-v-zombi-fermy-ii-musora-50-mln-prosmotrov-v-m/
 - /news/huawei-planiruet-vypustit-novyi-ii-chip-v-i-kvartale-2027-goda-sopernichaia-s-nv/

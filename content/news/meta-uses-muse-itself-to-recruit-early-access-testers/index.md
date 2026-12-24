@@ -9,6 +9,7 @@ score: 0.7
 source: https://techcrunch.com/2026/09/25/meta-opens-early-access-program-for-new-muse-features/
 author: neuronium
 translation: /news/meta-otkryla-rannii-dostup-k-novym-funktsiiam-muse/
+robots: max-image-preview:large
 ---
 
 ## A prompt as the application form

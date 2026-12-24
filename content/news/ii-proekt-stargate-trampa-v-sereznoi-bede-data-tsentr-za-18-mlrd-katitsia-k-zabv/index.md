@@ -10,6 +10,7 @@ source: https://futurism.com/future-society/donal-trump-stargate-megaproject-ai-
 has_cover: true
 cover_ref: 10127624197347577166
 translation: /news/oracles-18-billion-stargate-data-center-hits-a-legal-snag/
+robots: max-image-preview:large
 related:
 - /news/ee-osudili-za-ubiistvo-kotorogo-ona-po-ee-slovam-ne-sovershala-potom-galliutsina/
 - /news/funktsiia-google-pozvoni-za-menia-pozvoliaet-gemini-zvonit-v-kompanii-vmesto-vas/

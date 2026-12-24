@@ -10,6 +10,10 @@ source: https://the-decoder.com/qwen-drive-1-0-tells-you-why-it-brakes-just-dont
 has_cover: true
 cover_ref: 4924288957594241048
 translation: /news/qwen-drive-1-0-halves-off-road-errors-but-misstates-its-own-reasons/
+robots: max-image-preview:large
+topics:
+- rl
+- world-models
 related:
 - /news/kak-ii-unichtozhil-tseluiu-industriiu-v-nairobi/
 - /news/teper-etot-robot-vozmet-u-vas-krov/

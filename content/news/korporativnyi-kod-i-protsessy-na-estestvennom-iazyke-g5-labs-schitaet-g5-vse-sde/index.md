@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/technology/should-all-enterprise-code-and-workflows-become-natural-language-g5-labs-thinks-so-and-its-new-g5-platform-does-it-for-you
 has_cover: true
 cover_ref: 15300079014082631063
+robots: max-image-preview:large
 related:
 - /news/kakaia-ii-model-luchshe-dlia-dizaina-video-i-lipsinka-openart-arena-ranzhiruet-m/
 - /news/salesforce-ii-agent-vypolniaet-93-brauzernykh-zadach-vmesto-435-bez-izmenenii-mo/

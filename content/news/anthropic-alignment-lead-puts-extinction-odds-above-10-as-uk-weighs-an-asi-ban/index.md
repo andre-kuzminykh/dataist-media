@@ -7,17 +7,11 @@ published_at: '2026-09-09T14:11:22.762107+00:00'
 cover: /news/unichtozhit-li-ii-chelovechestvo-uchenye-i-politiki-sporiat-o-ego-riskakh/cover.jpg
 author: neuronium_gh
 translation: /news/unichtozhit-li-ii-chelovechestvo-uchenye-i-politiki-sporiat-o-ego-riskakh/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- science
+- society
 ---
 
 Evan Hubinger, who runs alignment at Anthropic, wrote on Tuesday evening that he puts the probability of the technology destroying humanity within the next decade above 10 percent, and that Anthropic has no plan which would guarantee a superintelligent system stays aligned with human interests and does no harm. A day earlier, MPs and peers had sat in Westminster to hear a former defence secretary and a Berkeley computer scientist compare artificial superintelligence to nuclear weapons. The same week, Labour MP Alex Sobel tabled a bill that would ban building it. Expert estimates of when such a system arrives run from a few years to more than a decade.

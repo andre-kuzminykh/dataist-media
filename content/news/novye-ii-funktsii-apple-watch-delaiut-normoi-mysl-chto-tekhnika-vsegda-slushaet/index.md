@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/09/apple-watchs-new-ai-features-are-norma
 has_cover: true
 cover_ref: 14742976047897877277
 translation: /news/apple-watch-gains-a-15-second-rewind-that-transcribes-speech/
+robots: max-image-preview:large
+topics:
+- multimodal
 related:
 - /news/apple-predstavila-skladnoi-iphone-duo-novyi-gendirektor-v-tsentre-vnimaniia/
 - /news/muzhchina-zaiavil-chto-v-garazhe-sinteziroval-novoe-lekarstvo-ot-shizofrenii-po/

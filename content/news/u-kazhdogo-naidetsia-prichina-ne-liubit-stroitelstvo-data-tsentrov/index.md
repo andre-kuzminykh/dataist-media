@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/22/everyone-can-find-a-reason-to-dislike-
 has_cover: true
 cover_ref: 10941301435336759557
 translation: /news/pennsylvanias-data-center-backlash-is-about-trust-not-china/
+robots: max-image-preview:large
 related:
 - /news/ochki-vonder-ot-viture-prizvany-sostavit-kartu-vashego-soznaniia/
 - /news/openai-vnutrenniaia-model-za-mesiats-obucheniia-reshila-bolee-100-davnikh-matema/

@@ -7,13 +7,9 @@ published_at: '2026-09-06T11:07:45.278090+00:00'
 cover: /news/weathernext-3-ot-google-otkazalas-ot-fizicheskikh-simuliatsii-i-uchitsia-prognoz/cover.jpg
 author: neuronium_gh
 translation: /news/weathernext-3-ot-google-otkazalas-ot-fizicheskikh-simuliatsii-i-uchitsia-prognoz/
-hub:
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- world-models
 ---
 
 Google Research and DeepMind have released WeatherNext 3, a weather model that no longer learns from physics simulations. Rather than training on the output of numerical weather prediction systems run on supercomputers, it reads geostationary satellite observations directly and rebuilds a global forecast every hour on a grid as fine as 5 km. It is already running behind the weather features in Google Search, Google Maps and the Gemini app. Google says precipitation forecasts should be up to 50% more accurate when users plan a day or more ahead.

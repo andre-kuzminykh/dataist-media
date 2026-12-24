@@ -13,7 +13,7 @@ translation: /news/mvf-obval-aktsii-ii-kompanii-ugrozhaet-mirovoi-finansovoi-sta
 
 ## The market is concentrated
 
-The seven largest technology companies—Alphabet, Amazon, Apple, Meta, Microsoft, Nvidia and Tesla—now make up more than 35% of the S&P; 500, up from 12% ten years ago. Their combined market capitalization has grown by more than 50% over the past two years.
+The seven largest technology companies—Alphabet, Amazon, Apple, Meta, Microsoft, Nvidia and Tesla—now make up more than 35% of the S&P 500, up from 12% ten years ago. Their combined market capitalization has grown by more than 50% over the past two years.
 
 The IMF points to a mismatch that could matter if expectations cool: there is growing evidence that successful AI adoption may not require the scale of investment hyper-scalers are making. The economic gains from AI could also fall short of what investors expect.
 

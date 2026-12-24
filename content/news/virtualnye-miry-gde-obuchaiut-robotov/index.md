@@ -10,6 +10,7 @@ source: https://www.bbc.co.uk/news/articles/c79g0j3d4q9o
 has_cover: true
 cover_ref: 272088683161110403
 translation: /news/vsim-runs-20-000-simulated-futures-on-the-robots-own-hardware/
+robots: max-image-preview:large
 related:
 - /news/prismml-nadeetsia-chto-ee-kroshechnaia-llm-izmenit-nashe-obrashchenie-s-ii/
 - /news/vot-kak-mozhet-vygliadet-apokalipsis-ii/

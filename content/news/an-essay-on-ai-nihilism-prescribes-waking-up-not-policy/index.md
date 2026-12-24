@@ -7,13 +7,9 @@ published_at: '2026-09-14T04:08:00.922199+00:00'
 cover: /news/ii-mozhet-nas-unichtozhit-my-lish-bezrazlichno-tsepeneem-kak-vyiti-iz-nigilizma/cover.jpg
 author: neuronium_gh
 translation: /news/ii-mozhet-nas-unichtozhit-my-lish-bezrazlichno-tsepeneem-kak-vyiti-iz-nigilizma/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
 ---
 
 A new essay argues that the most telling reaction to AI extinction warnings is not fear but the absence of it. Its author builds the case from a coffee with an old friend: a father of twenty years who was describing what his children want to study at university, stopped mid-sentence, stared into space, and said he wished he had never had children. He loves them, she writes, and she had never heard him say anything like it. What had reached him was a news report that AI could kill every human being within the next ten years. They discussed it briefly, without much interest, and moved on to something else.

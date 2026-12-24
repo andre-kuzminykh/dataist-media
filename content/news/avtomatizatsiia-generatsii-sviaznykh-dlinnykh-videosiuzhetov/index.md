@@ -10,6 +10,7 @@ source: https://research.google/blog/coherent-long-form-video-generation/
 has_cover: true
 cover_ref: 1172127442743313456
 translation: /news/googles-ai-video-director-targets-long-form-continuity/
+robots: max-image-preview:large
 related:
 - /news/ii-vzlomal-medicare-i-vyiavil-uiazvimosti-avstralii-eksperty-dalshe-budet-eshche/
 - /news/deepmind-sozdavali-radi-agi-a-novyi-glava-khochet-poskoree-vypustit-gemini-4/

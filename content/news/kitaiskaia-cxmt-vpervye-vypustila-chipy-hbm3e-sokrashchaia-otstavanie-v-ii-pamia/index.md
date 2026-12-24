@@ -10,6 +10,9 @@ source: https://the-decoder.com/chinas-cxmt-makes-its-first-hbm3e-chips-closing-
 has_cover: true
 cover_ref: 15336030856518474774
 translation: /news/cxmt-produces-its-first-hbm3e-while-rivals-mass-produce-hbm4/
+robots: max-image-preview:large
+topics:
+- memory
 related:
 - /news/vlozhenie-nvidia-35-mlrd-v-mediatek-raskrylo-plan-protiv-ii-chipov-big-tech/
 - /news/openai-reklamnyi-biznes-chatgpt-dostig-godovogo-tempa-vyruchki-v-1-mlrd/

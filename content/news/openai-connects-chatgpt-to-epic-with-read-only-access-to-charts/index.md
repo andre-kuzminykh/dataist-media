@@ -7,13 +7,9 @@ published_at: '2026-09-01T18:07:55.823461+00:00'
 cover: /news/chatgpt-health-podkliuchili-k-epic-vrachi-smogut-importirovat-dannye-patsientov/cover.jpg
 author: neuronium_gh
 translation: /news/chatgpt-health-podkliuchili-k-epic-vrachi-smogut-importirovat-dannye-patsientov/
-hub:
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- medicine
 ---
 
 OpenAI has connected ChatGPT Health to Epic, the electronic health record system that holds charts for 325 million patients, letting clinicians pull visit notes, lab results, medication lists and specialist documents into a chat window. The connection runs one way: ChatGPT reads the chart and writes nothing back into it. It went live days after a Florida pastor sued OpenAI, alleging that ChatGPT gave him a recommendation that nearly killed him.

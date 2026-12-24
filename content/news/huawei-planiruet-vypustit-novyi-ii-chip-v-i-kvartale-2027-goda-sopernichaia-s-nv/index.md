@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/huawei-plans-q1-2027-launch-of-new-ai-
 has_cover: true
 cover_ref: 305278446263841340
 translation: /news/huawei-pulls-ascend-960dt-forward-to-q1-2027-as-its-superpod-shrinks/
+robots: max-image-preview:large
 related:
 - /news/razreshit-ii-kompaniiam-sgovor-radi-sderzhivaniia-perednego-kraia-opasno/
 - /news/model-openai-vstraivala-prompt-inektsii-v-svoi-zametki-issledovateli-ne-znaiut-p/

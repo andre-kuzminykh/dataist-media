@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/microsoft-gives-copilot-another-makeover-adding-an-autopilot-agent-and-usage-based-billing/
 author: neuronium
 translation: /news/microsoft-snova-perekraivaet-copilot-dobavliaet-agenta-autopilot-i-oplatu-po-isp/
+robots: max-image-preview:large
 ---
 
 ```chips

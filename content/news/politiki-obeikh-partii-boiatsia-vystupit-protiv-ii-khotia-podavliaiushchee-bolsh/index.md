@@ -9,6 +9,7 @@ score: 0.85
 source: https://futurism.com/artificial-intelligence/democrat-republicans-politicians-ai-industry-regulation-voters-midterms
 has_cover: true
 cover_ref: 10199717622036866212
+robots: max-image-preview:large
 related:
 - /news/gpt-6-astra-i-claude-fable-prevrashchaiut-roboruki-v-komichnykh-robotov-ubiits-n/
 - /news/faa-s-ponedelnika-potratit-pochti-1-mlrd-chtoby-sdelat-ii-mozgom-dispetcherskikh/

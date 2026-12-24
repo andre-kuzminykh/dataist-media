@@ -9,6 +9,7 @@ score: 0.85
 source: https://techcrunch.com/2026/09/24/meet-feather-the-startup-building-the-android-of-robotics-for-developers/
 author: neuronium
 translation: /news/startap-feather-sozdaet-dlia-razrabotchikov-android-robototekhniki/
+robots: max-image-preview:large
 ---
 
 ## What Feather is shipping

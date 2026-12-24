@@ -7,17 +7,11 @@ published_at: '2026-09-10T22:07:44.661967+00:00'
 cover: /news/roboty-uchatsia-chuvstvovat-mir-na-oshchup/cover.jpg
 author: neuronium_gh
 translation: /news/roboty-uchatsia-chuvstvovat-mir-na-oshchup/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- robotics
+- science
 ---
 
 A robot trained on internet-scale video can fold laundry, tidy a living room and operate a kitchen appliance from a spoken instruction. It still struggles to plug in a USB cable or turn a key in a lock. Vision-language-action models skip the sense humans use for precisely those jobs, and several labs are now trying to add it. Trevor Darrell's group at UC Berkeley reports 65% average success across 12 precision tasks — close to double the best VLA baseline — after training on 100 hours of tactile recordings. In Shanghai, a Fudan University team and its spinout NeoteAI have collected more than 30,000.

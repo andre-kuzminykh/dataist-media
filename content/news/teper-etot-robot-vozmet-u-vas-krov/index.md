@@ -10,6 +10,9 @@ source: https://spectrum.ieee.org/blood-draw-robot-vitestro-aletta
 has_cover: true
 cover_ref: 3834594313704970300
 translation: /news/fda-clears-aletta-the-first-autonomous-blood-draw-robot/
+robots: max-image-preview:large
+topics:
+- robotics
 related:
 - /news/raskhody-biznesa-na-ii-okupaemost-ne-dokazana/
 - /news/openai-soobshchaet-ob-ii-nauchnykh-stazherakh-i-preduprezhdaet-o-sobstvennom-tem/

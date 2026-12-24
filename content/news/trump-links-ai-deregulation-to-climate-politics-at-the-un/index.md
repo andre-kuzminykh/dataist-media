@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/future-society/trump-regulate-ai-deregulation-climate-change-united-nations
 author: neuronium
 translation: /news/tramp-ii-ne-nuzhno-regulirovat-s-klimatom-otsutstvie-pravil-tozhe-rabotaet/
+robots: max-image-preview:large
 ---
 
 ## The argument at the UN

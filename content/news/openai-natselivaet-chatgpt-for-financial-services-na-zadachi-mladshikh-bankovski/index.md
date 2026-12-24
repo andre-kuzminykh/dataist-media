@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/gabrielalinzainescu/2026/09/11/openai-targe
 has_cover: true
 cover_ref: 6871727191672834505
 translation: /news/openai-aims-chatgpt-for-financial-services-at-the-junior-analyst-desk/
+robots: max-image-preview:large
+topics:
+- reasoning
+- business
+- data
 related:
 - /news/kak-sotsseti-vyiavliaiut-i-markiruiut-kontent-sozdannyi-ii/
 - /news/otkrytye-vesa-ne-otkrytyi-iskhodnyi-kod-teper-eto-vazhno-dlia-sovetov-direktorov/

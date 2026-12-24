@@ -7,13 +7,9 @@ published_at: '2026-08-31T20:38:04.183521+00:00'
 cover: /news/u-pentagona-poiavilis-sobstvennye-versii-chatgpt-i-grok/cover.jpg
 author: neuronium_gh
 translation: /news/u-pentagona-poiavilis-sobstvennye-versii-chatgpt-i-grok/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 The Pentagon has put ChatGPT Mil and Grok for Government inside GenAI.mil, the centralised secure portal it launched last year so Department of Defense staff could work with commercial frontier models without sending sensitive government information into ordinary consumer services. Google Gemini was the only model available when the portal opened. Of roughly 3 million defense department employees, more than 1.7 million unique users have connected to it, according to the department. Anthropic's Claude is not on the menu.

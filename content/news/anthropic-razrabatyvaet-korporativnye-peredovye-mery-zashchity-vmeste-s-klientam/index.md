@@ -10,6 +10,8 @@ source: https://www.anthropic.com/news/enterprise-frontier-safeguards
 has_cover: true
 cover_ref: 1757578581519452528
 translation: /news/anthropic-hands-agent-abuse-detection-to-its-enterprise-customers/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/openai-skoro-vypustit-pervuiu-ii-model-s-kriticheskimi-kibersposobnostiami/
 - /news/anthropic-predstavila-novuiu-fable-deshevle-s-menshim-chislom-ogranichenii/

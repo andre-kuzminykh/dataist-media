@@ -7,17 +7,11 @@ published_at: '2026-09-10T15:17:42.467390+00:00'
 cover: /news/salesforce-enterprise-ai-harness-sviazhet-modeli-agentov-i-zadachi-obshchim-kont/cover.jpg
 author: neuronium_gh
 translation: /news/salesforce-enterprise-ai-harness-sviazhet-modeli-agentov-i-zadachi-obshchim-kont/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 ---
 
 Salesforce, the world's largest vendor of customer relationship management software, has previewed Trusted Enterprise AI Harness ahead of Dreamforce, its annual conference running September 15–17 in San Francisco. It is six "trusted" layers — Context, Agency, Action, Governance, Security, Models — plus a new AI control plane for finding, policing and paying for agents across an organization. The argument behind it is that as foundation models get better and cheaper, a company's durable advantage moves out of the model and into the private context and operating rules built around it. General availability begins early in Salesforce's fiscal 2027, which starts in February 2027, and no prices have been published.

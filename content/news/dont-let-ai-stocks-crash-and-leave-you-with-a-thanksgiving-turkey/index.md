@@ -11,7 +11,7 @@ author: dataist_x_photo
 translation: /news/ne-daite-ii-aktsiiam-obvalitsia-i-ostavit-vas-s-indeikoi-na-den-blagodareniia/
 ---
 
-As technology stocks and AI-related companies sell off, the S&P; 500 is down 11.5% from its peak, while the Global X AI & Technology ETF (AIQ) has fallen 23.9%. Bill Stone, a Forbes contributor who writes about investing, markets and Berkshire Hathaway, argues that investors should not treat recent gains as the norm or assume the current decline must continue. What matters more is assessing companies’ profitability, their reliance on AI spending and their ability to weather a slowdown in that spending.
+As technology stocks and AI-related companies sell off, the S&P 500 is down 11.5% from its peak, while the Global X AI & Technology ETF (AIQ) has fallen 23.9%. Bill Stone, a Forbes contributor who writes about investing, markets and Berkshire Hathaway, argues that investors should not treat recent gains as the norm or assume the current decline must continue. What matters more is assessing companies’ profitability, their reliance on AI spending and their ability to weather a slowdown in that spending.
 
 ## The AI stock sell-off does not erase the market’s long-term prospects
 
@@ -27,9 +27,9 @@ Data supports the idea that momentum and trend-following strategies can work. Bu
 
 ## Technology stocks took a harder hit
 
-Technology companies and AI-related businesses were at the center of last week’s sell-off. From its October 6 peak, the S&P; 500 fell 11.5%, while AIQ lost 23.9%. The average stock in the index declined just 2.3% over the same period.
+Technology companies and AI-related businesses were at the center of last week’s sell-off. From its October 6 peak, the S&P 500 fell 11.5%, while AIQ lost 23.9%. The average stock in the index declined just 2.3% over the same period.
 
-That gap reflects the S&P; 500’s high concentration: the ten largest companies account for 38.6% of its market capitalization, and Stone classifies eight of them as technology companies.
+That gap reflects the S&P 500’s high concentration: the ten largest companies account for 38.6% of its market capitalization, and Stone classifies eight of them as technology companies.
 
 Semiconductor makers were hit hardest. The problems extended beyond NVIDIA: since their October 6 peaks, AMD shares have fallen 34.7%, while SanDisk shares are down 61.8%. Semiconductor companies benefited from the boom in AI spending and are therefore especially vulnerable if that spending slows or export restrictions tighten substantially.
 
@@ -41,9 +41,9 @@ Semiconductor makers were hit hardest. The problems extended beyond NVIDIA: sinc
 
 ## Valuations and company profits
 
-After the market decline, the S&P; 500’s forward price-to-earnings ratio moved close to its median level. Earnings growth expectations remain resilient, however, and projected returns on equity are high. Historically, high returns on equity have usually gone hand in hand with higher company valuations.
+After the market decline, the S&P 500’s forward price-to-earnings ratio moved close to its median level. Earnings growth expectations remain resilient, however, and projected returns on equity are high. Historically, high returns on equity have usually gone hand in hand with higher company valuations.
 
-Stone compares today’s market with the technology bubble of 2000. Back then, internet companies often delivered high stock returns without making a profit. US companies are more profitable now. The technology sector is one of the main sources of the S&P; 500’s high profitability, and its free cash flow has grown especially quickly.
+Stone compares today’s market with the technology bubble of 2000. Back then, internet companies often delivered high stock returns without making a profit. US companies are more profitable now. The technology sector is one of the main sources of the S&P 500’s high profitability, and its free cash flow has grown especially quickly.
 
 Before the sell-off, free cash flow yields were falling: stocks were getting more expensive as companies invested large sums in AI. After share prices fell, the measure improved. The consensus forecast points to further growth in free cash flow.
 
@@ -51,9 +51,9 @@ Before the sell-off, free cash flow yields were falling: stocks were getting mor
 
 Despite the downturn, Stone remains optimistic about American businesses and stocks. As a long-term example, he points to the Dow Jones Industrial Average’s growth in the 20th century: the index rose from 66 to 11,497 points, a gain of 17,320%. That happened despite four costly wars, the Great Depression and numerous recessions; investors also received substantial dividends.
 
-Since the start of 2019, even after the latest decline, the S&P; 500 has risen 211%, the S&P; 500 technology sector nearly 419%, and NVIDIA 3,661%. At the same time, NVIDIA shares have nearly halved since October 6. Since 1928, the S&P; 500’s average annual total return has been 9.7%, despite wars and recessions.
+Since the start of 2019, even after the latest decline, the S&P 500 has risen 211%, the S&P 500 technology sector nearly 419%, and NVIDIA 3,661%. At the same time, NVIDIA shares have nearly halved since October 6. Since 1928, the S&P 500’s average annual total return has been 9.7%, despite wars and recessions.
 
-Stone also examines 22 corrections in the S&P; 500 since 1980. He defines a correction as a decline of at least 10% from a peak. The median return after such declines was 5% over the following three months, 12.1% over six months and 18.1% over 12 months.
+Stone also examines 22 corrections in the S&P 500 since 1980. He defines a correction as a decline of at least 10% from a peak. The median return after such declines was 5% over the following three months, 12.1% over six months and 18.1% over 12 months.
 
 The main factor shaping what happens next is whether a recession begins within 12 months of a correction. Over the following year, the worst result without a recession was −7.3%, compared with −34.8% when a recession occurred; the best results were attractive in both cases. The market rose in 93% of the cases examined when there was no recession, and in 57% when the economy contracted.
 

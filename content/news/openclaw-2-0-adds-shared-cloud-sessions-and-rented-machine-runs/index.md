@@ -7,11 +7,8 @@ published_at: '2026-08-31T11:07:50.070622+00:00'
 cover: /news/openclaw-2-0-uproshchaet-nastroiku-obnovliaet-brauzernoe-prilozhenie-i-dobavliae/cover.jpg
 author: neuronium_gh
 translation: /news/openclaw-2-0-uproshchaet-nastroiku-obnovliaet-brauzernoe-prilozhenie-i-dobavliae/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 OpenClaw 2.0 is out, and the release notes single out three changes: setup that detects what is already on the machine instead of interrogating the user, a rebuilt browser app with a live session view, and cloud sessions that more than one person can join. Taken together they move the project's center of gravity away from a single developer's terminal and toward a gateway that brokers work between teammates, paired hardware and rented cloud machines. That is a meaningfully different product from the one version 1 shipped.

@@ -7,13 +7,9 @@ published_at: '2026-08-31T16:37:47.372606+00:00'
 cover: /news/kak-sokratit-klimaticheskii-ushcherb-data-tsentrov/cover.jpg
 author: neuronium_gh
 translation: /news/kak-sokratit-klimaticheskii-ushcherb-data-tsentrov/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Three readers have written in with proposals for containing the climate cost of Britain's data centre buildout, and between them they produce the most useful number in the whole debate: 16,000 tonnes of CO₂ a year, the national saving if every person in the country sent one fewer thank-you email a day. That figure arrives in the same correspondence as another one — the roughly 1 million tonnes attributed on 21 August to a single proposed hyperscale data centre in Havering, east London, an estimate that coverage described as incompatible with net zero. Put the two side by side and the argument mostly settles itself.

@@ -10,6 +10,7 @@ source: https://www.theguardian.com/artanddesign/ng-interactive/2026/sep/18/bpp-
 has_cover: true
 cover_ref: 361223961784493365
 translation: /news/brisbane-portrait-prize-boycotters-return-to-enter-against-ai/
+robots: max-image-preview:large
 related:
 - /news/gpt-6-astra-chempion-pokemon-za-18-chasov-posle-vzryva-kripera-fermer-kartofelia/
 - /news/tri-brata-prevratili-kuplennye-smi-v-zombi-fermy-ii-musora-50-mln-prosmotrov-v-m/

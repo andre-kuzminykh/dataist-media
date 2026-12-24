@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/bernardmarr/2026/09/09/ai-girlfriends-are-r
 has_cover: true
 cover_ref: 5642122237023987407
 translation: /news/ai-girlfriend-apps-reach-children-behind-a-one-click-age-check/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/data-tsentry-britanii-sozdadut-lish-25-rabochikh-mest-iz-prognoza-tekhsektora-an/
 - /news/what-should-my-children-do-deniela-sasskinda-retsenziia-za-tekhnologii-v-klasse/

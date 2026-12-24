@@ -10,6 +10,10 @@ source: https://www.wired.com/story/a-new-dollar400-million-startup-wants-to-fix
 has_cover: true
 cover_ref: 1744131446515109646
 translation: /news/kepler-computing-says-it-can-build-hbm-without-euv-lithography/
+robots: max-image-preview:large
+topics:
+- memory
+- science
 related:
 - /news/uchenyi-anthropic-veroiatnost-gibeli-chelovechestva-ot-ii-v-etom-desiatiletii-vy/
 - /news/desiatki-gumanoidnykh-robotov-sobralis-na-protest-marshirovali-i-razmakhivali-pl/

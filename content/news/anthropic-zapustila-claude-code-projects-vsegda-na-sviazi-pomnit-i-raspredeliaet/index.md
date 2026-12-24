@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/orchestration/anthropic-launches-claude-code-projects-an-always-on-conversation-that-remembers-and-delegates-your-long-running-dev-work
 has_cover: true
 cover_ref: 201750194118316954
+robots: max-image-preview:large
 related:
 - /news/avstraliia-pochti-ne-podgotovilas-k-ugrozam-ii-gde-blestiashchee-rukovodstvo-kog/
 - /news/tramp-predlagaet-dat-ii-novoe-imia-i-zaiavil-o-sozdanii-ii-sil/

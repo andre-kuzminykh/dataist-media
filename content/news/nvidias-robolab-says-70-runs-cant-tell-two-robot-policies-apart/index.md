@@ -7,17 +7,11 @@ published_at: '2026-08-31T03:12:10.386494+00:00'
 cover: /news/kak-otsenivat-universalnye-politiki-robotov-pered-primeneniem-v-realnom-mire/cover.jpg
 author: neuronium_gh
 translation: /news/kak-otsenivat-universalnye-politiki-robotov-pered-primeneniem-v-realnom-mire/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
+- robotics
+- world-models
 ---
 
 NVIDIA has released RoboLab, a simulation platform for evaluating general-purpose robot policies, along with RoboLab-120, an opening benchmark of 120 human-curated tabletop grasp-and-move tasks. The sharpest part of the release is not the software but a statistical argument aimed at everyone else's papers: at an observed success rate of 90% over 70 runs, the 95% Clopper–Pearson confidence interval runs from 80.5% to 95.9% — a width of 15.4 percentage points. NVIDIA states that most published robotics benchmarks do not use enough runs to compare two policies with statistical significance. The platform was built by a team in NVIDIA's research division that includes researchers affiliated with the University of Sydney and the University of Toronto; the paper and source code are on GitHub.

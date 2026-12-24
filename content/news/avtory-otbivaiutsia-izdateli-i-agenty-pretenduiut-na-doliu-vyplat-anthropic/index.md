@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/06/authors-push-back-as-publishers-and-ag
 has_cover: true
 cover_ref: 7311143623447703269
 translation: /news/publishers-and-agents-claim-slices-of-anthropics-3-000-payouts/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/novaia-ii-zubnaia-shchetka-dyson-vedet-videonabliudenie-u-vas-vo-rtu/
 - /news/startap-trevisa-kalanika-atoms-mozhet-vyiti-na-rynok-robotaksi/

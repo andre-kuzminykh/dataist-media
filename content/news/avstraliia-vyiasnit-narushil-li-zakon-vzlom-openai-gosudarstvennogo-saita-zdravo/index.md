@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/24/australia-to-investigate-if-openai-hac
 has_cover: true
 cover_ref: 8663933755142490078
 translation: /news/australia-investigates-openai-over-government-health-site-hack/
+robots: max-image-preview:large
 related:
 - /news/meta-dobavila-ii-agentu-muse-videoavatary-adresa-elektronnoi-pochty-i-upravlenie/
 - /news/google-derzhit-nezavisimye-smi-za-gorlo-i-szhimaet-vse-silnee/

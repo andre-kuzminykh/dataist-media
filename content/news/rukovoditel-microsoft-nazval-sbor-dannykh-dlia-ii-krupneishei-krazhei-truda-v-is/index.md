@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/microsoft-exec-called-ai-scraping-the-
 has_cover: true
 cover_ref: 10686312564409257349
 translation: /news/microsofts-own-93-figure-lands-in-the-new-york-times-case/
+robots: max-image-preview:large
 related:
 - /news/crusoe-privlekla-39-mlrd-na-ogromnye-data-tsentry-i-malye-modulnye-fabriki-ii/
 - /news/virtualnye-miry-gde-obuchaiut-robotov/

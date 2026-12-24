@@ -7,11 +7,8 @@ published_at: '2026-09-08T11:07:48.518678+00:00'
 cover: /news/eta-osnovatelnitsa-uchit-chipy-povtorno-ispolzovat-sobstvennuiu-energiiu/cover.jpg
 author: neuronium_gh
 translation: /news/eta-osnovatelnitsa-uchit-chipy-povtorno-ispolzovat-sobstvennuiu-energiiu/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 For as long as there have been computer chips, the heat they throw off has been treated as the price of computing. Earley's position is that it is a consequence of engineering choices, not a property of the physics. Her company, Vaire Computing, builds chips that recover the energy normally lost as heat — an approach known as reversible computing — and last year it reported the result the field had been waiting on for decades: a chip with Vaire's resonator returned more energy than it lost, even after accounting for the energy needed to run the resonator itself.

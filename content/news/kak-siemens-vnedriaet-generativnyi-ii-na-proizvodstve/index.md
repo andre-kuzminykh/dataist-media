@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/bernardmarr/2026/09/04/how-siemens-is-bring
 has_cover: true
 cover_ref: 7391007575723887708
 translation: /news/siemens-turns-erlangen-into-the-test-case-for-its-factory-ai/
+robots: max-image-preview:large
+topics:
+- code
+- business
 related:
 - /news/uroki-dlia-top-menedzherov-posle-sboia-ii-zatronuvshego-chatgpt-claude-i-grok/
 - /news/doverie-k-ii-zavoevyvaiut-ili-teriaiut-v-zavisimosti-ot-nedoveriia-k-ego-sozdate/

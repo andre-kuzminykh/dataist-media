@@ -10,6 +10,9 @@ source: https://www.theguardian.com/environment/2026/sep/14/pfas-firms-tidal-wav
 has_cover: true
 cover_ref: 7876036317678263129
 translation: /news/eight-of-the-ten-biggest-pfas-makers-expand-on-ai-demand/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/ii-mozhet-nas-unichtozhit-my-lish-bezrazlichno-tsepeneem-kak-vyiti-iz-nigilizma/
 - /news/dolgozhivushchie-ii-agenty-molcha-zabyvaiut-pravila-komplaensa-kontekst-ne-spase/

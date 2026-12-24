@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/aug/31/superhuman-ai-tool-sp
 has_cover: true
 cover_ref: 18171713320233395097
 translation: /news/ai-ecg-flags-heart-disease-in-under-two-seconds-echo-waits-unchanged/
+robots: max-image-preview:large
+topics:
+- medicine
 related:
 - /news/kitaiskaia-cxmt-vpervye-vypustila-chipy-hbm3e-sokrashchaia-otstavanie-v-ii-pamia/
 - /news/vlozhenie-nvidia-35-mlrd-v-mediatek-raskrylo-plan-protiv-ii-chipov-big-tech/

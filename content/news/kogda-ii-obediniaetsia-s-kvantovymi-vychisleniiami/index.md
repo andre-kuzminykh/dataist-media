@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/michaelashley/2026/09/02/when-ai-marries-qu
 has_cover: true
 cover_ref: 2238042034308849567
 translation: /news/diraq-bets-quantum-computing-arrives-as-a-cloud-service/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/kiberbezopasnost-v-2026-m-god-kogda-ii-stal-polem-boia-chto-dalshe/
 - /news/anthropic-udeshevila-vychisleniia-dlia-ii-agentov-pered-vypuskom-fable-5-1/

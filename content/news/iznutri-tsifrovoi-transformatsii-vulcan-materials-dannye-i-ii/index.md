@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/peterhigh/2026/08/31/inside-vulcan-material
 has_cover: true
 cover_ref: 2061381887350305543
 translation: /news/vulcan-materials-bets-its-ai-on-fewer-systems-and-cleaner-data/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/ii-spam-s-vaifu-zakhvatil-profili-legendarnykh-dzhazovykh-muzykantov-v-spotify-i/
 - /news/servis-zametok-na-vstrechakh-circleback-dobavil-besplatnyi-tarif-chtoby-privlech/

@@ -7,6 +7,7 @@ published_at: '2026-09-17T11:07:53.879401+00:00'
 cover: /news/razrabotchik-openai-codex-roi-ii-agentov-ogromnaia-trata-tokenov-bez-prirosta-ka/cover.jpg
 author: neuronium_gh_meta
 translation: /news/razrabotchik-openai-codex-roi-ii-agentov-ogromnaia-trata-tokenov-bez-prirosta-ka/
+robots: max-image-preview:large
 ---
 
 Running swarms of AI agents in parallel burns an enormous quantity of tokens without making the output any better. The claim comes from Provencher, a developer on OpenAI's Codex, in a series of posts on X, and he gives the waste a name: a coordination tax. The more parallel threads you start, he argues, the harder it becomes to keep them running without failures — and the more you pay to verify whatever they hand back. It is an unusual position to hold from inside the company whose coding product is most closely identified with giving a job to several agents at once.

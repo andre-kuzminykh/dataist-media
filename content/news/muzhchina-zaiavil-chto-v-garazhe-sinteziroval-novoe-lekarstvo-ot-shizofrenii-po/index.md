@@ -10,6 +10,9 @@ source: https://futurism.com/health-medicine/drug-schizophrenia-treatment-alzhei
 has_cover: true
 cover_ref: 10850865958628702561
 translation: /news/a-garage-chemist-claims-chatgpt-designed-his-schizophrenia-drug/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/anthropic-sozdala-model-mrachnye-prognozy-ee-ceo-o-zaniatosti-lish-krainii-stsen/
 - /news/apple-obnovila-health-prilozhenie-budet-schitat-vozrast-zdorovia-i-otsenku-gotov/

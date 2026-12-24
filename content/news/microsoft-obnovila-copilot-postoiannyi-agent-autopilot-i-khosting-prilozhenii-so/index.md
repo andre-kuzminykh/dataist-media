@@ -10,6 +10,7 @@ source: https://venturebeat.com/technology/microsoft-revamps-its-copilot-ai-with
 has_cover: true
 cover_ref: 5072086183510004593
 translation: /news/microsoft-turns-copilot-into-an-agent-platform-but-leaves-pricing-vague/
+robots: max-image-preview:large
 related:
 - /news/zapusk-krupneishego-ii-superkompiutera-britanii-otlozhili-iz-za-problem-s-energo/
 - /news/anthropic-zakliuchila-s-akamai-oblachnuiu-sdelku-na-116-mlrd-raskhody-na-vychisl/

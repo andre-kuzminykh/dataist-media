@@ -10,6 +10,7 @@ source: https://www.theguardian.com/politics/live/2026/sep/22/andy-burnham-donal
 has_cover: true
 cover_ref: 2221033505678603185
 translation: /news/burnham-takes-an-ai-security-partnership-to-the-un/
+robots: max-image-preview:large
 related:
 - /news/anthropic-sozdaet-biolaboratoriiu-gde-claude-upravliaet-robotami-v-eksperimentak/
 - /news/mishel-bullok-ii-mozhet-okazatsia-puzyrem-i-poka-ne-povyshaet-proizvoditelnost-a/

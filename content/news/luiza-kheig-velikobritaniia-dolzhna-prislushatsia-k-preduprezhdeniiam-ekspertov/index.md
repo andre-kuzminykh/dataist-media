@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/15/uk-must-heed-warnings
 has_cover: true
 cover_ref: 17540496122878455085
 translation: /news/anthropic-skips-uk-safety-review-and-faces-no-sanction/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/meta-teper-poruchaet-ii-agentam-rutinu-pri-nastroike-whatsapp-business/
 - /news/berni-sanders-i-stiv-bennon-prizvali-ogranichit-ii-na-sammite-za-cheloveka/

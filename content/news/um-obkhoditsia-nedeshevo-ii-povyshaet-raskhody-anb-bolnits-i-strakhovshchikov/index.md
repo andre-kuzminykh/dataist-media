@@ -10,6 +10,7 @@ source: https://the-decoder.com/intelligence-doesnt-come-cheap-as-ai-drives-up-c
 has_cover: true
 cover_ref: 11864953784619831952
 translation: /news/ais-bill-reaches-the-nsa-hospitals-and-insurers/
+robots: max-image-preview:large
 related:
 - /news/microsoft-obnovila-copilot-postoiannyi-agent-autopilot-i-khosting-prilozhenii-so/
 - /news/zapusk-krupneishego-ii-superkompiutera-britanii-otlozhili-iz-za-problem-s-energo/

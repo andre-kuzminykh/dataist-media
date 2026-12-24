@@ -7,17 +7,11 @@ published_at: '2026-09-08T18:07:51.861748+00:00'
 cover: /news/sestra-dolli-parton-umoliaet-ne-postit-falshivyi-ii-musor-posle-ee-smerti/cover.jpg
 author: neuronium_gh
 translation: /news/sestra-dolli-parton-umoliaet-ne-postit-falshivyi-ii-musor-posle-ee-smerti/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
+- vision
+- multimodal
 ---
 
 Stella Parton has asked people to stop posting AI-generated material about her sister. In a social media post she wrote that a life lived in public exposes the family to intense pressure and insensitivity from strangers, and that every day brings a volume of AI-made content and other garbage that is hard to take in and equally hard to ignore. She thanked fans for their genuine support and asked for more compassion while the family celebrates Dolly Parton's life and grieves her death. This, she said, is not the moment for the wittiest comments, "fake AI garbage" and snarky posts.

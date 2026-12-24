@@ -79,7 +79,30 @@ ui:
     cta_text: "Every day we pick what actually matters in AI and explain it plainly — no hype, no filler. Subscribe if you want to follow where the industry is going."
     cta_tagline: "Only what matters — every day"
     cta_button: Follow on X
-    hub_label: Topics and reference
+    topics_label: Topics and reference
+    topics_head: "Topics:"
+    reference: [[/papers, Covered papers], [/glossary, Glossary]]
+    # dataist.ai/topic/<…>
+    topics:
+      agents: AI agents
+      business: AI in business
+      code: AI for coding
+      data: Data and analytics
+      devices: Devices and interfaces
+      efficiency: Efficiency
+      evaluation: Evaluation and benchmarks
+      medicine: Medicine
+      memory: Memory and context
+      multimodal: Multimodality
+      prompting: Working with models
+      reasoning: Reasoning
+      rl: Reinforcement learning
+      robotics: Robotics
+      safety: Safety and reliability
+      science: Science and discovery
+      society: Society and philosophy
+      vision: Vision and video
+      world-models: World models
   ru:
     home: /ru/
     other_home: /
@@ -101,4 +124,27 @@ ui:
     cta_text: "Каждый день отбираем важные новости об ИИ и рассказываем главное — без хайпа и воды. Если хотите понимать, что происходит в ИИ раньше остальных, — подписывайтесь."
     cta_tagline: "Только важное — каждый день"
     cta_button: В Telegram
-    hub_label: Темы и справка
+    topics_label: Темы и справочники
+    topics_head: "Темы:"
+    reference: [[/papers, Разобранные работы], [/glossary, Словарь терминов]]
+    # dataist.ai/topic/<…>
+    topics:
+      agents: ИИ-агенты
+      business: ИИ в бизнесе
+      code: ИИ в разработке
+      data: Данные и аналитика
+      devices: Устройства и интерфейсы
+      efficiency: Эффективность
+      evaluation: Оценка и бенчмарки
+      medicine: Медицина
+      memory: Память и контекст
+      multimodal: Мультимодальность
+      prompting: Практика работы с моделями
+      reasoning: Рассуждения
+      rl: Обучение с подкреплением
+      robotics: Робототехника
+      safety: Безопасность и надёжность
+      science: Наука и открытия
+      society: Общество и философия
+      vision: Зрение и видео
+      world-models: Модели мира

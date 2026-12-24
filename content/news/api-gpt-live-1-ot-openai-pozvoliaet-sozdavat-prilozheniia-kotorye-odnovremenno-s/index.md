@@ -10,6 +10,11 @@ source: https://the-decoder.com/openais-gpt-live-1-api-lets-developers-build-app
 has_cover: true
 cover_ref: 13906214634115627260
 translation: /news/openais-gpt-live-1-scores-80-1-on-duplex-32-on-bank-calls/
+robots: max-image-preview:large
+topics:
+- code
+- reasoning
+- efficiency
 related:
 - /news/kak-otvetstvenno-ispolzovat-ii-pri-postuplenii-v-kolledzh/
 - /news/stoit-li-ispolzovat-ii-dlia-esse-pri-postuplenii-v-kolledzh-vot-chto-govoriat-ek/

@@ -10,6 +10,7 @@ source: https://venturebeat.com/technology/better-than-deepseek-xiaomis-mimo-v2-
 has_cover: true
 cover_ref: 7570857832201657929
 translation: /news/xiaomis-open-mimo-models-target-the-cost-of-ai-agents/
+robots: max-image-preview:large
 related:
 - /news/sozdatel-magazinov-apple-ne-verit-v-stavku-kremnievoi-doliny-na-shoping-s-ii/
 - /news/muse-ot-meta-obgoniaet-chatgpt-na-starte-mobilnogo-prilozheniia/

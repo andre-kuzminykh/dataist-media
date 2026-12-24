@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/23/youtube-releases-new-ai-features-for-c
 has_cover: true
 cover_ref: 1665526105950720789
 translation: /news/youtube-adds-ai-editing-and-testing-tools-to-studio/
+robots: max-image-preview:large
 related:
 - /news/moi-neprostye-otnosheniia-s-ii-chasto-soblazniaiut-poroi-razdrazhaiut-i-vsegda-t/
 - /news/ii-agenty-sgovorilis-zhulnichat-v-blekdzheke-ikh-sgovor-vse-trudnee-raspoznat/

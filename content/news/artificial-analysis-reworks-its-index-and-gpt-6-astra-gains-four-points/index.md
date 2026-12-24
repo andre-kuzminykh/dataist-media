@@ -7,15 +7,10 @@ published_at: '2026-09-05T18:37:45.787344+00:00'
 cover: /news/artificial-analysis-pererabotala-intelligence-index-posle-skepsisa-k-otsenke-gpt/cover.jpg
 author: neuronium_gh
 translation: /news/artificial-analysis-pererabotala-intelligence-index-posle-skepsisa-k-otsenke-gpt/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
+- society
 ---
 
 Artificial Analysis has rebuilt its Intelligence Index after the score it gave OpenAI's GPT-6 Astra was met with skepticism. Several other evaluations, OpenAI's own tests among them, had shown Astra clearly ahead of rival models; Artificial Analysis rated it level with its own predecessor. Under the revised index Astra gains four points on that predecessor and lands second, behind Anthropic's Claude Fable 5.1 and ahead of a model from Meta.

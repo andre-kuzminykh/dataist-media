@@ -7,15 +7,10 @@ published_at: '2026-09-05T13:38:22.403227+00:00'
 cover: /news/openai-podelilas-sovetami-po-promptingu-dlia-gpt-6-astra-i-stop-listom-shablonny/cover.jpg
 author: neuronium_gh
 translation: /news/openai-podelilas-sovetami-po-promptingu-dlia-gpt-6-astra-i-stop-listom-shablonny/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/prompting
-  - Working with models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- prompting
 ---
 
 OpenAI has published prompting guidance for GPT-6 Astra, and most of it is instruction on how to switch off behavior the model ships with. Astra asks clarifying questions where GPT-5.6 Sol would have made an assumption. It stops work at the point users expect it to continue. It turns plain answers into lists and tables, repeats the same constructions across sessions, and runs elaborate test suites on trivial code changes. For each of these, OpenAI's remedy is a paragraph of system prompt that the developer has to write.

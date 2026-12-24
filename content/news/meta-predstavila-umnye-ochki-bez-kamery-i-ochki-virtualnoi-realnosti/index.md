@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/23/meta-smart-vr-glasses
 has_cover: true
 cover_ref: 9613657788281697207
 translation: /news/meta-prices-camera-free-glasses-at-ps319-and-vr-glasses-at-1-29999/
+robots: max-image-preview:large
 related:
 - /news/meta-vr-glasses-ray-ban-meta-audio-i-ray-ban-meta-gen-3-tseny-kharakteristiki-i/
 - /news/kak-iadovitaia-volna-dezinformatsii-seet-raskol-i-otchaianie/

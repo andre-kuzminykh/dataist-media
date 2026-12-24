@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/sandycarter/2026/09/10/did-openai-steal-a-1
 has_cover: true
 cover_ref: 4475398870486975684
 translation: /news/openai-ran-10-000-agents-at-a-1m-math-problem-it-will-not-claim/
+robots: max-image-preview:large
+topics:
+- efficiency
+- science
 related:
 - /news/kak-osnovateliam-uzhe-segodnia-postroit-ai-native-startap/
 - /news/kak-ii-pomogaet-uzhitsia-osoznannosti-i-bezdumnosti-v-chelovecheskom-soznanii/

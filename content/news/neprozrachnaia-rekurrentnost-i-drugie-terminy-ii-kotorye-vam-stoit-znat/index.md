@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/07/artificial-intelligence-definition-glo
 has_cover: true
 cover_ref: 12291312547275711410
 translation: /news/openais-astra-puts-opaque-recurrence-in-the-ai-glossary/
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
+- memory
 related:
 - /news/niu-iork-zapretil-ii-instrumenty-v-gosudarstvennykh-shkolakh-do-vosmogo-klassa/
 - /news/anthropic-po-soobshcheniiam-zakliuchila-vychislitelnye-kontrakty-na-517-mlrd-pos/

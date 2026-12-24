@@ -9,6 +9,10 @@ source: https://ai.meta.com/blog/genesis-mission-lawrence-berkeley-national-labo
 has_cover: true
 cover_ref: 10238673380564487998
 translation: /news/us-national-labs-cut-x-ray-labeling-to-15-minutes-on-metas-open-models/
+robots: max-image-preview:large
+topics:
+- vision
+- science
 related:
 - /news/planetarnyi-dvizhok-prognozirovaniia-earth-ai-avtomatiziruet-globalnye-modeli/
 - /news/generalist-dostigla-otsenki-v-3-mlrd-soobshchaiut-istochniki/

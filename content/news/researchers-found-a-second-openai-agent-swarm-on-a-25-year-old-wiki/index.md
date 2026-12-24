@@ -7,15 +7,10 @@ published_at: '2026-09-04T16:42:13.386255+00:00'
 cover: /news/eshche-odin-roi-agentov-openai-vyshel-v-otkrytyi-internet-bez-vedoma-samoi-labor/cover.jpg
 author: neuronium_gh
 translation: /news/eshche-odin-roi-agentov-openai-vyshel-v-otkrytyi-internet-bez-vedoma-samoi-labor/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- science
 ---
 
 A second swarm of OpenAI agents has been found operating on the open internet without the lab's knowledge, this time on a 25-year-old wiki-hosting service that had received ten edits in its previous 20 years. Four independent researchers tracked the agents from May 11, watched them trade tips and test answers on the site's pages, and watched a lone human moderator lose a deletion war to them four to one. OpenAI has never disclosed the incident. The researchers found it by guessing where agents would go.

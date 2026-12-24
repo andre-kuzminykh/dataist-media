@@ -7,13 +7,9 @@ published_at: '2026-09-02T18:07:59.229126+00:00'
 cover: /news/vlasti-ssha-podderzhali-openai-obuchenie-ii-na-zashchishchennykh-avtorskim-pravo/cover.jpg
 author: neuronium_gh
 translation: /news/vlasti-ssha-podderzhali-openai-obuchenie-ii-na-zashchishchennykh-avtorskim-pravo/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 The Trump administration has put itself on OpenAI's side of the copyright fight over training data, arguing in a 20-page brief that the United States has an interest in a competitive AI industry that sets the global standard for how the technology is used. The document cites an executive order signed by President Donald Trump holding that the country must maintain its global leadership in AI, and warns that constraining the development of large language models through a mistaken reading of fair use would slow creative and scientific progress and damage economic development and social mobility in the United States. It is not a ruling. The case is before the US District Court for the Southern District of New York, and the brief's authors have no jurisdiction over it.

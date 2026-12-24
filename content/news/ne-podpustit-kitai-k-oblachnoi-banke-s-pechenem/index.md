@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/johnwerner/2026/08/29/keeping-china-out-of-
 has_cover: true
 cover_ref: 3012284666849899419
 translation: /news/trump-administration-drafts-rules-against-renting-gpus-to-china/
+robots: max-image-preview:large
+topics:
+- safety
+- multimodal
 related:
 - /news/glucofm-bazovaia-model-dlia-nepreryvnogo-monitoringa-gliukozy/
 - /news/pixel-11-pro-xl-video-boost-nezametno-urezaet-4k60-do-30-kadrov-s/

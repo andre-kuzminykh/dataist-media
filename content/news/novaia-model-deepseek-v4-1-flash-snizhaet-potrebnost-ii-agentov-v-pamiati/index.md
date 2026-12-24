@@ -10,6 +10,11 @@ source: https://the-decoder.com/new-deepseek-model-v4-1-flash-cuts-memory-needs-
 has_cover: true
 cover_ref: 4057407675458396236
 translation: /news/deepseeks-v4-1-flash-targets-the-memory-bill-not-the-leaderboard/
+robots: max-image-preview:large
+topics:
+- agents
+- memory
+- vision
 related:
 - /news/my-nachali-teriat-kontrol-nad-ii-pora-ego-ostanovit/
 - /news/vse-novoe-chto-teper-mozhno-delat-s-siri-ii/

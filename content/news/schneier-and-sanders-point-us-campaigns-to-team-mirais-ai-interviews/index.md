@@ -7,11 +7,8 @@ published_at: '2026-08-31T12:08:14.227393+00:00'
 cover: /news/ii-vredit-politike-ssha-kak-kandidaty-mogut-obratit-ego-vo-blago/cover.jpg
 author: neuronium_gh
 translation: /news/ii-vredit-politike-ssha-kak-kandidaty-mogut-obratit-ego-vo-blago/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Bruce Schneier and Nathan E Sanders argue that American campaigns are using AI in the least interesting way available — as broadcast, the same one-to-many model as internet advertising 30 years ago and television spots before that — while a party in Japan has already turned it into a listening instrument. Team Mirai built an AI interviewer, collected more than 300,000 messages across 16,000 interviews, cited the results in legislative committee sessions, changed parts of its platform in response, and holds 12 seats in the Diet. Their claim is that none of this is out of reach for a candidate running in the US midterms.

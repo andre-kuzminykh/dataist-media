@@ -10,6 +10,10 @@ source: https://developer.nvidia.com/blog/develop-humanoid-robot-policies-end-to
 has_cover: true
 cover_ref: 14612692784548852362
 translation: /news/nvidia-opens-the-whole-gr00t-pipeline-not-just-the-model/
+robots: max-image-preview:large
+topics:
+- vision
+- robotics
 related:
 - /news/tri-neizmennykh-slova-kotorye-pomogli-cerebras-gromko-vyiti-na-birzhu/
 - /news/mama-razezzhaiushchaia-po-rabote-sozdala-ii-klona-chtoby-sostavit-kompaniiu-synu/

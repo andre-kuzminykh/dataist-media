@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/technology/2026/sep/18/google-gemini-ai-hack
 has_cover: true
 cover_ref: 6111791391288811325
+robots: max-image-preview:large
 related:
 - /news/startap-sozdaiushchii-drugie-startapy-privlek-100-mln-i-ushel-v-fizicheskii-ii/
 - /news/spor-o-tempakh-razvitiia-ii-vykhodit-v-meinstrim-o-chem-dogovorilis-lidery/

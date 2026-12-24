@@ -7,6 +7,7 @@ published_at: '2026-09-17T06:10:54.809303+00:00'
 cover: /news/el-gor-realnyi-risk-ii-ne-data-tsentry/cover.jpg
 author: neuronium_gh_meta
 translation: /news/el-gor-realnyi-risk-ii-ne-data-tsentry/
+robots: max-image-preview:large
 ---
 
 Al Gore told TechCrunch that the emissions from AI data centers are not what should be keeping anyone awake at night. Speaking alongside Lila Preston, who leads growth equity investing at Generation Investment Management, he said the combined emissions of every AI data center in the world amount to a fraction of what the world's open landfills produce. The expansion closer in scale, he argued, belongs to an industry almost nobody is protesting: air conditioning. What does worry him is the warnings coming from inside the AI industry itself.

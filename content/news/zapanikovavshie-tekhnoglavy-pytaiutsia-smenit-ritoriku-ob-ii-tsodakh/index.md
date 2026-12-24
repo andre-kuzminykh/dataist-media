@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/panicking-tech-executives-p
 has_cover: true
 cover_ref: 5815175765181555539
 translation: /news/tech-executives-swap-ai-doom-for-hope-to-sell-data-centers/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/znakomtes-muse-image-i-muse-video/
 - /news/kitaiskie-avtoproizvoditeli-vsled-za-tesla-staviat-na-robotov-kak-na-novyi-istoc/

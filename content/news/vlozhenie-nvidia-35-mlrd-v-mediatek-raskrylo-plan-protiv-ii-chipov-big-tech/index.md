@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/08/31/nvidias-3-5b-mediatek-bet-reveals-its-
 has_cover: true
 cover_ref: 1194773409814098707
 translation: /news/nvidia-puts-3-5-billion-into-mediatek-to-keep-the-interconnect/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/openai-reklamnyi-biznes-chatgpt-dostig-godovogo-tempa-vyruchki-v-1-mlrd/
 - /news/trevozhnoe-issledovanie-predpolagaet-ii-delaet-liudei-bolee-robotizirovannymi/

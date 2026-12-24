@@ -10,6 +10,7 @@ source: https://www.theguardian.com/commentisfree/2026/sep/20/the-guardian-view-
 has_cover: true
 cover_ref: 12578147552220057229
 translation: /news/openais-navier-stokes-claim-leaves-mathematicians-checking-the-work/
+robots: max-image-preview:large
 related:
 - /news/alibaba-otkrytaia-qwen-image-2-1-prevoskhodit-zakrytye-modeli-pri-7-mlrd-paramet/
 - /news/gander-ot-tencent-stremitsia-ne-zamolkat-rabotaia-v-fone/

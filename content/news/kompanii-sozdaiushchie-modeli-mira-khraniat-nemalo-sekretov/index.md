@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/18/world-model-companies-are-keeping-a-lot-of-secrets/
 has_cover: true
 cover_ref: 5857152077992306439
+robots: max-image-preview:large
 related:
 - /news/muse-ot-meta-vyshel-na-mac-ii-mozhet-deistvovat-na-kompiutere/
 - /news/vot-kak-na-samom-dele-mozhno-budet-zamedlit-razvitie-ii/

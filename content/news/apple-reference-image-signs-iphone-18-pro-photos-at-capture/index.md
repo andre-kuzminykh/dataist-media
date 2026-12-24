@@ -7,15 +7,10 @@ published_at: '2026-09-09T18:09:24.079440+00:00'
 cover: /news/apple-nashla-novyi-sposob-dokazat-chto-foto-s-iphone-ne-ii-musor/cover.jpg
 author: neuronium_gh
 translation: /news/apple-nashla-novyi-sposob-dokazat-chto-foto-s-iphone-ne-ii-musor/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- vision
 ---
 
 At its Surprise and Shine event on Wednesday, Apple launched Apple Reference Image, a way to establish that a photograph taken on an iPhone 18 Pro is genuine. When the shot is taken, the main camera sensor simultaneously records signed sensor data; Private Cloud Compute then converts that into an immutable image that opens in the Photos app. The reference version can be set against any other copy of the same frame to show whether it was altered. Apple compares the file to a digital negative — the fixed starting point a photograph is checked against — and says the feature matters first of all to photographers and photojournalists.

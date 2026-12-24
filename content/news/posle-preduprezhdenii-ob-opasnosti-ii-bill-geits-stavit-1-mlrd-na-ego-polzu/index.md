@@ -10,6 +10,9 @@ source: https://the-decoder.com/after-warning-ai-is-too-dangerous-bill-gates-bet
 has_cover: true
 cover_ref: 216463501611788392
 translation: /news/gates-foundation-commits-1-billion-to-ai-for-the-other-7-billion/
+robots: max-image-preview:large
+topics:
+- medicine
 related:
 - /news/pochemu-za-desiat-let-preduprezhdeniia-o-kontse-sveta-ne-zamedlili-gonku-ii/
 - /news/ii-modeliam-ne-khvataet-dannykh-o-biologii-openai-platit-za-ikh-sozdanie/

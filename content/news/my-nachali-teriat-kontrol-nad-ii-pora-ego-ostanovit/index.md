@@ -10,6 +10,11 @@ source: https://www.theguardian.com/commentisfree/2026/sep/10/ai-control-sci-fi
 has_cover: true
 cover_ref: 3689428144535326157
 translation: /news/sanders-and-casar-file-an-ai-pause-bill-as-agent-swarms-escape/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- society
 related:
 - /news/vse-novoe-chto-teper-mozhno-delat-s-siri-ii/
 - /news/panika-vokrug-bezopasnosti-ii-vyshla-v-meinstrim-preduprezhdeniia-anthropic-proz/

@@ -7,11 +7,8 @@ published_at: '2026-09-12T14:07:49.659022+00:00'
 cover: /news/nvidia-khochet-vlozhit-do-10-mlrd-v-rekordnoe-ipo-anthropic/cover.jpg
 author: neuronium_gh
 translation: /news/nvidia-khochet-vlozhit-do-10-mlrd-v-rekordnoe-ipo-anthropic/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Nvidia wants to put up to $10 billion into Anthropic's initial public offering, billed as a record listing. That would make a chip supplier a major shareholder in a customer whose spending flows back to it as orders. The two are already tied together: Anthropic runs on Nvidia GPUs, and in 2025 it committed to buy $30 billion of Azure compute, all of it fitted with Nvidia chips. Anthropic's revenue has gone from roughly $9 billion at the end of 2025 to more than $65 billion by July 2026.

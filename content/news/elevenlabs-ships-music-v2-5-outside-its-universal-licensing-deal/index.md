@@ -7,13 +7,9 @@ published_at: '2026-09-13T14:07:49.844690+00:00'
 cover: /news/elevenlabs-music-v2-5-dostupna-v-prilozhenii-i-cherez-api-est-besplatnyi-i-pro-t/cover.jpg
 author: neuronium_gh
 translation: /news/elevenlabs-music-v2-5-dostupna-v-prilozhenii-i-cherez-api-est-besplatnyi-i-pro-t/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 ElevenLabs has made Music v2.5 available in its app and through its API, on a free tier that allows five downloads a day and a Pro tier that allows 400 a month. Commercial use is permitted, with the scope depending on industry and purpose, and free-tier users must credit ElevenLabs. Music v2, the previous version, keeps running. The release follows a licensing agreement with Universal Music Group that the company says applies only to future, separate products and does not cover Music v2.5.

@@ -7,17 +7,11 @@ published_at: '2026-09-10T01:08:01.833071+00:00'
 cover: /news/zakonodateli-obrushilis-na-ii-kompanii-posle-preduprezhdeniia-o-vymiranii-chelov/cover.jpg
 author: neuronium_gh
 translation: /news/zakonodateli-obrushilis-na-ii-kompanii-posle-preduprezhdeniia-o-vymiranii-chelov/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- business
+- society
 ---
 
 Jacob Coxon, a researcher at Anthropic, resigned on Tuesday with a social media post saying AI will shortly become "superhuman systems" capable of causing human extinction by 2030. Within a day, Ted Cruz and Bernie Sanders were both pointing at it. Cruz, the Republican senator from Texas, told ABC's The View that AI is a catastrophic risk, that he had read the post in full, and that he found it deeply troubling. Sanders, the independent from Vermont, cited a recent poll showing most Americans want superintelligent AI banned and development halted until clear safety standards exist. Both say they are already writing bills.

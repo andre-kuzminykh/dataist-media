@@ -9,6 +9,7 @@ score: 0.7
 source: https://futurism.com/artificial-intelligence/people-are-already-lusting-after-metas-new-ai-assistant-muse
 author: neuronium
 translation: /news/liudi-uzhe-vozhdeleiut-novogo-ii-assistenta-meta-muse/
+robots: max-image-preview:large
 ---
 
 ## Meta makes the mascot the message

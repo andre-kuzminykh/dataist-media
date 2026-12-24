@@ -7,13 +7,9 @@ published_at: '2026-09-15T16:12:38.792579+00:00'
 cover: /news/openai-anthropic-i-google-uzhe-neskolko-nedel-obsuzhdaiut-bezopasnost-ii/cover.jpg
 author: neuronium_gh
 translation: /news/openai-anthropic-i-google-uzhe-neskolko-nedel-obsuzhdaiut-bezopasnost-ii/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 OpenAI, Anthropic and Google have been discussing AI safety with each other for several weeks, OpenAI's Lehane confirmed on Tuesday, attaching a timeline to cooperation the companies had previously only hinted at. The talks follow an essay Amodei published on Saturday calling on the industry to slow the development of frontier AI together in order to reduce catastrophic risks. The appeal was publicly backed by Sam Altman of OpenAI, Demis Hassabis of Google and Elon Musk of SpaceXAI. Altman said OpenAI would join Anthropic in bringing third-party evaluators into the companies to monitor the safety of their systems.

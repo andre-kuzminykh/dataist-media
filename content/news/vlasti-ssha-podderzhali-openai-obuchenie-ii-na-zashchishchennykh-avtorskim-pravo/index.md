@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/02/u-s-government-sides-with-openai-on-is
 has_cover: true
 cover_ref: 6007889068847564313
 translation: /news/trump-administration-backs-openai-in-a-20-page-copyright-brief/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/gemini-3-8-flash-tretia-biudzhetnaia-model-google-za-shest-nedel-a-peredovye-vse/
 - /news/bogateishii-chelovek-indii-teper-khochet-sdelat-starye-pk-prigodnymi-dlia-ii/

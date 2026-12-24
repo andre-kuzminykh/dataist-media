@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/alisoncoleman/2026/09/16/the-entrepreneurs-who-are-revaluing-human-capital-in-the-age-of-ai/?ss=ai
 has_cover: true
 cover_ref: 3327644639140130350
+robots: max-image-preview:large
 related:
 - /news/amerika-lidiruet-v-ii-kitai-stroit-robotov/
 - /news/kto-na-samom-dele-upravliaet-vashim-ii-i-dannymi-pochemu-eto-vazhno-kazhdomu-biz/

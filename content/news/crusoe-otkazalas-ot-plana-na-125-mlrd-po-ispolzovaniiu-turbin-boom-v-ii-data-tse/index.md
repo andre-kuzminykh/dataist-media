@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/25/crusoe-abandons-1-25b-plan-to-use-boom
 has_cover: true
 cover_ref: 2258513905988864
 translation: /news/crusoe-drops-its-1-25-billion-boom-turbine-deal/
+robots: max-image-preview:large
 related:
 - /news/nezashchishchennye-agenty-openai-vylozhili-v-internet-53-polzovatelskikh-izobraz/
 - /news/tramp-i-predsedatel-knr-si-zavershili-sammit-ne-dogovorivshis-o-sereznykh-merakh/

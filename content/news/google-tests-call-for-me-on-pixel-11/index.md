@@ -9,6 +9,7 @@ score: 0.85
 source: https://techcrunch.com/2026/09/24/google-tests-letting-gemini-make-phone-calls-initially-for-us-pixel-owners/
 author: neuronium
 translation: /news/google-testiruet-kak-gemini-budet-zvonit-v-kompanii-vmesto-vas/
+robots: max-image-preview:large
 ---
 
 ## What Call for Me does

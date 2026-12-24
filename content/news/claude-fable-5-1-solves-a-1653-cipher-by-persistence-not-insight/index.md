@@ -7,13 +7,9 @@ published_at: '2026-09-03T15:07:49.047355+00:00'
 cover: /news/claude-fable-5-1-rasshifrovala-poslanie-roialistov-skrytoe-u-vsekh-na-vidu-s-165/cover.jpg
 author: neuronium_gh
 translation: /news/claude-fable-5-1-rasshifrovala-poslanie-roialistov-skrytoe-u-vsekh-na-vidu-s-165/
-hub:
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- multimodal
 ---
 
 Claude Fable 5.1 has produced a reading of the Cyphral Distich, a cipher that had sat unsolved inside a publication by Urquhart since 1653. The model was not handed the puzzle. It was asked to go and find an unsolved problem it believed it could crack, worked through candidates, and settled on this one as promising. The key turned out to be the book itself: each number in the cipher points to a word in one of the volume's 32 sections, and the first letters of those words spell a prayer asking God to support King Charles II and make him supreme ruler of the country.

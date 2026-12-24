@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/robin-williams-daughter-ai-conspiracy-videos
 author: neuronium
 translation: /news/doch-robina-uiliamsa-v-uzhase-ot-ii-rolikov-o-nem-s-teoriiami-zagovora-spustia-g/
+robots: max-image-preview:large
 ---
 
 ## What circulated

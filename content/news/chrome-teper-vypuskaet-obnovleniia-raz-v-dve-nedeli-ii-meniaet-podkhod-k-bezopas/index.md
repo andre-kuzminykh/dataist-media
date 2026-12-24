@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/08/chrome-is-now-shipping-updates-every-2
 has_cover: true
 cover_ref: 6383451386923060237
 translation: /news/chrome-halves-its-release-cycle-to-two-weeks-rivals-follow/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 related:
 - /news/issledovatel-openai-iakoby-davil-na-matematika-chtoby-tot-ubral-soavtora-iz-anth/
 - /news/sestra-dolli-parton-umoliaet-ne-postit-falshivyi-ii-musor-posle-ee-smerti/

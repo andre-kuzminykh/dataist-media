@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/googles-call-for-me-lets-gemini-phone-businesses-for-you/
 has_cover: true
 cover_ref: 3732530633412758579
+robots: max-image-preview:large
 related:
 - /news/agent-muse-ot-meta-daet-kazhdomu-polzovateliu-polnotsennyi-oblachnyi-kompiuter-s/
 - /news/glava-nvidia-dzhensen-khuang-on-gotov-zaplatit-za-ii-umami-nashikh-detei/

@@ -7,13 +7,9 @@ published_at: '2026-08-31T09:38:04.295541+00:00'
 cover: /news/onlyfans-i-obuchenie-ii-pochemu-pokoleniiu-z-vse-ravno-otkuda-u-nas-dengi/cover.jpg
 author: neuronium_gh
 translation: /news/onlyfans-i-obuchenie-ii-pochemu-pokoleniiu-z-vse-ravno-otkuda-u-nas-dengi/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 The economist Alice Lassman has a name for a shift that the labour statistics keep describing and never explain: production nihilism, the growing indifference among young people to what work they do and where exactly the money comes from. Financial nihilism already accounted for where that money goes once earned, into prediction markets, meme stocks, cryptocurrencies and small luxuries. Lassman's argument is that the earning side has gone the same way. On Mercor, knowledge workers are paid to train LLMs to do their jobs. Women earn millions on OnlyFans. Young creators build YouTube empires. Some work as escorts with no sexual component. For some this is supplementary; for others it becomes the main source of income.

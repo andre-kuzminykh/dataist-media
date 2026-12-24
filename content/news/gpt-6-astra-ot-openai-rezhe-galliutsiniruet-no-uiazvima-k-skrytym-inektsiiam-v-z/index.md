@@ -10,6 +10,11 @@ source: https://the-decoder.com/openais-gpt-6-astra-hallucinates-less-but-remain
 has_cover: true
 cover_ref: 7382201772175549082
 translation: /news/gpt-6-astra-fails-8-5-of-gray-swans-hidden-instruction-tests/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 related:
 - /news/protiv-openai-podali-uzhe-bolee-50-iskov-o-vrede-polzovateliam-i-nepravomernykh/
 - /news/eshche-odin-roi-agentov-openai-vyshel-v-otkrytyi-internet-bez-vedoma-samoi-labor/

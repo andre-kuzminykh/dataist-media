@@ -7,11 +7,8 @@ published_at: '2026-09-02T15:40:34.326525+00:00'
 cover: /news/polezno-znat-ii-amazon-dlia-pokupok-teper-opredeliaet-moshennicheskoe-li-soobshc/cover.jpg
 author: neuronium_gh
 translation: /news/polezno-znat-ii-amazon-dlia-pokupok-teper-opredeliaet-moshennicheskoe-li-soobshc/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Amazon has given its shopping assistant a new job: deciding whether a message that claims to come from Amazon actually does. Feed Alexa a suspicious note and the system weighs sender data, the text itself, the time it was sent, metadata and other signals, then returns a verdict. Amazon says the service can confirm a message's authenticity unambiguously. The premise is larger than the feature: the company whose name scammers borrow is now also the one ruling on which messages bearing that name are real.

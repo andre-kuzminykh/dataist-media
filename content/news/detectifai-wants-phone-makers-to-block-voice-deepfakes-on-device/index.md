@@ -21,7 +21,7 @@ DetectifAI is designing small AI models to run inside a phone’s operating syst
 
 ## Selling the layer to phone makers
 
-DetectifAI’s initial plan is to license software tools to phone manufacturers for integration into their operating systems. Padmanabhuni compares the opportunity to AT&T;’s role in the first iPhone launch: an exclusive carrier deal helped it stand out. She says the first manufacturer to build DetectifAI into a phone would gain an advantage.
+DetectifAI’s initial plan is to license software tools to phone manufacturers for integration into their operating systems. Padmanabhuni compares the opportunity to AT&T’s role in the first iPhone launch: an exclusive carrier deal helped it stand out. She says the first manufacturer to build DetectifAI into a phone would gain an advantage.
 
 The product is a software development kit, or SDK, that companies can embed in their own products and license through existing sales channels. DetectifAI also expects to earn licensing revenue from companies and firms focused on fraud prevention.
 

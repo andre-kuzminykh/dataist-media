@@ -10,6 +10,8 @@ source: https://www.technologyreview.com/2026/09/08/1142079/hannah-earley-comput
 has_cover: true
 cover_ref: 3685970015206532967
 translation: /news/vaires-reversible-chip-returned-more-energy-than-it-lost/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/mistral-ai-privlekla-3-mlrd-evro-krupneishii-tekhnoraund-evropy-khotia-otstaet-o/
 - /news/ugroza-dipfeikov-i-vyzovy-dlia-nashei-tsifrovoi-ekosistemy/

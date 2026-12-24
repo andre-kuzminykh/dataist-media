@@ -9,6 +9,11 @@ source: https://developer.nvidia.com/blog/how-to-train-a-cross-embodiment-robot-
 has_cover: true
 cover_ref: 8859258906729004558
 translation: /news/nvidia-hands-robot-navigation-training-to-a-coding-agent/
+robots: max-image-preview:large
+topics:
+- agents
+- robotics
+- world-models
 related:
 - /news/pereosmyslit-nezavisimost-kak-ii-meta-meniaet-robotov-universiteta-pittsburga/
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/

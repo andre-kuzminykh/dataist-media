@@ -7,11 +7,8 @@ published_at: '2026-09-05T13:08:17.426224+00:00'
 cover: /news/sem-minut-s-chat-botom-luchshe-spravilis-so-snizheniem-very-v-teorii-zagovora-ch/cover.jpg
 author: neuronium_gh
 translation: /news/sem-minut-s-chat-botom-luchshe-spravilis-so-snizheniem-very-v-teorii-zagovora-ch/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Within a week of the July 2024 attempt on Donald Trump's life, about half of a representative sample of Americans had heard that the shooting was staged, and eleven percent believed it. Researchers at Carnegie Mellon, MIT and Cornell used that window, and the days after the September 2025 killing of far-right activist Charlie Kirk, to test whether a short conversation with a language model could pull people back from a conspiracy theory while it was still forming. It could. About seven minutes of chat beat a prepared fact sheet with sourced links — the standard instrument for exactly this job — in both experiments.

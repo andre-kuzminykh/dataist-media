@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/23/pitpros-first-tire-changing-robot-goes-live-in-canada/
 author: neuronium
 translation: /news/pervyi-robot-pitpro-dlia-zameny-shin-zarabotal-v-kanade/
+robots: max-image-preview:large
 ---
 
 ```facts cols=2

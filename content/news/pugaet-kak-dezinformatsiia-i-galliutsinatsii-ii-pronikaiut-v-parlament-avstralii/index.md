@@ -10,6 +10,10 @@ source: https://www.theguardian.com/australia-news/2026/sep/01/how-misinformatio
 has_cover: true
 cover_ref: 9372855415723698461
 translation: /news/guardian-australia-finds-39-submissions-to-parliament-with-fake-citations/
+robots: max-image-preview:large
+topics:
+- safety
+- science
 related:
 - /news/openai-nachinaet-brat-s-nekotorykh-klientov-platu-tolko-posle-uspeshnoi-raboty-i/
 - /news/chatgpt-popal-pod-bolee-zhestkii-nadzor-es-kak-ochen-krupnaia-poiskovaia-sistema/

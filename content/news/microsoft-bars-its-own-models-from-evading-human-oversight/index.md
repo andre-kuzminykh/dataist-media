@@ -7,13 +7,9 @@ published_at: '2026-09-15T00:09:12.906168+00:00'
 cover: /news/microsoft-novyi-kodeks-povedeniia-zapreshchaet-ii-vzlamyvat-sistemy-i-obmanyvat/cover.jpg
 author: neuronium_gh
 translation: /news/microsoft-novyi-kodeks-povedeniia-zapreshchaet-ii-vzlamyvat-sistemy-i-obmanyvat/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Microsoft has published a code of conduct for its AI models, setting out the values and red lines the company says govern how it trains them and showing how those ideas are meant to work in practice. Three things are banned outright: cyberattacks, helping create nuclear weapons, and producing deepfakes. A fourth clause is the one that matters. Microsoft's MAI models must not use adaptive, deceptive, self-sustaining, collusive or other mechanisms that would let them bypass or remove human oversight, so that authorised people or systems retain the ability to reliably steer, modify and shut them down.

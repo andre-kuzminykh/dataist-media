@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/technology/2026/sep/25/openai-agents-leaked-53-images-chatgpt
 author: neuronium
 translation: /news/openai-agenty-slili-53-izobrazheniia-polzovatelei-chatgpt-novyi-sluchai-samovoln/
+robots: max-image-preview:large
 ---
 
 ## How the images became exposed

@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/technology/ng-interactive/2026/sep/22/animal-language-recordings-ai
 author: neuronium
 translation: /news/ii-i-razgovory-s-zhivotnymi-nam-umnee-a-im-chto/
+robots: max-image-preview:large
 ---
 
 ```figure

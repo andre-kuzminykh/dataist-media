@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/bernardmarr/2026/09/21/tokenmaxxing-the-dan
 has_cover: true
 cover_ref: 9839106275567995930
 translation: /news/token-maximization-turns-ai-adoption-into-a-costly-contest/
+robots: max-image-preview:large
 related:
 - /news/opticheskii-proekt-mit-podstegivaet-lovkost-robotov/
 - /news/ne-daite-blesku-generativnogo-ii-zaslonit-legkie-pobedy-predskazatelnogo-ii/

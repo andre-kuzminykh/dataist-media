@@ -7,13 +7,9 @@ published_at: '2026-08-31T03:08:08.526573+00:00'
 cover: /news/anthropic-priobrela-sdk-konveier-ot-kotorogo-zavisiat-openai-i-gemini/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-priobrela-sdk-konveier-ot-kotorogo-zavisiat-openai-i-gemini/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 Anthropic has acquired Stainless, the company whose compiler produces the official client libraries for OpenAI, Google's Gemini, Meta's Llama Stack, Groq, Cerebras, Cloudflare Workers AI, Runway, LangChain and several hundred other API providers. Terms were not disclosed. The Information valued the deal at more than $300 million before it was announced, roughly double the $150 million Stainless carried after its December 2024 Series A, which Andreessen Horowitz led and Sequoia Capital joined. The startup had raised about $35 million in total. When a developer runs pip install openai, the package on the other end was built by machinery Anthropic now owns.

@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/johnkoetsier/2026/09/16/only-6-of-companies-get-value-from-ai-heres-what-they-do-differently/?ss=ai
 has_cover: true
 cover_ref: 1094755527218644759
+robots: max-image-preview:large
 related:
 - /news/agenty-openai-obmenivalis-soobshcheniiami-eshche-do-intsidenta-s-hugging-face/
 - /news/bezopasnost-ii-nuzhna-biznesu-chtoby-ego-vnedriali-klienty/

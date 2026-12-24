@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/openais-gpt-6-sol-and-luna-cut-prices-in-half-but-barely-move-the-needle-on-performance/
 author: neuronium
 translation: /news/gpt-6-sol-i-luna-ot-openai-vdvoe-deshevle-no-pochti-ne-pribavili-v-proizvoditeln/
+robots: max-image-preview:large
 ---
 
 ## What shipped

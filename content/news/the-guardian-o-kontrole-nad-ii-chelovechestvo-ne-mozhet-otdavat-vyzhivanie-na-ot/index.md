@@ -10,6 +10,10 @@ source: https://www.theguardian.com/commentisfree/2026/sep/11/the-guardian-view-
 has_cover: true
 cover_ref: 7768045972425903501
 translation: /news/the-guardian-argues-human-oversight-fails-if-ai-controls-the-data/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/protiv-meta-podali-isk-iz-za-dannykh-dlia-obucheniia-ii-i-sistem-raspoznavaniia/
 - /news/pioner-glubokogo-obucheniia-ioshua-benzhio-utverzhdaet-sam-protsess-obucheniia-d/

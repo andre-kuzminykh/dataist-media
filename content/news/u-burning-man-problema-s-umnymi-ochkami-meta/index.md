@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/burning-man-meta-glasses
 has_cover: true
 cover_ref: 2995348027321697643
 translation: /news/burning-mans-consent-rule-runs-into-metas-smart-glasses/
+robots: max-image-preview:large
+topics:
+- vision
+- devices
 related:
 - /news/hiddenlayer-privlekla-100-mln-poka-kompanii-speshat-zashchishchat-svoi-ii-sistem/
 - /news/kanberru-predupredili-ii-materialy-nesut-lozhnye-svedeniia-v-parlamentskie-rassl/

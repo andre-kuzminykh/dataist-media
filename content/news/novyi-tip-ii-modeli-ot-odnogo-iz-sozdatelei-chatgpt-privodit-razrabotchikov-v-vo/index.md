@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/18/a-new-kind-of-ai-model-from-a-chatgpt-inventor-is-thrilling-developers/
 has_cover: true
 cover_ref: 14973581077919945966
+robots: max-image-preview:large
 related:
 - /news/pochemu-evropa-ostalas-v-storone-ot-glavnogo-spora-o-bezopasnosti-ii/
 - /news/vnutrennie-sistemy-openai-vzlomali-s-pomoshchiu-claude-ot-anthropic-menee-chem-z/

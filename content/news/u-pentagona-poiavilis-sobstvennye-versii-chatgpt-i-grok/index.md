@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/08/31/the-pentagon-now-has-its-own-version-o
 has_cover: true
 cover_ref: 6007889068847564313
 translation: /news/pentagon-adds-chatgpt-mil-and-grok-to-genai-mil-but-not-claude/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/na-techbbq-snova-i-snova-sprashivali-kto-na-samom-dele-kontroliruet-ii-v-evrope/
 - /news/brosivshii-garvardskuiu-shkolu-prava-privlek-6-mln-na-blue-voice-harvey-dlia-pol/

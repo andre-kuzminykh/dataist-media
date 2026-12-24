@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/johnwerner/2026/09/20/it-doesnt-have-to-spe
 has_cover: true
 cover_ref: 14730508329802975107
 translation: /news/typesafes-jev-cuts-the-chat-from-model-driven-decisions/
+robots: max-image-preview:large
 related:
 - /news/naskolko-bezopasno-zhit-riadom-s-data-tsentrom-vozmozhnye-riski/
 - /news/tokenmaxxing-opasnyi-novyi-trend-kotoryi-biznesu-pora-ostanovit/

@@ -7,13 +7,9 @@ published_at: '2026-09-05T12:09:26.604032+00:00'
 cover: /news/kak-figure-obiazalas-poluchit-ii-vychisleniia-na-35-mlrd-privlekaia-lish-19-mlrd/cover.jpg
 author: neuronium_gh
 translation: /news/kak-figure-obiazalas-poluchit-ii-vychisleniia-na-35-mlrd-privlekaia-lish-19-mlrd/
-hub:
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- multimodal
 ---
 
 Figure has committed to buy $3.5 billion of AI compute from Nscale, which in the same deal becomes the humanoid robot maker's preferred compute supplier and takes an equity stake in it on undisclosed terms. The commitment can expand to $6 billion, covers 100,000 Nvidia GPUs at a site in Texas, and starts delivering in the second half of 2027. Figure has raised $1.9 billion in its entire existence and has never disclosed revenue.

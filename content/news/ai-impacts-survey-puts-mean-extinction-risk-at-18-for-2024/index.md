@@ -7,15 +7,10 @@ published_at: '2026-09-16T11:08:16.462768+00:00'
 cover: /news/pochti-kazhdyi-piatyi-issledovatel-ii-uzhe-v-2024-m-dopuskal-vymiranie-iz-za-ii/cover.jpg
 author: neuronium_gh
 translation: /news/pochti-kazhdyi-piatyi-issledovatel-ii-uzhe-v-2024-m-dopuskal-vymiranie-iz-za-ii/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- society
 ---
 
 In 2024, more than 1,500 leading AI researchers were asked how likely it is that AI causes human extinction or "permanently disempowers humans." The mean answer was about 18%. Many respondents put it above 10%; some put it at 100%. The results, published by AI Impacts as part of the longest-running major survey of the field, have become the evidentiary floor under a wave of public warnings from researchers over the past few days — and they are the reason those warnings are harder to dismiss than the argument currently swirling around the people making them.

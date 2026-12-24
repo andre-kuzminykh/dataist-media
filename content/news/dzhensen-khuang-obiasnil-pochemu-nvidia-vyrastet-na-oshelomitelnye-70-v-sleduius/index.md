@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/10/jensen-huang-explains-why-nvidia-will-
 has_cover: true
 cover_ref: 2166623986028861725
 translation: /news/nvidias-680-billion-case-rests-on-redefining-the-gpu/
+robots: max-image-preview:large
+topics:
+- memory
+- science
 related:
 - /news/issledovateli-anthropic-preduprezhdaiut-ob-opasnostiakh-ii-mask-nazyvaet-strakhi/
 - /news/roboty-uchatsia-chuvstvovat-mir-na-oshchup/

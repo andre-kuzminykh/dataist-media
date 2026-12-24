@@ -10,6 +10,7 @@ source: https://venturebeat.com/orchestration/text-handoffs-slow-ai-models-down-
 has_cover: true
 cover_ref: 843946896671730025
 translation: /news/c2c-skips-text-between-ai-models-but-not-the-systems-work/
+robots: max-image-preview:large
 related:
 - /news/tramp-ii-ne-nuzhno-regulirovat-s-klimatom-otsutstvie-pravil-tozhe-rabotaet/
 - /news/qualcomm-predstavila-dva-novykh-chipa-dlia-smartfonov-s-uporom-na-ii/

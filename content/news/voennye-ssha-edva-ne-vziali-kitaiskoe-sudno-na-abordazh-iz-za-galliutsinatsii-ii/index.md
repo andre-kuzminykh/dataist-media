@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/u-s-military-nearly-boarded-a-chinese-ship-over-a-hallucinated-ai-intelligence-report/
 has_cover: true
 cover_ref: 12232211490321890424
+robots: max-image-preview:large
 related:
 - /news/departament-iustitsii-tasmanii-nachal-proverku-posle-resheniia-ob-udo-s-ii-i-fik/
 - /news/anthropic-upravliaet-laboratoriei-gde-provodiat-biologicheskie-eksperimenty/

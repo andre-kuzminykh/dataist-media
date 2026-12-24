@@ -10,6 +10,7 @@ source: https://www.theguardian.com/australia-news/live/2026/sep/25/anthony-alba
 has_cover: true
 cover_ref: 3849849217223314636
 translation: /news/paterson-questions-timing-of-medicare-ai-breach-disclosure/
+robots: max-image-preview:large
 related:
 - /news/stoimost-dostizheniia-rezultata-v-ii-padaet-bystree-chem-u-liuboi-prezhnei-tekhn/
 - /news/liudi-uzhe-vozhdeleiut-novogo-ii-assistenta-meta-muse/

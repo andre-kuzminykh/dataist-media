@@ -10,6 +10,7 @@ source: https://the-decoder.com/claude-opus-5-5-matches-fable-5-1-at-40-percent-
 has_cover: true
 cover_ref: 1301455297922075670
 translation: /news/anthropic-cuts-opus-5-5-pricing-as-token-use-stays-high/
+robots: max-image-preview:large
 related:
 - /news/draftkings-ispolzuet-ii-chtoby-vyiavliat-zavisimykh-igrokov-i-podsazhivat-ikh/
 - /news/kak-uk-aisi-i-evaleval-delaiut-rezultaty-benchmarkov-vosproizvodimymi/

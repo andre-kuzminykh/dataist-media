@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/alibaba-launches-qwen-audio-3-1-with-five-new-models-and-slashes-ai-audio-prices-by-up-to-95-percent/
 author: neuronium
 translation: /news/alibaba-vypustila-qwen-audio-3-1-i-novye-modeli-sniziv-tseny-na-ii-audio-maksimu/
+robots: max-image-preview:large
 ---
 
 ## What shipped

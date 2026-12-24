@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/stage/2026/sep/24/jess-and-morgs-deepfake-dance
 has_cover: true
 cover_ref: 513382412679777612
+robots: max-image-preview:large
 related:
 - /news/eto-ii-o-chem-govorit-glavnoe-oskorblenie-pokoleniia-alfa/
 - /news/meta-sozdala-nosimoe-ustroistvo-v-dukhe-tamagochi-dlia-ii-agenta-muse/

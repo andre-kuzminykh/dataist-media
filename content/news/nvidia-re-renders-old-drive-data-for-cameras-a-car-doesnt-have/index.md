@@ -7,13 +7,9 @@ published_at: '2026-08-31T16:13:22.741140+00:00'
 cover: /news/nvidia-masshtabiruet-vospriiatie-avtonomnykh-avto-na-raznykh-platformakh-s-omniv/cover.jpg
 author: neuronium_gh
 translation: /news/nvidia-masshtabiruet-vospriiatie-avtonomnykh-avto-na-raznykh-platformakh-s-omniv/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 NVIDIA has published a workflow for adapting autonomous-driving perception software to a vehicle that may not exist yet. Omniverse NuRec reconstructs a drive recorded by an existing car into a 3D scene, then renders fresh camera streams from the sensor positions of a target vehicle with different placement, field of view, resolution and calibration. The company says it ran this inside its own automated driving program, where a new camera configuration needed support and the target vehicle's data was not yet available but a library of drives from another car already was. The steps are packaged as skills for coding agents in the public NVIDIA/nurec-skills repository.

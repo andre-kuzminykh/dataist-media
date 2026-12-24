@@ -7,15 +7,10 @@ published_at: '2026-08-30T23:29:43.259432+00:00'
 cover: /news/kak-ii-modeli-meta-zapuskaiut-pervuiu-volnu-proektov-missii-genesis/cover.jpg
 author: neuronium_gh
 translation: /news/kak-ii-modeli-meta-zapuskaiut-pervuiu-volnu-proektov-missii-genesis/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- science
 ---
 
 The first working project of the Genesis Mission, the national AI-for-science initiative the White House launched at the end of 2025 and handed to the Department of Energy, runs on two open models released by Meta. The project, SYNAPS-I, is led by Lawrence Berkeley National Laboratory and joins five national labs — Berkeley, Argonne, Brookhaven, Oak Ridge and SLAC — around a single unglamorous problem: X-ray and neutron experiments now generate data faster than anyone can label it. Its pipeline is built on Segment Anything Model 3 and DINOv3, fine-tuned on beamline images and deployed inside government infrastructure. A labeling job that took a specialist a month per time step now takes about 15 minutes.

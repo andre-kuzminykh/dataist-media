@@ -9,6 +9,11 @@ source: https://ai.meta.com/blog/assistive-robotics-university-of-pittsburgh-sam
 has_cover: true
 cover_ref: 816157129931403894
 translation: /news/pittsburghs-41-5m-assistive-robot-runs-on-metas-open-vision-models/
+robots: max-image-preview:large
+topics:
+- agents
+- vision
+- safety
 related:
 - /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/
 - /news/kak-rabotaet-tekstovyi-vodianoi-znak-claude/

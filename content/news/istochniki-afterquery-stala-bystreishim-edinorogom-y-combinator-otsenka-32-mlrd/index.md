@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/01/afterquery-reportedly-becomes-y-combin
 has_cover: true
 cover_ref: 1736618401577890996
 translation: /news/afterquery-valued-at-3-2-billion-up-from-300-million/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/google-obnovila-android-menshe-ukachivaniia-bolshe-dostupnosti-i-ne-tolko/
 - /news/anthropic-otkryla-proverku-ii-teksta-claude-reguliatoram-smi-faktchekeram-i-drug/

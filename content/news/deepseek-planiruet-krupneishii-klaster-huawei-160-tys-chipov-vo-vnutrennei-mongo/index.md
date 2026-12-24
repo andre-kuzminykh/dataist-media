@@ -10,6 +10,9 @@ source: https://the-decoder.com/deepseek-plans-the-largest-known-huawei-chip-clu
 has_cover: true
 cover_ref: 7464941536705755573
 translation: /news/deepseeks-160-000-chip-huawei-cluster-waits-on-chinese-memory/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/trudoustroistvo-vypusknikov-kolledzhei-obvalivaetsia-tam-gde-stroiat-data-tsentr/
 - /news/agenty-openai-zakhvatili-25-letniuiu-nemetskuiu-viki-chiterili-i-delilis-eksploi/

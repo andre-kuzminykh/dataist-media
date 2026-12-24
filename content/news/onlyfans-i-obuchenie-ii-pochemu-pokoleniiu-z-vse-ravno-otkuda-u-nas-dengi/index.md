@@ -10,6 +10,9 @@ source: https://www.theguardian.com/commentisfree/2026/aug/31/gen-z-stability-ho
 has_cover: true
 cover_ref: 17506306441725880777
 translation: /news/57-of-gen-z-have-a-side-income-and-stopped-caring-where-it-comes-from/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/za-predelami-imt-otsenka-kardiometabolicheskogo-riska-po-foto-so-smartfona/
 - /news/caterpillar-vnedriaet-ii-opiraias-na-opyt-avtomatizatsii-gornykh-rabot/

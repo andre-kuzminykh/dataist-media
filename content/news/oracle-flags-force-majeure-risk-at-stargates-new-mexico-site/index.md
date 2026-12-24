@@ -9,6 +9,7 @@ score: 0.85
 source: https://techcrunch.com/2026/09/24/oracle-sends-force-majeure-notice-on-its-new-mexico-stargate-data-center/
 author: neuronium
 translation: /news/oracle-napravila-uvedomlenie-o-fors-mazhore-po-data-tsentru-stargate-v-niu-meksi/
+robots: max-image-preview:large
 ---
 
 ## What the notice does

@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/openai-calls-for-international-standards-on-ai-that-could-improve-itself/
 author: neuronium
 translation: /news/openai-prizyvaet-k-mezhdunarodnym-standartam-dlia-ii-sposobnogo-k-samouluchsheni/
+robots: max-image-preview:large
 ---
 
 ## The standards on the table

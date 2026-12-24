@@ -7,11 +7,8 @@ published_at: '2026-09-16T04:08:10.431677+00:00'
 cover: /news/oni-borolis-protiv-data-tsentrov-teper-ballotiruiutsia-v-mestnye-organy-vlasti/cover.jpg
 author: neuronium_gh
 translation: /news/oni-borolis-protiv-data-tsentrov-teper-ballotiruiutsia-v-mestnye-organy-vlasti/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Steven Kuhn spent four months running teach-ins and knocking on doors in Monterey Park, the city east of Los Angeles that went on to become the first in the United States to ban data center construction outright. He is now running for its city council against an incumbent who backed a large facility. He is not the only one making that move: more than 50 candidates have joined a Working Families Party recruitment drive begun in December that targets local activists who fought data centers, and the party expects the number to double or triple next year. The fight that started as land-use opposition is turning into a slate.

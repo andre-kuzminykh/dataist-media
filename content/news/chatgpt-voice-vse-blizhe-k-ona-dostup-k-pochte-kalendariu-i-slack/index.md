@@ -10,6 +10,7 @@ source: https://the-decoder.com/chatgpt-voice-gets-closer-to-her-with-email-cale
 has_cover: true
 cover_ref: 3588468217582767153
 translation: /news/openai-brings-chatgpt-voice-into-email-calendars-and-slack/
+robots: max-image-preview:large
 related:
 - /news/byvshii-rukovoditel-google-preduprezhdaet-ii-mozhet-vredit-detiam-silnee-sotsset/
 - /news/claude-obnaruzhil-ranee-neizvestnuiu-fermentnuiu-sistemu-s-crispr-podobnymi-povt/

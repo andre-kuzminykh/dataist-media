@@ -10,6 +10,9 @@ source: https://www.forbes.com/sites/janakirammsv/2026/05/19/anthropic-buys-the-
 has_cover: true
 cover_ref: 11176559435560390253
 translation: /news/anthropic-buys-stainless-the-sdk-pipeline-behind-openai-and-gemini/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/vrachi-vpervye-proveli-operatsiiu-na-mozge-s-pomoshchiu-ii/
 - /news/sozdavaite-legkie-usd-rantaimy-bystree-s-pomoshchiu-ii-agentov/

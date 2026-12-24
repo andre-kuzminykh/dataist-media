@@ -9,6 +9,7 @@ score: 0.9
 source: https://futurism.com/artificial-intelligence/draftkings-ai-problem-gamblers
 author: neuronium
 translation: /news/draftkings-ispolzuet-ii-chtoby-vyiavliat-zavisimykh-igrokov-i-podsazhivat-ikh/
+robots: max-image-preview:large
 ---
 
 ## The model's target

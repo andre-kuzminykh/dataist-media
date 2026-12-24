@@ -10,6 +10,7 @@ source: https://venturebeat.com/orchestration/googles-open-source-envharness-let
 has_cover: true
 cover_ref: 14973292374011906891
 translation: /news/googles-envharness-adapts-training-environments-to-agent-weaknesses/
+robots: max-image-preview:large
 related:
 - /news/cherez-40-let-v-avstralii-smertei-budet-bolshe-chem-rozhdenii-rost-zamedlitsia/
 - /news/tramp-i-si-smogut-li-oni-provesti-chelovechestvo-cherez-revoliutsiiu-ii-ot-etogo/

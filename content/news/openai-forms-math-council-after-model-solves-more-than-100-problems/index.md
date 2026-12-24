@@ -9,6 +9,7 @@ score: 0.85
 source: https://techcrunch.com/2026/09/21/openai-forms-math-advisory-group-as-its-ai-resolves-more-than-100-open-problems/
 author: neuronium
 translation: /news/openai-sozdala-matematicheskii-sovet-poka-ee-ii-reshaet-svyshe-100-otkrytykh-zad/
+robots: max-image-preview:large
 ---
 
 ## What the council can do

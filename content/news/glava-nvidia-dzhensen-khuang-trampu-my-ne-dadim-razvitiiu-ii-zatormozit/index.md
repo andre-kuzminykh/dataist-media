@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/14/nvidia-ceo-jensen-huang-tells-trump-we
 has_cover: true
 cover_ref: 2600437203169953416
 translation: /news/nvidias-huang-rejects-an-ai-slowdown-on-a-call-with-trump/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/microsoft-predlagaet-ogranichit-svoi-ii-kodeksom-povedeniia-na-fone-sporov-o-bez/
 - /news/openai-kupila-proizvoditelia-kamer-dlia-smartfonov-glass-imaging-za-300-mln-po-d/

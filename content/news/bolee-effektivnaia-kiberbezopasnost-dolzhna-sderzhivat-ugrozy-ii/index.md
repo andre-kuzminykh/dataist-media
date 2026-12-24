@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/chuckbrooks/2026/09/15/better-cybersecurity
 has_cover: true
 cover_ref: 6361521772299614316
 translation: /news/software-flaws-pass-stolen-credentials-in-verizons-2026-breach-data/
+robots: max-image-preview:large
+topics:
+- code
+- vision
+- safety
 related:
 - /news/cpu-snova-v-igre-blagodaria-ii-agentam-chto-eto-znachit-dlia-vas/
 - /news/teper-ii-agenty-mogut-upravliat-ustroistvami-google-home/

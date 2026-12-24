@@ -7,6 +7,7 @@ published_at: '2026-09-17T00:08:10.009170+00:00'
 cover: /news/poka-politiki-dogoniaiut-tekhnobossy-skhodiatsia-nam-mozhet-ostatsia-lish-desiat/cover.jpg
 author: neuronium_gh_meta
 translation: /news/poka-politiki-dogoniaiut-tekhnobossy-skhodiatsia-nam-mozhet-ostatsia-lish-desiat/
+robots: max-image-preview:large
 ---
 
 Donald Trump posted on Truth Social that fear of artificial intelligence is a hoax invented by conspiracy theorists. The description takes in, among others, the leadership of Anthropic and its competitors, who had just called on countries to jointly slow the industry down until ways of reducing the risk exist. On Tuesday, the British government sent business minister Jonathan Reynolds onto Radio 4's Today programme to explain that the country does not need to go into survival mode. That is the political range currently on offer: denial on one side, reassurance on the other, and a mechanism in neither.

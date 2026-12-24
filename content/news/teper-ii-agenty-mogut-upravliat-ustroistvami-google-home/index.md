@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/16/your-ai-agents-can-now-control-your-go
 has_cover: true
 cover_ref: 1192385119393178723
 translation: /news/google-opens-home-to-ai-agents-behind-a-20-a-month-tier/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 related:
 - /news/ii-voina-uzhe-nachalas-ee-posledstviia-pochuvstvuet-kazhdyi-biznes/
 - /news/ideinye-protivniki-obedinilis-v-vashingtone-chtoby-obuzdat-ii/

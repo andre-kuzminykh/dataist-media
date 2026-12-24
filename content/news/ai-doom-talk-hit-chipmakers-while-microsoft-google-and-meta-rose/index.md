@@ -7,15 +7,10 @@ published_at: '2026-09-16T16:08:02.034026+00:00'
 cover: /news/strakh-chto-ii-unichtozhit-chelovechestvo-vzvintil-aktsii-otdelnykh-kompanii/cover.jpg
 author: neuronium_gh
 translation: /news/strakh-chto-ii-unichtozhit-chelovechestvo-vzvintil-aktsii-otdelnykh-kompanii/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- society
 ---
 
 Fear that AI might wipe out humanity peaked over the weekend, and the market turned it into a rotation. Shares in AI chip makers fell worldwide. Microsoft, Google and Meta Platforms — among the largest data centre operators, the group known as hyperscalers — rose more than 2% on Monday, and each has added several percentage points over the past five days. The trigger was Anthropic: last week one of its researchers, Jacob Coxon, resigned and accused the company of "playing with our lives", a charge that reverberated across the technology industry.

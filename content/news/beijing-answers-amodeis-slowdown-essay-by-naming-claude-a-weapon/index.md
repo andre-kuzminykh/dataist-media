@@ -7,13 +7,9 @@ published_at: '2026-09-14T20:08:11.754453+00:00'
 cover: /news/kitai-otvergaet-zapugivanie-ii-a-glava-gosbezopasnosti-preduprezhdaet-ob-ugroze/cover.jpg
 author: neuronium_gh
 translation: /news/kitai-otvergaet-zapugivanie-ii-a-glava-gosbezopasnosti-preduprezhdaet-ob-ugroze/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Dario Amodei used a weekend essay to ask the world to slow AI development, and used the same essay to ask Washington to hold China back. By Monday Beijing had its answer ready. Foreign ministry spokesperson Guo Jiakun told a press conference that intimidation, confrontation and fierce competition would only disrupt global AI governance and serve no country's interests. The harder reply came from the security apparatus, where the head of the Ministry of State Security used a state journal to name Anthropic's Claude and OpenAI's GPT-5.5-Cyber as weapons pointed at China.

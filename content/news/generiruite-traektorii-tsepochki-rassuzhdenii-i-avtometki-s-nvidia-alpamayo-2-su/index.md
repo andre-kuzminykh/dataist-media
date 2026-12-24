@@ -10,6 +10,11 @@ source: https://developer.nvidia.com/blog/generate-trajectories-reasoning-traces
 has_cover: true
 cover_ref: 16464438095679831679
 translation: /news/nvidia-opens-alpamayo-2-super-a-teacher-model-for-drive-agx-thor/
+robots: max-image-preview:large
+topics:
+- reasoning
+- vision
+- rl
 related:
 - /news/nvidia-obkhodit-amd-do-piati-raz-v-novom-teste-ii-agentov/
 - /news/zapanikovavshie-tekhnoglavy-pytaiutsia-smenit-ritoriku-ob-ii-tsodakh/

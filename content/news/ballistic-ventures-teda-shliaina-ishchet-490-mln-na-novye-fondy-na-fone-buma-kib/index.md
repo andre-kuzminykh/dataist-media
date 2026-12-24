@@ -35,7 +35,7 @@ related:
 
 ## Фонды и портфель
 
-Ballistic Ventures базируется в Сан-Франциско. Фирму в конце 2021 года основали бывший партнёр Kleiner Perkins Тед Шляйн, экс-президент AT&T; Cybersecurity Бармак Мефтах и Роджер Торнтон, сооснователь компаний Fortify Software и AlienVault.
+Ballistic Ventures базируется в Сан-Франциско. Фирму в конце 2021 года основали бывший партнёр Kleiner Perkins Тед Шляйн, экс-президент AT&T Cybersecurity Бармак Мефтах и Роджер Торнтон, сооснователь компаний Fortify Software и AlienVault.
 
 В портфеле фирмы — Talon Cyber Security, которую приобрела Palo Alto Networks, и Pangea, купленная CrowdStrike. Среди других поддержанных стартапов — Armadin, GetReal, Nudge Security и Oligo Security.
 

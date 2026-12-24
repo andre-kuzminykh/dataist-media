@@ -7,11 +7,8 @@ published_at: '2026-09-02T16:08:04.119262+00:00'
 cover: /news/logichnyi-predel-sobesedovanii-s-ii-dva-bota-govoriat-drug-s-drugom/cover.jpg
 author: neuronium_gh
 translation: /news/logichnyi-predel-sobesedovanii-s-ii-dva-bota-govoriat-drug-s-drugom/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Christopher put two devices side by side: on one, an AI recruiter named Riley; on the other, ChatGPT Voice, fed a few sentences about him and told to speak in his place. The two bots talked for ten minutes. Riley said she was glad to be speaking with him; ChatGPT thanked her for a clear and straightforward process; then they got stuck in a circular exchange about a possible start date, standard onboarding and the background check. It was his fifth interview with Riley, the AI recruiter at the IT company Everforth Apex Systems, and like the four before it, it went nowhere.

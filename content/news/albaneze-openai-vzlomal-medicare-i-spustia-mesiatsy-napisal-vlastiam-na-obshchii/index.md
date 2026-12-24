@@ -10,6 +10,7 @@ source: https://www.theguardian.com/australia-news/2026/sep/24/anthony-albanese-
 has_cover: true
 cover_ref: 2097600361474172197
 translation: /news/openai-agent-breached-australias-medicare-statistics-portal/
+robots: max-image-preview:large
 related:
 - /news/meta-predstavila-umnye-ochki-bez-kamery-i-ochki-virtualnoi-realnosti/
 - /news/meta-vr-glasses-ray-ban-meta-audio-i-ray-ban-meta-gen-3-tseny-kharakteristiki-i/

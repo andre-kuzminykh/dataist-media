@@ -26,7 +26,7 @@ Steve Howe, head of research at SiliconData, also saw no sign of a broader decli
 
 Fin Puklovski, CEO of cloud provider General Compute, said prices had barely changed, even as inference providers began turning away Chinese customers. In his estimate, about 1 GW of computing capacity could return to the market. That is a significant amount, but Puklovski does not think it is enough to cause a sharp oversupply.
 
-Hourly rentals of Nvidia B200s on Ornn currently cost $8.92, up from $6.38 three months ago. SemiAnalysis data shows the price rising from $5.52 to $6.62 over the same period. S&P;’s Platts US GPU Compute Price Index, launched last week, puts the rental price for a B200 at $8.24 an hour.
+Hourly rentals of Nvidia B200s on Ornn currently cost $8.92, up from $6.38 three months ago. SemiAnalysis data shows the price rising from $5.52 to $6.62 over the same period. S&P’s Platts US GPU Compute Price Index, launched last week, puts the rental price for a B200 at $8.24 an hour.
 
 ```facts cols=3
 $8.92 | B200 on Ornn

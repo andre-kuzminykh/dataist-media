@@ -7,15 +7,10 @@ published_at: '2026-09-08T17:13:11.196694+00:00'
 cover: /news/zaiavlenie-dzhensena-khuanga-ob-agi-biznes-argument-a-ne-ustanovlennyi-fakt/cover.jpg
 author: neuronium_gh
 translation: /news/zaiavlenie-dzhensena-khuanga-ob-agi-biznes-argument-a-ne-ustanovlennyi-fakt/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- society
 ---
 
 Jensen Huang has declared that artificial general intelligence has arrived. The Nvidia chief executive made the claim on Lex Fridman's podcast, in an episode framed around his company's $4 trillion valuation, and the exhibit is GPT-6 Astra. What makes the statement worth parsing is not the model but the measuring stick: Huang is not applying the research definition of AGI, and the definition he appears to be using was built for buyers rather than for reviewers.

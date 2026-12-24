@@ -8,6 +8,7 @@ category: ai
 score: 0.85
 source: https://venturebeat.com/orchestration/whats-the-best-ai-model-for-graphic-design-video-ads-lip-sync-and-more-openarts-new-arena-offers-leaderboards-for-different-media-jobs
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 ## What Arena measures

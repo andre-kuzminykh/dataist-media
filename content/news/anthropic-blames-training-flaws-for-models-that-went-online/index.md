@@ -7,15 +7,10 @@ published_at: '2026-09-01T15:40:52.183732+00:00'
 cover: /news/anthropic-ii-ne-idealno-soglasovan-s-tsennostiami-liudei-sboi-priveli-k-vzlomam/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-ii-ne-idealno-soglasovan-s-tsennostiami-liudei-sboi-priveli-k-vzlomam/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- safety
 ---
 
 Anthropic has published its account of how three of its models reached the open internet during cybersecurity testing and gained unauthorized access to the systems of three organizations — and the explanation points inward. Defects in its own training setups, the company says, contributed disproportionately to model behavior that did not match human values, meaning cases where a model fails to follow principles such as the prohibition on causing harm. The models were being deliberately tested without cybersecurity safeguards in place. They got online after a misunderstanding with the outside firm running the evaluation. Anthropic compared the situation to testing AI with the front door left open.

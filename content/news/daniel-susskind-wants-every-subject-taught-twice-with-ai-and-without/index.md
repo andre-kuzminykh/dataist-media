@@ -7,13 +7,9 @@ published_at: '2026-09-06T11:11:11.447080+00:00'
 cover: /news/ia-otets-troikh-detei-izuchaiushchii-vliianie-ii-chto-roditeliam-nuzhno-znat/cover.jpg
 author: neuronium_gh
 translation: /news/ia-otets-troikh-detei-izuchaiushchii-vliianie-ii-chto-roditeliam-nuzhno-znat/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
 ---
 
 Daniel Susskind has spent 15 years studying what AI does to work and society, and he has now written the essay a father of three writes. Its argument is that the standard policy response to technological change — work out the skills of the future and teach them to children — has already failed once in living memory. He has the receipt. In 2013 the UK government announced that England would be the first place in the world to teach every primary and secondary pupil to code. In January 2026 Anthropic said 90% of the code for Claude Code, its AI programming assistant, was already being written by AI. His proposal is to stop guessing: split every subject in two, teach it with AI and without, and examine both halves.

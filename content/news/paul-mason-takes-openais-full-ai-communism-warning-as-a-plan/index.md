@@ -7,13 +7,9 @@ published_at: '2026-09-13T11:11:21.312085+00:00'
 cover: /news/ii-izmenit-kapitalizm-no-kakim-budet-etot-novyi-stroi/cover.jpg
 author: neuronium_gh
 translation: /news/ii-izmenit-kapitalizm-no-kakim-budet-etot-novyi-stroi/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 In July, Dean Ball, who runs strategic foresight at OpenAI, warned that China's promotion of open AI models could lead to full AI communism. He meant it as a description of a dystopia. Paul Mason, the broadcaster and author of Reds: A Global History of Communism, has taken it as an opening. In a new essay he says Ball's anxiety amuses him, that Kimi, Qwen and DeepSeek are not the end of capitalism but one bid for global dominance answering another, and that the left should stop arguing about sovereign national models and start building a model nobody can own.

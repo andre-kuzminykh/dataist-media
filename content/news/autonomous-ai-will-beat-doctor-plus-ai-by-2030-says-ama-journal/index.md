@@ -7,15 +7,10 @@ published_at: '2026-08-30T22:27:45.394790+00:00'
 cover: /news/ii-zastavliaet-vrachei-sprashivat-chto-nam-ostaetsia/cover.jpg
 author: neuronium_gh
 translation: /news/ii-zastavliaet-vrachei-sprashivat-chto-nam-ostaetsia/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
+- medicine
 ---
 
 A paper published this month in the journal of the American Medical Association argues that autonomous AI — with no clinician in the loop at all — will outperform both doctors and doctor-plus-AI teams on five core clinical tasks, and that the crossover point is around 2030. Among the authors are Ezekiel Emanuel, who chairs medical ethics and health policy at Penn, and the investor Vinod Khosla. The AMA's own chief executive has publicly disputed it. The question mark in the title is not hedging: the authors' answer is yes.

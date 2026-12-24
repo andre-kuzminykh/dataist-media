@@ -7,13 +7,9 @@ published_at: '2026-09-01T14:10:03.085493+00:00'
 cover: /news/utekla-trassirovka-pomoev-nvidia-ii-priukrashivaet-igry-rezultat-uzhasnee-myslim/cover.jpg
 author: neuronium_gh
 translation: /news/utekla-trassirovka-pomoev-nvidia-ii-priukrashivaet-igry-rezultat-uzhasnee-myslim/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 An unfinished build of Nvidia's DLSS 5 leaked by accident, and the people who got hold of it pointed it at old games. A widely shared clip of Halo: Combat Evolved, the 2001 original, looks like it went through fourteen rounds of compression: blotchy colour somewhere near cheap HDR, faces given an unsettling hyperreal level of detail. The performance numbers came with it. One tester's frame rate in Final Fantasy VII Rebirth halved; another's in GTA V fell from 90 to 29. Nvidia has not shipped DLSS 5 yet, and in that Halo example the settings were turned all the way up.

@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/09/besxar-is-strapping-advanced-chip-fabs
 has_cover: true
 cover_ref: 18442116245673726913
 translation: /news/besxar-raised-nearly-14m-to-build-a-chip-fab-in-the-vacuum-of-space/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/alphagenome-atlas-ot-deepmind-kartiruet-vse-vozmozhnye-izmeneniia-dnk-v-genome-c/
 - /news/pogodite-tsukerberg-tolko-chto-otzhal-u-gruppy-muse-instagram-nik-dlia-novogo-ii/

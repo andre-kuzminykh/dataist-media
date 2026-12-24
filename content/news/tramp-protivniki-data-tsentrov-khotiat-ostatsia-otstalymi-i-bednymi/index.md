@@ -10,6 +10,9 @@ source: https://www.theguardian.com/us-news/2026/aug/31/trump-datacenter-comment
 has_cover: true
 cover_ref: 5999721900187183589
 translation: /news/trump-dismisses-data-center-opponents-as-130-billion-in-projects-stall/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/instagram-priznala-polzovateli-chasto-ne-otlichaiut-ii-profili-ot-nastoiashchikh/
 - /news/clipto-s-pomoshchiu-ii-ishchet-terabaity-video-otsenka-250-mln/

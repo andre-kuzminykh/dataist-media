@@ -7,13 +7,9 @@ published_at: '2026-09-16T22:09:21.307792+00:00'
 cover: /news/ii-startap-byvshego-glavy-infosys-privlek-eshche-53-mln/cover.jpg
 author: neuronium_gh_meta
 translation: /news/ii-startap-byvshego-glavy-infosys-privlek-eshche-53-mln/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Hang Ten, the four-month-old firm founded by former Infosys CEO Vishal Sikka, has raised $53 million in a second seed round led by Xora, taking total funding to $85 million. It sells AI-assisted software work to enterprises that typically clear $10 billion in annual revenue — Fresenius Kabi, Saudi Aramco and Siemens Energy are already on the client list — and says it staffs some projects with two to four people where roughly 30 specialists used to be needed. Sikka used to run one of the world's largest systems integrators. He is now selling the argument against that model to the companies that buy from it.

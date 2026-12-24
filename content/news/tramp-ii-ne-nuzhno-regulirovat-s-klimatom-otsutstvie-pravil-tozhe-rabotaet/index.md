@@ -10,6 +10,7 @@ source: https://futurism.com/future-society/trump-regulate-ai-deregulation-clima
 has_cover: true
 cover_ref: 2116423858789372998
 translation: /news/trump-links-ai-deregulation-to-climate-politics-at-the-un/
+robots: max-image-preview:large
 related:
 - /news/qualcomm-predstavila-dva-novykh-chipa-dlia-smartfonov-s-uporom-na-ii/
 - /news/byvshii-aviadispetcher-v-uzhase-novaia-ii-sistema-budet-galliutsinirovat-i-vyzov/

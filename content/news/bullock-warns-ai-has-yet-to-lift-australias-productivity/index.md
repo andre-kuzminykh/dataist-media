@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/technology/2026/sep/22/ai-could-be-a-bubble-and-is-not-yet-making-australia-more-productive-michele-bullock-says
 author: neuronium
 translation: /news/mishel-bullok-ii-mozhet-okazatsia-puzyrem-i-poka-ne-povyshaet-proizvoditelnost-a/
+robots: max-image-preview:large
 ---
 
 ## The productivity promise is still hypothetical

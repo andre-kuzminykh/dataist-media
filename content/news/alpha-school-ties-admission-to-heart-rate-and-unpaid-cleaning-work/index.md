@@ -7,11 +7,8 @@ published_at: '2026-09-08T23:07:56.405804+00:00'
 cover: /news/ii-shkola-podkliuchaet-detei-k-kardiomonitoru-pered-klassom-poka-zvuchit-kritika/cover.jpg
 author: neuronium_gh
 translation: /news/ii-shkola-podkliuchaet-detei-k-kardiomonitoru-pered-klassom-poka-zvuchit-kritika/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 To win a place in the upper grades at Alpha School, a private US company running schools from kindergarten through 12th grade on an AI-led learning model, applicants sit in front of their classmates wired to a heart rate sensor while a pre-recorded video plays of their parents criticising them. Passing means holding your pulse within 10% of your own baseline. One student, whose resting rate was 80 beats per minute, had to stay under 88. The detail comes from the reporter Riley, who followed prospective students' social media accounts and documented an eight-week admissions "intensive" that reads less like orientation than hazing.

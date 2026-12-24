@@ -7,15 +7,10 @@ published_at: '2026-08-31T01:43:32.941730+00:00'
 cover: /news/predstavliaem-claude-sonnet-5/cover.jpg
 author: neuronium_gh
 translation: /news/predstavliaem-claude-sonnet-5/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- efficiency
 ---
 
 Claude Sonnet 5 is available across every plan at $2 per million input tokens and $10 per million output tokens, and the claim attached to it is that its performance sits close to Opus 4.8 for a lower price. It is the default model on the Free and Pro plans, available to Max, Team and Enterprise users, and exposed to developers as claude-sonnet-5. Anthropic had planned to move it to standard rates of $3 and $15 on September 1; on August 10 the company confirmed the launch price is permanent instead.

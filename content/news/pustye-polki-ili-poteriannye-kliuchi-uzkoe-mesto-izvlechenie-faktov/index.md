@@ -10,6 +10,9 @@ source: https://research.google/blog/empty-shelves-or-lost-keys-recall-is-the-bo
 has_cover: true
 cover_ref: 15910206880221402806
 translation: /news/gpt-5-and-gemini-3-pro-fail-to-recall-up-to-a-third-of-stored-facts/
+robots: max-image-preview:large
+topics:
+- reasoning
 related:
 - /news/sony-music-warner-protiv-anthropic-naglaia-kampaniia-po-krazhe-intellektualnoi-s/
 - /news/onlyfans-i-obuchenie-ii-pochemu-pokoleniiu-z-vse-ravno-otkuda-u-nas-dengi/

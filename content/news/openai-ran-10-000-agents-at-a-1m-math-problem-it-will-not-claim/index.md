@@ -7,15 +7,10 @@ published_at: '2026-09-10T17:37:57.203862+00:00'
 cover: /news/openai-ukrala-matematicheskoe-dokazatelstvo-stoimostiu-1-mln-chetyre-voprosa-kaz/cover.jpg
 author: neuronium_gh
 translation: /news/openai-ukrala-matematicheskoe-dokazatelstvo-stoimostiu-1-mln-chetyre-voprosa-kaz/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- science
 ---
 
 OpenAI says it pointed an unreleased model at the Navier-Stokes blowup problem on 1 September, ran 10,000 agents for 88 hours, and had a complete proof by 5 September. The mathematician Buckmaster had spent close to a year on a proof of the same result with Levent Alpoge, a mathematician at Anthropic, as a personal project with no institutional backing, paid for out of Buckmaster's own research funds and including what he describes as a large bill from OpenAI. Every draft the two of them wrote was stored inside Codex, OpenAI's coding agent. When he asked the company whether its model had trained on those sessions, he says he received no answer.

@@ -7,6 +7,7 @@ published_at: '2026-09-17T21:08:17.575634+00:00'
 cover: /news/metriki-dlia-otsenki-tempov-razvitiia-ii-v-peredovykh-laboratoriiakh/cover.jpg
 author: neuronium_gh_meta
 translation: /news/metriki-dlia-otsenki-tempov-razvitiia-ii-v-peredovykh-laboratoriiakh/
+robots: max-image-preview:large
 ---
 
 Anthropic has published a prototype set of measurements for how fast AI development moves inside a frontier lab, and pointed them at itself first. The central number: Claude now leads 26% of the company's own AI research and engineering work, and more than 90% of that work happens at a level where AI at least collaborates with a human. Nothing Anthropic measured has reached full autonomy. In one sampled week, about 6% of the compute the company spent on AI R&D went to safety work. Anthropic is proposing all of this as a template: numbers any frontier lab could publish on an open methodology, so the pace of development can be watched from outside.

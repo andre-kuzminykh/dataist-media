@@ -7,15 +7,10 @@ published_at: '2026-09-14T16:11:06.436299+00:00'
 cover: /news/pochemu-budushchee-za-produktami-kotorye-umeiut-dumat-soobshcha/cover.jpg
 author: neuronium_gh
 translation: /news/pochemu-budushchee-za-produktami-kotorye-umeiut-dumat-soobshcha/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
+- medicine
 ---
 
 Swarm Aero is unveiling Gamera, a new large uncrewed aircraft, at the Air & Space Forces Association's Air, Space & Cyber Conference this week, on the back of more than $10 million in contracts from the Air Force Research Laboratory. But the California startup's pitch is not the airframe. Peter Kalogianis, the company's chief executive and co-founder, describes hardware as a body and AI as a brain, and says the product he is actually selling is the swarm: many autonomous aircraft under the control of a small number of operators, gathering information, coordinating and behaving as one system.

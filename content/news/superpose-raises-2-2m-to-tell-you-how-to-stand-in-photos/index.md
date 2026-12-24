@@ -7,13 +7,9 @@ published_at: '2026-09-15T15:10:32.437131+00:00'
 cover: /news/byvshie-rukovoditeli-tiktok-sozdali-prilozhenie-kotoroe-uchit-pozirovat-dlia-fot/cover.jpg
 author: neuronium_gh
 translation: /news/byvshie-rukovoditeli-tiktok-sozdali-prilozhenie-kotoroe-uchit-pozirovat-dlia-fot/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Superpose, a camera app built by two people who both came through TikTok, has raised $2.2 million to solve a problem that sits between photography software and social awkwardness: most people do not know what to do with their bodies when a camera points at them. The app takes a selfie or a photo of a friend, generates four poses the subject could be holding instead, and then guides the user into one of them. Khosla Ventures, the Chinese smartphone and selfie-app maker Meitu, and OVTR Ventures all took part in the round.

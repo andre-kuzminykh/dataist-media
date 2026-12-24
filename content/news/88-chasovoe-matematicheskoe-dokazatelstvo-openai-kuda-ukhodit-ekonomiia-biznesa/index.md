@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/renanaashkenazi/2026/09/15/openais-88-hour-
 has_cover: true
 cover_ref: 18444210796695911419
 translation: /news/openais-navier-stokes-proof-and-the-two-year-verification-clock/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- efficiency
 related:
 - /news/ii-vzlomal-370-letnii-shifr/
 - /news/bolee-effektivnaia-kiberbezopasnost-dolzhna-sderzhivat-ugrozy-ii/

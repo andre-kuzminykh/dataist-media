@@ -7,11 +7,8 @@ published_at: '2026-09-10T11:09:50.382134+00:00'
 cover: /news/vse-novoe-chto-teper-mozhno-delat-s-siri-ii/cover.jpg
 author: neuronium_gh
 translation: /news/vse-novoe-chto-teper-mozhno-delat-s-siri-ii/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Apple has rebuilt Siri around an index of the phone it lives on, and for the first time given the assistant an app of its own. After installation, Siri AI spends a while indexing messages, email, calendars and other data on the iPhone; the processing happens on the device, so nothing is sent to Apple. What comes out the other side is an assistant that answers questions about your own correspondence and appointments, reads what is on screen without a screenshot, writes and edits text without calling out to ChatGPT, and — on the newest hardware only — lets you adjust the tone, speed and expressiveness of its voice.

@@ -7,6 +7,7 @@ published_at: '2026-09-18T02:08:55.945463+00:00'
 cover: /news/rukovoditel-microsoft-nazval-sbor-dannykh-dlia-ii-krupneishei-krazhei-truda-v-is/cover.jpg
 author: neuronium_gh_meta
 translation: /news/rukovoditel-microsoft-nazval-sbor-dannykh-dlia-ii-krupneishei-krazhei-truda-v-is/
+robots: max-image-preview:large
 ---
 
 Microsoft's own director of applied research, Brent Hecht, called the collection of published work for AI training "the largest theft of labor in human history" and a "staggering theft of unprecedented scale." He wrote it in an internal memo in January 2023, and it became public only now, in unsealed material from the copyright suit The New York Times brought against OpenAI and Microsoft three years ago. The same filings show OpenAI's head of ChatGPT describing his own products as an "existential threat" to publishers, and Microsoft's own measurements showing that Copilot cut referral traffic to the Times domain by as much as 93% compared with traditional Bing search.

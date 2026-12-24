@@ -9,6 +9,7 @@ score: 0.7
 source: https://www.theguardian.com/society/2026/sep/24/thats-so-ai-what-gen-alphas-biggest-insult-tells-us
 author: neuronium
 translation: /news/eto-ii-o-chem-govorit-glavnoe-oskorblenie-pokoleniia-alfa/
+robots: max-image-preview:large
 ---
 
 ## When “AI” stops describing technology

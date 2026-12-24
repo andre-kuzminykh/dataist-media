@@ -7,6 +7,7 @@ published_at: '2026-09-17T14:13:35.663878+00:00'
 cover: /news/huawei-planiruet-vypustit-novyi-ii-chip-v-i-kvartale-2027-goda-sopernichaia-s-nv/cover.jpg
 author: neuronium_gh_meta
 translation: /news/huawei-planiruet-vypustit-novyi-ii-chip-v-i-kvartale-2027-goda-sopernichaia-s-nv/
+robots: max-image-preview:large
 ---
 
 Huawei has moved the launch of its next AI accelerator up by two quarters. The Ascend 960DT, previously set for the third quarter of 2027, will now arrive in the first, a company representative told TechCrunch after the new schedule was announced at the Huawei Connect conference on Thursday. Huawei says the chip will deliver a twofold performance gain, that the Ascend 960 family as a whole will ship ahead of plan, and that it will be improved every year. The revision landed a week before Donald Trump and Xi Jinping are due to meet in Washington on September 24.

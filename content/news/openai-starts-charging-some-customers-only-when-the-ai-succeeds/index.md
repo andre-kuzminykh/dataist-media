@@ -7,13 +7,9 @@ published_at: '2026-08-31T15:07:50.852853+00:00'
 cover: /news/openai-nachinaet-brat-s-nekotorykh-klientov-platu-tolko-posle-uspeshnoi-raboty-i/cover.jpg
 author: neuronium_gh
 translation: /news/openai-nachinaet-brat-s-nekotorykh-klientov-platu-tolko-posle-uspeshnoi-raboty-i/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 OpenAI has spent the past few months offering some large customers a way to pay only after its AI actually finishes a task — a resolved support ticket rather than a seat licence — according to The Information. That puts the company on the same commercial footing as the startups that pushed outcome pricing first: Sierra, which bills only for tasks its AI completes on its own, and Fin, which runs the same scheme and is being bought by Salesforce for $3.6 billion. The change is less a pricing experiment than a statement about who now carries the risk that enterprise AI does not work.

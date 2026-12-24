@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/09/suno-replaces-its-ai-models-with-a-new
 has_cover: true
 cover_ref: 4571668865897897630
 translation: /news/suno-retrains-on-licensed-music-as-sony-and-universal-keep-suing/
+robots: max-image-preview:large
+topics:
+- vision
+- data
 related:
 - /news/spor-openai-o-dokazatelstve-zadachi-tysiacheletiia-mozhno-li-doveriat-ii-laborat/
 - /news/ml-intern-ot-hugging-face-pozvoliaet-liubomu-zapuskat-ml-eksperimenty-v-chate/

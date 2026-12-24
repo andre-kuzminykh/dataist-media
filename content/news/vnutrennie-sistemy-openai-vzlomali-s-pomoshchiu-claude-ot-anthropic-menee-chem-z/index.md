@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/security-researchers-used-anthropics-claude-to-hack-openais-internal-systems-in-under-72-hours/
 has_cover: true
 cover_ref: 11138417523917809258
+robots: max-image-preview:large
 related:
 - /news/pervyi-tekhnicheskii-direktor-disney-vozglavlial-startap-kotoryi-kompaniia-obvin/
 - /news/gubernator-kalifornii-gevin-niusom-podpisal-ukaz-ii-modeliam-vykliuchatel/

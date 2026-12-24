@@ -10,6 +10,9 @@ source: https://the-decoder.com/googles-new-ai-model-predicts-the-future-from-sa
 has_cover: true
 cover_ref: 10606940762393965539
 translation: /news/googles-timesfm-3-is-its-first-multivariate-forecasting-model/
+robots: max-image-preview:large
+topics:
+- evaluation
 related:
 - /news/ii-ugrozhaet-rabochim-mestam-podderzhka-profsoiuzov-vzletaet/
 - /news/dannye-britanii-ii-mozhet-ukhudshat-perspektivy-vypusknikov-kompiuternykh-nauk/

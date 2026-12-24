@@ -9,6 +9,7 @@ score: 0.85
 source: https://the-decoder.com/metas-ai-agent-muse-draws-500000-users-in-a-week-along-with-claims-it-copied-openclaw/
 author: neuronium
 translation: /news/ii-agent-meta-muse-500-tysiach-polzovatelei-za-nedeliu-i-obvineniia-v-kopirovani/
+robots: max-image-preview:large
 ---
 
 ## What Muse shipped

@@ -7,6 +7,7 @@ published_at: '2026-09-17T09:08:15.551954+00:00'
 cover: /news/krupnye-ii-kompanii-khotiat-kontrolirovat-put-k-trudoustroistvu-universitetam-ne/cover.jpg
 author: neuronium_gh_meta
 translation: /news/krupnye-ii-kompanii-khotiat-kontrolirovat-put-k-trudoustroistvu-universitetam-ne/
+robots: max-image-preview:large
 ---
 
 On the site for its new certification programs, OpenAI has laid out a plan larger than certificates: to combine training, credentialing and access to economic opportunity into one legible route, which the company says will form the basis of a future OpenAI jobs platform. Ella Hafermalz, associate professor of work and technology at the KIN Center for Digital Innovation at Vrije Universiteit Amsterdam, argues that universities are watching the wrong thing. They are busy adapting to students using AI, she writes, while the more consequential move is an attempt by the largest AI companies to occupy the entire path from coursework to a first job.

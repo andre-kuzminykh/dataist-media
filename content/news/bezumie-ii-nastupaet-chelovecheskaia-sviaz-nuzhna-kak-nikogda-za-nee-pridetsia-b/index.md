@@ -10,6 +10,9 @@ source: https://www.theguardian.com/commentisfree/2026/sep/05/as-ai-madness-encr
 has_cover: true
 cover_ref: 9271737229658445
 translation: /news/van-badhams-ai-column-18-of-uploads-0-5-of-listens/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/kakaia-raznitsa-est-li-u-ii-soznanie-on-prakticheski-zhivoi/
 - /news/deepseek-planiruet-krupneishii-klaster-huawei-160-tys-chipov-vo-vnutrennei-mongo/

@@ -10,6 +10,8 @@ source: https://www.forbes.com/sites/lanceeliot/2026/09/12/exploring-langerian-m
 has_cover: true
 cover_ref: 12945152563954268403
 translation: /news/1-000-ai-personas-mark-38-of-50-words-in-the-triangle-task/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/preduprezhdenie-koksona-ob-ii-stalo-meinstrimom-chto-teper/
 - /news/gpt-6-astra-pokhozhe-demonstriruet-skachok-v-prostranstvennom-rassuzhdenii-ranni/

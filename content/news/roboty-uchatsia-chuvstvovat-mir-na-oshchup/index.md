@@ -10,6 +10,11 @@ source: https://spectrum.ieee.org/tactile-data-robots
 has_cover: true
 cover_ref: 15247665074749805498
 translation: /news/robot-touch-data-scales-to-30-000-hours-as-the-gains-stay-modest/
+robots: max-image-preview:large
+topics:
+- vision
+- robotics
+- science
 related:
 - /news/openai-priostanovila-novye-podpiski-pro-iz-za-sprosa-na-astra/
 - /news/swarmchasers-ishchut-agentov-otstupnikov-anthropic-rassleduet-sebia-obshchii-sle/

@@ -7,13 +7,9 @@ published_at: '2026-09-14T12:08:09.113961+00:00'
 cover: /news/saity-s-porno-dipfeikami-atakovali-bolee-100-evropeiskikh-politikov/cover.jpg
 author: neuronium_gh
 translation: /news/saity-s-porno-dipfeikami-atakovali-bolee-100-evropeiskikh-politikov/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 At least 138 women sitting in the national parliaments of 22 European Union countries have been found named or pictured on websites that host sexual deepfakes and other non-consensual material, according to research published by Agora Digitale Transformation, a German think tank working on digital democracy. Nine male lawmakers were found. The study, by Agora researcher Schultz, who is also lead researcher at the American Sunlight Project, examined roughly 160 domains and covered the national parliaments of all 27 member states. By his count, women politicians were targeted 33 times more often than men.

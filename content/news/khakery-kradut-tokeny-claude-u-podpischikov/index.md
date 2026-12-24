@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/08/hackers-are-stealing-claude-tokens-fro
 has_cover: true
 cover_ref: 6470984150383253206
 translation: /news/stolen-claude-sessions-drain-tokens-anthropic-wont-itemize/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/muse-novyi-personalnyi-ii-agent-meta-trebuet-doveriia-polzovatelei/
 - /news/meta-predstavila-ii-agenta-muse-doveriat-li-emu-polzovateli/

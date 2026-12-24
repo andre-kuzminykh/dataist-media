@@ -11,11 +11,11 @@ author: dataist_x_photo
 translation: /news/s-p-rassmatrivaet-vozmozhnost-ponizit-reiting-nvidia-iz-za-slabogo-upravleniia-i/
 ---
 
-## Why S&P; is reviewing its assessment
+## Why S&P is reviewing its assessment
 
-S&P; Global Ratings, one of the three largest credit rating agencies, has pointed to risks related to Nvidia’s governance. Although the company’s financial results remain strong, Huang’s departure as CEO and subsequent return have raised questions about executive oversight and succession planning.
+S&P Global Ratings, one of the three largest credit rating agencies, has pointed to risks related to Nvidia’s governance. Although the company’s financial results remain strong, Huang’s departure as CEO and subsequent return have raised questions about executive oversight and succession planning.
 
-The agency also says Nvidia’s prospects depend on Huang: if the company’s success is largely determined by one person, that creates additional risk. S&P; expects to complete its review within 90 days. A possible downgrade from AA to AA- would be a one-notch reduction; AA- is the agency’s fourth-highest rating.
+The agency also says Nvidia’s prospects depend on Huang: if the company’s success is largely determined by one person, that creates additional risk. S&P expects to complete its review within 90 days. A possible downgrade from AA to AA- would be a one-notch reduction; AA- is the agency’s fourth-highest rating.
 
 ## How the rating could affect borrowing
 

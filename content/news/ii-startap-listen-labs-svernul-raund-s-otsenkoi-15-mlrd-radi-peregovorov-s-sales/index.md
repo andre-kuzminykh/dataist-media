@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/09/ai-research-startup-listen-labs-scrubb
 has_cover: true
 cover_ref: 11283353861371005707
 translation: /news/listen-labs-pulls-a-signed-1-5-billion-round-for-salesforce-talks/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/openai-popolnila-sovet-direktorov-izvestnym-ii-pessimistom/
 - /news/massachusets-vvodit-novye-pravila-chistogo-energosnabzheniia-data-tsentrov/

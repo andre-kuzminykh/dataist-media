@@ -7,6 +7,7 @@ published_at: '2026-09-17T17:07:53.352607+00:00'
 cover: /news/sotni-sotrudnikov-openai-chitaiut-lichnye-chaty-polzovatelei/cover.jpg
 author: neuronium_gh_meta
 translation: /news/sotni-sotrudnikov-openai-chitaiut-lichnye-chaty-polzovatelei/
+robots: max-image-preview:large
 ---
 
 Hundreds of people working for OpenAI read ChatGPT users' prompts, some of which contain sensitive personal information, as part of an internal operation called Project Lily. 404 Media, which reported the program, found that the work is not content moderation. Contractors rate and critique each of the model's responses so that ChatGPT can be tuned. The setting that puts a user's conversations into that pool is on by default.

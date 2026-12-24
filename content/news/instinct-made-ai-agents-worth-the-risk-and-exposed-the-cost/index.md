@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.wired.com/story/i-finally-found-an-ai-agent-worth-the-risk/
 author: neuronium
 translation: /news/kazhetsia-ia-nashel-ii-agenta-radi-kotorogo-stoit-poiti-na-risk/
+robots: max-image-preview:large
 ---
 
 ## The agent that found a job

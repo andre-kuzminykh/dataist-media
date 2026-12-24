@@ -7,17 +7,11 @@ published_at: '2026-09-14T15:08:16.519627+00:00'
 cover: /news/glava-upravleniia-signalov-ustarevshie-tekhnologii-avstralii-uiazvimy-dlia-ii-at/cover.jpg
 author: neuronium_gh
 translation: /news/glava-upravleniia-signalov-ustarevshie-tekhnologii-avstralii-uiazvimy-dlia-ii-at/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 ---
 
 Australia's signals intelligence chief told a summit in Canberra on Monday that the country's ageing technology is exposed to AI-enabled attack, and that her agency does not know how many AI agents are operating on the internet. Abigail Bradshaw said government departments and companies will have to spend enormous sums replacing vulnerable legacy systems, and that services Australians are used to having available around the clock will be switched off while the work is done. She was speaking at the Sydney Dialogue, the same stage on which Anthropic argued that Australia should help write the rules for frontier AI and OpenAI talked about spreading its model training across more countries.

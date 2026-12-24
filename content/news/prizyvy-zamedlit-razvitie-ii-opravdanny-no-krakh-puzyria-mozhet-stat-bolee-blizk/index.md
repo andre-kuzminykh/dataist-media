@@ -10,6 +10,7 @@ source: https://www.theguardian.com/business/2026/sep/20/ai-slowdown-calls-colla
 has_cover: true
 cover_ref: 3245345770376531853
 translation: /news/ai-safety-warnings-are-justified-but-the-debt-may-break-first/
+robots: max-image-preview:large
 related:
 - /news/muse-ot-meta-luchshe-sledit-za-mnoi-chem-pomogaet/
 - /news/vsled-za-openai-anthropic-po-soobshcheniiam-tozhe-perenosit-ipo/

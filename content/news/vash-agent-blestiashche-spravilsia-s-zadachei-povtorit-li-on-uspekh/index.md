@@ -10,6 +10,9 @@ source: https://huggingface.co/blog/ibm-research/altk-evolve-consistency
 has_cover: true
 cover_ref: 3801276502437277838
 translation: /news/altk-evolve-targets-the-gap-between-77-average-and-53-reliable/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/byvshie-rukovoditeli-tiktok-sozdali-prilozhenie-kotoroe-uchit-pozirovat-dlia-fot/
 - /news/posle-preduprezhdenii-ob-opasnosti-ii-bill-geits-stavit-1-mlrd-na-ego-polzu/

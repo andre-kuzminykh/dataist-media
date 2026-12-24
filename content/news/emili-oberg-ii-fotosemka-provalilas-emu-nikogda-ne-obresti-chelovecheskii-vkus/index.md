@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/fashion-founder-emily-oberg
 has_cover: true
 cover_ref: 3617291793112114734
 translation: /news/sporty-rich-returns-to-200-000-shoots-after-ai-image-test/
+robots: max-image-preview:large
+topics:
+- vision
+- efficiency
+- business
 related:
 - /news/agent-hatch-ot-meta-na-ispytaniiakh-sam-menial-paroli-i-otpravlial-pisma/
 - /news/stavka-32-mln-robotam-ne-nuzhny-dannye-iz-realnogo-mira-na-milliard-dollarov/

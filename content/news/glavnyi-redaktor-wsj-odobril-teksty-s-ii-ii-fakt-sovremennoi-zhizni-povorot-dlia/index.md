@@ -10,6 +10,8 @@ source: https://futurism.com/artificial-intelligence/wsj-ai-writing-fact-of-life
 has_cover: true
 cover_ref: 15236690676084508169
 translation: /news/wsj-opinion-editor-defends-an-ai-drafted-column-with-no-label/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/ii-sekretari-vrachei-putaiut-nazvaniia-lekarstv-i-diagnozy-preduprezhdaet-nhs-wa/
 - /news/kak-doobuchat-modeli-avtonomnogo-vozhdeniia-v-zamknutom-konture-s-nvidia-alpamay/

@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/20/scrolled-wants-to-turn-textbooks-into-
 has_cover: true
 cover_ref: 3555958495384269106
 translation: /news/scrolled-turns-textbooks-into-an-ai-powered-short-video-feed/
+robots: max-image-preview:large
 related:
 - /news/the-guardian-liudi-po-prezhnemu-neobkhodimy-matematike-no-tekhnokompanii-etogo-n/
 - /news/alibaba-otkrytaia-qwen-image-2-1-prevoskhodit-zakrytye-modeli-pri-7-mlrd-paramet/

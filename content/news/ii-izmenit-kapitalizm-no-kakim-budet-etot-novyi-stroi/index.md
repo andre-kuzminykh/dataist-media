@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/sep/13/ai-will-transform-cap
 has_cover: true
 cover_ref: 587338382648174929
 translation: /news/paul-mason-takes-openais-full-ai-communism-warning-as-a-plan/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/gpt-6-astra-pilotiruet-dron-nabliudeniia-i-sama-vedet-biznes/
 - /news/sem-altman-teper-pytaetsia-vziat-pod-kontrol-energoseti/

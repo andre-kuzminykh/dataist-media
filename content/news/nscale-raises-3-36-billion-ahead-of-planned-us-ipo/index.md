@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/25/ahead-of-u-s-ipo-british-ai-neocloud-nscale-secures-3-36b-in-convertible-finacing/
 author: neuronium
 translation: /news/pered-ipo-v-ssha-britanskaia-ii-oblachnaia-kompaniia-nscale-privlekla-336-mlrd-c/
+robots: max-image-preview:large
 ---
 
 ## A large buildout behind the filing

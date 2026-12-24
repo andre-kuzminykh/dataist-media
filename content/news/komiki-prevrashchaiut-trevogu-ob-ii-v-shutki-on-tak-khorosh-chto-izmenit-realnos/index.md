@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/25/ai-anxiety-comedy
 has_cover: true
 cover_ref: 7594864930410649557
 translation: /news/ai-comedy-turns-corporate-certainty-into-a-public-punchline/
+robots: max-image-preview:large
 related:
 - /news/um-obkhoditsia-nedeshevo-ii-povyshaet-raskhody-anb-bolnits-i-strakhovshchikov/
 - /news/microsoft-obnovila-copilot-postoiannyi-agent-autopilot-i-khosting-prilozhenii-so/

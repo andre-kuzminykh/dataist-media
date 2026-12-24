@@ -9,6 +9,7 @@ score: 0.86
 source: https://the-decoder.com/42-leading-mathematicians-warn-that-ai-existential-risk-is-real-and-urgent/
 has_cover: true
 cover_ref: 2970185785610615155
+robots: max-image-preview:large
 related:
 - /news/raskol-na-levom-flange-vokrug-ugrozy-gibeli-chelovechestva-ot-ii/
 - /news/napster-vozvrashchaetsia-i-khochet-sozdavat-tsifrovykh-dvoinikov-uchitelei/

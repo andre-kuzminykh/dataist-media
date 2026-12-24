@@ -7,13 +7,9 @@ published_at: '2026-09-04T01:10:44.346574+00:00'
 cover: /news/crusoe-po-soobshcheniiam-privlekla-3-mlrd-pri-otsenke-v-30-mlrd/cover.jpg
 author: neuronium_gh
 translation: /news/crusoe-po-soobshcheniiam-privlekla-3-mlrd-pri-otsenke-v-30-mlrd/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 Crusoe has raised $3 billion at a $30 billion valuation, according to reports. The company builds the large data center complexes used by customers including Oracle and OpenAI. It was founded in 2018 to do something else entirely: mine cryptocurrency using the associated gas that oil and gas producers normally flare off at the wellhead. Last month Crusoe met with investment bankers from Goldman Sachs and Morgan Stanley to discuss a possible initial public offering in the near term, Axios reported.

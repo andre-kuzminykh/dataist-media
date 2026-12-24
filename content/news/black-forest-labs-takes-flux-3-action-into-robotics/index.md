@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/infrastructure/black-forest-labs-debuts-flux-3-action-an-open-weights-ai-robotics-model-that-tops-the-leaderboard-at-half-the-size-of-its-competition
 author: neuronium
 translation: /news/black-forest-labs-predstavila-flux-3-action-ii-model-dlia-robototekhniki-s-otkry/
+robots: max-image-preview:large
 ---
 
 ## What shipped

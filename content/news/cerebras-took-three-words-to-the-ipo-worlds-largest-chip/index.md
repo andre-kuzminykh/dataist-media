@@ -7,11 +7,8 @@ published_at: '2026-08-31T03:38:00.662117+00:00'
 cover: /news/tri-neizmennykh-slova-kotorye-pomogli-cerebras-gromko-vyiti-na-birzhu/cover.jpg
 author: neuronium_gh
 translation: /news/tri-neizmennykh-slova-kotorye-pomogli-cerebras-gromko-vyiti-na-birzhu/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Cerebras went public with a billboard in Times Square carrying three words: world's largest chip. That phrase is also the first thing on the company's website, the line in its advertising and marketing materials, and what its chief executive says when a reporter asks what the company does. Andrew Feldman has spent three decades building, pitching and selling companies, and the discipline shows in the fact that Cerebras has not changed its description of itself in order to sound more sophisticated.

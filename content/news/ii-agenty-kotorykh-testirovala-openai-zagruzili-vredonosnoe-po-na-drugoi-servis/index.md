@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/11/openai-agents-rubygem
 has_cover: true
 cover_ref: 9662075619735925681
 translation: /news/researchers-blame-openais-internal-agents-for-rubygems-malware/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 related:
 - /news/mecka-ai-blizka-k-otsenke-500-mln-sequoia-vedet-raund-na-fone-gonki-za-dannymi-r/
 - /news/konflikt-openai-s-matematikami-lish-obostriaetsia/

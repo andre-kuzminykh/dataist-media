@@ -7,15 +7,10 @@ published_at: '2026-09-10T11:07:56.276559+00:00'
 cover: /news/panika-vokrug-bezopasnosti-ii-vyshla-v-meinstrim-preduprezhdeniia-anthropic-proz/cover.jpg
 author: neuronium_gh
 translation: /news/panika-vokrug-bezopasnosti-ii-vyshla-v-meinstrim-preduprezhdeniia-anthropic-proz/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 Anthropic's warnings about AI risk have moved out of the research-blog circuit and onto CNN and Fox News. Alongside them, safety researcher Paul Christiano has put the case in its starkest form: without more effective control, humanity could permanently lose power over a superintelligence. Christiano recently joined the board of the OpenAI Foundation and OpenAI's Safety and Security Committee, the body that oversees the company's practices in this area. He has no vote.

@@ -10,6 +10,11 @@ source: https://the-decoder.com/google-deepmind-launches-interdisciplinary-insti
 has_cover: true
 cover_ref: 3571016769026690609
 translation: /news/google-deepmind-launches-an-institute-to-define-the-agi-it-says-is-near/
+robots: max-image-preview:large
+topics:
+- safety
+- science
+- society
 related:
 - /news/sk-hynix-po-soobshcheniiam-obsuzhdaet-s-intel-proizvodstvo-chipov-pamiati-v-ssha/
 - /news/giganta-data-tsentrov-obvinili-v-ispolzovanii-ii-radi-podderzhki-ministra-viktor/

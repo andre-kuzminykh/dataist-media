@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/business/2026/sep/22/nick-clegg-30m-windfall-datacentre-flotation-nscale
 author: neuronium
 translation: /news/nik-klegg-mozhet-zarabotat-ps30-mln-na-vykhode-startapa-data-tsentrov-nscale-na/
+robots: max-image-preview:large
 ---
 
 ## Clegg’s stake and the IPO math

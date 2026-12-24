@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/technology/2026/sep/24/construction-largest-supercomputer-delayed
 author: neuronium
 translation: /news/zapusk-krupneishego-ii-superkompiutera-britanii-otlozhili-iz-za-problem-s-energo/
+robots: max-image-preview:large
 ---
 
 ## The grid is now the schedule

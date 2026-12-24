@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/australia-news/live/2026/sep/25/anthony-albanese-open-ai-hack-united-nations-angus-taylor-coalition-ntwnfb
 author: neuronium
 translation: /news/novosti-avstralii-paterson-o-vzlome-ii-obiavili-nesluchaino-zumery-kopiat-na-dom/
+robots: max-image-preview:large
 ---
 
 ## The timing is the story

@@ -10,6 +10,11 @@ source: https://research.google/blog/advancing-amie-towards-expert-level-audio-v
 has_cover: true
 cover_ref: 10706350002618856818
 translation: /news/googles-amie-moves-to-video-and-outscores-gps-on-physical-exams/
+robots: max-image-preview:large
+topics:
+- reasoning
+- vision
+- multimodal
 related:
 - /news/novaia-robotizirovannaia-laboratoriia-v-liverpule-uskorit-issledovaniia-boleznei/
 - /news/benchmarki-sporiat-o-gpt-6-astra-no-arc-agi-3-sdvigaet-prognoz-sholle-po-agi/

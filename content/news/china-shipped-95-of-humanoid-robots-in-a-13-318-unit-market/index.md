@@ -7,17 +7,11 @@ published_at: '2026-09-14T16:15:24.839968+00:00'
 cover: /news/gumanoidnye-roboty-i-kiborgicheskoe-budushchee-integratsii-cheloveka-i-mashin/cover.jpg
 author: neuronium_gh
 translation: /news/gumanoidnye-roboty-i-kiborgicheskoe-budushchee-integratsii-cheloveka-i-mashin/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- robotics
+- science
 ---
 
 China accounted for roughly 95% of global humanoid robot shipments in 2025, Reuters reported this month. The market it dominates is still very small: 13,318 units shipped worldwide last year, close to five times the year before, led by AgiBot at about 5,168 machines, Unitree at about 4,200 and UBTech at nearly 1,000. Goldman Sachs Research expects annual shipments to reach 1.4 million by 2035, in a market worth about $38 billion. Everything worth arguing about in humanoid robotics sits between those two numbers.

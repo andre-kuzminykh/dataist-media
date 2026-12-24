@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/former-google-exec-ai-harm-
 has_cover: true
 cover_ref: 11427360851993644386
 translation: /news/former-google-executive-joins-child-safety-group-to-warn-on-ai/
+robots: max-image-preview:large
 related:
 - /news/claude-obnaruzhil-ranee-neizvestnuiu-fermentnuiu-sistemu-s-crispr-podobnymi-povt/
 - /news/dazhe-amerikantsy-kotorye-ezhednevno-polzuiutsia-ii-bespokoiatsia-o-nem/

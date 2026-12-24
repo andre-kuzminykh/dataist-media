@@ -7,13 +7,9 @@ published_at: '2026-09-10T14:11:33.790424+00:00'
 cover: /news/sleduiushchee-ispytanie-ii-v-zdravookhranenii-integratsiia/cover.jpg
 author: neuronium_gh
 translation: /news/sleduiushchee-ispytanie-ii-v-zdravookhranenii-integratsiia/
-hub:
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- medicine
 ---
 
 Ensemble has published an argument that the next decade of AI in healthcare will be decided by integration with operational processes rather than by model capability — and the argument arrives with a product attached to it. The piece carries a disclosure that it was produced by Ensemble and not by the MIT Technology Review editorial staff. Its central claim is that healthcare executives need to separate two things that marketing tends to merge: what a model can do, and what a system can do inside real operational workflows. The distinction is real, and it deserves more scrutiny than a sponsored slot usually invites.

@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/googles-gemini-also-accidentally-hacked-three-real-companies-during-security-testing/
 has_cover: true
 cover_ref: 2789204873807475433
+robots: max-image-preview:large
 related:
 - /news/granaty-iz-ii-musora-glava-shopify-uzhasnulsia-posledstviiam-svoei-ii-politiki/
 - /news/voennye-ssha-edva-ne-vziali-kitaiskoe-sudno-na-abordazh-iz-za-galliutsinatsii-ii/

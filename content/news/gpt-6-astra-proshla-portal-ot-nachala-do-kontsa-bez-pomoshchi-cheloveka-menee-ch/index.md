@@ -10,6 +10,10 @@ source: https://the-decoder.com/gpt-6-astra-beat-portal-start-to-finish-without-
 has_cover: true
 cover_ref: 15218690416384092065
 translation: /news/gpt-6-astra-finishes-portal-unaided-one-paused-frame-at-a-time/
+robots: max-image-preview:large
+topics:
+- code
+- society
 related:
 - /news/ii-rasshifrovki-vovse-ne-ekonomiat-vracham-vremia/
 - /news/chatgpt-otvoeval-555-veb-trafika-a-kambek-gemini-skhodit-na-net/

@@ -7,15 +7,10 @@ published_at: '2026-09-14T22:08:12.647020+00:00'
 cover: /news/microsoft-predlagaet-ogranichit-svoi-ii-kodeksom-povedeniia-na-fone-sporov-o-bez/cover.jpg
 author: neuronium_gh
 translation: /news/microsoft-predlagaet-ogranichit-svoi-ii-kodeksom-povedeniia-na-fone-sporov-o-bez/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 Microsoft published an interim code of conduct on Monday setting rules for how it trains new AI models. Its models are not to entertain requests connected to weapons development, not to produce violent or sexually explicit content, not to help anyone acquire dangerous substances, not to be built to simulate consciousness, and not to be given rights. Mustafa Suleyman, chief executive of Microsoft AI, posted the document himself, writing that AI must obey people and always serve them, and that fears of losing control are real. The code binds Microsoft, it is open for public comment, and no one outside the company enforces it.

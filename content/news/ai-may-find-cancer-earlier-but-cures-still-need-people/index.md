@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/science/ng-interactive/2026/sep/23/big-tech-claims-ai-health-medical-advancement-cure-for-cancer
 author: neuronium
 translation: /news/tekhnogiganty-govoriat-ii-mozhet-naiti-lekarstvo-ot-raka-tak-gde-zhe-ono/
+robots: max-image-preview:large
 ---
 
 My grandmother June died of pancreatic cancer nine years ago. Her tumor seemed to appear from nowhere, but researchers now suspect that earlier scans may contain signals that physicians could not see. That possibility is more concrete than the promise of one machine-discovered cure for every cancer.

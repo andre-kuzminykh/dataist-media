@@ -7,15 +7,10 @@ published_at: '2026-08-31T18:38:13.837672+00:00'
 cover: /news/brosivshii-garvardskuiu-shkolu-prava-privlek-6-mln-na-blue-voice-harvey-dlia-pol/cover.jpg
 author: neuronium_gh
 translation: /news/brosivshii-garvardskuiu-shkolu-prava-privlek-6-mln-na-blue-voice-harvey-dlia-pol/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
+- medicine
 ---
 
 Blue Voice, a Boston company that puts a police department's own rules in front of officers while they are working, has raised $6 million three years after launching in stealth. SignalFire and Las Olas VC led the round. The product is in 225 county departments across 25 states and currently answers about one question a minute. Its founder, Lawrence, left Harvard Law School to build it, after a shooting on the university's campus involving a police officer set off a sharp argument about how officers act and he concluded that many of their mistakes come from not having instant access to their own department's rules.

@@ -6,17 +6,11 @@ published_at: '2026-08-31T09:07:44.906211+00:00'
 cover: /news/openai-i-konkurenty-zakupaiut-desiatki-tysiach-mac-mini-dlia-obucheniia-kompiute/cover.jpg
 author: neuronium_gh
 translation: /news/openai-i-konkurenty-zakupaiut-desiatki-tysiach-mac-mini-dlia-obucheniia-kompiute/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- memory
+- science
 ---
 
 OpenAI and competing labs are buying Mac minis in the tens of thousands to train computer agents. Apple's smallest desktop has become a default machine for local AI work — strong chips, unified memory and cooling that holds up under long sustained loads — with interest in OpenClaw adding to the pull. A product line sold to developers and home studios is now being bought by the rack.

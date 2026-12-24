@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/microsoft-employee-ai-spend
 has_cover: true
 cover_ref: 4409929445799327085
 translation: /news/microsoft-reins-in-ai-spend-after-one-employees-28-000-month/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/ot-mozgovykh-voln-k-slovam-brain2qwerty-novyi-put-k-obshcheniiu-bez-operatsii/
 - /news/predstavliaem-claude-sonnet-5/

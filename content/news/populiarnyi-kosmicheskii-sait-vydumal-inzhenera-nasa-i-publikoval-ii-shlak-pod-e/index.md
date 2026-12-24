@@ -10,6 +10,7 @@ source: https://futurism.com/space/high-traffic-space-news-site-fake-nasa-engine
 has_cover: true
 cover_ref: 367382804775773971
 translation: /news/space-daily-used-a-fictional-nasa-engineer-to-publish-ai-sludge/
+robots: max-image-preview:large
 related:
 - /news/ssha-i-kitai-obsuzhdaiut-kak-uvedomliat-drug-druga-ob-ii-ugrozakh-dlia-natsbezop/
 - /news/glava-nvidia-shans-chto-ii-unichtozhit-mir-k-2030-godu-0/

@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.wired.com/story/metas-muse-ai-agent-zero-day/
 author: neuronium
 translation: /news/ii-pomoshchnik-meta-muse-vyshel-s-sereznoi-uiazvimostiu-bezopasnosti/
+robots: max-image-preview:large
 ---
 
 ## What Muse was allowed to do

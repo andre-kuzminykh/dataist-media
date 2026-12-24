@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/ai-eviscerating-entry-level
 has_cover: true
 cover_ref: 14684762501589907561
 translation: /news/entry-level-tech-postings-in-new-york-are-down-49-since-2022/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/data-tsentry-vyzyvaiut-ogromnyi-rost-sverkhtoksichnykh-khimikatov-zagriazniaiush/
 - /news/pochemu-preduprezhdenie-byvshego-issledovatelia-anthropic-ob-ii-apokalipsise-pro/

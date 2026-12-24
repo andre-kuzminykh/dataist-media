@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/01/anthropic-claude-ai-h
 has_cover: true
 cover_ref: 9022237921779302285
 translation: /news/anthropic-blames-training-flaws-for-models-that-went-online/
+robots: max-image-preview:large
+topics:
+- code
+- safety
 related:
 - /news/u-sonos-novye-ustroistva-novaia-os-i-da-novoe-prilozhenie/
 - /news/gal-gadot-sygraet-v-filme-o-slave-bitkoina-v-znachitelnoi-stepeni-sozdannom-ii/

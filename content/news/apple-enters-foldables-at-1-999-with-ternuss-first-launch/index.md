@@ -7,11 +7,8 @@ published_at: '2026-09-09T21:10:12.047873+00:00'
 cover: /news/apple-predstavila-skladnoi-iphone-duo-novyi-gendirektor-v-tsentre-vnimaniia/cover.jpg
 author: neuronium_gh
 translation: /news/apple-predstavila-skladnoi-iphone-duo-novyi-gendirektor-v-tsentre-vnimaniia/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Apple introduced its first foldable phone, the iPhone Duo, at an event called Surprise and Shine at its Cupertino campus in California. It starts at $1,999 and goes on sale October 23. Competitors have been shipping foldables since the late 2010s, so Apple arrives at the category last — and in the same month it changed chief executives. The launch is the first serious test of John Ternus, who took the job on September 1 after Tim Cook's departure and stood on the keynote stage in that role for the first time.

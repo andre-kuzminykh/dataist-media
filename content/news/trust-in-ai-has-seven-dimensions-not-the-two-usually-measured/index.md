@@ -7,17 +7,11 @@ published_at: '2026-09-08T19:15:30.515543+00:00'
 cover: /news/raskryty-mnogochislennye-grani-psikhologicheskogo-doveriia-k-ii/cover.jpg
 author: neuronium_gh
 translation: /news/raskryty-mnogochislennye-grani-psikhologicheskogo-doveriia-k-ii/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- safety
+- society
 ---
 
 Most work on whether people trust AI measures two things: whether they trust the company that built the system, and whether they trust the system to do the job. A new argument holds that those two axes explain far less than researchers assume, and that trust in AI is better modelled as seven separate factors — organization, capability, accuracy, integrity, benevolence, privacy and governance — each of which can hold or collapse independently of the others. By the author's estimate, roughly 1.5 billion people use generative AI and large language models every week, for tasks ranging from the trivial to the acutely sensitive. That is a large population running on a trust model nobody has properly specified.

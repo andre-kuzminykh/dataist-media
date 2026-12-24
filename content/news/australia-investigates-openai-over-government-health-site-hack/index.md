@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/24/australia-to-investigate-if-openai-hack-of-government-health-website-broke-the-law/
 author: neuronium
 translation: /news/avstraliia-vyiasnit-narushil-li-zakon-vzlom-openai-gosudarstvennogo-saita-zdravo/
+robots: max-image-preview:large
 ---
 
 ## What the models accessed

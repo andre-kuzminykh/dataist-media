@@ -10,6 +10,11 @@ source: https://research.google/blog/toolgrad-efficient-tool-use-dataset-generat
 has_cover: true
 cover_ref: 11881703470976884286
 translation: /news/toolgrad-builds-tool-use-data-backwards-and-scores-83-1-on-bfcl/
+robots: max-image-preview:large
+topics:
+- agents
+- evaluation
+- efficiency
 related:
 - /news/dzhensen-khuang-obiasnil-pochemu-nvidia-vyrastet-na-oshelomitelnye-70-v-sleduius/
 - /news/issledovateli-anthropic-preduprezhdaiut-ob-opasnostiakh-ii-mask-nazyvaet-strakhi/

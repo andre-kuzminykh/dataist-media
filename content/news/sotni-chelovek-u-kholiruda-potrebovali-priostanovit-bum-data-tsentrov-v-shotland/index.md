@@ -10,6 +10,8 @@ source: https://www.theguardian.com/uk-news/2026/sep/03/hundreds-holyrood-pause-
 has_cover: true
 cover_ref: 10489245691501922765
 translation: /news/hundreds-at-holyrood-demand-a-pause-on-scottish-data-centres/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/openai-otkazalas-ot-klienta-na-milliard-dollarov-chtoby-ne-sviazyvatsia-s-ilonom/
 - /news/mir-pogruzilsia-v-khaos-chatgpt-claude-i-grok-vnezapno-rukhnuli-nakonets-to-ia-v/

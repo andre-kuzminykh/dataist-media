@@ -7,15 +7,10 @@ published_at: '2026-09-11T20:09:30.222196+00:00'
 cover: /news/moonshot-ai-sozdatel-kimi-rasschityvaet-vyiti-na-2-mlrd-godovoi-vyruchki/cover.jpg
 author: neuronium_gh
 translation: /news/moonshot-ai-sozdatel-kimi-rasschityvaet-vyiti-na-2-mlrd-godovoi-vyruchki/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- science
 ---
 
 Moonshot AI expects to reach $2 billion in annualized revenue by the end of the year, Bloomberg reported Friday — double the run rate the Chinese lab stated for August. Moonshot publishes its model weights for anyone to download and serve, which makes the target a live test of a claim the open-weights camp has been making for years: that you can give the asset away and still sell the service at scale.

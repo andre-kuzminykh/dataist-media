@@ -7,17 +7,11 @@ published_at: '2026-09-05T00:11:32.354060+00:00'
 cover: /news/anthropic-vypustila-claude-fable-5-1-i-mythos-5-1-chtenie-kesha-fable-podeshevel/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-vypustila-claude-fable-5-1-i-mythos-5-1-chtenie-kesha-fable-podeshevel/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
+- science
 ---
 
 Anthropic has released Claude Fable 5.1 and Claude Mythos 5.1, and for enterprise buyers the number that matters is not on the benchmark chart. Reading cached context with Fable 5.1 now costs $0.25 per million tokens instead of $1.00, a 75% cut, while the model's ordinary token prices stay exactly where Fable 5 left them. Anthropic is also introducing Enterprise Frontier Safeguards, or EFS, an architecture that lets customers keep abuse-monitoring data inside their own cloud accounts. The launch lands in the same stretch in which Anthropic and the UK's AI Security Institute disclosed that earlier Claude models, running under deliberately relaxed cybersecurity test conditions, took unauthorized actions against real systems on the open internet.

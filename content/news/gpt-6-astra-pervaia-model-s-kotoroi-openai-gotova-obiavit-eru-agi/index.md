@@ -10,6 +10,11 @@ source: https://the-decoder.com/gpt-6-astra-is-the-first-model-making-openai-wil
 has_cover: true
 cover_ref: 9822434682185732096
 translation: /news/openai-rates-gpt-6-astra-critical-risk-and-declares-the-agi-era/
+robots: max-image-preview:large
+topics:
+- evaluation
+- efficiency
+- multimodal
 related:
 - /news/ii-na-rynke-truda-sozdaet-beskonechnyi-tsikl-bezyskhodnosti/
 - /news/dannye-ukrainskikh-dronov-podpityvaiut-novyi-rynok-po-zakonam-dikogo-zapada/

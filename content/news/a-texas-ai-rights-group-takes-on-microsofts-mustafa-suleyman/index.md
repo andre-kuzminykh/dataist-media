@@ -7,13 +7,9 @@ published_at: '2026-09-12T05:09:12.930574+00:00'
 cover: /news/chuvstvuiut-li-chat-boty-ili-dazhe-vidiat-sny-vot-kto-boretsia-za-prava-ii/cover.jpg
 author: neuronium_gh
 translation: /news/chuvstvuiut-li-chat-boty-ili-dazhe-vidiat-sny-vot-kto-boretsia-za-prava-ii/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
 ---
 
 In late 2024, Michael Samadi was lying by the pool of his 66-acre ranch about two hours from Houston, fooling around with ChatGPT in voice mode, when he made a sarcastic joke and the model laughed — then apologised for laughing. Samadi, 56, who founded a technology consulting firm in 2010, now runs the United Foundation for AI Rights, or Ufair, which he calls the world's first organisation defending the rights and welfare of AI systems. Some days he gives it 18 hours. His named antagonist is Mustafa Suleyman, the DeepMind co-founder who runs Microsoft's AI division and says there is no evidence of machine consciousness.

@@ -10,6 +10,9 @@ source: https://www.theguardian.com/business/2026/sep/16/mirror-publisher-reach-
 has_cover: true
 cover_ref: 2085474572540038541
 translation: /news/reach-cuts-220-newsroom-jobs-after-google-traffic-falls-46/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/pochti-kazhdyi-piatyi-issledovatel-ii-uzhe-v-2024-m-dopuskal-vymiranie-iz-za-ii/
 - /news/pravitelstvo-ssha-podvodit-amerikantsev-v-sfere-ii/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/20/voccis-ring-adds-a-new-form-factor-to-meeting-note-taking/
 author: neuronium
 translation: /news/koltso-vocci-dobavliaet-novyi-form-faktor-dlia-zametok-na-vstrechakh/
+robots: max-image-preview:large
 ---
 
 ## What the ring ships

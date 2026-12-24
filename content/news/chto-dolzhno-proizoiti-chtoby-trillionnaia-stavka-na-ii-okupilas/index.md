@@ -10,6 +10,9 @@ source: https://www.technologyreview.com/2026/09/15/1144028/ai-infrastructure-bo
 has_cover: true
 cover_ref: 1374234930507650871
 translation: /news/1-1-trillion-of-ai-capex-needs-a-2-7-fold-productivity-gain/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/apple-predstavila-polnostiu-obnovlennuiu-siri-na-baze-google-gemini-no-ne-v-es/
 - /news/odnogo-zamedleniia-nedostatochno-dlia-bezopasnosti-ii/

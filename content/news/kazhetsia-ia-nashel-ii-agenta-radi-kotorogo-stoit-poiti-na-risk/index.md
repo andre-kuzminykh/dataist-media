@@ -10,6 +10,7 @@ source: https://www.wired.com/story/i-finally-found-an-ai-agent-worth-the-risk/
 has_cover: true
 cover_ref: 10476326780819317925
 translation: /news/instinct-made-ai-agents-worth-the-risk-and-exposed-the-cost/
+robots: max-image-preview:large
 related:
 - /news/issledovanie-vedushchie-eksperty-po-ii-silno-nedootsenili-tempy-razvitiia-otrasl/
 - /news/kalshi-priznala-ii-sdelal-sluchainogo-parnia-vedushchim-reklamy-i-smenil-emu-ras/

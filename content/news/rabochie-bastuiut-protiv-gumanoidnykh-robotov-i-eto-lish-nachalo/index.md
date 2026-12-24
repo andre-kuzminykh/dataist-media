@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/bernardmarr/2026/09/07/workers-are-going-on
 has_cover: true
 cover_ref: 804226302235923731
 translation: /news/hyundai-workers-in-ulsan-struck-over-robots-that-arrive-in-2028/
+robots: max-image-preview:large
+topics:
+- robotics
+- business
 related:
 - /news/nedoverie-k-palantir-mozhet-povliiat-na-issledovaniia-nhs-ministr-zdravookhranen/
 - /news/v-ubs-navyki-raboty-s-ii-stali-obiazatelnym-usloviem-pri-naime/

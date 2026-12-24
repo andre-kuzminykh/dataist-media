@@ -7,11 +7,8 @@ published_at: '2026-08-31T13:07:55.096099+00:00'
 cover: /news/servis-zametok-na-vstrechakh-circleback-dobavil-besplatnyi-tarif-chtoby-privlech/cover.jpg
 author: neuronium_gh
 translation: /news/servis-zametok-na-vstrechakh-circleback-dobavil-besplatnyi-tarif-chtoby-privlech/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Circleback, an eight-person AI meeting-notes company, has opened a free plan and moved its cheapest paid one from $20.83 a month to $14 a month on annual billing. The free tier transcribes an unlimited number of meetings but shows only the last 30 days of history. The company says it has been profitable since raising $2.5 million in 2024, and that annual revenue per employee now exceeds $1 million — roughly $8 million annualized across the team. It is giving product away from a position of not obviously needing to.

@@ -10,6 +10,7 @@ source: https://www.wired.com/story/googles-gemini-can-now-make-calls-for-you-on
 has_cover: true
 cover_ref: 16386152696297231155
 translation: /news/google-s-gemini-now-makes-business-calls-on-pixel-11/
+robots: max-image-preview:large
 related:
 - /news/anthropic-claude-nashla-fermentnuiu-sistemu-no-crispr-schitaet-eto-rutinnym-geno/
 - /news/godovoi-temp-vyruchki-lovable-prevysil-600-mln-na-volne-vibe-coding/

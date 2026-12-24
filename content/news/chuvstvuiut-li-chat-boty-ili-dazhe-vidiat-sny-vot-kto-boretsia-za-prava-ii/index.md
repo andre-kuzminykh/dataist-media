@@ -10,6 +10,9 @@ source: https://www.theguardian.com/technology/2026/sep/12/chatbots-feel-dream-m
 has_cover: true
 cover_ref: 2249449786251321052
 translation: /news/a-texas-ai-rights-group-takes-on-microsofts-mustafa-suleyman/
+robots: max-image-preview:large
+topics:
+- society
 related:
 - /news/ii-agenty-kotorykh-testirovala-openai-zagruzili-vredonosnoe-po-na-drugoi-servis/
 - /news/mecka-ai-blizka-k-otsenke-500-mln-sequoia-vedet-raund-na-fone-gonki-za-dannymi-r/

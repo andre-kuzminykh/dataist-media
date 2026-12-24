@@ -10,6 +10,11 @@ source: https://the-decoder.com/benchmarks-disagree-on-gpt-6-astra-but-its-human
 has_cover: true
 cover_ref: 14479191881263141000
 translation: /news/gpt-6-astra-hits-62-7-on-arc-agi-3-and-chollet-pulls-agi-forward/
+robots: max-image-preview:large
+topics:
+- evaluation
+- efficiency
+- society
 related:
 - /news/gpt-6-astra-pervaia-model-s-kotoroi-openai-gotova-obiavit-eru-agi/
 - /news/ii-na-rynke-truda-sozdaet-beskonechnyi-tsikl-bezyskhodnosti/

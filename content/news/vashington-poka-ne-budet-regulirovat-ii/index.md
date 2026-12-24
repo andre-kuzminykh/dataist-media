@@ -10,6 +10,9 @@ source: https://www.wired.com/story/washington-wont-be-regulating-ai-anytime-soo
 has_cover: true
 cover_ref: 1953162624620235790
 translation: /news/white-house-shelves-its-own-ai-oversight-plan-after-ceo-calls/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/apple-po-soobshcheniiam-razrabatyvaet-korporativnyi-ii-server-na-sobstvennykh-ch/
 - /news/retsenziia-no-big-deal-neuzheli-ii-pogubit-chelovechestvo-sitkomom-do-smerti-ot/

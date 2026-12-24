@@ -7,17 +7,11 @@ published_at: '2026-09-11T19:09:07.878492+00:00'
 cover: /news/pioner-glubokogo-obucheniia-ioshua-benzhio-utverzhdaet-sam-protsess-obucheniia-d/cover.jpg
 author: neuronium_gh
 translation: /news/pioner-glubokogo-obucheniia-ioshua-benzhio-utverzhdaet-sam-protsess-obucheniia-d/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- vision
+- safety
 ---
 
 Yoshua Bengio, one of the pioneers of deep learning, is making a narrower and harder claim than the warnings that usually circulate about AI: the danger is produced by the training process itself. For several years he has argued that development should slow down and that models should be trained or released only after an independent safety check, and about a year ago he founded LawZero to build safer AI systems. The position sits directly opposite the White House. Donald Trump does not see a threat and wants the United States to stay ahead of China; if America does not win the AI race, he has said, it could end up in a very bad position.

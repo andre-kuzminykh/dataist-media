@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/jonmarkman/2026/09/02/anthropic-plans-to-re
 has_cover: true
 cover_ref: 16691198998255262452
 translation: /news/anthropic-heads-to-an-ipo-it-does-not-need-the-cash-from/
+robots: max-image-preview:large
+topics:
+- business
+- science
 related:
 - /news/openai-podelilas-sovetami-po-promptingu-dlia-gpt-6-astra-i-stop-listom-shablonny/
 - /news/liudi-rasskazyvaiut-ii-samye-temnye-mysli-ne-ponimaia-chto-ikh-legko-obnarodovat/

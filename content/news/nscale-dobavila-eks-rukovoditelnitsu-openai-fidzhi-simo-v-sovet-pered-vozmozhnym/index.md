@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/11/nscale-adds-former-openai-exec-fidji-s
 has_cover: true
 cover_ref: 691672074797503953
 translation: /news/nscale-adds-fidji-simo-to-its-board-before-a-3-5-billion-pre-ipo-raise/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/ledeniashchie-preduprezhdeniia-deputaty-britanii-prizvali-endi-bernema-zapretit/
 - /news/odna-iz-samykh-iarostnykh-kritikov-ii-schitaet-razgovory-o-kontse-sveta-otvlekai/

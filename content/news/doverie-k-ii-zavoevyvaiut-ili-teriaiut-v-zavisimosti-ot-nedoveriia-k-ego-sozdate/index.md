@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/lanceeliot/2026/09/05/trust-in-ai-is-being-
 has_cover: true
 cover_ref: 7378273786147916482
 translation: /news/pew-finds-60-of-us-adults-doubt-ai-developers-act-responsibly/
+robots: max-image-preview:large
+topics:
+- code
+- society
 related:
 - /news/prospekt-ipo-anthropic-proverit-predpolozheniia-na-kotorykh-derzhitsia-bum-ii/
 - /news/openai-podelilas-sovetami-po-promptingu-dlia-gpt-6-astra-i-stop-listom-shablonny/

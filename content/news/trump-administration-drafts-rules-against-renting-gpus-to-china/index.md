@@ -7,15 +7,10 @@ published_at: '2026-08-31T08:08:04.975020+00:00'
 cover: /news/ne-podpustit-kitai-k-oblachnoi-banke-s-pechenem/cover.jpg
 author: neuronium_gh
 translation: /news/ne-podpustit-kitai-k-oblachnoi-banke-s-pechenem/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- multimodal
 ---
 
 The Trump administration is working on rules that would bar Chinese customers from renting GPU compute out of countries such as Vietnam and Singapore, according to new reporting led by The Information. The paywalled piece included a diagram of the arrangement the rules are meant to break: data centers in those countries passing valuable data back to China. Two bills in Congress would push in the same direction by law. Together they amount to an admission that the chip export controls have a hole in them the size of a network connection.

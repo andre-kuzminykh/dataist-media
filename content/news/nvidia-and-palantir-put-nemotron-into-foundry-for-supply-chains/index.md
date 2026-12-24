@@ -7,11 +7,8 @@ published_at: '2026-09-10T19:08:12.453593+00:00'
 cover: /news/nvidia-i-palantir-obediniaiut-usiliia-dlia-upravleniia-tsepochkami-postavok-s-ii/cover.jpg
 author: neuronium_gh
 translation: /news/nvidia-i-palantir-obediniaiut-usiliia-dlia-upravleniia-tsepochkami-postavok-s-ii/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Nvidia and Palantir are combining their stacks for AI-run supply chain management, and the first customer is Nvidia itself, across operations spanning millions of parts. Palantir is integrating Nvidia's open Nemotron models into Foundry, where companies can fine-tune them on their own operational data, while Nvidia's cuOpt handles scenario planning and optimization. The stated goal is to surface bottlenecks earlier, speed up allocation of materials, and compare options against each other. Decisions and their outcomes are fed back into the models to improve them over time.

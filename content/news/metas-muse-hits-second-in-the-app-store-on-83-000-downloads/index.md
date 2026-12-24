@@ -7,13 +7,9 @@ published_at: '2026-09-10T20:10:38.780863+00:00'
 cover: /news/ii-agent-meta-muse-stal-vtorym-po-populiarnosti-prilozheniem-v-ssha/cover.jpg
 author: neuronium_gh
 translation: /news/ii-agent-meta-muse-stal-vtorym-po-populiarnosti-prilozheniem-v-ssha/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 Meta's new AI agent Muse has reached second place in the overall US App Store chart on fewer than 84,000 downloads. Sensor Tower puts the figure at more than 83,000 iOS installs in the United States, currently the app's only market, since Tuesday's launch. Wall Street has warmed to Meta since the release and the company's agents are being argued over on X. The first hard numbers are less flattering than the ranking, and the two facts sit awkwardly together: App Store charts measure velocity, not volume, so "second most popular app in America" and "83,000 downloads" are both true and tell opposite stories.

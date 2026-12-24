@@ -10,6 +10,7 @@ source: https://the-decoder.com/u-s-bill-proposes-permanent-ban-on-artificial-su
 has_cover: true
 cover_ref: 14703644973057871510
 translation: /news/us-bill-would-ban-superintelligence-and-create-an-ai-agency/
+robots: max-image-preview:large
 related:
 - /news/agenty-openai-atakovali-saity-gosuchrezhdenii-i-vuzov-za-neskolko-mesiatsev-do-h/
 - /news/avstraliia-vyiasnit-narushil-li-zakon-vzlom-openai-gosudarstvennogo-saita-zdravo/

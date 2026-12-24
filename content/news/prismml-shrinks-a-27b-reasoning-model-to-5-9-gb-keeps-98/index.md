@@ -7,6 +7,7 @@ published_at: '2026-09-17T23:12:37.026610+00:00'
 cover: /news/prismml-nadeetsia-chto-ee-kroshechnaia-llm-izmenit-nashe-obrashchenie-s-ii/cover.jpg
 author: neuronium_gh_meta
 translation: /news/prismml-nadeetsia-chto-ee-kroshechnaia-llm-izmenit-nashe-obrashchenie-s-ii/
+robots: max-image-preview:large
 ---
 
 PrismML, a Caltech spinout with a $22.25 million seed round behind it, released Bonsai 2 27B on Thursday. The model is a compressed version of Alibaba's open Qwen3.8 27B that fits in 5.9 GB, nine to ten times less memory than the original needs, and scores 98% of the original's aggregate benchmark results. The number to watch is not 5.9 GB. It is 98 — up from 95% for the first Bonsai, which the company shipped in March. A three-point gain in roughly six months is the actual claim here, and it is a claim about a trend line rather than a product.

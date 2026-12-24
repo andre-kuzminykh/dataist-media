@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/technology/2026/sep/23/meta-smart-vr-glasses
 author: neuronium
 translation: /news/meta-predstavila-umnye-ochki-bez-kamery-i-ochki-virtualnoi-realnosti/
+robots: max-image-preview:large
 ---
 
 ## The quieter Ray-Ban bet

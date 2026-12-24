@@ -7,11 +7,8 @@ published_at: '2026-09-10T02:09:02.962131+00:00'
 cover: /news/shipt-stala-ocherednym-servisom-dostavki-s-ii-pomoshchnikom-dlia-pokupok/cover.jpg
 author: neuronium_gh
 translation: /news/shipt-stala-ocherednym-servisom-dostavki-s-ii-pomoshchnikom-dlia-pokupok/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Shipt has launched Ask Shipt, a tool that takes a written description of what a shopper wants and returns a personalized, ready-to-buy cart. It is live in the Shipt app and on Shipt.com. Instacart introduced its own grocery assistant, Clementine, the same morning, and Uber Eats and DoorDash shipped comparable features earlier this year. Four delivery services now answer the same prompt the same way, two of them as of today.

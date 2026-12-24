@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/23/youtube-music-gets-more-conversational
 has_cover: true
 cover_ref: 3334990991194355276
 translation: /news/youtube-music-adds-ai-search-and-a-weekly-podcast-guide/
+robots: max-image-preview:large
 related:
 - /news/inzhener-anthropic-obiasnil-pochemu-claude-stal-khuzhe-pisat-khotia-poumnel/
 - /news/agenty-openai-reshili-odnu-iz-slozhneishikh-zadach-matematiki-ne-ponimaiut-ikh-d/

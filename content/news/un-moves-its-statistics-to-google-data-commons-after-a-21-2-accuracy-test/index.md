@@ -7,6 +7,7 @@ published_at: '2026-09-17T20:13:49.685548+00:00'
 cover: /news/oon-obratilas-k-google-chtoby-podgotovit-globalnye-dannye-dlia-ii-agentov/cover.jpg
 author: neuronium_gh_meta
 translation: /news/oon-obratilas-k-google-chtoby-podgotovit-globalnye-dannye-dlia-ii-agentov/
+robots: max-image-preview:large
 ---
 
 Six widely used language models answered questions about global development indicators correctly 21.2% of the time. The figure comes from a UNICEF benchmark covering more than 133,000 answers, and UNICEF chief statistician João Pedro Azevedo gave it to reporters on a virtual briefing alongside the launch of a shared UN statistics platform built on Google's Data Commons. Twenty-six UN entities have joined, data from nearly 20 is available at launch, and the organization wants 80% of the statistical datasets across the UN system on the platform by 2027.

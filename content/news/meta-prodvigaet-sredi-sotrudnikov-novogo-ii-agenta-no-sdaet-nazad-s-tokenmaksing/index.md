@@ -10,6 +10,10 @@ source: https://www.wired.com/story/meta-pushes-its-new-ai-agent-on-employees-bu
 has_cover: true
 cover_ref: 13343830131425742116
 translation: /news/meta-drops-ai-usage-from-reviews-while-pushing-its-hatch-agent/
+robots: max-image-preview:large
+topics:
+- agents
+- business
 related:
 - /news/palo-alto-networks-zaplatila-500-mln-za-console-podderzhannyi-thrive-po-dannym-i/
 - /news/novaia-tekhnika-rassuzhdeniia-openai-vstrevozhila-ekspertov-po-bezopasnosti-ii/

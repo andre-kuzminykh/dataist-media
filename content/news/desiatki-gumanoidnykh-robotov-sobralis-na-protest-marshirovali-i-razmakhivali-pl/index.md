@@ -10,6 +10,9 @@ source: https://futurism.com/robots-and-machines/humanoid-robots-protest-poland-
 has_cover: true
 cover_ref: 14747368255671446311
 translation: /news/dozens-of-humanoid-robots-picketed-polands-digital-ministry/
+robots: max-image-preview:large
+topics:
+- robotics
 related:
 - /news/suno-zameniaet-ii-modeli-novoi-obuchennoi-na-litsenzirovannoi-muzyke-poka-mnozha/
 - /news/spor-openai-o-dokazatelstve-zadachi-tysiacheletiia-mozhno-li-doveriat-ii-laborat/

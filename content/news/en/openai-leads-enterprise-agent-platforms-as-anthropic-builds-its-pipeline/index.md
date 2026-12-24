@@ -8,6 +8,7 @@ category: ai
 score: 0.9
 source: https://venturebeat.com/orchestration/69-of-enterprises-that-install-openais-agent-platform-make-it-primary-for-anthropics-claude-platform-its-38
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 OpenAI is ahead of Anthropic in the enterprise agent-platform race, according to VentureBeat’s August survey of 169 organizations with at least 100 employees. OpenAI appeared in 75 corporate stacks and was named the primary platform by 52 companies; Anthropic appeared in 45 stacks and was primary for 17. Anthropic’s stronger result is elsewhere: 36 companies said they may adopt, add or replace it over the next 12 months, giving it the largest future-interest pool relative to its current user base.

@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/orchestration/googles-open-source-envharness-lets-ai-agents-train-against-environments-that-evolve-with-them
 author: neuronium
 translation: /news/otkrytyi-envharness-ot-google-ii-agenty-obuchaiutsia-v-sredakh-meniaiushchikhsia/
+robots: max-image-preview:large
 ---
 
 ## Static environments stop teaching

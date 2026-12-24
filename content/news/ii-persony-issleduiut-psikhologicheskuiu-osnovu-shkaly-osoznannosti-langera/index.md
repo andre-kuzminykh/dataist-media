@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/lanceeliot/2026/08/30/using-ai-personas-to-
 has_cover: true
 cover_ref: 6636636895593462136
 translation: /news/1-000-ai-personas-skewed-high-on-a-human-mindfulness-scale/
+robots: max-image-preview:large
+topics:
+- rl
+- prompting
 related:
 - /news/glavnyi-redaktor-wsj-odobril-teksty-s-ii-ii-fakt-sovremennoi-zhizni-povorot-dlia/
 - /news/ii-sekretari-vrachei-putaiut-nazvaniia-lekarstv-i-diagnozy-preduprezhdaet-nhs-wa/

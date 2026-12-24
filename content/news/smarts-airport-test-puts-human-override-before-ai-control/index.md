@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/advanced-transport/air-traffic-control-terrified-ai-smart-system-hallucination-catastrophe
 author: neuronium
 translation: /news/byvshii-aviadispetcher-v-uzhase-novaia-ii-sistema-budet-galliutsinirovat-i-vyzov/
+robots: max-image-preview:large
 ---
 
 ## What SMART is supposed to do

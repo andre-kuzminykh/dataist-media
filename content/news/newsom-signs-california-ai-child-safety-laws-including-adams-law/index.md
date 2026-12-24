@@ -7,15 +7,10 @@ published_at: '2026-09-13T13:07:51.338029+00:00'
 cover: /news/kaliforniia-delaet-ves-ii-otravliaiushchii-detei-i-ogranichila-ego-dlia-svoikh-d/cover.jpg
 author: neuronium_gh
 translation: /news/kaliforniia-delaet-ves-ii-otravliaiushchii-detei-i-ogranichila-ego-dlia-svoikh-d/
-hub:
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- memory
+- vision
 ---
 
 California governor Gavin Newsom signed a package of laws on Thursday that requires AI companies to build suicidal-ideation protocols, offer parental controls, and notify parents when a child turns off safety settings. His administration called it historic bipartisan legislation to protect children online and in their use of artificial intelligence. Nearly every company it binds is headquartered in his state, which is the whole point of the exercise: Newsom is regulating an industry he also wants to keep.

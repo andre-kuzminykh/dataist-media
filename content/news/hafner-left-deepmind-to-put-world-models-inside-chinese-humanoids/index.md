@@ -7,17 +7,11 @@ published_at: '2026-09-08T12:07:59.481170+00:00'
 cover: /news/ii-predprinimatel-sozdaet-agentov-umeiushchikh-zaranee-planirovat-na-sluchai-neo/cover.jpg
 author: neuronium_gh
 translation: /news/ii-predprinimatel-sozdaet-agentov-umeiushchikh-zaranee-planirovat-na-sluchai-neo/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- robotics
+- society
 ---
 
 Hafner, 31, has left Google DeepMind and started a robotics company whose name is not yet on the door. The office in San Francisco's SoMa district is close to empty: one employee on the day of a visit, almost no furniture. The exception runs down the middle of the room, where humanoid robots of different shapes and sizes hang from racks like marionettes. The robots are shipped in from China. What Hafner is building is the part that goes inside them — agents trained inside simulated worlds so that a machine can cope with a room it has never seen.

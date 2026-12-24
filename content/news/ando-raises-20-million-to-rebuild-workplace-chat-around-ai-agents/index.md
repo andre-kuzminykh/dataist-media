@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/24/ando-eyes-slack-as-it-builds-team-messaging-platform-for-humans-and-agents-to-work-together/
 author: neuronium
 translation: /news/ando-khochet-potesnit-slack-messendzherom-gde-liudi-i-agenty-rabotaiut-vmeste/
+robots: max-image-preview:large
 ---
 
 ## What Ando is building

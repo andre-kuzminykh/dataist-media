@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/mit-warns-ai-undergrad-assi
 has_cover: true
 cover_ref: 1120380824018275445
 translation: /news/mit-task-force-says-ai-can-do-almost-any-undergraduate-assignment/
+robots: max-image-preview:large
+topics:
+- code
+- evaluation
+- science
 related:
 - /news/kak-ii-modeli-meta-zapuskaiut-pervuiu-volnu-proektov-missii-genesis/
 - /news/planetarnyi-dvizhok-prognozirovaniia-earth-ai-avtomatiziruet-globalnye-modeli/

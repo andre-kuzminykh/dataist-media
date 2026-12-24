@@ -7,17 +7,11 @@ published_at: '2026-09-15T20:08:12.983219+00:00'
 cover: /news/obkhod-uzkikh-mest-inferensa-retrieve-for-train-uskoriaet-slozhnyi-ii-poisk/cover.jpg
 author: neuronium_gh
 translation: /news/obkhod-uzkikh-mest-inferensa-retrieve-for-train-uskoriaet-slozhnyi-ii-poisk/
-hub:
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- reasoning
+- vision
+- efficiency
 ---
 
 A paper accepted at ICML 2026 compresses the query-expansion behaviour of a 4-billion-parameter language model into a diffusion model with 53.9 million parameters, which produces an entire set of search directions in a single non-autoregressive pass and runs 12 to 20 times faster than the autoregressive approach it replaces. The method is called Retrieve-for-Train, and the paper is "Efficient, Property-Aligned Fan-Out Retrieval via RL-Compiled Diffusion." The claim is architectural rather than incremental: reinforcement learning runs once, offline, to work out what good retrieval looks like, and the answer is compiled into weights instead of being rediscovered at every user query.

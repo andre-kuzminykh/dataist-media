@@ -7,11 +7,8 @@ published_at: '2026-09-12T15:07:52.124789+00:00'
 cover: /news/studenty-kolledzhei-dokhodiat-do-absurda-chtoby-spisyvat-s-ii-i-ne-popastsia/cover.jpg
 author: neuronium_gh
 translation: /news/studenty-kolledzhei-dokhodiat-do-absurda-chtoby-spisyvat-s-ii-i-ne-popastsia/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Cheating with AI has stopped being a shortcut. A New York University student built a bot that does his calculus homework at the pace of a student who is falling behind, so that the timestamps his professor checks look plausible. A sophomore at UMass Amherst spent four hours degrading a slide deck an OpenAI coding agent had produced, because it looked too professional to pass as his. New York Magazine interviewed several students doing this kind of work. The labor did not disappear when the models arrived. It moved from doing the assignment to concealing that a machine did it.

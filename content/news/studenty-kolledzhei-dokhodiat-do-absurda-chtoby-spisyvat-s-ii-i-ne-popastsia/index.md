@@ -10,6 +10,8 @@ source: https://futurism.com/future-society/ai-cheating-students-absurd-lengths-
 has_cover: true
 cover_ref: 16527180204663425218
 translation: /news/students-spend-four-hours-making-ai-slides-look-worse/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/nvidia-khochet-vlozhit-do-10-mlrd-v-rekordnoe-ipo-anthropic/
 - /news/dipfeiki-podryvaiut-doverie-k-infliuenseram-odna-falshivaia-reklama-za-drugoi/

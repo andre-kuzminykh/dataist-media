@@ -7,17 +7,11 @@ published_at: '2026-09-15T14:09:33.700532+00:00'
 cover: /news/ii-modeliam-ne-khvataet-dannykh-o-biologii-openai-platit-za-ikh-sozdanie/cover.jpg
 author: neuronium_gh
 translation: /news/ii-modeliam-ne-khvataet-dannykh-o-biologii-openai-platit-za-ikh-sozdanie/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
+- science
 ---
 
 OpenAI Foundation, the nonprofit parent of OpenAI, has started paying for biological data to be created. Under a new program called Data for Public Health, its first round awards $40 million to a University of North Carolina at Chapel Hill program gathering data on new cancer vaccines, $500,000 to the advocacy group 1Day Sooner to buy datasets from bankrupt biotech companies, and support to OpenAdmet, which runs competitions on predicting how drugs behave. The premise stated by the foundation is that AI will not deliver major breakthroughs in treating disease until researchers give models far more information than they currently have.

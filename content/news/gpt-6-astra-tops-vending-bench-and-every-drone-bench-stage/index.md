@@ -7,17 +7,11 @@ published_at: '2026-09-13T11:09:24.189396+00:00'
 cover: /news/gpt-6-astra-pilotiruet-dron-nabliudeniia-i-sama-vedet-biznes/cover.jpg
 author: neuronium_gh
 translation: /news/gpt-6-astra-pilotiruet-dron-nabliudeniia-i-sama-vedet-biznes/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- evaluation
 ---
 
 Andon Labs has published two results for GPT-6 Astra that point the same way. In Vending-Bench 2, where a model is handed $500 and told to run a vending machine for a simulated year, Astra averaged a final balance of $15,515 across six runs against $5,422 for Claude Fable 5.1 — the first OpenAI model to lead the benchmark, and the widest first-to-second gap in its history. In Drone-Bench, where models write the code that makes a cheap DJI Tello EDU fly through an office and follow a specific person, Astra's best submissions beat a human-and-AI reference on all five stages, including the 3D reconstruction that no model had cleared.

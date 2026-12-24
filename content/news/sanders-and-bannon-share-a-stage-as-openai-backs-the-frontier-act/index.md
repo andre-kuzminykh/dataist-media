@@ -7,15 +7,10 @@ published_at: '2026-09-16T18:09:40.707011+00:00'
 cover: /news/ideinye-protivniki-obedinilis-v-vashingtone-chtoby-obuzdat-ii/cover.jpg
 author: neuronium_gh
 translation: /news/ideinye-protivniki-obedinilis-v-vashingtone-chtoby-obuzdat-ii/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- safety
 ---
 
 Bernie Sanders and Steve Bannon spoke almost back to back at the same Washington conference and asked for versions of the same thing: government limits on artificial intelligence, applied soon. The event was the Pro-Human Assembly, run by the nonprofit Future of Life Institute, and it drew several hundred people. In the same stretch of days, OpenAI told one of the authors of the FRONTIER Act that it was prepared to back the bill's central provision — the first time the company has endorsed a specific federal requirement that independent organizations audit its safety work.

@@ -7,13 +7,9 @@ published_at: '2026-09-15T15:07:59.968019+00:00'
 cover: /news/posle-preduprezhdenii-ob-opasnosti-ii-bill-geits-stavit-1-mlrd-na-ego-polzu/cover.jpg
 author: neuronium_gh
 translation: /news/posle-preduprezhdenii-ob-opasnosti-ii-bill-geits-stavit-1-mlrd-na-ego-polzu/
-hub:
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- medicine
 ---
 
 The Gates Foundation will spend at least $1 billion over the next two years to make AI more accessible in health care, education and agriculture, Bill Gates writes in the foundation's 2026 Goalkeepers report. The money goes to tools for teachers, clinicians and farm advisers, and to something less visible than tools: adding non-English sources to the large datasets developers train on. Gates argues the window is narrow. The next 12 to 18 months of decisions about how AI is built, funded and deployed will settle whether the main benefits reach the people who already hold the most resources or the people who hold the least.

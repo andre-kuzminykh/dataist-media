@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/dyson-ai-toothbrush-video-s
 has_cover: true
 cover_ref: 3341211792792073919
 translation: /news/dyson-puts-a-100-000-pixel-camera-in-a-499-toothbrush/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/startap-trevisa-kalanika-atoms-mozhet-vyiti-na-rynok-robotaksi/
 - /news/novyi-ii-prizvan-zamenit-generalnykh-direktorov/

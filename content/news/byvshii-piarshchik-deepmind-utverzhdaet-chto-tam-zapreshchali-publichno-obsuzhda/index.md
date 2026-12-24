@@ -10,6 +10,11 @@ source: https://the-decoder.com/former-deepmind-pr-staffer-says-the-lab-once-ban
 has_cover: true
 cover_ref: 3571016769026690609
 translation: /news/deepmind-allowed-extinction-talk-only-in-a-positive-tone-ex-pr-staffer-says/
+robots: max-image-preview:large
+topics:
+- business
+- science
+- society
 related:
 - /news/indiiskaia-pocket-fm-udvoila-godovoi-temp-vyruchki-do-500-mln-ii-sozdaet-93-audi/
 - /news/nvidia-i-palantir-obediniaiut-usiliia-dlia-upravleniia-tsepochkami-postavok-s-ii/

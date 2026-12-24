@@ -9,6 +9,7 @@ score: 0.95
 source: https://www.technologyreview.com/2026/09/21/1144166/border-towers-surveillance-investigation/
 author: neuronium
 translation: /news/ssha-potratili-milliardy-na-nabliudenie-za-granitsei-pochemu-liudei-ne-nakhodiat/
+robots: max-image-preview:large
 ---
 
 ## The wall saw more than it saved

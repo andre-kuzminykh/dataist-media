@@ -7,15 +7,10 @@ published_at: '2026-09-11T19:12:44.769454+00:00'
 cover: /news/the-guardian-o-kontrole-nad-ii-chelovechestvo-ne-mozhet-otdavat-vyzhivanie-na-ot/cover.jpg
 author: neuronium_gh
 translation: /news/the-guardian-o-kontrole-nad-ii-chelovechestvo-ne-mozhet-otdavat-vyzhivanie-na-ot/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 If there is a 10% chance that AI destroys humanity, no responsible government would hand its development to the companies racing to build it — and until recently, that is exactly what governments did. That is the argument of a Guardian editorial, and its uncomfortable detail is where the warning came from: a researcher at Anthropic, a trillion-dollar company whose product is the chatbot Claude. The occasion is diplomatic. The US and China are reported to be preparing their first bilateral talks on AI safety, ahead of a planned Trump-Xi meeting at the White House.

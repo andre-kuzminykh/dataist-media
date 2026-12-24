@@ -7,15 +7,10 @@ published_at: '2026-09-15T20:15:38.867493+00:00'
 cover: /news/meta-teper-poruchaet-ii-agentam-rutinu-pri-nastroike-whatsapp-business/cover.jpg
 author: neuronium_gh
 translation: /news/meta-teper-poruchaet-ii-agentam-rutinu-pri-nastroike-whatsapp-business/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
 ---
 
 Meta has released an MCP server that hands the setup of WhatsApp Business messaging to an AI agent. A developer who previously had to move between several Meta tools and services to get a company onto the platform can now describe what is needed to the coding agent of their choice and let it carry out the steps. The server, WhatsApp Business Tools MCP, connects that agent directly to the WhatsApp Business Platform.

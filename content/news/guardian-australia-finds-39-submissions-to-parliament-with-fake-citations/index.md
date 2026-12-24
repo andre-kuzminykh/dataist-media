@@ -7,15 +7,10 @@ published_at: '2026-08-31T15:10:09.139075+00:00'
 cover: /news/pugaet-kak-dezinformatsiia-i-galliutsinatsii-ii-pronikaiut-v-parlament-avstralii/cover.jpg
 author: neuronium_gh
 translation: /news/pugaet-kak-dezinformatsiia-i-galliutsinatsii-ii-pronikaiut-v-parlament-avstralii/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- science
 ---
 
 Guardian Australia found at least 39 submissions to Australian parliamentary inquiries containing references that appear to be fabricated, and more than 100 further documents carrying ChatGPT tracking tags inside their links. Submissions are the mechanism by which parliament takes evidence from experts and citizens before it legislates. In some cases, parliamentary reports went on to cite documents in which most of the sources, on checking, turned out to be AI hallucinations.

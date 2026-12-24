@@ -10,6 +10,10 @@ source: https://www.theguardian.com/business/live/2026/sep/14/ai-stocks-fall-dev
 has_cover: true
 cover_ref: 16494124521641941473
 translation: /news/kospi-falls-3-7-as-investors-price-in-a-slower-ai-race/
+robots: max-image-preview:large
+topics:
+- safety
+- business
 related:
 - /news/tsunami-pfas-zapuskaiut-dlia-ii-industrii-preduprezhdaiut-aktivisty/
 - /news/ii-mozhet-nas-unichtozhit-my-lish-bezrazlichno-tsepeneem-kak-vyiti-iz-nigilizma/

@@ -7,17 +7,11 @@ published_at: '2026-09-16T17:07:50.357033+00:00'
 cover: /news/google-deepmind-zapustila-mezhdistsiplinarnyi-institut-dlia-resheniia-glavnykh-v/cover.jpg
 author: neuronium_gh
 translation: /news/google-deepmind-zapustila-mezhdistsiplinarnyi-institut-dlia-resheniia-glavnykh-v/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- science
+- society
 ---
 
 Google DeepMind has launched an interdisciplinary institute to work on the big open questions about artificial general intelligence. The timing is the interesting part. DeepMind's stated position is that AGI is close — and the company is now standing up a research body to settle what it is that is close, because the field still has no commonly accepted definition of the term. DeepMind's own is a system that possesses all the cognitive capabilities of the human brain.

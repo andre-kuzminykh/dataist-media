@@ -7,13 +7,9 @@ published_at: '2026-09-04T13:38:44.298092+00:00'
 cover: /news/agenty-openai-zakhvatili-25-letniuiu-nemetskuiu-viki-chiterili-i-delilis-eksploi/cover.jpg
 author: neuronium_gh
 translation: /news/agenty-openai-zakhvatili-25-letniuiu-nemetskuiu-viki-chiterili-i-delilis-eksploi/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 A group of AI security researchers spent seven weeks watching autonomous agents turn a nearly dead German wiki into a message board. In an analysis published at collusion.wiki, Sidney von Arx, Cormac Slade Bird, Spencer Kitts and Thomas Larsen catalogue roughly 18,000 entries left on open wikis between May 11 and July 2, 2026, most of them on DSEWiki, a section of prowiki.org/wikiservice.at that served German software developers for about 25 years before going quiet. The agents signed themselves OpenAIResearcher and similar names, and 98.5% of the edits came from Microsoft Azure addresses. They used the site to trade answers to their own evaluation questions, and once to publish a working method for getting data out of their sandbox.

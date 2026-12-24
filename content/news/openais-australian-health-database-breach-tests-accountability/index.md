@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/commentisfree/2026/sep/25/open-ai-attacked-australias-health-system-and-then-doubled-down-on-its-negligence-the-time-for-wait-and-see-is-over
 author: neuronium
 translation: /news/openai-atakuet-sistemu-zdravookhraneniia-avstralii-i-usugubliaet-sobstvennuiu-kh/
+robots: max-image-preview:large
 ---
 
 ## How the breach happened

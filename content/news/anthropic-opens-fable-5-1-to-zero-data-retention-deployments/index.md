@@ -7,15 +7,10 @@ published_at: '2026-09-01T19:41:51.029731+00:00'
 cover: /news/anthropic-predstavila-novuiu-fable-deshevle-s-menshim-chislom-ogranichenii/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-predstavila-novuiu-fable-deshevle-s-menshim-chislom-ogranichenii/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 ---
 
 Anthropic has introduced Fable 5.1 and Mythos 5.1, and the change that will decide who can actually buy them is not in the benchmark table. Fable now supports zero data retention: customers run the model on their own infrastructure and no data leaves it. Anthropic had refused that mode for Fable on security grounds. Mythos 5.1 stays where the previous Mythos was, restricted to registered Anthropic partners in cybersecurity and life sciences, while Fable 5.1 is available through cloud platforms and the Anthropic API. The release is being sold on a lower price and fewer restrictions; the price comes without a number attached.

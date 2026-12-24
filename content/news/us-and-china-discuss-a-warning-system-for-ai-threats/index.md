@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.wired.com/story/us-and-china-discuss-alerting-each-other-to-ai-national-security-threats/
 author: neuronium
 translation: /news/ssha-i-kitai-obsuzhdaiut-kak-uvedomliat-drug-druga-ob-ii-ugrozakh-dlia-natsbezop/
+robots: max-image-preview:large
 ---
 
 ## What the dialogue would cover

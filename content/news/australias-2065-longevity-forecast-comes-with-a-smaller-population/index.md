@@ -8,6 +8,7 @@ category: ai
 score: 0.7
 source: https://www.theguardian.com/australia-news/2026/sep/20/intergenerational-report-australian-life-expectancy-forecast-to-rise
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 ## A longer life, a smaller household

@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/data-center-lawn-neighbors-
 has_cover: true
 cover_ref: 3237309257698523026
 translation: /news/denver-capped-lawn-watering-a-data-centers-sprinklers-went-viral/
+robots: max-image-preview:large
+topics:
+- vision
+- multimodal
 related:
 - /news/izvrashchentsy-v-otchaianii-meta-udalenno-prevrashchaet-ikh-umnye-ochki-v-kirpic/
 - /news/sheptat-zhaloby-v-telefon-vozmozhno-budushchee-otzyvov-klientov/

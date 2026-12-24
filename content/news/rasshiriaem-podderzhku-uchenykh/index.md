@@ -10,6 +10,9 @@ source: https://www.anthropic.com/news/expanding-support-for-scientists
 has_cover: true
 cover_ref: 1887585505561948692
 translation: /news/anthropic-opens-10-000-claude-seats-and-keeps-biology-on-opus-only/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/razrabotka-meditsinskoi-robototekhniki-s-gpu-nativnoi-simuliatsiei-fiziki/
 - /news/dron-pauk-tsepliaetsia-za-krutye-ledniki-kroshechnymi-ledianymi-shipami/

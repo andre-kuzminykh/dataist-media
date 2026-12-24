@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.forbes.com/sites/alanohnsman/2026/09/22/this-robotrucker-says-its-ai-now-drives-highways-without-advance-training/
 author: neuronium
 translation: /news/gruzovik-robot-uveriaet-ego-ii-ezdit-po-shosse-bez-predvaritelnogo-obucheniia/
+robots: max-image-preview:large
 ---
 
 Waabi says its test truck covered about 300 miles from Dallas to San Antonio without prior simulation, training runs or safety-driver intervention. The claim matters because autonomous trucking has typically depended on detailed maps and extensive preparation before a vehicle reaches a new road. If the result holds beyond a single run, Waabi is arguing for a different deployment model: send the truck where the customer needs it, rather than only where the system has already been trained.

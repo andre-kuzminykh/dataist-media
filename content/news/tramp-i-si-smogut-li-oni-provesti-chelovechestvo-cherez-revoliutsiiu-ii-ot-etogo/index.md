@@ -10,6 +10,7 @@ source: https://www.theguardian.com/commentisfree/2026/sep/21/can-trump-and-xi-c
 has_cover: true
 cover_ref: 14522853480455442319
 translation: /news/trump-and-xi-face-a-proposal-for-a-joint-ai-safety-pact/
+robots: max-image-preview:large
 related:
 - /news/kompanii-sozdaiushchie-modeli-mira-mnogoe-derzhat-v-sekrete/
 - /news/koltso-vocci-dobavliaet-novyi-form-faktor-dlia-zametok-na-vstrechakh/

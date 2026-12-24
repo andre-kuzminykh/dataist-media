@@ -10,6 +10,11 @@ source: https://the-decoder.com/gpt-6-astra-appears-to-show-a-step-change-in-spa
 has_cover: true
 cover_ref: 15293044381620931632
 translation: /news/gpt-6-astra-completed-7-of-100-robot-tasks-molmoact2-none/
+robots: max-image-preview:large
+topics:
+- reasoning
+- evaluation
+- robotics
 related:
 - /news/stareiushchii-kongress-sovershenno-ne-gotov-regulirovat-ii-pokhozhe-dazhe-poniat/
 - /news/openai-gpt-6-astra-nuzhny-bolee-korotkie-promty-i-menshe-ogranichenii/

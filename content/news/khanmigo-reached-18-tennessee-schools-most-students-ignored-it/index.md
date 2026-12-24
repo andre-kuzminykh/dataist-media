@@ -7,13 +7,9 @@ published_at: '2026-08-30T22:23:26.897784+00:00'
 cover: /news/uchenye-dali-12-letnim-ii-repetitora-naverniaka-vy-znaete-chto-oni-s-nim-delali/cover.jpg
 author: neuronium_gh
 translation: /news/uchenye-dali-12-letnim-ii-repetitora-naverniaka-vy-znaete-chto-oni-s-nim-delali/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 For two years, students at 18 middle schools in Tennessee were offered Khanmigo, Khan Academy's generative AI tutor, to use during the school day. Access was close to universal. Engagement was not. Researchers found that students mostly ignored the tool, and that when they did open it the requests frequently had nothing to do with the lesson: write an essay on the history of pizza, tell a joke, or — repeatedly — hand over the correct answer to a system whose system prompt explicitly forbade it from doing that. One finding went the other way. Students who used Khanmigo moved through math faster than a control group with no AI at all.

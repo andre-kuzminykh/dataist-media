@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/23/google-readers-respon
 has_cover: true
 cover_ref: 12871861723213008737
 translation: /news/google-puts-ai-overviews-between-users-and-the-web/
+robots: max-image-preview:large
 related:
 - /news/nscale-pri-podderzhke-nvidia-ne-ukazala-krupneishego-klienta-bytedance-v-zaiavke/
 - /news/youtube-dobavila-v-studio-novye-ii-funktsii-dlia-avtorov/

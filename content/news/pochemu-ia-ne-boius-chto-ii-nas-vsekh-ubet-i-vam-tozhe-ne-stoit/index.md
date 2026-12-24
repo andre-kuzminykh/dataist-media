@@ -10,6 +10,7 @@ source: https://venturebeat.com/technology/why-im-not-worried-about-ai-killing-u
 has_cover: true
 cover_ref: 7163363787820228848
 translation: /news/ais-real-extinction-risk-is-what-people-ask-it-to-do/
+robots: max-image-preview:large
 related:
 - /news/ssha-potratili-milliardy-na-nabliudenie-za-granitsei-pochemu-liudei-ne-nakhodiat/
 - /news/bytedance-zapustila-dramagic-ii-platformu-dlia-korotkikh-serialov-ot-stsenariia/

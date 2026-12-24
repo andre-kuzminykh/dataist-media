@@ -10,6 +10,7 @@ source: https://the-decoder.com/openai-calls-for-international-standards-on-ai-t
 has_cover: true
 cover_ref: 15170970831668301518
 translation: /news/openai-calls-for-global-standards-on-self-improving-ai/
+robots: max-image-preview:large
 related:
 - /news/tramp-v-oon-ssha-teper-nazyvaiut-ii-sverkhintellektom-vo-vsekh-ofitsialnykh-doku/
 - /news/ipo-nscale-vnov-proverit-gotovnost-uoll-strit-k-kontsentrirovannym-stavkam-na-ii/

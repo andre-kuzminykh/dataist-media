@@ -7,13 +7,9 @@ published_at: '2026-08-31T01:17:33.263133+00:00'
 cover: /news/znakomtes-muse-image-i-muse-video/cover.jpg
 author: neuronium_gh
 translation: /news/znakomtes-muse-image-i-muse-video/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 Meta has introduced Muse Image, an image model that does not go straight from prompt to picture. It runs as an agent: it searches the web, writes and executes code, criticises its own drafts, and keeps working as long as it has inference budget. Meta showed an early version of Muse Video at the same time. On Arena's human-preference Elo, Muse Image sits second in three categories at the time of publication — text-to-image, single-image editing and multi-image editing — while Muse Video sits third in text-to-video. The argument Meta is making is that image quality has become a function of how long a model is allowed to think.

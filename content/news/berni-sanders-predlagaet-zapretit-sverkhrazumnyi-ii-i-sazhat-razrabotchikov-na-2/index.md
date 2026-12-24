@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/bernie-sanders-banning-supe
 has_cover: true
 cover_ref: 2758390573489824902
 translation: /news/sanders-bill-would-jail-superintelligence-developers-for-20-years/
+robots: max-image-preview:large
+topics:
+- code
+- safety
 related:
 - /news/s-ios-27-ia-snova-deistvitelno-polzuius-siri/
 - /news/niu-iork-izial-diuzhinu-saitov-s-dipfeikami-znamenitostei/

@@ -7,11 +7,8 @@ published_at: '2026-08-31T20:07:53.209186+00:00'
 cover: /news/na-techbbq-snova-i-snova-sprashivali-kto-na-samom-dele-kontroliruet-ii-v-evrope/cover.jpg
 author: neuronium_gh
 translation: /news/na-techbbq-snova-i-snova-sprashivali-kto-na-samom-dele-kontroliruet-ii-v-evrope/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 The question that kept surfacing at TechBBQ, the Northern European technology conference that ended in Copenhagen on August 27, was not what AI can do. It was who owns it. The Mythos and Fable incident had left European companies weighing what it means to own the models and infrastructure this wave of AI runs on, rather than renting both from the United States and China. One startup executive said the models becoming unavailable seriously disrupted his team's work. Another was unbothered: Europe's dependence on two other geopolitical centres could cause real trouble one day, he said, but for now it broadly works.

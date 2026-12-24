@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.wired.com/story/if-the-ai-industry-followed-its-own-research-it-might-have-paused-already/
 has_cover: true
 cover_ref: 1383505804989262189
+robots: max-image-preview:large
 related:
 - /news/bolshinstvo-amerikantsev-teper-v-uzhase-ot-ii/
 - /news/kriticheskii-moment-britaniia-ne-pospevaet-s-merami-protiv-riskov-ii/

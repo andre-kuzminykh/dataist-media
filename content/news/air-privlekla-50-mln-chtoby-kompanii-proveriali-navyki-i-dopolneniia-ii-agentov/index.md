@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/01/air-raises-50m-to-help-companies-vet-t
 has_cover: true
 cover_ref: 2134489894252387181
 translation: /news/air-raises-50m-to-vet-the-skills-corporate-ai-agents-install/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 related:
 - /news/novyi-glava-google-deepmind-vazhnee-vsego-liderstvo-v-peredovom-ii/
 - /news/vyshedshaia-iz-inkubatora-sequoia-empirik-zapustilas-s-21-mln-predskazyvat-sboi/

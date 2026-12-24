@@ -10,6 +10,7 @@ source: https://www.theguardian.com/commentisfree/2026/sep/17/ai-future-not-inev
 has_cover: true
 cover_ref: 12071271261378367439
 translation: /news/nick-evershed-argues-ais-spread-is-a-choice-not-a-forecast/
+robots: max-image-preview:large
 related:
 - /news/spor-o-zamedlenii-ii-omrachil-prazdnik-salesforce/
 - /news/openai-po-soobshcheniiam-blizka-k-resheniiu-vtoroi-zadachi-tysiacheletiia-gipote/

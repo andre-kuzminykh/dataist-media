@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/inside-basecamp-research-the-ai-startup-turning-evolution-into-training-data/
 author: neuronium
 translation: /news/kak-ustroen-basecamp-research-ii-startap-prevrashchaiushchii-evoliutsiiu-v-danny/
+robots: max-image-preview:large
 ---
 
 ## What Basecamp is building

@@ -7,13 +7,9 @@ published_at: '2026-09-16T16:09:58.559395+00:00'
 cover: /news/byvshii-issledovatel-openai-sozdal-ii-model-kotoraia-otsenivaet-varianty-a-ne-pi/cover.jpg
 author: neuronium_gh
 translation: /news/byvshii-issledovatel-openai-sozdal-ii-model-kotoraia-otsenivaet-varianty-a-ne-pi/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 TypeSafe has put a model called Jev behind a waitlist, and its selling point is that the model does not write. Built by a former OpenAI researcher, Jev takes a block of text plus a list of permitted answers and returns one of them with a probability — a label such as "payment problem", and how likely it is that the customer is demanding money back. The company claims responses in 70 to 500 milliseconds. Input costs $0.042 per million tokens and output costs nothing, because in the ordinary sense there is no output. TypeSafe markets Jev as a model that cannot hallucinate.

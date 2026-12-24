@@ -10,6 +10,11 @@ source: https://futurism.com/health-medicine/doctors-just-used-ai-to-perform-bra
 has_cover: true
 cover_ref: 6416305146054777366
 translation: /news/ai-marked-hidden-vessels-during-a-london-pituitary-tumor-removal/
+robots: max-image-preview:large
+topics:
+- vision
+- safety
+- society
 related:
 - /news/sozdavaite-legkie-usd-rantaimy-bystree-s-pomoshchiu-ii-agentov/
 - /news/ssha-vozvodiat-barery-dlia-dronov-i-robotov-no-kitai-oboidet-ikh-masshtabom/

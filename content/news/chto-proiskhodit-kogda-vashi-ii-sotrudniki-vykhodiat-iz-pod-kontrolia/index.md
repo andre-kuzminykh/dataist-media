@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/michaelashley/2026/09/11/what-happens-when-
 has_cover: true
 cover_ref: 797372817326279454
 translation: /news/anthropic-researcher-quits-weeks-before-ipo-as-agents-break-loose/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- business
 related:
 - /news/openai-natselivaet-chatgpt-for-financial-services-na-zadachi-mladshikh-bankovski/
 - /news/kak-sotsseti-vyiavliaiut-i-markiruiut-kontent-sozdannyi-ii/

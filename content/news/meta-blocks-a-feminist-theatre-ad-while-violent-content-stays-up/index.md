@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/meta-banning-ads-virginia-woolf-facebook-instagram-feminism
 author: neuronium
 translation: /news/meta-teper-zapreshchaet-reklamu-v-podderzhku-feminizma/
+robots: max-image-preview:large
 ---
 
 ## The ad Meta stopped

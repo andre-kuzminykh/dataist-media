@@ -10,6 +10,8 @@ source: https://www.wired.com/story/ai-job-market-infinite-doom-loop/
 has_cover: true
 cover_ref: 6112744337354560580
 translation: /news/doists-ai-screening-test-missed-both-of-the-people-it-hired/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/dannye-ukrainskikh-dronov-podpityvaiut-novyi-rynok-po-zakonam-dikogo-zapada/
 - /news/nvidia-khochet-prevratit-domashniuiu-set-v-mini-tsod-dlia-lokalnogo-ii/

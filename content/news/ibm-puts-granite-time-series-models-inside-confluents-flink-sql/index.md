@@ -7,13 +7,9 @@ published_at: '2026-09-02T14:14:45.407010+00:00'
 cover: /news/intellekt-v-realnom-vremeni-modeli-vremennykh-riadov-ibm-v-confluent/cover.jpg
 author: neuronium_gh
 translation: /news/intellekt-v-realnom-vremeni-modeli-vremennykh-riadov-ibm-v-confluent/
-hub:
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- data
 ---
 
 IBM has moved its Granite time-series foundation models inside Confluent's stream processor. Four of them — PatchTST-FM, FlowState, TTM and TSPulse — are in early access on Confluent Cloud on AWS, callable from Flink SQL through two functions Confluent already ships, AI_FORECAST and AI_DETECT_ANOMALIES. Swapping one model for another is a single parameter change, with no pipeline to rebuild. Confluent Platform, covering local and hybrid environments, gets the same models and capabilities next.

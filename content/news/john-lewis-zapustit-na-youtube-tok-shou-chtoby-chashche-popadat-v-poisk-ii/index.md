@@ -10,6 +10,8 @@ source: https://www.theguardian.com/business/2026/sep/03/john-lewis-youtube-chat
 has_cover: true
 cover_ref: 14960286966747680717
 translation: /news/john-lewis-builds-a-talk-show-for-the-2-5-who-shop-via-ai/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/nvidia-rtx-spark-superchip-pervye-ii-pk-uzhe-poiavilis/
 - /news/luchshii-sposob-issledovat-lunnye-kratery-gigantskii-robot-shar/

@@ -7,15 +7,10 @@ published_at: '2026-09-15T01:08:15.639047+00:00'
 cover: /news/aktsii-ii-kompanii-upali-posle-prizyva-tekhnoglav-zamedlit-bezrassudnuiu-razrabo/cover.jpg
 author: neuronium_gh
 translation: /news/aktsii-ii-kompanii-upali-posle-prizyva-tekhnoglav-zamedlit-bezrassudnuiu-razrabo/
-hub:
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- robotics
+- data
 ---
 
 Nvidia closed 3.3% lower in New York on Monday. AMD fell 4%, Micron Technology and Sandisk 5% each, and the Nasdaq ended the day down 0.5%. The selling began after Anthropic chief executive Dario Amodei spent the weekend telling the AI industry to slow down. Investors started pricing in a scenario they had left out until now: an industry that decelerates on purpose, and therefore finds it harder to pay for the hundreds of billions of dollars of infrastructure it has already committed to.

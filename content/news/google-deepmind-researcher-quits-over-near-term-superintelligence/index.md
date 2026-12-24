@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/another-google-deepmind-researcher-quits-says-building-superintelligent-ai-soon-is-inherently-irresponsible/
 author: neuronium
 translation: /news/eshche-odin-issledovatel-google-deepmind-uvolilsia-nazvav-sozdanie-sverkhrazumno/
+robots: max-image-preview:large
 ---
 
 ## The risks he sees

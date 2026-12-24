@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/pinterest-teases-a-new-restyle-feature
 has_cover: true
 cover_ref: 5642246506712895375
 translation: /news/pinterests-restyle-drops-saved-products-into-a-photo-of-your-room/
+robots: max-image-preview:large
 related:
 - /news/direktor-microsoft-nazval-ii-krupneishei-krazhei-truda-v-istorii-chelovechestva/
 - /news/problemu-neupravliaemykh-ii-agentov-mozhet-reshit-eshche-bolshe-ii/

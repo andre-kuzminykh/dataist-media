@@ -10,6 +10,7 @@ source: https://huggingface.co/blog/evaleval-aisi
 has_cover: true
 cover_ref: 6949595404665892864
 translation: /news/aisi-and-evaleval-put-benchmark-conditions-on-record/
+robots: max-image-preview:large
 related:
 - /news/astroforge-peredaet-ii-upravlenie-svoim-sleduiushchim-kosmicheskim-apparatom/
 - /news/dzhordzh-osborn-iz-openai-protivniki-data-tsentrov-tormoziat-razvitie-britanii/

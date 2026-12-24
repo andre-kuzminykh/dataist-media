@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/australia-news/2026/sep/25/ai-hack-medicare-australia-vulnerabilities
 author: neuronium
 translation: /news/ii-vzlomal-medicare-i-vyiavil-uiazvimosti-avstralii-eksperty-dalshe-budet-eshche/
+robots: max-image-preview:large
 ---
 
 ```figure

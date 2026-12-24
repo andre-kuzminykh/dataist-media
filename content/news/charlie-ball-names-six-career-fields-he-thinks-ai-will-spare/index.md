@@ -7,17 +7,11 @@ published_at: '2026-09-14T10:09:45.029397+00:00'
 cover: /news/mozhno-li-zashchitit-kareru-ot-ii-vybrav-ustoichivuiu-k-nemu-spetsialnost/cover.jpg
 author: neuronium_gh
 translation: /news/mozhno-li-zashchitit-kareru-ot-ii-vybrav-ustoichivuiu-k-nemu-spetsialnost/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- business
 ---
 
 Charlie Ball's answer to the question of how to choose an AI-proof career is that you mostly cannot choose one. Shielding a 45-year working life from fast technological change is, he says, a hard problem, and the better question is not which professions are safe but which set of skills lets a young person keep adapting as the labour market shifts. What he is confident about is narrower: AI is unlikely to replace work built largely on face-to-face human contact any time soon. Pressed to name fields that may hold up better than others, he gives six.

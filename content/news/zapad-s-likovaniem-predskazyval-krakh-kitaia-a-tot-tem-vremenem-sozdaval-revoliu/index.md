@@ -10,6 +10,9 @@ source: https://www.theguardian.com/commentisfree/2026/sep/03/china-demise-predi
 has_cover: true
 cover_ref: 10607090610723621773
 translation: /news/moonshots-free-kimi-k3-ran-out-of-compute-two-days-in/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/pervye-londonskie-bespilotnye-taksi-vyshli-na-liniiu-ikh-uzhe-mozhno-zakazat/
 - /news/meta-prodvigaet-sredi-sotrudnikov-novogo-ii-agenta-no-sdaet-nazad-s-tokenmaksing/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/23/youtube-music-gets-more-conversational-with-new-ai-features/
 author: neuronium
 translation: /news/youtube-music-stanet-bolee-razgovornym-blagodaria-novym-funktsiiam-ii/
+robots: max-image-preview:large
 ---
 
 ## What Ask Music adds

@@ -10,6 +10,7 @@ source: https://www.theguardian.com/us-news/2026/sep/24/climate-protesters-ai
 has_cover: true
 cover_ref: 3128642242886867857
 translation: /news/ais-climate-backlash-is-aimed-at-the-data-center-buildout/
+robots: max-image-preview:large
 related:
 - /news/kazhetsia-ia-nashel-ii-agenta-radi-kotorogo-stoit-poiti-na-risk/
 - /news/issledovanie-vedushchie-eksperty-po-ii-silno-nedootsenili-tempy-razvitiia-otrasl/

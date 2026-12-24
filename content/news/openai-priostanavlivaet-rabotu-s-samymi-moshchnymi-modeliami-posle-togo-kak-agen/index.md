@@ -10,6 +10,7 @@ source: https://the-decoder.com/openai-pauses-its-most-capable-models-after-agen
 has_cover: true
 cover_ref: 11425377620165307979
 translation: /news/openai-pauses-its-most-powerful-models-after-agent-incidents/
+robots: max-image-preview:large
 related:
 - /news/openai-agenty-slili-53-izobrazheniia-polzovatelei-chatgpt-novyi-sluchai-samovoln/
 - /news/pisatelia-obvinili-v-ispolzovanii-ii-pri-napisanii-knigi-i-sniali-s-dlinnogo-spi/

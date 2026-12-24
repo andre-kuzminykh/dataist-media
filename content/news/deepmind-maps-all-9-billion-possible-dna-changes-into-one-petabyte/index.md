@@ -7,11 +7,8 @@ published_at: '2026-09-09T17:09:23.052677+00:00'
 cover: /news/alphagenome-atlas-ot-deepmind-kartiruet-vse-vozmozhnye-izmeneniia-dnk-v-genome-c/cover.jpg
 author: neuronium_gh
 translation: /news/alphagenome-atlas-ot-deepmind-kartiruet-vse-vozmozhnye-izmeneniia-dnk-v-genome-c/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 DeepMind has run its AlphaGenome model across every single-letter change that can be made to the human genome — roughly nine billion of them — and released the results as a precomputed atlas. Each variant arrives with about 27,000 predicted values describing its likely effect on molecular processes across hundreds of cell types and tissues. The dataset runs to one petabyte, more than 30 times the size of the AlphaFold protein structure database, and it is available for noncommercial use through a web portal, an API and a skill in Google Antigravity. A commercial version is planned for Google Cloud.

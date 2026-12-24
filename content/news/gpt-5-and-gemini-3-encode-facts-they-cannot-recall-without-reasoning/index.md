@@ -7,17 +7,11 @@ published_at: '2026-09-04T23:40:55.580656+00:00'
 cover: /news/gpt-5-i-gemini-3-vspominaiut-zabytye-fakty-blagodaria-rassuzhdeniiu/cover.jpg
 author: neuronium_gh
 translation: /news/gpt-5-i-gemini-3-vspominaiut-zabytye-fakty-blagodaria-rassuzhdeniiu/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- reasoning
+- safety
 ---
 
 Researchers who profiled 13 large language models across more than 4 million responses report that the frontier systems have very nearly stopped forgetting: GPT-5 and Gemini 3 encode 95–98% of the facts tested against them. What those models cannot reliably do is get the facts back out. Asked directly, without reasoning, they fail to produce 26–34% of what already sits in their parameters. Extra computation at inference time recovers 40–65% of those misses. The failure the industry keeps treating as missing knowledge is, in the best models, mostly a retrieval problem inside the model itself.

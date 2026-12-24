@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/23/everything-new-coming-to-metas-ai-agent-muse/
 author: neuronium
 translation: /news/vse-novoe-chto-poiavitsia-v-ii-agente-meta-muse/
+robots: max-image-preview:large
 ---
 
 ## What Meta is building around Muse

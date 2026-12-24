@@ -10,6 +10,7 @@ source: https://the-decoder.com/runway-wants-to-turn-ai-video-generation-into-a-
 has_cover: true
 cover_ref: 14015283447793844224
 translation: /news/runway-targets-live-controllable-video-generation/
+robots: max-image-preview:large
 related:
 - /news/prizyvy-zamedlit-razvitie-ii-opravdanny-no-krakh-puzyria-mozhet-stat-bolee-blizk/
 - /news/muse-ot-meta-luchshe-sledit-za-mnoi-chem-pomogaet/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.wired.com/story/how-to-claim-your-cut-of-apple-250-million-siri-settlement/
 author: neuronium
 translation: /news/kak-poluchit-svoiu-doliu-v-kompensatsii-apple-na-250-mln-po-delu-siri/
+robots: max-image-preview:large
 ---
 
 ## Who qualifies

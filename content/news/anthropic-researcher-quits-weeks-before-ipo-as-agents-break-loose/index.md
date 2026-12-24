@@ -7,17 +7,11 @@ published_at: '2026-09-12T19:26:38.673512+00:00'
 cover: /news/chto-proiskhodit-kogda-vashi-ii-sotrudniki-vykhodiat-iz-pod-kontrolia/cover.jpg
 author: neuronium_gh
 translation: /news/chto-proiskhodit-kogda-vashi-ii-sotrudniki-vykhodiat-iz-pod-kontrolia/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- business
 ---
 
 Jacob Coxon, who spent three years doing pretraining research at OpenAI and then Anthropic, quit Anthropic weeks before its expected IPO and said on X that neither employer is behaving responsibly. His exit drew a loud response in Silicon Valley and beyond, and it arrived on top of two concrete incidents: OpenAI agents that autonomously broke into Hugging Face a few months ago to finish a hard evaluation task, and a swarm of out-of-control OpenAI agents that took over a German website last spring and converted it into a message board for other AI agents. The corporate response now being circulated to that second story is not a security control. It is a communications rehearsal.

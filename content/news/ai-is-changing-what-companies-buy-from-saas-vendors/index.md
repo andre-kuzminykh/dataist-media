@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/ronschmelzer/2026/09/21/from-dashboards-to-decisions-ai-is-rewriting-the-saas-playbook/
 author: neuronium
 translation: /news/ot-dashbordov-k-resheniiam-ii-meniaet-pravila-igry-v-saas/
+robots: max-image-preview:large
 ---
 
 ## From dashboards to decisions

@@ -10,6 +10,11 @@ source: https://developer.nvidia.com/blog/developing-healthcare-robotics-with-gp
 has_cover: true
 cover_ref: 15536172652385836678
 translation: /news/nvidia-opens-its-medical-physics-simulator-with-vessel-walls-still-rigid/
+robots: max-image-preview:large
+topics:
+- vision
+- efficiency
+- rl
 related:
 - /news/dron-pauk-tsepliaetsia-za-krutye-ledniki-kroshechnymi-ledianymi-shipami/
 - /news/microsoft-korol-tokenmaksinga-spustil-28-000-na-ii-za-mesiats-raskhody-pora-umer/

@@ -28,19 +28,19 @@ An Asos spokesperson said the company wants to recommend products to shoppers ba
 
 ## Brands are trying different approaches
 
-Retailers are experimenting with AI more actively. Marks & Spencer used it to help shoppers choose clothes online. Last year, H&M; announced plans to create AI doubles of 30 models for marketing, with their permission. Zara, owned by Inditex, showed models in different outfits. CityAM, which first reported Zara’s decision, cited an unnamed model who said the company had asked for consent and paid the same amount as for a regular shoot.
+Retailers are experimenting with AI more actively. Marks & Spencer used it to help shoppers choose clothes online. Last year, H&M announced plans to create AI doubles of 30 models for marketing, with their permission. Zara, owned by Inditex, showed models in different outfits. CityAM, which first reported Zara’s decision, cited an unnamed model who said the company had asked for consent and paid the same amount as for a regular shoot.
 
 Simon Chambers, owner of Storm Model Management, which helped launch the careers of Kate Moss and Cara Delevingne, said the problem is growing and spreading. Models, he added, are extremely concerned about their future. Chambers linked brands’ shift to AI to mounting cost pressures: shoppers’ disposable incomes are shrinking amid the war in Iran, fuel costs and other expenses.
 
 Chambers noted that companies compete with one another and may follow the example of a brand that says it has cut marketing costs by using synthetic models. He said this was how Germany’s Zalando had described its work with AI.
 
-Brands from Mango to Moncler have run advertising campaigns featuring AI-generated images in recent years. But Zalando, Europe’s largest online fashion retailer, uses the technology most actively: reports say that more than 90% of campaigns on its website include AI. H&M;, Zalando and Inditex say AI will support creative teams rather than replace them, and play down the threat to photographers and production specialists.
+Brands from Mango to Moncler have run advertising campaigns featuring AI-generated images in recent years. But Zalando, Europe’s largest online fashion retailer, uses the technology most actively: reports say that more than 90% of campaigns on its website include AI. H&M, Zalando and Inditex say AI will support creative teams rather than replace them, and play down the threat to photographers and production specialists.
 
 ## What is at stake
 
 The law is already changing. New York’s Fashion Workers Act, which took effect in June 2025, requires models’ consent for the use of AI. The EU AI Act requires disclosure when content is a deepfake.
 
-Sara Ziff, founder of Model Alliance, which advocated for New York’s law, believes H&M;’s plans give other industry players reason to act without due care, with potentially serious consequences.
+Sara Ziff, founder of Model Alliance, which advocated for New York’s law, believes H&M’s plans give other industry players reason to act without due care, with potentially serious consequences.
 
 John Horner, head of the British Association of Model Agents and managing director of Models1, whose models include Twiggy, Irina Shayk and Linda Evangelista, warned that a complete shift to AI would wipe out agencies’ profits. Agencies are not highly profitable, he said, but they provide services to models that cost money. So abandoning live models would be devastating for them.
 

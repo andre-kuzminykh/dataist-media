@@ -2,13 +2,13 @@
 lang: ru
 title: 10 трендов ИИ, определивших 2026 год и изменивших технологическую отрасль
 teaser: 'В 2026 году ИИ вышел за пределы больших языковых моделей и изменил разные уровни технологической отрасли — от инструментов разработчиков и устройства дата-центров до корпоративной безопасности, энергетики и государственных сервисов. Forbes выделил десять тенденций: персональные ИИ-агенты стали массовыми, открытые модели приблизились к закрытым, а предприятия начали внедрять агентов в рабочие процессы и управлять их цифровыми идентичностями. Одновременно обострились вопросы безопасности, доступа к электроэнергии и контроля над данными.'
-published_at: '2026-12-24T15:49:51.167483+00:00'
-listed_at: '2026-12-24T15:50:15.999776+00:00'
+published_at: '2026-12-24T15:50:15.999776+00:00'
 category: ai
 score: 0.8
 source: https://www.forbes.com/sites/janakirammsv/2026/12/24/10-ai-trends-that-defined-2026-and-reshaped-the-tech-industry/
 has_cover: true
 cover_ref: 10969691634238388795
+translation: /news/10-ai-trends-that-shaped-2026-and-changed-the-technology-industry/
 related:
 - /news/kak-boris-cherny-sozdatel-claude-code-izmenil-podkhod-k-rabote-s-sobstvennym-ins/
 - /news/google-vnedriaet-kontrol-bezopasnosti-ii-agentov-v-realnom-vremeni/

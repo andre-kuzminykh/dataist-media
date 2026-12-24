@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.forbes.com/sites/christinedare-bryan/2026/09/18/how-founders-can-use-ai-without-overly-depending-on-it/?ss=ai
 has_cover: true
 cover_ref: 7658735548280694338
+robots: max-image-preview:large
 related:
 - /news/novyi-tip-ii-modeli-ot-odnogo-iz-sozdatelei-chatgpt-privodit-razrabotchikov-v-vo/
 - /news/pochemu-evropa-ostalas-v-storone-ot-glavnogo-spora-o-bezopasnosti-ii/

@@ -35,7 +35,7 @@ The sharp drop reflects waning investor confidence after a series of high-profil
 
 Particular attention focused on reports that US President Donald Trump had known about the scandal for a year but had not disclosed the information. He continues to support Huang. On Monday, Trump said he would not object to the executive’s return, adding that Huang had “learned an important lesson.”
 
-The stakes ahead of the report are high: according to Reuters, traders expect Nvidia’s market value to fluctuate by as much as $335 billion. That is more than the market value of the vast majority of companies in the S&P; 500.
+The stakes ahead of the report are high: according to Reuters, traders expect Nvidia’s market value to fluctuate by as much as $335 billion. That is more than the market value of the vast majority of companies in the S&P 500.
 
 Other factors are also weighing on the stock. The US midterm elections in November significantly changed the political landscape. Lawmakers are demanding that technology company executives be held accountable for accumulating huge debts. Experts say the large-scale bets associated with those debts pose a serious risk to the global economy.
 

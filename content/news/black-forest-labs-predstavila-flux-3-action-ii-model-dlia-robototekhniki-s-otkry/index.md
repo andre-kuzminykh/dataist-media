@@ -10,6 +10,7 @@ source: https://venturebeat.com/infrastructure/black-forest-labs-debuts-flux-3-a
 has_cover: true
 cover_ref: 4429839124762595237
 translation: /news/black-forest-labs-takes-flux-3-action-into-robotics/
+robots: max-image-preview:large
 related:
 - /news/youtube-dobavila-v-creator-studio-ii-dlia-stsenariev-umnykh-oblozhek-i-montazha/
 - /news/stanford-university-ulichili-v-plakatakh-s-sozdannoi-ii-falshivoi-temnokozhei-st/

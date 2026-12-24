@@ -7,13 +7,9 @@ published_at: '2026-09-07T16:07:34.602557+00:00'
 cover: /news/v-ubs-navyki-raboty-s-ii-stali-obiazatelnym-usloviem-pri-naime/cover.jpg
 author: neuronium_gh
 translation: /news/v-ubs-navyki-raboty-s-ii-stali-obiazatelnym-usloviem-pri-naime/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 UBS has made AI skills a mandatory condition of being hired, putting it among the first large banks to write the requirement into the door. The bank says those skills complement academic and social ability rather than replace it. The timing is what makes the move worth reading closely: the work banks are automating fastest is financial analysis, research and the preparation of client presentations — which is, almost item for item, the work junior hires used to be handed so they would learn the job.

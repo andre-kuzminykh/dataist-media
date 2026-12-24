@@ -10,6 +10,7 @@ source: https://www.wired.com/story/ai-tariffs-rare-minerals-what-to-expect-from
 has_cover: true
 cover_ref: 14389172735203115915
 translation: /news/trump-xi-summit-puts-rare-minerals-beside-ai-controls/
+robots: max-image-preview:large
 related:
 - /news/amazon-zablokirovala-ii-agenta-meta-muse-v-onlain-magazine/
 - /news/ii-agent-meta-zablokirovali-na-amazon-com/

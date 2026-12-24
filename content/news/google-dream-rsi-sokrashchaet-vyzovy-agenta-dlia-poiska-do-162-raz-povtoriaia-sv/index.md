@@ -9,6 +9,7 @@ score: 0.85
 source: https://venturebeat.com/orchestration/googles-dream-rsi-cuts-discovery-agent-calls-up-to-162x-by-replaying-searches-it-already-ran
 has_cover: true
 cover_ref: 5604292241732358995
+robots: max-image-preview:large
 related:
 - /news/otvety-na-vashi-voprosy-ob-ii-apokalipsise-mogut-li-takie-liudi-kak-ia-khot-chto/
 - /news/ii-sokrashchaet-tsikl-razrabotki-chipov-do-neskolkikh-nedel/

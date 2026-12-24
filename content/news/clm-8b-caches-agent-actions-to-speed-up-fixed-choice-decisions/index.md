@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/technology/stanford-and-nvidias-open-clm-8b-caches-reusable-agent-actions-and-runs-up-to-9x-faster-than-jev-in-tests
 author: neuronium
 translation: /news/clm-8b-keshiruet-deistviia-agenta-chtoby-bystree-vybirat/
+robots: max-image-preview:large
 ---
 
 ## A different job for an 8-billion-parameter model

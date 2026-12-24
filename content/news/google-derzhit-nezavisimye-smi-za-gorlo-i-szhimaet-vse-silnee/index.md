@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/google-independent-media-jo
 has_cover: true
 cover_ref: 295101554169569804
 translation: /news/googles-ai-search-is-squeezing-independent-news-out-of-the-web/
+robots: max-image-preview:large
 related:
 - /news/nik-klegg-preumenshil-strakhi-chto-bozhestvennyi-ii-unichtozhit-chelovechestvo/
 - /news/etot-probel-porozhdaet-somneniia-i-nedoverie-ko-vsemu-dzhess-i-morgs-o-politike/

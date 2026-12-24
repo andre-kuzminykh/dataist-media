@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.wired.com/story/popes-ai-advisor-warns-of-cartel-behavior-big-labs/
 author: neuronium
 translation: /news/sovetnik-papy-po-ii-obespokoen-kartelnym-povedeniem-krupnykh-laboratorii/
+robots: max-image-preview:large
 ---
 
 ## The fight over the rules

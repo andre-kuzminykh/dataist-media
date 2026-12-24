@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/alibabas-open-weight-qwen-image-2-1-claims-to-beat-closed-models-in-image-generation-with-just-7-billion-parameters/
 author: neuronium
 translation: /news/alibaba-otkrytaia-qwen-image-2-1-prevoskhodit-zakrytye-modeli-pri-7-mlrd-paramet/
+robots: max-image-preview:large
 ---
 
 ## What the model can do

@@ -10,6 +10,8 @@ source: https://the-decoder.com/openclaw-2-0-brings-simplified-setup-a-rebuilt-b
 has_cover: true
 cover_ref: 13377531035949570454
 translation: /news/openclaw-2-0-adds-shared-cloud-sessions-and-rented-machine-runs/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/znaete-kto-terpet-ne-mozhet-ii-strakhovye-uregulirovshchiki/
 - /news/pustye-polki-ili-poteriannye-kliuchi-uzkoe-mesto-izvlechenie-faktov/

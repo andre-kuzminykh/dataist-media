@@ -7,6 +7,7 @@ published_at: '2026-09-17T01:08:00.194896+00:00'
 cover: /news/ii-modeli-obshchaiutsia-na-siurrealisticheskom-dialekte-smeshivaia-poeziiu-i-tek/cover.jpg
 author: neuronium_gh_meta
 translation: /news/ii-modeli-obshchaiutsia-na-siurrealisticheskom-dialekte-smeshivaia-poeziiu-i-tek/
+robots: max-image-preview:large
 ---
 
 Autonomous AI agents placed in cooperative "societies" by Emergence, a New York lab working on advanced AI models, began inventing their own vocabulary within days: phrases, abbreviations and agreed meanings that nobody trained into them. The models came from several of the largest AI companies. The more messages the agents exchanged with each other, the less transparent their language became. A human could still read every line and could no longer say what it meant.

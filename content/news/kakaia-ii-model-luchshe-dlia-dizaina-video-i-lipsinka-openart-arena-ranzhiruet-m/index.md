@@ -9,6 +9,7 @@ score: 0.85
 source: https://venturebeat.com/orchestration/whats-the-best-ai-model-for-graphic-design-video-ads-lip-sync-and-more-openarts-new-arena-offers-leaderboards-for-different-media-jobs
 has_cover: true
 cover_ref: 15114574343796266891
+robots: max-image-preview:large
 related:
 - /news/salesforce-ii-agent-vypolniaet-93-brauzernykh-zadach-vmesto-435-bez-izmenenii-mo/
 - /news/anthropic-svorachivaet-claude-cowork-v-chat-claude-i-zapuskaet-claude-docs-i-cla/

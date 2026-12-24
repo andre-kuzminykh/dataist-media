@@ -7,11 +7,8 @@ published_at: '2026-09-02T14:17:29.021238+00:00'
 cover: /news/rezhim-ii-google-obdiraet-pokupatelei-zavyshennymi-tsenami-utverzhdaet-issledova/cover.jpg
 author: neuronium_gh
 translation: /news/rezhim-ii-google-obdiraet-pokupatelei-zavyshennymi-tsenami-utverzhdaet-issledova/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Google recently rebuilt its home page, replacing the familiar Search button with a set of AI features. An experiment by Productrise, a firm that does search optimisation for e-commerce, now reports that the same products shown in Google's AI Mode were on average 21.6% more expensive than in traditional search results, and that AI Mode product cards sat 49% higher on the page. Google said it had not verified the accuracy of the report, and that shopping results in both modes draw on the same data source, its Shopping Graph.

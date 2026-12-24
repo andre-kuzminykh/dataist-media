@@ -10,6 +10,7 @@ source: https://www.wired.com/story/meta-muse-is-adults-only-why-does-it-look-li
 has_cover: true
 cover_ref: 3764055385442760246
 translation: /news/metas-muse-pairs-an-adult-only-app-with-a-childlike-mascot/
+robots: max-image-preview:large
 related:
 - /news/sol-pi-ot-nvidia-pochti-vdvoe-sokrashchaet-raskhod-tokenov-u-koding-agentov-opti/
 - /news/gpt-6-astra-ot-openai-teper-tochno-ukazhet-gde-vy-oshiblis-pri-sborke-mebeli-ike/

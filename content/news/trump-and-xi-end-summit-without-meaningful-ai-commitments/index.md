@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/technology/2026/sep/25/trump-xi-ai-arms-race
 author: neuronium
 translation: /news/tramp-i-predsedatel-knr-si-zavershili-sammit-ne-dogovorivshis-o-sereznykh-merakh/
+robots: max-image-preview:large
 ---
 
 Trump and Chinese President Xi Jinping ended a three-day state visit without announcing meaningful steps to manage artificial intelligence, even as Xi said the two countries share responsibility for developing and governing the technology. The contrast is the point: leaders acknowledged AI’s stakes but left the summit with no announced working group, pause or inspection plan. For a technology race that both governments say must remain under human control, the meeting produced ceremony rather than a mechanism.

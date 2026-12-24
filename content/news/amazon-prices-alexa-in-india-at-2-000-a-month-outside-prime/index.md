@@ -7,11 +7,8 @@ published_at: '2026-09-16T11:12:03.734548+00:00'
 cover: /news/amazon-zapustila-v-indii-alexa-s-podderzhkoi-khindi/cover.jpg
 author: neuronium_gh
 translation: /news/amazon-zapustila-v-indii-alexa-s-podderzhkoi-khindi/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Amazon has opened Alexa+ to every customer in India in early access, in Hindi and English, and attached a price to it: ₹2,000 a month, or $20.85, for anyone without a Prime subscription. Once the testing period ends, Prime subscribers get the assistant for free. India already has more than 600 million Hindi speakers and Amazon has sold Alexa there in Hindi since 2019, so the new thing this week is not the language. It is the billing.

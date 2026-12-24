@@ -7,11 +7,8 @@ published_at: '2026-09-16T15:09:35.470806+00:00'
 cover: /news/novyi-assistent-mozilla-smart-window-rabotaet-na-modeliakh-mistral/cover.jpg
 author: neuronium_gh
 translation: /news/novyi-assistent-mozilla-smart-window-rabotaet-na-modeliakh-mistral/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Mozilla's new browser assistant, Smart Window, runs on Mistral's models. It is built for multi-step search, for holding on to the context of pages a user has already visited, and for producing short summaries of what is sitting in open tabs. Mistral says conversations are not stored on Mozilla's servers by default, and that Mistral itself commits to not retaining the data. The partnership is Mistral's route out of enterprise sales and towards users worldwide, which is the part of this deal that actually changes something for the company.

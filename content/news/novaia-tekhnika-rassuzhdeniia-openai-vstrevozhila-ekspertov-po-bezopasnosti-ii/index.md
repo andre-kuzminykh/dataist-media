@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/02/openais-new-reasoning-technique-alarms
 has_cover: true
 cover_ref: 36172019989413888
 translation: /news/openais-astra-reasons-in-loops-and-safety-researchers-object/
+robots: max-image-preview:large
+topics:
+- reasoning
+- safety
 related:
 - /news/rossiiskie-matematiki-nauchili-ii-modeli-obshchatsia-drug-s-drugom-bez-slov/
 - /news/vlasti-ssha-podderzhali-openai-obuchenie-ii-na-zashchishchennykh-avtorskim-pravo/

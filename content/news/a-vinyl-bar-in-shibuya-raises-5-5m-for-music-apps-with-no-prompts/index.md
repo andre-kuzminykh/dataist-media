@@ -7,11 +7,8 @@ published_at: '2026-09-14T14:10:40.935151+00:00'
 cover: /news/a-vinyl-bar-in-shibuya-startap-s-veselymi-muzykalnymi-prilozheniiami-bez-ii-prom/cover.jpg
 author: neuronium_gh
 translation: /news/a-vinyl-bar-in-shibuya-startap-s-veselymi-muzykalnymi-prilozheniiami-bez-ii-prom/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 A Vinyl Bar in Shibuya has raised $5.5 million in a pre-seed round to build small music apps that contain no generative AI and accept no prompts. The AI boom has produced a run of startups offering to write you a song in a chosen artist's style; this one, founded by Spotify's former head of innovation Mauhan M. Zonoozy, sells the opposite — a Chrome extension that warps the speed of whatever is playing in your browser tab, a site that turns a username into a melody, a stem player laid out on a 3x3 grid. Ten investors and Spotify's former content and advertising chief put money behind it.

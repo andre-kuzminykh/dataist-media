@@ -7,15 +7,10 @@ published_at: '2026-08-31T06:07:54.567944+00:00'
 cover: /news/ii-sekretari-vrachei-putaiut-nazvaniia-lekarstv-i-diagnozy-preduprezhdaet-nhs-wa/cover.jpg
 author: neuronium_gh
 translation: /news/ii-sekretari-vrachei-putaiut-nazvaniia-lekarstv-i-diagnozy-preduprezhdaet-nhs-wa/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- medicine
 ---
 
 Healthwatch England, the NHS patient watchdog, says the AI scribes now sitting in on consultations across England are mishearing diagnoses and drug names, and that the errors are reaching patients' records. In the case it leads with, a woman who works in the NHS herself was left badly shaken after a scribe wrote the diagnosis "demyelination" into the summary of her appointment — serious nerve damage that can lead to multiple sclerosis. She caught it by reading her own MRI result. The hospital confirmed the record should have said "no demyelination." She was given the wrong diagnosis, she told Healthwatch, and then told it had been a typo.

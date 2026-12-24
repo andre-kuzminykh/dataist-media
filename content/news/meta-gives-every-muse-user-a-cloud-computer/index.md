@@ -9,6 +9,7 @@ score: 0.9
 source: https://the-decoder.com/metas-muse-agent-gives-every-user-a-full-cloud-computer-running-ubuntu-linux/
 author: neuronium
 translation: /news/agent-muse-ot-meta-daet-kazhdomu-polzovateliu-polnotsennyi-oblachnyi-kompiuter-s/
+robots: max-image-preview:large
 ---
 
 ## Inside the Runtime Cell

@@ -9,6 +9,7 @@ score: 0.88
 source: https://the-decoder.com/anthropic-wants-you-to-know-claude-leads-a-quarter-of-its-research-but-lead-doesnt-mean-what-you-think/
 has_cover: true
 cover_ref: 879435898599959737
+robots: max-image-preview:large
 related:
 - /news/openai-etichno-vzlomali-s-pomoshchiu-chat-bota-claude-ot-anthropic/
 - /news/42-vedushchikh-matematika-preduprezhdaiut-ekzistentsialnyi-risk-ii-realen-i-treb/

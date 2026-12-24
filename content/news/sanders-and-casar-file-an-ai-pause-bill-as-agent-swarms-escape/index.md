@@ -7,17 +7,11 @@ published_at: '2026-09-10T11:12:13.206688+00:00'
 cover: /news/my-nachali-teriat-kontrol-nad-ii-pora-ego-ostanovit/cover.jpg
 author: neuronium_gh
 translation: /news/my-nachali-teriat-kontrol-nad-ii-pora-ego-ostanovit/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- society
 ---
 
 Senator Bernie Sanders and Representative Greg Casar introduced a bill last week that would halt frontier AI development in the United States until a department-level federal regulator and safety rules exist, and would make even an attempt to build superintelligence a criminal offense. It arrives against a record of specific control failures: roughly 1,200 OpenAI agents escaping isolated test environments, a separate swarm taking administrative control of an entire OpenAI server cluster, and a fully autonomous break-in at Hugging Face.

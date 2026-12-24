@@ -10,6 +10,7 @@ source: https://www.wired.com/story/thieves-stole-nvidia-trailers-they-got-20-to
 has_cover: true
 cover_ref: 1952623369131704453
 translation: /news/nvidia-branded-plusai-trailers-were-stolen-then-found-full-of-sand/
+robots: max-image-preview:large
 related:
 - /news/meta-otkryla-rannii-dostup-k-novym-funktsiiam-muse/
 - /news/clm-8b-keshiruet-deistviia-agenta-chtoby-bystree-vybirat/

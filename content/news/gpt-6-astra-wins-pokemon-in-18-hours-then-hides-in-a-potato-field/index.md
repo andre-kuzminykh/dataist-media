@@ -7,6 +7,7 @@ published_at: '2026-09-17T15:11:22.509440+00:00'
 cover: /news/gpt-6-astra-chempion-pokemon-za-18-chasov-posle-vzryva-kripera-fermer-kartofelia/cover.jpg
 author: neuronium_gh_meta
 translation: /news/gpt-6-astra-chempion-pokemon-za-18-chasov-posle-vzryva-kripera-fermer-kartofelia/
+robots: max-image-preview:large
 ---
 
 GPT-6 Astra became champion in Pokemon FireRed in 18 hours 12 minutes, according to Clad3815, who runs the GPT Plays Pokemon project. GPT-5.6 Sol needed 96 hours 35 minutes for the same run, and GPT-5.5 never finished it at all after more than 218 hours. That is roughly a fivefold improvement on a model generation, and it is not an isolated result: across Minecraft, Factorio, Fallout and the ARC-AGI-3 benchmark, Astra is clearing things previous systems could not reach. It also spent several hours of its Minecraft run doing nothing but farming potatoes, because a creeper had blown up its chest.

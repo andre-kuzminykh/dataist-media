@@ -7,17 +7,11 @@ published_at: '2026-08-30T19:50:35.784459+00:00'
 cover: /news/kak-obuchit-navigatsionnuiu-politiku-dlia-robotov-raznykh-tipov-s-ii-agentami/cover.jpg
 author: neuronium_gh
 translation: /news/kak-obuchit-navigatsionnuiu-politiku-dlia-robotov-raznykh-tipov-s-ii-agentami/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- robotics
+- world-models
 ---
 
 NVIDIA has published a workflow that hands most of the labour of training a robot navigation policy to a coding agent. Working with COMPASS, its cross-embodiment mobility framework, a developer names a robot, a scene source and a navigation goal. The agent then checks dependencies, stages assets, runs smoke tests, starts training, investigates failures and compares checkpoints. The human signs off on three things: accepting the scene, running the single-environment test, and promoting a checkpoint to the next stage. The reference robot is Boston Dynamics' quadruped Spot; the reference environments are the built-in COMPASS warehouse, the SAGE-10K generated scene set, and reconstructions built with NVIDIA Omniverse NuRec. The tutorial drives it with Codex; in Claude Code the same workflow is invoked with /compass.

@@ -10,6 +10,9 @@ source: https://venturebeat.com/technology/my-first-venturebeat-story-was-the-wo
 has_cover: true
 cover_ref: 40692397113754770
 translation: /news/nvidias-12-9-billion-hugging-face-deal-is-12-days-of-revenue/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/meta-muse-spark-1-3-peredovoi-uroven-no-luchshaia-versiia-poka-nedostupna-razrab/
 - /news/nscale-provaider-vychislenii-dlia-ii-ishchet-35-mlrd-pered-ipo/

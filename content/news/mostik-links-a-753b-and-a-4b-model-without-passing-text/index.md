@@ -7,17 +7,11 @@ published_at: '2026-09-02T18:38:01.304556+00:00'
 cover: /news/rossiiskie-matematiki-nauchili-ii-modeli-obshchatsia-drug-s-drugom-bez-slov/cover.jpg
 author: neuronium_gh
 translation: /news/rossiiskie-matematiki-nauchili-ii-modeli-obshchatsia-drug-s-drugom-bez-slov/
-hub:
-- - https://dataist.ai/topic/evaluation
-  - Evaluation and benchmarks
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- evaluation
+- efficiency
+- science
 ---
 
 Mostik, a startup whose name comes from the Russian word for a small bridge, says it has found a way for two AI models to exchange information directly through the mathematical values held in their weights, with neither one writing a word of text. As a demonstration, it joined two Chinese open models: GLM-5.2, the largest version at 753 billion parameters, and Qwen-3.5, a 4-billion-parameter build small enough to run on a phone. The hybrid costs 20 times less than the full GLM, and its performance sits exactly midway between the two. The company says it has also used the method to build a model that shot to the top of ARC-AGI 3, one of the harder contests in the field.

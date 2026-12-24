@@ -7,15 +7,10 @@ published_at: '2026-09-03T02:07:52.456685+00:00'
 cover: /news/meta-prodvigaet-sredi-sotrudnikov-novogo-ii-agenta-no-sdaet-nazad-s-tokenmaksing/cover.jpg
 author: neuronium_gh
 translation: /news/meta-prodvigaet-sredi-sotrudnikov-novogo-ii-agenta-no-sdaet-nazad-s-tokenmaksing/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- business
 ---
 
 Meta has quietly taken AI usage out of the way it rates its own employees. New performance-review rules drop references to criteria such as "AI usage" and to AI-native status, replacing them with a looser formulation: the required results can be achieved with AI or by other means. Engineers across the company were told Meta will not use AI adoption dashboards or token counts to assess contribution, The Information reported. The rollback comes close to a year after Meta announced it would evaluate staff on their "impact achieved with AI" — a policy that produced a measurable internal culture of burning tokens for the sake of burning them.

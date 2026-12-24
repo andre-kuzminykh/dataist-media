@@ -7,11 +7,8 @@ published_at: '2026-08-31T02:14:38.817200+00:00'
 cover: /news/profsoiuzy-stroitelei-teper-groziat-lishit-podderzhki-politikov-protiv-tsod/cover.jpg
 author: neuronium_gh
 translation: /news/profsoiuzy-stroitelei-teper-groziat-lishit-podderzhki-politikov-protiv-tsod/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Several US construction unions have formally joined the campaign in favor of data centers. Their officers and rank-and-file members are canvassing door to door, issuing public statements, and warning that they may withhold support from politicians who oppose new data center construction. The clearest evidence is an internal memo from Steamfitters UA Local 602, reviewed by The Wall Street Journal, in which the union says it is drawing a "clear line" between politicians who back the data center building boom and those who do not. The industry has spent two years losing the public argument about power bills, water and land use. It has now acquired the one constituency that argument was losing it.

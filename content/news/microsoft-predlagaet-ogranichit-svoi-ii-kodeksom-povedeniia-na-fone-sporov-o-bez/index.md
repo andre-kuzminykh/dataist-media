@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/14/microsoft-ai-code-of-
 has_cover: true
 cover_ref: 1686996559105019181
 translation: /news/microsofts-five-ai-rules-bind-only-microsofts-own-models/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/openai-kupila-proizvoditelia-kamer-dlia-smartfonov-glass-imaging-za-300-mln-po-d/
 - /news/lagard-iz-etsb-evrope-nuzhno-sozdat-svoi-ii-inache-ssha-ili-kitai-mogut-otrezat/

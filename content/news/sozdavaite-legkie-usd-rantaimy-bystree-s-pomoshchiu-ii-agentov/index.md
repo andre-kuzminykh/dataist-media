@@ -10,6 +10,11 @@ source: https://developer.nvidia.com/blog/develop-lightweight-usd-runtimes-faste
 has_cover: true
 cover_ref: 18008172182293930380
 translation: /news/nvidia-used-ai-agents-to-generate-a-usd-runtime-from-the-spec/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- memory
 related:
 - /news/ssha-vozvodiat-barery-dlia-dronov-i-robotov-no-kitai-oboidet-ikh-masshtabom/
 - /news/dell-stanovitsia-lokalnym-kanalom-openai-dlia-peredovykh-modelei/

@@ -7,17 +7,11 @@ published_at: '2026-09-16T21:07:44.237476+00:00'
 cover: /news/apple-po-soobshcheniiam-razrabatyvaet-korporativnyi-ii-server-na-sobstvennykh-ch/cover.jpg
 author: neuronium_gh_meta
 translation: /news/apple-po-soobshcheniiam-razrabatyvaet-korporativnyi-ii-server-na-sobstvennykh-ch/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
+- efficiency
+- business
 ---
 
 Apple is developing an enterprise server built on its own silicon, aimed at AI developers, companies and government organizations, according to The Information, citing people familiar with the project. The machine would run already-trained models rather than train them, in configurations of either two or four M8 Ultra chips, and Apple is evaluating NVLink Fusion — Nvidia's data center interconnect, originally built for Nvidia's own chips and later opened to third-party hardware — to link them. The earliest expected launch is 2029, and Apple may still cancel the project or ship it without the Nvidia technology.

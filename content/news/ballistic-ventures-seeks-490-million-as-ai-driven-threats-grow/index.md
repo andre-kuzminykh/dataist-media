@@ -13,7 +13,7 @@ translation: /news/ballistic-ventures-teda-shliaina-ishchet-490-mln-na-novye-fon
 
 ## Funds and portfolio
 
-Ballistic Ventures is based in San Francisco. The firm was founded in late 2021 by Ted Schlein, a former partner at Kleiner Perkins; Barmak Meftah, former president of AT&T; Cybersecurity; and Roger Thornton, co-founder of Fortify Software and AlienVault.
+Ballistic Ventures is based in San Francisco. The firm was founded in late 2021 by Ted Schlein, a former partner at Kleiner Perkins; Barmak Meftah, former president of AT&T Cybersecurity; and Roger Thornton, co-founder of Fortify Software and AlienVault.
 
 The firm’s portfolio includes Talon Cyber Security, acquired by Palo Alto Networks, and Pangea, acquired by CrowdStrike. Other startups it has backed include Armadin, GetReal, Nudge Security and Oligo Security.
 

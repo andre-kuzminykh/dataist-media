@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/geruiwang/2026/09/01/why-nvidias-hugging-fa
 has_cover: true
 cover_ref: 3617573928770014221
 translation: /news/nvidias-potential-12-9b-hugging-face-deal-answers-a-threat-it-cannot-buy/
+robots: max-image-preview:large
+topics:
+- data
+- society
 related:
 - /news/esli-sozdaesh-nechto-namnogo-umnee-sebia-luchshe-chtoby-ono-bylo-na-tvoei-storon/
 - /news/ot-billa-geitsa-do-berni-sandersa-bolshinstvo-schitaet-gonku-ii-gubitelnoi-ostan/

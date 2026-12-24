@@ -7,13 +7,9 @@ published_at: '2026-09-09T17:07:58.564209+00:00'
 cover: /news/pogodite-tsukerberg-tolko-chto-otzhal-u-gruppy-muse-instagram-nik-dlia-novogo-ii/cover.jpg
 author: neuronium_gh
 translation: /news/pogodite-tsukerberg-tolko-chto-otzhal-u-gruppy-muse-instagram-nik-dlia-novogo-ii/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
 ---
 
 Meta introduced a new "personal AI agent" called Muse on Tuesday. By the time it did, the Instagram handle @muse — held for more than ten years by the band Muse, which has spent decades filling arenas — belonged to the agent, and the band had moved to @museband. The same swap happened on X: Meta's AI now holds @muse there, and the band goes by @musetheband. Meta did not immediately respond to a question about whether the handover was voluntary and whether the band was paid for it. Muse has not commented either.

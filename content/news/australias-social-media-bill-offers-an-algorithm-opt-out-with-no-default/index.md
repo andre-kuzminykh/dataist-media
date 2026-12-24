@@ -7,13 +7,9 @@ published_at: '2026-09-08T15:10:14.587334+00:00'
 cover: /news/leiboristy-khotiat-dat-avstraliitsam-vybor-otkazatsia-ot-algoritmov-v-seti-chto/cover.jpg
 author: neuronium_gh
 translation: /news/leiboristy-khotiat-dat-avstraliitsam-vybor-otkazatsia-ot-algoritmov-v-seti-chto/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Australia's Labor government published a bill on Tuesday that would require social platforms to ask users what belongs in their main feed: the algorithm, or posts from friends and the accounts they follow. The same bill places a duty of care on digital services, orders infinite scroll and engagement counters switched off for users under 16, and carries fines above $100 million. Communications Minister Anika Wells is carrying it. It does not set a default.

@@ -10,6 +10,9 @@ source: https://www.theguardian.com/commentisfree/2026/sep/14/we-greet-the-news-
 has_cover: true
 cover_ref: 2256188743283739535
 translation: /news/an-essay-on-ai-nihilism-prescribes-waking-up-not-policy/
+robots: max-image-preview:large
+topics:
+- society
 related:
 - /news/dolgozhivushchie-ii-agenty-molcha-zabyvaiut-pravila-komplaensa-kontekst-ne-spase/
 - /news/chat-boty-ekspluatiruiut-nashu-bazovuiu-potrebnost-v-priviazannosti-kak-zdorovee/

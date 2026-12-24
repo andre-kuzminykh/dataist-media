@@ -7,13 +7,9 @@ published_at: '2026-09-09T19:11:08.815314+00:00'
 cover: /news/apple-obnovila-health-prilozhenie-budet-schitat-vozrast-zdorovia-i-otsenku-gotov/cover.jpg
 author: neuronium_gh
 translation: /news/apple-obnovila-health-prilozhenie-budet-schitat-vozrast-zdorovia-i-otsenku-gotov/
-hub:
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- medicine
 ---
 
 Apple has rebuilt Health around judgement rather than display. The redesigned app adds an Insights tab carrying the most timely information, personal recommendations and assessments of the user's condition, plus two new composite numbers: a readiness score and a "health age" that sets a body's measurements against its owner's actual age. Apple also announced a partnership with Quest, under which users will be offered a panel of 50 biomarkers for $119 — fast access, in Apple's description, to data that can otherwise only be obtained in a lab.

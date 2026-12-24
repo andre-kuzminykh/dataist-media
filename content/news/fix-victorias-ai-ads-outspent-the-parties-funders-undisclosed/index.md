@@ -7,13 +7,9 @@ published_at: '2026-09-05T20:07:48.679098+00:00'
 cover: /news/trevozhnaia-reklama-s-ii-zapolonila-sotsseti-pered-vyborami-v-viktorii-no-kto-za/cover.jpg
 author: neuronium_gh
 translation: /news/trevozhnaia-reklama-s-ii-zapolonila-sotsseti-pered-vyborami-v-viktorii-no-kto-za/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
 ---
 
 With less than 100 days until Victoria's state election, the two heaviest political advertisers in the state are not parties. Fix Victoria and Better Victoria, campaign groups registered a month apart and running ads since early August, spent more on Google and Meta in August than any other candidate or party in the race, according to tracking by the agency Populares. Their material is AI-generated: a man in a balaclava threatening a service station worker with a machete and then setting the building alight; a woman giving birth on the roadside after ambulance delays and enormous potholes stopped her reaching hospital; a torrent of water, standing in for a Victorian debt projected to reach $199bn over the next four years, pouring down the steps of parliament toward a frightened child. Neither group has to disclose who is paying for any of it.

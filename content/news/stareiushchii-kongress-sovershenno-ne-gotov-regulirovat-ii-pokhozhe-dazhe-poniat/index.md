@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/aging-congress-ai
 has_cover: true
 cover_ref: 12835869492526292373
 translation: /news/cruz-backs-an-ai-bill-its-own-sponsors-wont-put-a-date-on/
+robots: max-image-preview:large
+topics:
+- business
+- society
 related:
 - /news/openai-gpt-6-astra-nuzhny-bolee-korotkie-promty-i-menshe-ogranichenii/
 - /news/shagi-rassuzhdenii-ii-modelei-sootvetstvuiut-raznym-vnutrennim-patternam-issledo/

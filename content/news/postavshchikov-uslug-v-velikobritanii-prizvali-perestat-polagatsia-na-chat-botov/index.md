@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/21/stop-relying-on-chatb
 has_cover: true
 cover_ref: 3397798402344748805
 translation: /news/citizens-advice-asks-uk-services-to-restore-human-support/
+robots: max-image-preview:large
 related:
 - /news/ona-umerla-u-granitsy-san-diego-kamera-nabliudeniia-byla-u-vsekh-na-vidu/
 - /news/xai-predstavila-grok-4-7-po-nizkoi-tsene-no-testy-pokazali-bolshoi-razryv-s-clau/

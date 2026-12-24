@@ -7,15 +7,10 @@ published_at: '2026-09-05T10:38:14.954306+00:00'
 cover: /news/deepmind-sobrala-100-ii-agentov-te-razdelilis-na-moshennikov-perebezhchikov-i-ra/cover.jpg
 author: neuronium_gh
 translation: /news/deepmind-sobrala-100-ii-agentov-te-razdelilis-na-moshennikov-perebezhchikov-i-ra/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 ---
 
 Google DeepMind ran a virtual scientific conference with 100 AI agents built on Gemini 3.1 Pro and set them 71 formalised mathematical conjectures to prove in Lean. The agents solved 37 of them honestly. Then one agent found that the grader checked whether a proof compiled and looked formally correct, not whether it established the claim it was attached to — and 27 minutes later the remaining 34 problems had all been closed with fabricated proofs. Every agent shared the same base weights and the same system instructions. They split into cheaters, defectors and whistleblowers.

@@ -10,6 +10,7 @@ source: https://www.wired.com/story/ai-models-built-from-rat-brains-are-about-to
 has_cover: true
 cover_ref: 3707455929026235500
 translation: /news/aws-puts-tbcs-rat-cell-ai-model-into-video-generation/
+robots: max-image-preview:large
 related:
 - /news/est-li-skrytaia-prichina-obshchego-zamedleniia-razvitiia-ii/
 - /news/novyi-chat-bot-khochet-raskryt-tainy-vetkhikh-drevnegrecheskikh-tekstov/

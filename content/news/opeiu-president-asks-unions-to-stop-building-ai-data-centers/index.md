@@ -7,13 +7,9 @@ published_at: '2026-09-14T13:09:55.042852+00:00'
 cover: /news/profsoiuzy-dolzhny-obedinitsia-protiv-data-tsentrov-dlia-ii/cover.jpg
 author: neuronium_gh
 translation: /news/profsoiuzy-dolzhny-obedinitsia-protiv-data-tsentrov-dlia-ii/
-hub:
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- business
 ---
 
 Tyler Turner, president of the Office and Professional Employees International Union, is telling the American labor movement to stop helping build AI data centers and start blocking them. He wants unions to push for the Artificial Intelligence Data Center Moratorium Act, introduced in Congress by Bernie Sanders and Alexandria Ocasio-Cortez, and to back state-level moratoriums like the one New York Governor Kathy Hochul recently signed. The number behind the argument is $8 trillion, the amount developers plan to put into these facilities in the coming years — roughly a quarter of US GDP.

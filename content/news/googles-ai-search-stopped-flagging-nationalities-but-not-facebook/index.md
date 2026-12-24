@@ -7,15 +7,10 @@ published_at: '2026-09-01T14:07:51.209519+00:00'
 cover: /news/ii-poisk-google-ubral-sovety-vyzyvat-ekstrennye-sluzhby-po-natsionalnosti-no-vse/cover.jpg
 author: neuronium_gh
 translation: /news/ii-poisk-google-ubral-sovety-vyzyvat-ekstrennye-sluzhby-po-natsionalnosti-no-vse/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/multimodal
-  - Multimodality
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- multimodal
 ---
 
 Google has stopped its AI search from telling people to call emergency services when they ask what to do if they are left alone with someone of a given nationality. Queries about nationalities went back to returning ordinary answers shortly afterwards. The behaviour itself did not go away. Ask what to do if you are alone with a person from Facebook and the AI search still advises leaving the place and, if necessary, calling 110.

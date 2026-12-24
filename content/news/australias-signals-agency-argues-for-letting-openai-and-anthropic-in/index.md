@@ -7,6 +7,7 @@ published_at: '2026-09-18T09:10:24.422054+00:00'
 cover: /news/endriu-khasti-ii-posovetoval-napisat-pozdravliaiu-muzhchine-planirovavshemu-evta/cover.jpg
 author: neuronium_gh_meta
 translation: /news/endriu-khasti-ii-posovetoval-napisat-pozdravliaiu-muzhchine-planirovavshemu-evta/
+robots: max-image-preview:large
 ---
 
 A man with an incurable illness wrote to his MP to say he planned to end his life through voluntary assisted dying. Microsoft Copilot offered the MP three ways to reply: congratulate him, say you are glad to hear it, or call the news wonderful. Andrew Hastie told that story at a parliamentary hearing on Friday, as an argument for building AI under Australian control. The hearing he told it at was examining the opposite proposition — the Anthony Albanese government's plan to bring OpenAI and Anthropic into the country — and Australia's own security agencies spent the day arguing that keeping the companies out would be the catastrophic option.

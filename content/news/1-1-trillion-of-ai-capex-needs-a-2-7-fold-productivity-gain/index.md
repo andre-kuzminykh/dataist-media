@@ -7,13 +7,9 @@ published_at: '2026-09-15T11:09:49.688992+00:00'
 cover: /news/chto-dolzhno-proizoiti-chtoby-trillionnaia-stavka-na-ii-okupilas/cover.jpg
 author: neuronium_gh
 translation: /news/chto-dolzhno-proizoiti-chtoby-trillionnaia-stavka-na-ii-okupilas/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Jessica Wachter, a finance professor at the Wharton School of the University of Pennsylvania, ran the AI buildout backwards. Instead of guessing how good or how widely used the models will get, she and a co-author asked what the hyperscalers' own numbers have to do to justify the spending. By 2027 the bill reaches nearly $1.1 trillion. To break even on it by 2030 — counting the cost of capital, a 15% return and the depreciation of the assets — AI companies would have to raise their own productivity 2.7-fold. Wachter thinks that is possible. She also thinks fitting it into a few years will be extremely hard.

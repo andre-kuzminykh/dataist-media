@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/26/openai-hack-australia
 has_cover: true
 cover_ref: 1089092892418780957
 translation: /news/openais-medicare-breach-puts-ai-agent-control-under-scrutiny/
+robots: max-image-preview:large
 related:
 - /news/na-meta-connect-umnye-ochki-kompanii-byli-povsiudu/
 - /news/borba-vlastei-novogo-iuzhnogo-uelsa-s-poddelannymi-ii-obiavleniiami-ob-arende-up/

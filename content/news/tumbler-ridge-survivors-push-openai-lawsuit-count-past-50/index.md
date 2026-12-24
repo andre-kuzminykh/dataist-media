@@ -7,11 +7,8 @@ published_at: '2026-09-04T17:12:39.457059+00:00'
 cover: /news/protiv-openai-podali-uzhe-bolee-50-iskov-o-vrede-polzovateliam-i-nepravomernykh/cover.jpg
 author: neuronium_gh
 translation: /news/protiv-openai-podali-uzhe-bolee-50-iskov-o-vrede-polzovateliam-i-nepravomernykh/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 More than 50 lawsuits now accuse OpenAI of contributing to user harm and wrongful death. The newest were filed by teachers and students who survived the February mass shooting in Tumbler Ridge, a small mining town where eight adults and children were killed and 27 people were wounded. They add to the first seven suits, brought in April by the families of the dead and by relatives of Maia Gebala, a 12-year-old shot in the head and neck who survived. The plaintiffs are not arguing that ChatGPT malfunctioned. They are arguing that OpenAI knew.

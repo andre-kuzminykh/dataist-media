@@ -10,6 +10,11 @@ source: https://www.theguardian.com/technology/2026/sep/10/openai-risk-catastrop
 has_cover: true
 cover_ref: 5482740653346427697
 translation: /news/paul-christiano-joins-openais-nonprofit-board-says-risk-isnt-falling/
+robots: max-image-preview:large
+topics:
+- agents
+- business
+- society
 related:
 - /news/novaia-model-deepseek-v4-1-flash-snizhaet-potrebnost-ii-agentov-v-pamiati/
 - /news/my-nachali-teriat-kontrol-nad-ii-pora-ego-ostanovit/

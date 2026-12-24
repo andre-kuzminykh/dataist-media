@@ -7,17 +7,11 @@ published_at: '2026-08-31T02:43:19.609635+00:00'
 cover: /news/sozdavaite-legkie-usd-rantaimy-bystree-s-pomoshchiu-ii-agentov/cover.jpg
 author: neuronium_gh
 translation: /news/sozdavaite-legkie-usd-rantaimy-bystree-s-pomoshchiu-ii-agentov/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/topic/memory
-  - Memory and context
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- memory
 ---
 
 NVIDIA has published nanousd-labs, a project in which AI agents generated a working USD runtime by reading the OpenUSD specification and writing code against it. The result, nanousd, is an independent implementation of the USD runtime data model, written in C++ with a stable C ABI and an open C API that can be called from any language. It was built during an internal hackathon and ships under Omniverse Labs, NVIDIA's collection of open experimental projects. The argument underneath the code is bigger than the code: that a formal, machine-readable standard is a contract precise enough for agents to implement and for tests drawn from the same document to verify.

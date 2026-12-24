@@ -10,6 +10,11 @@ source: https://www.forbes.com/sites/cathyrubin/2026/09/01/the-human-premium/?ss
 has_cover: true
 cover_ref: 1094213483183380375
 translation: /news/the-human-premium-argument-leaves-out-everyone-who-does-the-hiring/
+robots: max-image-preview:large
+topics:
+- code
+- vision
+- society
 related:
 - /news/pochemu-sdelka-nvidia-po-pokupke-hugging-face-stavka-na-vsiu-ekosistemu-ii/
 - /news/esli-sozdaesh-nechto-namnogo-umnee-sebia-luchshe-chtoby-ono-bylo-na-tvoei-storon/

@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/2026/sep/26/oxford-university-bod
 has_cover: true
 cover_ref: 944378359683894605
 translation: /news/oxford-gives-openai-access-to-bodleian-historical-collections/
+robots: max-image-preview:large
 related:
 - /news/muse-ot-meta-tolko-dlia-vzroslykh-pochemu-on-pokhozh-na-detskuiu-igrushku/
 - /news/sol-pi-ot-nvidia-pochti-vdvoe-sokrashchaet-raskhod-tokenov-u-koding-agentov-opti/

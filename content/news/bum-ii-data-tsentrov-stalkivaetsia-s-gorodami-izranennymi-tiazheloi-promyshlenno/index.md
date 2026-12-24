@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/15/the-ai-data-center-boom-is-colliding-w
 has_cover: true
 cover_ref: 1790401207756130953
 translation: /news/philadelphia-organizes-against-data-centers-before-any-are-proposed/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/luiza-kheig-velikobritaniia-dolzhna-prislushatsia-k-preduprezhdeniiam-ekspertov/
 - /news/meta-teper-poruchaet-ii-agentam-rutinu-pri-nastroike-whatsapp-business/

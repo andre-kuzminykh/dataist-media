@@ -9,6 +9,7 @@ score: 0.7
 source: https://www.theguardian.com/us-news/live/2026/sep/24/trump-xi-jinping-china-ai-trade-summit-latest-news-updates
 author: neuronium
 translation: /news/tramp-khvalit-po-nastoiashchemu-velikuiu-druzhbu-s-si-sammit-v-belom-dome-onlain/
+robots: max-image-preview:large
 ---
 
 ## What is on the table

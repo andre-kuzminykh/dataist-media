@@ -9,6 +9,7 @@ score: 0.8
 source: https://venturebeat.com/orchestration/vibeops-tackles-the-governance-challenge-of-enterprise-vibe-coding
 author: neuronium
 translation: /news/vibeops-reshaet-problemu-upravleniia-korporativnym-vaib-kodingom/
+robots: max-image-preview:large
 ---
 
 ## Why central control matters

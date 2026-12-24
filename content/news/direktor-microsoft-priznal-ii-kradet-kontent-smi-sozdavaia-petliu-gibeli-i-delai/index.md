@@ -9,6 +9,7 @@ score: 0.9
 source: https://futurism.com/artificial-intelligence/microsoft-executive-doom-loop
 has_cover: true
 cover_ref: 11284076824987141025
+robots: max-image-preview:large
 related:
 - /news/razgovory-o-bezopasnosti-ii-stanoviatsia-vse-bolee-nepravdopodobnymi/
 - /news/qwen3-8-omni-flash-deshevle-google-gemini-flash-no-ne-ustupaet-v-multimodalnykh/

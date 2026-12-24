@@ -9,6 +9,7 @@ score: 0.85
 source: https://huggingface.co/blog/evaleval-aisi
 author: neuronium
 translation: /news/kak-uk-aisi-i-evaleval-delaiut-rezultaty-benchmarkov-vosproizvodimymi/
+robots: max-image-preview:large
 ---
 
 ## What is being published

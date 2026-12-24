@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/25/meta-opens-early-access-program-for-ne
 has_cover: true
 cover_ref: 2021917558450103179
 translation: /news/meta-uses-muse-itself-to-recruit-early-access-testers/
+robots: max-image-preview:large
 related:
 - /news/clm-8b-keshiruet-deistviia-agenta-chtoby-bystree-vybirat/
 - /news/sudi-preduprezhdaiut-sgenerirovannaia-ii-iuridicheskaia-khaltura-meshaet-sudam-r/

@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/25/crusoe-abandons-1-25b-plan-to-use-boom-turbines-at-ai-data-centers/
 author: neuronium
 translation: /news/crusoe-otkazalas-ot-plana-na-125-mlrd-po-ispolzovaniiu-turbin-boom-v-ii-data-tse/
+robots: max-image-preview:large
 ---
 
 ## A first customer, then a change of plan

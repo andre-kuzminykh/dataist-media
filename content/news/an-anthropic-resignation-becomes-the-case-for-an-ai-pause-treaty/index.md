@@ -7,17 +7,11 @@ published_at: '2026-09-11T10:09:07.912253+00:00'
 cover: /news/my-dolzhny-postavit-riskovannye-issledovaniia-ii-na-pauzu-poka-eshche-mozhem-eto/cover.jpg
 author: neuronium_gh
 translation: /news/my-dolzhny-postavit-riskovannye-issledovaniia-ii-na-pauzu-poka-eshche-mozhem-eto/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- science
 ---
 
 Jacob Coxon left Anthropic in public, writing on X that he could not go on working at companies that are "gambling with our lives." Gaby Hinsliff, a columnist at The Guardian, has built a case around that exit: not a halt to AI research, but an international treaty that pauses the riskiest projects until it is clearer whether the danger can be reduced and the results controlled. The unusual part of her argument is where she expects the pressure to come from. Not from governments, which she thinks will not act, but from the people building the systems.

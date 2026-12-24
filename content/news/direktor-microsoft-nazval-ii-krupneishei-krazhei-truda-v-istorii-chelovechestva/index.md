@@ -10,6 +10,7 @@ source: https://futurism.com/future-society/microsoft-admitted-ai-theft-labor-hu
 has_cover: true
 cover_ref: 12782010495320747116
 translation: /news/unsealed-nyt-filing-quotes-microsoft-and-openai-against-themselves/
+robots: max-image-preview:large
 related:
 - /news/problemu-neupravliaemykh-ii-agentov-mozhet-reshit-eshche-bolshe-ii/
 - /news/budushchee-uchebnoi-praktiki-uchitelia-sozdaiut-interaktivy-s-generativnym-inter/

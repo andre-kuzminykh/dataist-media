@@ -7,11 +7,8 @@ published_at: '2026-09-01T21:07:47.800679+00:00'
 cover: /news/anthropic-otkryla-proverku-ii-teksta-claude-reguliatoram-smi-faktchekeram-i-drug/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-otkryla-proverku-ii-teksta-claude-reguliatoram-smi-faktchekeram-i-drug/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Anthropic has opened a way for outsiders to check whether a piece of text came out of Claude. Regulators, news organizations and fact-checkers are among those getting access. The check reads a watermark Anthropic builds into Claude's output using Google's SynthID Text method, which shifts the randomness in the model's word choices just enough to leave a statistically detectable pattern. Anthropic says the pattern holds through some editing, which would make it steadier than detectors such as Pangram that judge a text by how it reads.

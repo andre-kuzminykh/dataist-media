@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/23/even-americans-who-use-ai-every-day-are-worried-about-it/
 author: neuronium
 translation: /news/dazhe-amerikantsy-kotorye-ezhednevno-polzuiutsia-ii-bespokoiatsia-o-nem/
+robots: max-image-preview:large
 ---
 
 ## A 37-country survey

@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/15/aeo-startup-profound-hits-unicorn-valu
 has_cover: true
 cover_ref: 110620916507235777
 translation: /news/profound-raises-180m-at-a-1-8b-valuation-seven-months-after-its-last-round/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/leiboristov-obvinili-v-tom-chto-oni-brosaiut-tvortsov-pod-avtobus-oslabliaia-zas/
 - /news/bum-ii-data-tsentrov-stalkivaetsia-s-gorodami-izranennymi-tiazheloi-promyshlenno/

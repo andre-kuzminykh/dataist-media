@@ -7,15 +7,10 @@ published_at: '2026-09-01T00:37:48.488857+00:00'
 cover: /news/apple-predstavila-shokiruiushchie-dokazatelstva-protiv-eks-sotrudnika-iz-za-kraz/cover.jpg
 author: neuronium_gh
 translation: /news/apple-predstavila-shokiruiushchie-dokazatelstva-protiv-eks-sotrudnika-iz-za-kraz/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- business
 ---
 
 Lawyers for Liu, the former Apple employee the company is suing over its trade secrets, handed his old work laptop to Apple for examination earlier this month. In a new court filing, Apple says the machine shows he used a confidential Apple schematic in his work at OpenAI, along with a tool whose name matches that of an internal Apple engineering application. The filing also claims that in June, on learning of Apple's investigation, Liu asked an OpenAI colleague, Yu-Ting Peng, to help destroy evidence. Apple says OpenAI was well aware of the access Liu had to its corporate data, and it is asking the court for a preliminary injunction that would bar OpenAI from developing hardware built on Apple technology while the case runs.

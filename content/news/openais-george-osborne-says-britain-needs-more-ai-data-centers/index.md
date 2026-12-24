@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/politics/2026/sep/22/george-osborne-ai-datacentre-nimbys-holding-back-britain
 author: neuronium
 translation: /news/dzhordzh-osborn-iz-openai-protivniki-data-tsentrov-tormoziat-razvitie-britanii/
+robots: max-image-preview:large
 ---
 
 ## The infrastructure argument

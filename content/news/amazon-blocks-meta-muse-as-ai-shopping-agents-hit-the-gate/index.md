@@ -9,6 +9,7 @@ score: 0.85
 source: https://the-decoder.com/amazon-blocks-metas-ai-agent-muse-from-online-shopping/
 author: neuronium
 translation: /news/amazon-zablokirovala-ii-agenta-meta-muse-v-onlain-magazine/
+robots: max-image-preview:large
 ---
 
 ## What changed

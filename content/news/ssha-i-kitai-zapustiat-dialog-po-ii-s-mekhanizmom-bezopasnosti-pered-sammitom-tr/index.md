@@ -10,6 +10,7 @@ source: https://the-decoder.com/us-and-china-agree-on-ai-dialogue-with-security-
 has_cover: true
 cover_ref: 12232211490321890424
 translation: /news/us-and-china-open-an-ai-incident-channel-before-trump-xi-summit/
+robots: max-image-preview:large
 related:
 - /news/est-android-smartfon-google-schitaet-chto-vam-skoree-vsego-zakhochetsia-noutbuk/
 - /news/populiarnyi-kosmicheskii-sait-vydumal-inzhenera-nasa-i-publikoval-ii-shlak-pod-e/

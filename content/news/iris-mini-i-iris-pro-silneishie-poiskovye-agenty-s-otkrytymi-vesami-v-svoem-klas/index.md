@@ -10,6 +10,11 @@ source: https://the-decoder.com/iris-mini-and-iris-pro-are-the-strongest-open-we
 has_cover: true
 cover_ref: 13312876699909524134
 translation: /news/allspark-opens-iris-search-agents-and-a-21-2-point-caveat/
+robots: max-image-preview:large
+topics:
+- agents
+- memory
+- science
 related:
 - /news/kaliforniia-delaet-ves-ii-otravliaiushchii-detei-i-ogranichila-ego-dlia-svoikh-d/
 - /news/ii-izmenit-kapitalizm-no-kakim-budet-etot-novyi-stroi/

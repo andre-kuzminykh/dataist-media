@@ -10,6 +10,11 @@ source: https://the-decoder.com/ai-systems-are-reaching-out-to-philosophers-and-
 has_cover: true
 cover_ref: 12075157416841676319
 translation: /news/gopnik-and-allen-push-back-as-ai-systems-ask-about-their-own-consciousness/
+robots: max-image-preview:large
+topics:
+- agents
+- science
+- society
 related:
 - /news/novaia-pogodnaia-ii-model-google-zabyt-zont-bolshe-ne-opravdanie/
 - /news/claude-fable-5-1-rasshifrovala-poslanie-roialistov-skrytoe-u-vsekh-na-vidu-s-165/

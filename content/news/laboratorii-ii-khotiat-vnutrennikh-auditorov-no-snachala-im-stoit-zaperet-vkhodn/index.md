@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/09/16/ai-labs-want-in-house-auditors-but-may
 has_cover: true
 cover_ref: 13163137388695189206
 translation: /news/security-veterans-tell-ai-labs-to-fix-logging-before-audits/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
+- science
 related:
 - /news/ia-obuchil-mozg-mukhi-pridumyvat-idei-dlia-statei-wired/
 - /news/fon-der-liaien-ii-agenty-vyrvavshiesia-iz-sredy-lish-predvestie-griadushchego/

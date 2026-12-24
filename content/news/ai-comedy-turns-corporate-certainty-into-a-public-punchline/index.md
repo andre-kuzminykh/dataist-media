@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/technology/2026/sep/25/ai-anxiety-comedy
 author: neuronium
 translation: /news/komiki-prevrashchaiut-trevogu-ob-ii-v-shutki-on-tak-khorosh-chto-izmenit-realnos/
+robots: max-image-preview:large
 ---
 
 ## The material behind the jokes

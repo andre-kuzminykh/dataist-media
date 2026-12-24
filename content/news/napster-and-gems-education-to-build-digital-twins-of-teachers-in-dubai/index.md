@@ -7,6 +7,7 @@ published_at: '2026-09-18T10:11:44.871437+00:00'
 cover: /news/napster-vozvrashchaetsia-i-khochet-sozdavat-tsifrovykh-dvoinikov-uchitelei/cover.jpg
 author: neuronium_gh_meta
 translation: /news/napster-vozvrashchaetsia-i-khochet-sozdavat-tsifrovykh-dvoinikov-uchitelei/
+robots: max-image-preview:large
 ---
 
 Napster has signed a strategic agreement with Gems Education in Dubai to build AI agents and digital personas for schools. The headline deliverable is a digital twin of a teacher: a copy trained on one instructor's materials, courses and academic papers, available to students at any hour. This is the first substantial thing the brand has done since Infinite Reality paid $207 million for it in 2025 and turned it into an AI company, and it tells you what the $207 million actually bought — not a catalogue, not a user base, but a name with a story about ownership attached to it.

@@ -10,6 +10,8 @@ source: https://the-decoder.com/apple-brings-a-fully-revamped-siri-built-on-goog
 has_cover: true
 cover_ref: 14171927307409607680
 translation: /news/apple-ships-a-gemini-powered-siri-but-not-in-the-eu-or-china/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/odnogo-zamedleniia-nedostatochno-dlia-bezopasnosti-ii/
 - /news/dzhensen-khuang-otvetil-na-zvonok-trampa-i-zaodno-pokhvastalsia-koe-chem-eshche/

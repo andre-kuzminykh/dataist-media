@@ -10,6 +10,7 @@ source: https://www.theguardian.com/business/2026/sep/20/uk-startup-15m-investme
 has_cover: true
 cover_ref: 12289934838031421207
 translation: /news/unit1-raises-20-million-to-tour-digital-concert-avatars/
+robots: max-image-preview:large
 related:
 - /news/federalnyi-reestr-ssha-ulichili-v-ispolzovanii-kitaiskoi-ii-modeli-dlia-poiska-d/
 - /news/krupneishii-proschet-trampa-kak-odin-sovetnik-napravil-grandioznuiu-paniku-vokru/

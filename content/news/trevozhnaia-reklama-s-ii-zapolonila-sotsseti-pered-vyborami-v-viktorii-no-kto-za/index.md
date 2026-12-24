@@ -10,6 +10,9 @@ source: https://www.theguardian.com/australia-news/2026/sep/06/fix-victoria-ai-a
 has_cover: true
 cover_ref: 8029755749035830121
 translation: /news/fix-victorias-ai-ads-outspent-the-parties-funders-undisclosed/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/genesys-vykhodit-za-predely-kontakt-tsentra-chtoby-koordinirovat-agentnyi-ii/
 - /news/artificial-analysis-pererabotala-intelligence-index-posle-skepsisa-k-otsenke-gpt/

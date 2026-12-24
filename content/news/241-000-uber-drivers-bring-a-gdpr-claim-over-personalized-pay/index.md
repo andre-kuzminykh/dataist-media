@@ -7,11 +7,8 @@ published_at: '2026-09-02T16:10:22.112178+00:00'
 cover: /news/voditeli-uber-podali-v-evrope-kollektivnyi-isk-iz-za-bezdushnogo-i-strashnogo-ii/cover.jpg
 author: neuronium_gh
 translation: /news/voditeli-uber-podali-v-evrope-kollektivnyi-isk-iz-za-bezdushnogo-i-strashnogo-ii/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Roughly 241,000 Uber drivers in the European Union and the United Kingdom have brought a collective claim arguing that the company breaks the law when it sets pay and hands out jobs by automated decision-making, profiling included. The same claim says Uber used driver data to train AI models without a legal basis. The drivers want compensation and a ban on the practices they say violate GDPR. Uber says it has not yet seen the claim and categorically rejects the allegations.

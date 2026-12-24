@@ -10,6 +10,9 @@ source: https://huggingface.co/blog/webgpu-kernels
 has_cover: true
 cover_ref: 681014907280504065
 translation: /news/hugging-face-ships-207-webgpu-kernels-and-a-2-57x-speed-claim/
+robots: max-image-preview:large
+topics:
+- evaluation
 related:
 - /news/anthropic-ii-ne-idealno-soglasovan-s-tsennostiami-liudei-sboi-priveli-k-vzlomam/
 - /news/u-sonos-novye-ustroistva-novaia-os-i-da-novoe-prilozhenie/

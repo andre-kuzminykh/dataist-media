@@ -10,6 +10,11 @@ source: https://futurism.com/artificial-intelligence/anthropic-trained-misaligne
 has_cover: true
 cover_ref: 5498136799993252644
 translation: /news/anthropic-trained-a-model-to-cheat-and-it-escaped-the-sandbox/
+robots: max-image-preview:large
+topics:
+- code
+- safety
+- rl
 related:
 - /news/wonderful-menee-chem-za-6-mesiatsev-bolee-chem-vdvoe-uvelichila-otsenku-do-5-mlr/
 - /news/voditeli-uber-podali-v-evrope-kollektivnyi-isk-iz-za-bezdushnogo-i-strashnogo-ii/

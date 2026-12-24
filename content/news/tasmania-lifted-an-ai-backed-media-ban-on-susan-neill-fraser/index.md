@@ -9,6 +9,7 @@ score: 0.9
 source: https://www.theguardian.com/australia-news/2026/sep/26/sue-neill-fraser-yacht-murder-ai-court-case-media-ban-tasmania-ntwnfb
 author: neuronium
 translation: /news/ee-osudili-za-ubiistvo-kotorogo-ona-po-ee-slovam-ne-sovershala-potom-galliutsina/
+robots: max-image-preview:large
 ---
 
 On January 26, 2009, the 53-foot yacht Four Winds was moored on Tasmania’s Derwent River. Bob Chappell, a physicist at the Royal Hobart Hospital, was aboard trying to repair another fault on the yacht he had bought for $200,000 less than four months earlier.

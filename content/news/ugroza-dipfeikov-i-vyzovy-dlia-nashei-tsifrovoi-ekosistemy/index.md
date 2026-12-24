@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/chuckbrooks/2026/09/07/the-threat-and-chall
 has_cover: true
 cover_ref: 2998415536550609905
 translation: /news/singapores-deepfake-zoom-fraud-and-the-900-000-a-month-baseline/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/v-rannem-ispytanii-sozdannyi-ii-preparat-pokhozhe-povernul-biologicheskie-chasy/
 - /news/neprozrachnaia-rekurrentnost-i-drugie-terminy-ii-kotorye-vam-stoit-znat/

@@ -10,6 +10,7 @@ source: https://www.theguardian.com/technology/ng-interactive/2026/sep/22/animal
 has_cover: true
 cover_ref: 292614618690759457
 translation: /news/ai-can-study-animal-communication-without-speaking-for-animals/
+robots: max-image-preview:large
 related:
 - /news/novyi-instrument-nashel-vredonos-kotorym-rukovodit-kollektivnyi-razum-ii-bez-liu/
 - /news/ne-daite-sebia-obmanut-etoi-letnei-shumikhoi-vokrug-ii/

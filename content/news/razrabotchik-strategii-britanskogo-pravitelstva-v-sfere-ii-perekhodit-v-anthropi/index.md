@@ -10,6 +10,11 @@ source: https://www.theguardian.com/technology/2026/sep/02/architect-of-uks-ai-s
 has_cover: true
 cover_ref: 16317371515512533941
 translation: /news/matt-clifford-joins-anthropic-while-keeping-the-aria-chair/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- business
 related:
 - /news/tekhnogiganty-ubivaiut-privatnost-avstraliia-poluchila-redkii-shans-urezat-ikh-v/
 - /news/istochniki-afterquery-stala-bystreishim-edinorogom-y-combinator-otsenka-32-mlrd/

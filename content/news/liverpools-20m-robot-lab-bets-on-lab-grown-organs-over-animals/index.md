@@ -7,17 +7,11 @@ published_at: '2026-09-04T12:42:02.785100+00:00'
 cover: /news/novaia-robotizirovannaia-laboratoriia-v-liverpule-uskorit-issledovaniia-boleznei/cover.jpg
 author: neuronium_gh
 translation: /news/novaia-robotizirovannaia-laboratoriia-v-liverpule-uskorit-issledovaniia-boleznei/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- robotics
+- science
 ---
 
 A £20 million robotic laboratory in Liverpool is due to reach full capacity in 2027, running disease research on lab-grown miniature organs instead of animals. Professor Giancarlo Biagini, deputy pro-vice-chancellor for research and innovation at the school behind it, says the facility will accelerate the development of drugs, vaccines and diagnostics, and that working with tissue built from human donor cells rather than animal models should improve the quality of research and make the resulting data more reliable.

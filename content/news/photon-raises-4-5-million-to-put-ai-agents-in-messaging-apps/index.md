@@ -23,7 +23,7 @@ Photon co-founder and CEO Daniel Tyan staged an “app funeral” on September 1
 
 The problem that led Tyan and CTO Ryan Zhu to build Photon was familiar from their student projects and hackathon apps: people struggled to discover new products. An agent running inside iMessage could reach users through Apple’s Messages app instead. Tyan built a bot that replied to his friends in iMessage on his behalf. After the founders published the technology on GitHub, thousands of developers began using it.
 
-Tyan left the M&T; program at the University of Pennsylvania, and Zhu left school; Zhu later became a visiting student at the MIT Media Lab. Today, the open-source version still accounts for 98% of Photon’s usage.
+Tyan left the M&T program at the University of Pennsylvania, and Zhu left school; Zhu later became a visiting student at the MIT Media Lab. Today, the open-source version still accounts for 98% of Photon’s usage.
 
 ```figure
 src: fig_1.jpg

@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+{%- if page.robots %}
+    <meta name="robots" content="{{ page.robots }}">
+{%- endif %}
     <title>{{ page.title }}</title>
 
     <!-- Favicon. СВОЙ домен, а не раздача исходников GitHub (FR-F013-111):
@@ -411,13 +414,6 @@
             <div class="article-content max-w-3xl mx-auto w-full">
 
 {{ body_html }}
-{%- if page.hub %}
-<nav data-hub-nav aria-label="{{ ui.hub_label }}"
-                     class="mt-8 md:mt-10 font-sans text-sm text-black/50 dark:text-white/50">
-                    {% for h in page.hub %}{% if not loop.first %} · {% endif %}<a href="{{ h.url }}" class="no-underline text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white underline-offset-4 hover:underline">{{ h.label }}</a>{% endfor %}
-                </nav>
-{%- endif %}
-
 {%- if page.sources %}
                 <!-- Источник(и) новости -->
                 <div class="mt-14 flex flex-wrap justify-center gap-4 fade-in">
@@ -631,6 +627,14 @@
                         })();
                     </script>
                 </section>
+{%- endif %}
+
+{%- if page.topics %}
+                <!-- Темы и справочники -->
+                <nav data-hub-nav aria-label="{{ ui.topics_label }}"
+                     class="mt-8 md:mt-10 font-sans text-sm text-black/50 dark:text-white/50">
+                    {% if page.topics.topics %}{{ ui.topics_head }} {% for t in page.topics.topics %}{% if not loop.first %}, {% endif %}<a href="{{ t.url }}" class="no-underline text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white underline-offset-4 hover:underline">{{ t.label }}</a>{% endfor %} · {% endif %}{% for t in page.topics.links %}{% if not loop.first %} · {% endif %}<a href="{{ t.url }}" class="no-underline text-black/60 dark:text-white/60 hover:text-black dark:hover:text-white underline-offset-4 hover:underline">{{ t.label }}</a>{% endfor %}
+                </nav>
 {%- endif %}
 
                 <!-- Финальная премиум-карточка -->

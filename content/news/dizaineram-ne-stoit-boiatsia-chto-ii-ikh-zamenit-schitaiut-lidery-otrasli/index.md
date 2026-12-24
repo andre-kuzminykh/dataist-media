@@ -10,6 +10,8 @@ source: https://www.theguardian.com/uk-news/2026/sep/07/designers-should-not-fea
 has_cover: true
 cover_ref: 4774950477243354381
 translation: /news/uk-design-sector-hit-136-7bn-before-the-ai-tools-arrived/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/avtory-otbivaiutsia-izdateli-i-agenty-pretenduiut-na-doliu-vyplat-anthropic/
 - /news/novaia-ii-zubnaia-shchetka-dyson-vedet-videonabliudenie-u-vas-vo-rtu/

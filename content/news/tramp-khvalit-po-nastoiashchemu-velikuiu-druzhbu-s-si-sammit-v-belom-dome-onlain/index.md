@@ -10,6 +10,7 @@ source: https://www.theguardian.com/us-news/live/2026/sep/24/trump-xi-jinping-ch
 has_cover: true
 cover_ref: 11792260724618535841
 translation: /news/trump-and-xi-open-white-house-summit-with-friendship-and-friction/
+robots: max-image-preview:large
 related:
 - /news/situatsiia-v-alpha-school-okazalas-mrachnee-chem-mozhno-bylo-predstavit/
 - /news/vibeops-reshaet-problemu-upravleniia-korporativnym-vaib-kodingom/

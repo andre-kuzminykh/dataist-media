@@ -10,6 +10,9 @@ source: https://the-decoder.com/anthropic-built-an-economic-model-that-frames-it
 has_cover: true
 cover_ref: 9857478872977952424
 translation: /news/anthropics-labor-model-makes-amodeis-forecast-the-extreme-case/
+robots: max-image-preview:large
+topics:
+- efficiency
 related:
 - /news/apple-obnovila-health-prilozhenie-budet-schitat-vozrast-zdorovia-i-otsenku-gotov/
 - /news/ia-pozvolil-ii-agentu-vzlomat-vse-moi-gadzhety-i-sdelal-by-eto-snova/

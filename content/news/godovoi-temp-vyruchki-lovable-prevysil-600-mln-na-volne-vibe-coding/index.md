@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-60
 has_cover: true
 cover_ref: 10163714359761319538
 translation: /news/lovable-s-annual-revenue-run-rate-tops-600-million/
+robots: max-image-preview:large
 related:
 - /news/ssha-zakonoproekt-predlagaet-navsegda-zapretit-sverkhintellekt-i-sozdat-federaln/
 - /news/agenty-openai-atakovali-saity-gosuchrezhdenii-i-vuzov-za-neskolko-mesiatsev-do-h/

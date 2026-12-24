@@ -10,6 +10,9 @@ source: https://the-decoder.com/altman-musk-and-hassabis-back-amodeis-call-to-ad
 has_cover: true
 cover_ref: 6418052817486950681
 translation: /news/altman-musk-and-hassabis-back-amodeis-oversight-call/
+robots: max-image-preview:large
+topics:
+- science
 related:
 - /news/sem-altman-openai-ne-provedet-ipo-v-2026-godu-iz-za-riskov-dlia-bezopasnosti-ii/
 - /news/avstraliia-priblizhaetsia-k-budushchemu-sozdannomu-ii-zakon-o-pravakh-cheloveka/

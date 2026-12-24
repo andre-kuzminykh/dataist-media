@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/economists-late-stage-ai-bu
 has_cover: true
 cover_ref: 290276595631494035
 translation: /news/capital-economics-sees-a-late-stage-bubble-as-the-fed-raises-rates/
+robots: max-image-preview:large
+topics:
+- efficiency
+- safety
 related:
 - /news/psikhologiia-doveriia-k-ii-sbivaetsia-iz-za-kovarnogo-paradoksa-raskrytiia/
 - /news/kak-rynki-reagiruiut-na-vsplesk-zagolovkov-o-gibeli-chelovechestva-iz-za-ii/

@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/24/prismml-brings-its-tiny-llms-to-qualco
 has_cover: true
 cover_ref: 4617145524904294539
 translation: /news/prismml-brings-four-times-smaller-models-to-qualcomm-glasses/
+robots: max-image-preview:large
 related:
 - /news/muse-charm-ot-meta-pokhozh-na-tamagochi-no-vpisyvaetsia-v-kuda-bolee-novyi-trend/
 - /news/google-testiruet-kak-gemini-budet-zvonit-v-kompanii-vmesto-vas/

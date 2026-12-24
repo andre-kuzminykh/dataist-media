@@ -10,6 +10,7 @@ source: https://www.theguardian.com/politics/2026/sep/22/george-osborne-ai-datac
 has_cover: true
 cover_ref: 9803306718858956237
 translation: /news/openais-george-osborne-says-britain-needs-more-ai-data-centers/
+robots: max-image-preview:large
 related:
 - /news/rabbit-vozvrashchaetsia-teper-s-prilozheniem-ii-agenta/
 - /news/openai-prizyvaet-k-mezhdunarodnym-standartam-dlia-ii-sposobnogo-k-samouluchsheni/

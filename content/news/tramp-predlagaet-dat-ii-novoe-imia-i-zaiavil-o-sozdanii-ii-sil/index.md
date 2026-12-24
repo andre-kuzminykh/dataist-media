@@ -9,6 +9,7 @@ score: 0.8
 source: https://techcrunch.com/2026/09/19/trump-suggests-rebranding-ai-with-a-new-name-says-hes-also-creating-an-ai-force/
 has_cover: true
 cover_ref: 3404492015140025184
+robots: max-image-preview:large
 related:
 - /news/google-dream-rsi-sokrashchaet-vyzovy-agenta-dlia-poiska-do-162-raz-povtoriaia-sv/
 - /news/otvety-na-vashi-voprosy-ob-ii-apokalipsise-mogut-li-takie-liudi-kak-ia-khot-chto/

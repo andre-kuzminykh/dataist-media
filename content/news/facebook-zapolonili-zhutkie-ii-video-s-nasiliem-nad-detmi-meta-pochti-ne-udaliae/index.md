@@ -10,6 +10,9 @@ source: https://futurism.com/artificial-intelligence/facebook-meta-ai-generated-
 has_cover: true
 cover_ref: 8027604573260233336
 translation: /news/meta-removed-two-of-eight-accounts-posting-ai-child-abuse-videos/
+robots: max-image-preview:large
+topics:
+- vision
 related:
 - /news/startap-iz-teni-schitaet-chto-tolko-chto-pobedil-defitsit-pamiati/
 - /news/uchenyi-anthropic-veroiatnost-gibeli-chelovechestva-ot-ii-v-etom-desiatiletii-vy/

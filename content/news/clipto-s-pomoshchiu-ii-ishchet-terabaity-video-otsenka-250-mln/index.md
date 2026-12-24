@@ -10,6 +10,11 @@ source: https://techcrunch.com/2026/08/31/three-year-old-ai-media-search-startup
 has_cover: true
 cover_ref: 12314645846842218825
 translation: /news/clipto-raises-15m-at-250m-to-make-local-files-readable-by-agents/
+robots: max-image-preview:large
+topics:
+- vision
+- multimodal
+- business
 related:
 - /news/kak-sokratit-klimaticheskii-ushcherb-data-tsentrov/
 - /news/gigapath-flash-i-gigatime-flash-k-otkrytiiam-v-masshtabe-populiatsii-s-effektivn/

@@ -10,6 +10,10 @@ source: https://the-decoder.com/ai-safety-panic-goes-mainstream-after-anthropic-
 has_cover: true
 cover_ref: 879435898599959737
 translation: /news/anthropics-ai-risk-warnings-reach-cnn-and-fox-news/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/clearview-ai-testiruet-ii-instrument-kotoryi-pozvolit-politsii-raskopat-vashu-zh/
 - /news/lidery-po-raskhodam-na-ii-v-avguste-sokratili-zatraty-na-sotrudnika-pochti-na-10/

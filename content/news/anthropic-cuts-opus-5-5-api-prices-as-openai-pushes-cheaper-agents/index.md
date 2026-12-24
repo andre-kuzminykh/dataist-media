@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/technology/anthropic-releases-claude-opus-5-5-beating-fable-5-1-on-key-agentic-benchmarks-at-60-cheaper-api-price
 author: neuronium
 translation: /news/anthropic-claude-opus-5-5-oboshla-fable-5-1-v-agentnykh-testakh-pri-api-na-60-de/
+robots: max-image-preview:large
 ---
 
 ## The benchmark lead comes with a lower bill

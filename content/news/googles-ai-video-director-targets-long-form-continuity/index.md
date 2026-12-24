@@ -9,6 +9,7 @@ score: 0.85
 source: https://research.google/blog/coherent-long-form-video-generation/
 author: neuronium
 translation: /news/avtomatizatsiia-generatsii-sviaznykh-dlinnykh-videosiuzhetov/
+robots: max-image-preview:large
 ---
 
 ```figure

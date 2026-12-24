@@ -7,15 +7,10 @@ published_at: '2026-09-08T17:09:28.897337+00:00'
 cover: /news/openai-zaiavila-o-krupnom-otkrytii-v-matematike-chast-akademikov-negoduet/cover.jpg
 author: neuronium_gh
 translation: /news/openai-zaiavila-o-krupnom-otkrytii-v-matematike-chast-akademikov-negoduet/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- science
 ---
 
 OpenAI says an internal model found a solution to the Navier-Stokes equation, the roughly 200-year-old description of how liquids and gases move that sits on the Clay list of Millennium Problems, each carrying a $1 million prize. According to the company, more than 1,000 agents worked the problem for over 50 hours before the system produced a result, and by Sunday morning the team had a final version fully formalised in Lean. The claim arrived with a dispute already attached: a New York University mathematician says OpenAI learned of his unpublished work with an Anthropic researcher and only then aimed serious resources at the same problem.

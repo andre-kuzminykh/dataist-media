@@ -10,6 +10,7 @@ source: https://venturebeat.com/technology/stanford-and-nvidias-open-clm-8b-cach
 has_cover: true
 cover_ref: 2899381571944055318
 translation: /news/clm-8b-caches-agent-actions-to-speed-up-fixed-choice-decisions/
+robots: max-image-preview:large
 related:
 - /news/sudi-preduprezhdaiut-sgenerirovannaia-ii-iuridicheskaia-khaltura-meshaet-sudam-r/
 - /news/openai-atakuet-sistemu-zdravookhraneniia-avstralii-i-usugubliaet-sobstvennuiu-kh/

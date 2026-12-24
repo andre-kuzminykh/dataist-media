@@ -7,15 +7,10 @@ published_at: '2026-09-02T15:10:31.958749+00:00'
 cover: /news/hiddenlayer-privlekla-100-mln-poka-kompanii-speshat-zashchishchat-svoi-ii-sistem/cover.jpg
 author: neuronium_gh
 translation: /news/hiddenlayer-privlekla-100-mln-poka-kompanii-speshat-zashchishchat-svoi-ii-sistem/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- code
 ---
 
 HiddenLayer has raised $100 million in a Series B led by Delta-v Capital, twice the size of the $50 million Series A it closed three years ago. The Austin company sells tools that protect models, AI agents and AI workflows against attacks, vulnerabilities and injected malicious code. Chris Sestito says annual recurring revenue grew more than tenfold over the past year and now runs into "tens of millions" of dollars, with more than 90% of that growth coming from customers who signed in the past year.

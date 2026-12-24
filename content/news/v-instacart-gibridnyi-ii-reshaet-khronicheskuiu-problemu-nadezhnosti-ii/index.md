@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/ericsiegel/2026/09/01/at-instacart-hybrid-a
 has_cover: true
 cover_ref: 14976323115663394711
 translation: /news/instacart-uses-confidence-scores-to-decide-when-its-ai-may-act/
+robots: max-image-preview:large
+topics:
+- safety
+- society
 related:
 - /news/obzory-ii-google-o-vyborakh-neprozrachny-ispolzuiut-malo-istochnikov-i-inogda-pr/
 - /news/nadbavka-za-chelovecheskoe/

@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/ai-community-linked-to-sexu
 has_cover: true
 cover_ref: 1627645039539333453
 translation: /news/ai-hacker-houses-face-scrutiny-after-37-police-reports-at-agi-house/
+robots: max-image-preview:large
 related:
 - /news/perenos-inferensa-dlia-fizicheskikh-ii-robotov-v-realnom-mire/
 - /news/youtube-music-stanet-bolee-razgovornym-blagodaria-novym-funktsiiam-ii/

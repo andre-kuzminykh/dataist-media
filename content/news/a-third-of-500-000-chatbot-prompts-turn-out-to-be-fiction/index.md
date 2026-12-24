@@ -7,11 +7,8 @@ published_at: '2026-09-14T09:08:09.261706+00:00'
 cover: /news/mne-nravitsia-moia-bolshaia-zhena-krysa-kto-pishet-personalnye-istorii-s-chat-bo/cover.jpg
 author: neuronium_gh
 translation: /news/mne-nravitsia-moia-bolshaia-zhena-krysa-kto-pishet-personalnye-istorii-s-chat-bo/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 More than a third of the conversations in a public archive of 500,000 chatbot prompts involve making something up: prose, poetry, fanfiction, erotica, roleplay scenarios. That is the result of a study by researchers at the University of Washington, who worked through the open WildChat dataset. Set aside the small group of power users who generate and rework stories obsessively, and the researchers still put the share of people writing fiction with a chatbot at 7%. A 2025 study by OpenAI and the National Bureau of Economic Research arrived at 1.4%.

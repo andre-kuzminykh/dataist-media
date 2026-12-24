@@ -7,15 +7,10 @@ published_at: '2026-09-01T20:08:02.348822+00:00'
 cover: /news/openai-skoro-vypustit-pervuiu-ii-model-s-kriticheskimi-kibersposobnostiami/cover.jpg
 author: neuronium_gh
 translation: /news/openai-skoro-vypustit-pervuiu-ii-model-s-kriticheskimi-kibersposobnostiami/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
+- society
 ---
 
 OpenAI's safety executives told reporters at a briefing that Astra has reached the threshold its preparedness framework labels critical for cyber capability. Under the company's own criteria that means the model can independently discover and exploit previously unknown vulnerabilities in real software. OpenAI halted further development of Astra when it crossed the line, and resumed only after putting protective and organisational measures in place. The model is still going out — wrapped in a control layer that can stop a user's task in the middle of it.

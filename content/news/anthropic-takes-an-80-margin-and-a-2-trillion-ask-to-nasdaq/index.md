@@ -7,11 +7,8 @@ published_at: '2026-09-14T17:07:52.975625+00:00'
 cover: /news/anthropic-metit-na-nasdaq-vtoroi-pribylnyi-kvartal-kozyr-dlia-investorov-pered-m/cover.jpg
 author: neuronium_gh
 translation: /news/anthropic-metit-na-nasdaq-vtoroi-pribylnyi-kvartal-kozyr-dlia-investorov-pered-m/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Anthropic is preparing to list on Nasdaq at a valuation that could reach $2 trillion or higher, and it started by not filing in public. The prospectus was expected last week; instead the company passed the documents to a small group of investors first. The number travelling with them, reported by the Financial Times, is a gross margin above 80% — measured before Anthropic pays partners including Amazon their share of revenue, and before the cost of training the models.

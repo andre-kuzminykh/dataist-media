@@ -7,15 +7,10 @@ published_at: '2026-08-31T03:15:25.444328+00:00'
 cover: /news/u-fable-5-uluchshili-zashchitnye-mekhanizmy/cover.jpg
 author: neuronium_gh
 translation: /news/u-fable-5-uluchshili-zashchitnye-mekhanizmy/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
+- medicine
 ---
 
 Anthropic has rewritten the rulebook behind the safety classifier that decides which biology questions Fable 5 is allowed to answer, and the model now handles a far wider range of them. Everyday health and education queries — reading lab results, looking up symptoms, studying biology in a classroom context — should be handed off to a weaker model much less often, and clinicians should get more support from Fable 5 in clinical work. By the company's own count, the change cut model switching, for biology and everything else, by roughly 67% in Claude.ai, 55% in Cowork, 17% in Claude Code and 7% in Claude Platform.

@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/us-news/2026/sep/19/donald-trump-ai-force
 has_cover: true
 cover_ref: 9478685294244242337
+robots: max-image-preview:large
 related:
 - /news/anthropic-zapustila-claude-code-projects-vsegda-na-sviazi-pomnit-i-raspredeliaet/
 - /news/avstraliia-pochti-ne-podgotovilas-k-ugrozam-ii-gde-blestiashchee-rukovodstvo-kog/

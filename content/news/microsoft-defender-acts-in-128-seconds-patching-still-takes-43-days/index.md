@@ -7,13 +7,9 @@ published_at: '2026-08-31T11:10:18.415463+00:00'
 cover: /news/razryv-v-skorosti-kiberatak-s-ispolzovaniem-ii-perekroit-korporativnuiu-ameriku/cover.jpg
 author: neuronium_gh
 translation: /news/razryv-v-skorosti-kiberatak-s-ispolzovaniem-ii-perekroit-korporativnuiu-ameriku/
-hub:
-- - https://dataist.ai/topic/safety
-  - Safety and reliability
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- safety
 ---
 
 Microsoft Defender cut an infected machine off a corporate network 128 seconds after the first alert. The median company now needs 43 days to fully patch a vulnerability attackers are already exploiting. Both numbers belong to the same year, and the distance between them has almost nothing to do with software. The 128 seconds were possible because someone, months before the incident, signed a policy letting the product act without asking a human first. Authorization, not capability, is what separates the two figures — and it is the one input an attacker never has to procure.

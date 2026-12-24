@@ -10,6 +10,7 @@ source: https://futurism.com/health-medicine/nvidia-jensen-huang-children-cognit
 has_cover: true
 cover_ref: 5789465421105078448
 translation: /news/nvidia-s-jensen-huang-accepts-lost-math-skills-as-ai-s-price/
+robots: max-image-preview:large
 related:
 - /news/komiki-prevrashchaiut-trevogu-ob-ii-v-shutki-on-tak-khorosh-chto-izmenit-realnos/
 - /news/um-obkhoditsia-nedeshevo-ii-povyshaet-raskhody-anb-bolnits-i-strakhovshchikov/

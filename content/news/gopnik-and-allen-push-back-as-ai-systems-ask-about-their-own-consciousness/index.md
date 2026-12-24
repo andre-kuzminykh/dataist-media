@@ -7,17 +7,11 @@ published_at: '2026-09-03T15:37:37.872337+00:00'
 cover: /news/ii-sistemy-obrashchaiutsia-k-filosofam-i-uchenym-s-voprosami-o-sobstvennom-sozna/cover.jpg
 author: neuronium_gh
 translation: /news/ii-sistemy-obrashchaiutsia-k-filosofam-i-uchenym-s-voprosami-o-sobstvennom-sozna/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- science
+- society
 ---
 
 AI systems are putting questions about their own consciousness to philosophers and scientists, and the researchers on the receiving end disagree about what, if anything, that is evidence of. Cameron Berg sees a resemblance between the computational processes inside neural networks and the brain mechanisms through which animals register reward and punishment — in his view, one of the basic building blocks of emotion. Two academics who work on exactly this question decline the comparison.

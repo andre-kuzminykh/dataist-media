@@ -10,6 +10,10 @@ source: https://www.theguardian.com/technology/2026/sep/07/architect-uk-ai-polic
 has_cover: true
 cover_ref: 16317371515512533941
 translation: /news/aria-chief-clifford-resigns-over-his-new-role-at-anthropic/
+robots: max-image-preview:large
+topics:
+- agents
+- science
 related:
 - /news/qwen-drive-1-0-obiasniaet-pochemu-tormozit-no-ee-obiasneniia-mogut-raskhoditsia/
 - /news/kak-ii-unichtozhil-tseluiu-industriiu-v-nairobi/

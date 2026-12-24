@@ -7,11 +7,8 @@ published_at: '2026-08-31T17:37:42.663721+00:00'
 cover: /news/instagram-priznala-polzovateli-chasto-ne-otlichaiut-ii-profili-ot-nastoiashchikh/cover.jpg
 author: neuronium_gh
 translation: /news/instagram-priznala-polzovateli-chasto-ne-otlichaiut-ii-profili-ot-nastoiashchikh/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Instagram has acknowledged that its users often cannot tell an AI-generated profile from a real person. The admission comes from the platform rather than from its critics, and it arrives at a point where the volume of machine-made content is measurable from the outside: 21% of clips on YouTube Shorts are now made with AI, and Instagram and Facebook are probably handling a comparable flow or a larger one. Less than two years ago, Meta's stated plan was for AI accounts to live alongside human ones. That plan has quietly turned into a detection problem.

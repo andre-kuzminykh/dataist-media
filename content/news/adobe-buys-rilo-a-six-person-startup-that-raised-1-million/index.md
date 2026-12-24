@@ -7,17 +7,11 @@ published_at: '2026-09-02T14:11:14.081755+00:00'
 cover: /news/adobe-kupila-indiiskii-startap-marketingovoi-analitiki-rilo/cover.jpg
 author: neuronium_gh
 translation: /news/adobe-kupila-indiiskii-startap-marketingovoi-analitiki-rilo/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/business
-  - AI in business
-- - https://dataist.ai/topic/data
-  - Data and analytics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- business
+- data
 ---
 
 Adobe has bought Rilo, an Indian marketing analytics startup with six employees and $1 million in funding, and the product is being shut down. Adobe confirmed the acquisition and declined to comment further, including on the price. A source told TechCrunch that Rilo's investors exit in the transaction and that Adobe will integrate part of the startup's intellectual property along with the team. Rilo's existing customers lose the service.

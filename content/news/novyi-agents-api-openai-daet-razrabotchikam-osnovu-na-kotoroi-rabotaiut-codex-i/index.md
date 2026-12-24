@@ -10,6 +10,10 @@ source: https://the-decoder.com/openais-new-agents-api-gives-developers-the-infr
 has_cover: true
 cover_ref: 14479191881263141000
 translation: /news/openai-opens-the-agents-api-that-codex-and-chatgpt-run-on/
+robots: max-image-preview:large
+topics:
+- agents
+- code
 related:
 - /news/my-dolzhny-postavit-riskovannye-issledovaniia-ii-na-pauzu-poka-eshche-mozhem-eto/
 - /news/kollektivnyi-isk-anthropic-obviniaiut-v-zavyshenii-podpisochnykh-limitov-claude/

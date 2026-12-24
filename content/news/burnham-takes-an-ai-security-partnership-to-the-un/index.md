@@ -9,6 +9,7 @@ score: 0.8
 source: https://www.theguardian.com/politics/live/2026/sep/22/andy-burnham-donald-trump-un-general-assembly-uk-politics-latest-news
 author: neuronium
 translation: /news/britaniia-ne-skatyvaetsia-bernkhem-vystupit-v-oon-pered-pervoi-vstrechei-s-tramp/
+robots: max-image-preview:large
 ---
 
 ## What London is taking to the UN

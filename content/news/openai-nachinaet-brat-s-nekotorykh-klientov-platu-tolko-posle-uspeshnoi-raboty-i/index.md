@@ -10,6 +10,9 @@ source: https://the-decoder.com/openai-starts-charging-some-customers-only-when-
 has_cover: true
 cover_ref: 599544231375278665
 translation: /news/openai-starts-charging-some-customers-only-when-the-ai-succeeds/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/chatgpt-popal-pod-bolee-zhestkii-nadzor-es-kak-ochen-krupnaia-poiskovaia-sistema/
 - /news/iznutri-tsifrovoi-transformatsii-vulcan-materials-dannye-i-ii/

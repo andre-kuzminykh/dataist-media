@@ -7,15 +7,10 @@ published_at: '2026-09-10T10:10:09.330210+00:00'
 cover: /news/clearview-ai-testiruet-ii-instrument-kotoryi-pozvolit-politsii-raskopat-vashu-zh/cover.jpg
 author: neuronium_gh
 translation: /news/clearview-ai-testiruet-ii-instrument-kotoryi-pozvolit-politsii-raskopat-vashu-zh/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- society
 ---
 
 Clearview AI, the company that made its name in 2020 by scraping more than 3 billion photographs to turn faces into names for police, has built and privately tested an AI tool that picks up where the face match ends. WIRED found the tool, an experimental "analyst assistant" called InquiryIQ, in files that Clearview's login page sends to any visitor's browser before authentication. It is designed to take a detail an investigator surfaced through a Clearview search and automatically widen the search across the open web — opening pages, analysing images, assembling what it finds into a profile that may include suspected employers, aliases, acquaintances and physical characteristics. Clearview says it is a prototype that was never offered or delivered to any customer, and that no release is planned in its present form.

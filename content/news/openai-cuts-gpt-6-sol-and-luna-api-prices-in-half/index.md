@@ -9,6 +9,7 @@ score: 0.9
 source: https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/
 author: neuronium
 translation: /news/openai-predstavila-gpt-6-sol-i-luna-s-bolee-nizkoi-tsenoi-i-menshim-chislom-oshi/
+robots: max-image-preview:large
 ---
 
 ## What shipped

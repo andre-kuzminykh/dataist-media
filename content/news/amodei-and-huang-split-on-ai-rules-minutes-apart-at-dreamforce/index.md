@@ -7,6 +7,7 @@ published_at: '2026-09-17T19:09:59.244675+00:00'
 cover: /news/spor-o-zamedlenii-ii-omrachil-prazdnik-salesforce/cover.jpg
 author: neuronium_gh_meta
 translation: /news/spor-o-zamedlenii-ii-omrachil-prazdnik-salesforce/
+robots: max-image-preview:large
 ---
 
 Two of the most consequential executives in AI took the same Dreamforce stage minutes apart this week and gave opposite answers to the same question. Dario Amodei argued that the industry should agree on common standards and that governments should help regulate the pace of frontier development. Jensen Huang, following him, said AI safety is essentially an engineering problem, that the companies building these systems can police themselves, and that no new laws are needed. The setting for the disagreement was a sales conference where Marc Benioff had just put a chart on screen projecting Salesforce revenue above $46 billion in 2027, partly on demand for AI products. The room applauded the chart.

@@ -10,6 +10,7 @@ source: https://www.theguardian.com/commentisfree/2026/sep/22/ai-economic-populi
 has_cover: true
 cover_ref: 13488035771354483661
 translation: /news/ai-turns-corporate-power-into-a-populist-test-for-democrats/
+robots: max-image-preview:large
 related:
 - /news/ia-sozdal-ii-klonov-svoikh-kolleg-vse-stalo-stranno/
 - /news/britaniia-ne-skatyvaetsia-bernkhem-vystupit-v-oon-pered-pervoi-vstrechei-s-tramp/

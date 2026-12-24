@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/22/nscales-ipo-will-test-wall-streets-app
 has_cover: true
 cover_ref: 11238966880404037868
 translation: /news/nscale-takes-its-concentrated-ai-infrastructure-bet-public/
+robots: max-image-preview:large
 related:
 - /news/tekhnogiganty-govoriat-ii-mozhet-naiti-lekarstvo-ot-raka-tak-gde-zhe-ono/
 - /news/ii-modeli-na-osnove-mozga-krys-stali-blizhe-k-realnosti/

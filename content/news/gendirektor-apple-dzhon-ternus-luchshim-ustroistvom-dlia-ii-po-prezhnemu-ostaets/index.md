@@ -10,6 +10,8 @@ source: https://techcrunch.com/2026/09/09/apple-ceo-john-ternus-says-the-best-ai
 has_cover: true
 cover_ref: 18293572566722499387
 translation: /news/apple-ceo-ternus-calls-the-iphone-the-ideal-ai-device/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/populiarnyi-ii-assistent-instinct-poluchil-sobstvennyi-adres-elektronnoi-pochty/
 - /news/weatherwatch-ii-model-prevzoshla-standartnye-metody-prognozirovaniia-tsiklonov/

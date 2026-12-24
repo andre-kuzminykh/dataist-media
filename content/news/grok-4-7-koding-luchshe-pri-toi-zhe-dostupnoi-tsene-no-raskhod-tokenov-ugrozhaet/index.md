@@ -10,6 +10,7 @@ source: https://venturebeat.com/technology/grok-4-7-pairs-coding-gains-with-the-
 has_cover: true
 cover_ref: 17144303063132777239
 translation: /news/grok-4-7-keeps-token-prices-low-while-coding-costs-rise/
+robots: max-image-preview:large
 related:
 - /news/googlebook-za-899-stavka-google-na-to-chto-vy-kupite-novyi-noutbuk-radi-gemini/
 - /news/meta-teper-zapreshchaet-reklamu-v-podderzhku-feminizma/

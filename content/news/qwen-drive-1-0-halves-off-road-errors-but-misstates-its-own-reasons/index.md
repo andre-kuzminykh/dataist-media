@@ -7,15 +7,10 @@ published_at: '2026-09-07T15:08:16.956784+00:00'
 cover: /news/qwen-drive-1-0-obiasniaet-pochemu-tormozit-no-ee-obiasneniia-mogut-raskhoditsia/cover.jpg
 author: neuronium_gh
 translation: /news/qwen-drive-1-0-obiasniaet-pochemu-tormozit-no-ee-obiasneniia-mogut-raskhoditsia/
-hub:
-- - https://dataist.ai/topic/rl
-  - Reinforcement learning
-- - https://dataist.ai/topic/world-models
-  - World models
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- rl
+- world-models
 ---
 
 Alibaba's research group has released Qwen-Drive 1.0, a single model that reads the three-dimensional structure of a road scene, answers questions about traffic, and plans the car's route — and it is free for the research community on Hugging Face, ModelScope and GitHub. The most useful line in the paper is not a benchmark number. It is the team's own admission that the model's stated reason for a maneuver does not always match the maneuver it plans, and that its reasoning can blur a red light in the distance with a child running into the road, two situations with completely different reaction budgets.

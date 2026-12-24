@@ -7,11 +7,8 @@ published_at: '2026-09-04T13:45:44.660831+00:00'
 cover: /news/trudoustroistvo-vypusknikov-kolledzhei-obvalivaetsia-tam-gde-stroiat-data-tsentr/cover.jpg
 author: neuronium_gh
 translation: /news/trudoustroistvo-vypusknikov-kolledzhei-obvalivaetsia-tam-gde-stroiat-data-tsentr/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Texas courted data centers for two years and is now turning them away. Applications from data centers and other large consumers to connect to the state grid rose from roughly 48 GW in 2023 to more than 474 GW today, according to a recent Reuters analysis, making Texas one of the fastest-growing homes for AI and cloud facilities. Last month Governor Greg Abbott, until recently one of the industry's strongest backers, announced a suspension of new data center interconnections. A new study supplies the grievance underneath the reversal: in the region that was supposed to gain most from the buildout, job postings in the fields most exposed to AI are down 8% and graduate employment is falling.

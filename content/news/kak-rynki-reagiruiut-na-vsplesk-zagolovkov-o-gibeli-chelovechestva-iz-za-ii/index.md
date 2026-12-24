@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/lanceeliot/2026/09/16/the-psychology-of-tru
 has_cover: true
 cover_ref: 10235285791543890909
 translation: /news/nvidia-falls-2-78-while-big-clouds-gain-on-ai-doom-cycle/
+robots: max-image-preview:large
+topics:
+- data
+- society
 related:
 - /news/anthropic-obedinila-chat-claude-i-cowork-v-odnom-interfeise/
 - /news/pochemu-ia-ne-mogu-dozhdatsia-poezdki-na-bespilotnom-avtomobile/

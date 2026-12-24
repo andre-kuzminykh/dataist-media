@@ -8,6 +8,7 @@ category: ai
 score: 0.9
 source: https://venturebeat.com/orchestration/anthropic-launches-claude-code-projects-an-always-on-conversation-that-remembers-and-delegates-your-long-running-dev-work
 author: neuronium_gh_meta
+robots: max-image-preview:large
 ---
 
 Until now, continuing a project across several Claude Code sessions required manual bookkeeping. Developers had to maintain a separate status record and provide it to Claude again, or ask Claude Code to reconstruct the previous conversation and determine what had already been done.

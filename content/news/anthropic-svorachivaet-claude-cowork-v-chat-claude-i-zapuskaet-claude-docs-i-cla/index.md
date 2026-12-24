@@ -9,6 +9,7 @@ score: 0.9
 source: https://venturebeat.com/technology/anthropic-is-killing-off-cowork-and-folding-it-into-claude-launching-claude-docs-and-claude-slides
 has_cover: true
 cover_ref: 15868769029590439201
+robots: max-image-preview:large
 related:
 - /news/microsoft-vypustila-novyi-ii-pleibuk-dlia-biznesa-neozhidannyi-rov-uzhe-mozhet-b/
 - /news/tramp-sozdast-ii-sily-dlia-kontrolia-ii-na-fone-strakha-pered-neupravliaemymi-ag/

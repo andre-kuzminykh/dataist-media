@@ -10,6 +10,8 @@ source: https://www.theguardian.com/us-news/2026/sep/01/top-pentagon-official-ai
 has_cover: true
 cover_ref: 2600996168743271313
 translation: /news/pentagon-ai-official-sold-his-perplexity-stake-for-up-to-25-million/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/kak-ii-rasschital-mezhzvezdnyi-put-k-alfe-tsentavra/
 - /news/google-research-kartiruet-globalnye-vybrosy-metana-iz-kosmosa-pri-pomoshchi-glub/

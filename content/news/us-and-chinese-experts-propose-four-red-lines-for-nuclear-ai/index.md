@@ -6,6 +6,7 @@ published_at: '2026-09-18T10:07:51.233040+00:00'
 cover: /news/eksperty-ssha-i-kitaia-prizyvaiut-vmeste-zapretit-ii-upravliat-iadernym-oruzhiem/cover.jpg
 author: neuronium_gh_meta
 translation: /news/eksperty-ssha-i-kitaia-prizyvaiut-vmeste-zapretit-ii-upravliat-iadernym-oruzhiem/
+robots: max-image-preview:large
 ---
 
 American and Chinese experts have put their names to a joint set of red lines that would keep artificial intelligence out of nuclear decision-making. The recommendations extend the understanding Joe Biden and Xi Jinping reached in November 2024, and they are recommendations only: nothing in them binds either government to anything.

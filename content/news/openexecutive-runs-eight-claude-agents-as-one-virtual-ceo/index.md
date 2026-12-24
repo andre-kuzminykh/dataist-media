@@ -7,15 +7,10 @@ published_at: '2026-09-06T15:08:50.999782+00:00'
 cover: /news/novyi-ii-prizvan-zamenit-generalnykh-direktorov/cover.jpg
 author: neuronium_gh
 translation: /news/novyi-ii-prizvan-zamenit-generalnykh-direktorov/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/reasoning
-  - Reasoning
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- reasoning
 ---
 
 A group of engineers has released OpenExecutive, an open-source system that runs eight AI agents as a single virtual chief executive. Each agent plays a functional head — chief strategy officer, chief financial officer, head of human resources, and other senior roles — and together they resolve into one management persona. The system is built on Anthropic's models: Claude Sonnet 4.6 by default, with Claude Opus 4.7 reserved for work that requires deeper reasoning. The authors say they built it out of grudge and friendship, having lost their jobs to decisions made by their own executives, and are now offering former employers a dose of their own medicine.

@@ -7,17 +7,11 @@ published_at: '2026-08-31T04:08:03.811239+00:00'
 cover: /news/kak-aetna-uproshchaet-zdravookhranenie-s-pomoshchiu-ii/cover.jpg
 author: neuronium_gh
 translation: /news/kak-aetna-uproshchaet-zdravookhranenie-s-pomoshchiu-ii/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/topic/medicine
-  - Medicine
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
+- society
+- medicine
 ---
 
 Aetna has rebuilt its cost-estimation system to cover more than 20,000 medical services and wrapped it in plain-language AI, and it has put an AI assistant in front of more than 15,000 care-management nurses that summarizes a case before the call and structures the record after it. Nathan Frank, Aetna's chief digital officer, puts the saving from the second one at 90 minutes per nurse per day. Both run on an enterprise data platform CVS Health built during the pandemic, which is the part that explains why this is arriving now rather than three years ago.

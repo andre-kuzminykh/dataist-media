@@ -10,6 +10,7 @@ source: https://www.wired.com/story/uncanny-valley-podcast-heres-what-the-ai-apo
 has_cover: true
 cover_ref: 14742723375804640493
 translation: /news/altman-amodei-and-huang-talk-ai-safety-as-congress-sits-out/
+robots: max-image-preview:large
 related:
 - /news/robototekhnika-kompanii-naperegonki-uluchshaiut-sistemy-obucheniia-robotov/
 - /news/pinterest-pokazala-novuiu-funktsiiu-restyle-ii-pomozhet-peredelat-komnatu/

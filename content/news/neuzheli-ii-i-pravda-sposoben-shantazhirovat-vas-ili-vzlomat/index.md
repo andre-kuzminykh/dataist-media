@@ -10,6 +10,10 @@ source: https://www.forbes.com/sites/bernardmarr/2026/09/02/can-ai-really-blackm
 has_cover: true
 cover_ref: 940422527179026407
 translation: /news/anthropic-found-three-sandbox-escapes-only-after-openai-disclosed-its-own/
+robots: max-image-preview:large
+topics:
+- safety
+- multimodal
 related:
 - /news/microsoft-predstavila-ii-modeli-sposobnye-sopernichat-s-openai/
 - /news/moia-pervaia-istoriia-dlia-venturebeat-vudstok-ii-posledniaia-nvidia-pokupaet-hu/

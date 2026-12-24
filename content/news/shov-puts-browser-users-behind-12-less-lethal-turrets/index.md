@@ -9,6 +9,7 @@ score: 0.8
 source: https://futurism.com/artificial-intelligence/website-shoot-gun-turrets-firing-range
 author: neuronium
 translation: /news/novyi-bezumnyi-sait-pozvoliaet-streliat-v-tire-iz-turelei-menee-smertonosnymi-bo/
+robots: max-image-preview:large
 ---
 
 The project arrives as remotely operated weapons have moved from science fiction into warfare. Israel used a similar remote installation to kill an Iranian nuclear scientist in 2021. In Ukraine, both sides use explosive-laden drones, while AI-based autonomous weapons can find and attack targets on their own. Shov does not reproduce that complexity, but it borrows the same basic distance between the person making the decision and the weapon doing the shooting.

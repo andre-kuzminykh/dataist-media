@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/01/amazon-alexa-can-now-alert-you-when-so
 has_cover: true
 cover_ref: 42386820022310550
 translation: /news/amazon-adds-notify-me-when-purchase-alerts-to-alexa/
+robots: max-image-preview:large
+topics:
+- business
 related:
 - /news/hugging-face-predstavila-huggingface-kernels-bolee-200-webgpu-iader-dlia-lokalno/
 - /news/anthropic-ii-ne-idealno-soglasovan-s-tsennostiami-liudei-sboi-priveli-k-vzlomam/

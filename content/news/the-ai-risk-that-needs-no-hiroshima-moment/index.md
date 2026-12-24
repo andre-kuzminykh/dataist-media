@@ -7,13 +7,9 @@ published_at: '2026-08-31T00:25:57.610625+00:00'
 cover: /news/samye-strashnye-katastrofy-ii-nagrianut-bez-preduprezhdeniia/cover.jpg
 author: neuronium_gh
 translation: /news/samye-strashnye-katastrofy-ii-nagrianut-bez-preduprezhdeniia/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
 ---
 
 Timothy Garton Ash is right that the serious risks of AI require international action, but the image of an "AI Hiroshima" misleads. That is the argument Dr Simon Nyder makes in reply to Garton Ash's 22 August column. Hiroshima was not a technology slipping out of human hands. People built the bomb, authorised its use and dropped it, and it performed roughly as designed. Nyder's point is that AI's heaviest consequences need no equivalent moment: a system that helps develop a pathogen, finds a vulnerability in critical infrastructure or improves a weapon causes the damage while humans are still making every decision.

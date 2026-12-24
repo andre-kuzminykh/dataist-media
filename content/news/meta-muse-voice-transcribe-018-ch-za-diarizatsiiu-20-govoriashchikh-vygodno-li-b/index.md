@@ -10,6 +10,10 @@ source: https://venturebeat.com/technology/meta-prices-muse-voice-transcribe-at-
 has_cover: true
 cover_ref: 17354988764190171451
 translation: /news/meta-prices-streaming-transcription-with-diarization-at-0-18-an-hour/
+robots: max-image-preview:large
+topics:
+- multimodal
+- business
 related:
 - /news/neuzheli-ii-i-pravda-sposoben-shantazhirovat-vas-ili-vzlomat/
 - /news/microsoft-predstavila-ii-modeli-sposobnye-sopernichat-s-openai/

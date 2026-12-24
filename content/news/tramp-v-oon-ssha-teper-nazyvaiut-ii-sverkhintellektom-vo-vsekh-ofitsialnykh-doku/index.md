@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/donald-trump-un-super-intel
 has_cover: true
 cover_ref: 8054344662112266163
 translation: /news/trump-makes-super-intelligence-the-us-government-s-new-ai-label/
+robots: max-image-preview:large
 related:
 - /news/ipo-nscale-vnov-proverit-gotovnost-uoll-strit-k-kontsentrirovannym-stavkam-na-ii/
 - /news/tekhnogiganty-govoriat-ii-mozhet-naiti-lekarstvo-ot-raka-tak-gde-zhe-ono/

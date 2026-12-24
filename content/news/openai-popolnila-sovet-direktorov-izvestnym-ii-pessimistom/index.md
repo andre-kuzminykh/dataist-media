@@ -10,6 +10,10 @@ source: https://techcrunch.com/2026/09/09/openai-adds-a-prominent-ai-doomer-to-i
 has_cover: true
 cover_ref: 1064230563466713116
 translation: /news/openai-adds-paul-christiano-who-says-the-industry-is-off-track/
+robots: max-image-preview:large
+topics:
+- agents
+- safety
 related:
 - /news/massachusets-vvodit-novye-pravila-chistogo-energosnabzheniia-data-tsentrov/
 - /news/san-frantsisko-potreboval-ot-meta-perestat-propuskat-reklamu-ii-nasiliia-nad-det/

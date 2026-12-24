@@ -10,6 +10,7 @@ source: https://techcrunch.com/2026/09/17/rival-ai-agents-instinct-and-metas-mus
 has_cover: true
 cover_ref: 13527325339326032442
 translation: /news/instinct-and-metas-muse-add-phone-calls-in-the-same-week/
+robots: max-image-preview:large
 related:
 - /news/stroite-frankenshteina-ostanovites-dzhei-di-vens-otverg-prizyvy-regulirovat-ii/
 - /news/sotni-sotrudnikov-openai-chitaiut-lichnye-chaty-polzovatelei/

@@ -7,11 +7,8 @@ published_at: '2026-08-31T09:40:27.412248+00:00'
 cover: /news/sony-music-warner-protiv-anthropic-naglaia-kampaniia-po-krazhe-intellektualnoi-s/cover.jpg
 author: neuronium_gh
 translation: /news/sony-music-warner-protiv-anthropic-naglaia-kampaniia-po-krazhe-intellektualnoi-s/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Sony Music and Warner have sued Anthropic over what they describe as a "brazen campaign" of intellectual property theft, alleging the company engaged in "outright theft" of material including copyrighted musical works. Music Business Worldwide reported the filing first. It is not the first intellectual property claim against Anthropic, and it arrives carried by a legal team that has already won against the company once.

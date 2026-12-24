@@ -7,11 +7,8 @@ published_at: '2026-09-06T10:11:57.656179+00:00'
 cover: /news/milliardery-vlivaiut-dengi-v-reklamu-o-tom-chto-data-tsentry-dlia-ii-polezny/cover.jpg
 author: neuronium_gh
 translation: /news/milliardery-vlivaiut-dengi-v-reklamu-o-tom-chto-data-tsentry-dlia-ii-polezny/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Marc Andreessen, Ben Horowitz and OpenAI president Greg Brockman are among the backers of an advertising campaign about to land on televisions in Ohio, Wisconsin and Kansas, telling voters there that AI data centers are good for them. Bloomberg reports that the group behind it, Build American AI, is spending millions of dollars; it will not say how many. The states were chosen because they are close ahead of the November vote, and the spend arrives weeks after national polling on data centers hit its worst reading yet for the industry.

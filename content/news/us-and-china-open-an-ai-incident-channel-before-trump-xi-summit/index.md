@@ -9,6 +9,7 @@ score: 0.8
 source: https://the-decoder.com/us-and-china-agree-on-ai-dialogue-with-security-mechanism-ahead-of-trump-xi-summit/
 author: neuronium
 translation: /news/ssha-i-kitai-zapustiat-dialog-po-ii-s-mekhanizmom-bezopasnosti-pered-sammitom-tr/
+robots: max-image-preview:large
 ---
 
 ## An incident channel, not an AI treaty

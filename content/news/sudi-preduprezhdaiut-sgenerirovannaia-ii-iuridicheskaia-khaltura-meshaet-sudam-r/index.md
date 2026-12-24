@@ -10,6 +10,7 @@ source: https://futurism.com/artificial-intelligence/judges-florida-court-warn-a
 has_cover: true
 cover_ref: 5314586858315946137
 translation: /news/florida-appeals-court-warns-that-ai-generated-filings-burden-judges/
+robots: max-image-preview:large
 related:
 - /news/openai-atakuet-sistemu-zdravookhraneniia-avstralii-i-usugubliaet-sobstvennuiu-kh/
 - /news/eshche-odin-issledovatel-google-deepmind-uvolilsia-nazvav-sozdanie-sverkhrazumno/

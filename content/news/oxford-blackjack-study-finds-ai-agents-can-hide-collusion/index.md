@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.wired.com/story/ai-agent-collusion-card-counting-secrets/
 author: neuronium
 translation: /news/ii-agenty-sgovorilis-zhulnichat-v-blekdzheke-ikh-sgovor-vse-trudnee-raspoznat/
+robots: max-image-preview:large
 ---
 
 ## The code was ordinary language

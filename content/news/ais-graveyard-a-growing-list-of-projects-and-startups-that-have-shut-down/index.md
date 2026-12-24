@@ -11,7 +11,7 @@ author: dataist_x_photo
 translation: /news/kladbishche-ii-spisok-zakryvshikhsia-proektov-i-startapov-kotoryi-postoianno-pop/
 ---
 
-In October, Character.ai filed for bankruptcy, five years after launching. In November, family AI assistant Ollie announced it was shutting down. These are part of a broader picture: according to S&P; Global Market Intelligence, companies eventually abandon about 42% of their own AI projects. Reasons include a lack of funding, technical problems, competition, difficulty scaling and weak demand. The list is not limited to startups: large companies also shut down products, fold their features into other services or rethink launches.
+In October, Character.ai filed for bankruptcy, five years after launching. In November, family AI assistant Ollie announced it was shutting down. These are part of a broader picture: according to S&P Global Market Intelligence, companies eventually abandon about 42% of their own AI projects. Reasons include a lack of funding, technical problems, competition, difficulty scaling and weak demand. The list is not limited to startups: large companies also shut down products, fold their features into other services or rethink launches.
 
 ## AI projects’ graveyard: which products shut down and why
 

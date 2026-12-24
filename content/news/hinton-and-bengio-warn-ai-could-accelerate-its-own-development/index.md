@@ -13,7 +13,7 @@ translation: /news/krestnye-ottsy-ii-preduprezhdaiut-o-vozmozhnom-vzryve-intelle
 
 ## The feedback loop
 
-The report, “What if automating AI R&D; leads to an intelligence explosion?”, describes systems improving AI systems with less human involvement. If they reach expert-level research ability, one developer could direct work comparable to that of “millions” of leading human researchers.
+The report, “What if automating AI R&D leads to an intelligence explosion?”, describes systems improving AI systems with less human involvement. If they reach expert-level research ability, one developer could direct work comparable to that of “millions” of leading human researchers.
 
 The proposed loop is straightforward: AI helps improve AI, and improved systems can be deployed quickly. The authors say early evidence points to a software-driven intelligence explosion, potentially producing powerful systems—including systems that outperform humans—at extraordinary speed.
 

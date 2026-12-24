@@ -10,6 +10,7 @@ source: https://the-decoder.com/openai-hires-patreon-co-founder-sam-yam-to-lead-
 has_cover: true
 cover_ref: 7598473187731848536
 translation: /news/openai-puts-patreon-co-founder-sam-yam-in-charge-of-creator-tools/
+robots: max-image-preview:large
 related:
 - /news/my-uzhe-srazhaemsia-v-bitve-vcherashnego-dnia-premer-gretsii-otkrovenno-ob-ii/
 - /news/bernem-novoe-britanskoe-vedomstvo-dast-otpor-informatsionnoi-voine-rossii-i-drug/

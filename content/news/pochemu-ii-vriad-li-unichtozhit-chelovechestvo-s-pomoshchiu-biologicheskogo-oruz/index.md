@@ -10,6 +10,7 @@ source: https://www.wired.com/story/why-ai-bioweapons-wont-wipe-out-humanity/
 has_cover: true
 cover_ref: 6433789460413520165
 translation: /news/anthropic-warns-on-bioweapons-biologists-point-at-the-lab-bench/
+robots: max-image-preview:large
 related:
 - /news/zhestoko-sidneiskii-brend-zaiavil-o-krazhe-tysiach-dizainov-futbolok-na-temu/
 - /news/google-deepmind-zapuskaet-institut-dlia-rasshireniia-diskussii-ob-agi/

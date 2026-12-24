@@ -7,11 +7,8 @@ published_at: '2026-09-13T17:07:49.986038+00:00'
 cover: /news/amazon-vnedriaet-ii-podstraivaiushchii-guby-akterov-pod-ozvuchku/cover.jpg
 author: neuronium_gh
 translation: /news/amazon-vnedriaet-ii-podstraivaiushchii-guby-akterov-pod-ozvuchku/
-hub:
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics: []
 ---
 
 Prime Video announced on Thursday that it is adding AI lip sync to its dubs: software that changes the movements of actors' mouths so they match the English dialogue rather than the language the performance was recorded in. It starts with one title, the English version of the German series Maxton Hall, and Amazon says it intends to bring the feature to other projects. The company has not released a single frame showing the result. For a visual effect applied to human faces, that absence is most of the story.

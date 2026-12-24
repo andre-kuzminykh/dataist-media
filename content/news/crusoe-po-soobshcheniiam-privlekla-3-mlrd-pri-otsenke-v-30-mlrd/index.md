@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/03/crusoe-reportedly-raises-3b-at-a-30b-v
 has_cover: true
 cover_ref: 7418621636124336280
 translation: /news/crusoe-raises-a-reported-3-billion-at-a-30-billion-valuation/
+robots: max-image-preview:large
+topics:
+- code
 related:
 - /news/accel-po-soobshcheniiam-mozhet-vozglavit-raund-thinking-machines-na-1-mlrd-otsen/
 - /news/abliteration-ai-stroit-biznes-na-sniatii-zashchitnykh-ogranichenii-s-ii/

@@ -10,6 +10,10 @@ source: https://futurism.com/artificial-intelligence/meta-lawsuit-ai-glasses-vio
 has_cover: true
 cover_ref: 2604409725802781139
 translation: /news/meta-smart-glasses-lawsuit-adds-bystanders-who-never-consented/
+robots: max-image-preview:large
+topics:
+- business
+- devices
 related:
 - /news/world-labs-predstavila-atlas-edinuiu-ii-model-dlia-generatsii-vosstanovleniia-i/
 - /news/openai-groziat-eshche-30-iskami-iz-za-strelby-v-tumbler-ridzh/

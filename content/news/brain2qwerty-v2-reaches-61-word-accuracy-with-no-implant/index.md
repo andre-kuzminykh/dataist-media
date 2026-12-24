@@ -7,13 +7,9 @@ published_at: '2026-08-31T01:46:12.592829+00:00'
 cover: /news/ot-mozgovykh-voln-k-slovam-brain2qwerty-novyi-put-k-obshcheniiu-bez-operatsii/cover.jpg
 author: neuronium_gh
 translation: /news/ot-mozgovykh-voln-k-slovam-brain2qwerty-novyi-put-k-obshcheniiu-bez-operatsii/
-hub:
-- - https://dataist.ai/topic/code
-  - AI for coding
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- code
 ---
 
 A brain-to-text decoder that requires no surgery has reached 61% word accuracy on sentences read out of magnetoencephalography recordings, against 8% for other non-invasive methods. Brain2Qwerty v2 is an end-to-end pipeline that decodes sentences in real time, and its authors say it is approaching the accuracy of decoders that need an implant. The team is releasing the full training code for both v1, presented last year, and v2. Its partner, the Basque Center on Cognition, Brain, and Language, is publishing the v1 dataset.

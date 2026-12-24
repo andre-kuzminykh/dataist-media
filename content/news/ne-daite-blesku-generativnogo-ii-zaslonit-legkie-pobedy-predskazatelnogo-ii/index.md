@@ -10,6 +10,7 @@ source: https://www.forbes.com/sites/ericsiegel/2026/09/22/dont-let-genais-glitz
 has_cover: true
 cover_ref: 11257922289164365165
 translation: /news/predictive-ai-still-deserves-a-seat-at-the-budget-table/
+robots: max-image-preview:large
 related:
 - /news/ot-dashbordov-k-resheniiam-ii-meniaet-pravila-igry-v-saas/
 - /news/ii-pomogaet-metaosoznannosti-sledit-za-osoznannostiu-i-sderzhivat-bezdumnost/

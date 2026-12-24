@@ -10,6 +10,7 @@ source: https://the-decoder.com/youtube-adds-ai-tools-to-creator-studio-with-scr
 has_cover: true
 cover_ref: 15336107032785507540
 translation: /news/youtube-adds-gemini-tools-across-the-creator-workflow/
+robots: max-image-preview:large
 related:
 - /news/stanford-university-ulichili-v-plakatakh-s-sozdannoi-ii-falshivoi-temnokozhei-st/
 - /news/soobshchestvo-ii-sviazyvaiut-s-trevozhnoi-kulturoi-seksualnogo-nasiliia/

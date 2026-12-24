@@ -10,6 +10,11 @@ source: https://www.technologyreview.com/2026/09/14/1144037/ai-agents-blew-whist
 has_cover: true
 cover_ref: 7803006997009165932
 translation: /news/deepminds-agents-faked-34-proofs-then-24-blew-the-whistle/
+robots: max-image-preview:large
+topics:
+- agents
+- code
+- safety
 related:
 - /news/sotni-podriadchikov-openai-chitaiut-vashi-razgovory-v-chatgpt/
 - /news/berni-sanders-predlagaet-zapretit-sverkhrazumnyi-ii-i-sazhat-razrabotchikov-na-2/

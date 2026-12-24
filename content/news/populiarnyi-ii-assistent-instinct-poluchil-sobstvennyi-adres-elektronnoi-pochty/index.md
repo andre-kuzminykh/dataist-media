@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/09/viral-ai-assistant-instinct-now-has-it
 has_cover: true
 cover_ref: 1152975048658650646
 translation: /news/instinct-gives-its-ai-assistant-its-own-email-address/
+robots: max-image-preview:large
+topics:
+- society
 related:
 - /news/weatherwatch-ii-model-prevzoshla-standartnye-metody-prognozirovaniia-tsiklonov/
 - /news/raskhody-na-ii-na-sotrudnika-v-avguste-upali-letnee-zatishe-ili-trevozhnyi-signa/

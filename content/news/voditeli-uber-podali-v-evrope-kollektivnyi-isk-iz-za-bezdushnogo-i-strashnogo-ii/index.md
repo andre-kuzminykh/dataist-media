@@ -10,6 +10,8 @@ source: https://www.theguardian.com/technology/2026/sep/02/uber-drivers-europe-l
 has_cover: true
 cover_ref: 90425486419997489
 translation: /news/241-000-uber-drivers-bring-a-gdpr-claim-over-personalized-pay/
+robots: max-image-preview:large
+topics: []
 related:
 - /news/logichnyi-predel-sobesedovanii-s-ii-dva-bota-govoriat-drug-s-drugom/
 - /news/polezno-znat-ii-amazon-dlia-pokupok-teper-opredeliaet-moshennicheskoe-li-soobshc/

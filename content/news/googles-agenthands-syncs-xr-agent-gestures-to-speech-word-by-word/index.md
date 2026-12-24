@@ -7,15 +7,10 @@ published_at: '2026-08-30T22:18:51.983040+00:00'
 cover: /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/cover.jpg
 author: neuronium_gh
 translation: /news/agenthands-interaktivnye-zhesty-ruk-v-prostranstvenno-priviazannykh-dialogakh-ii/
-hub:
-- - https://dataist.ai/topic/agents
-  - AI agents
-- - https://dataist.ai/topic/devices
-  - Devices and interfaces
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- agents
+- devices
 ---
 
 Google has built an XR prototype in which the assistant has hands. AgentHands, the work of Google XR research scientist Xun Qian and Ruofei Du, who leads interactive perception and graphics there, takes a language model's spoken answer and attaches synchronized three-dimensional hand gestures to it — pointing at an orchid, tracing its aerial roots, miming the turn-and-press on a 3D printer's control knob. In a within-subjects study with 12 participants, the gesturing agent scored clearly above a speech-only baseline on understanding where objects were, understanding what to do, and noticing warnings. Both conditions spoke identical pre-written text. The hands were the only variable.

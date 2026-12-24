@@ -7,13 +7,9 @@ published_at: '2026-09-16T16:12:21.810017+00:00'
 cover: /news/giganta-data-tsentrov-obvinili-v-ispolzovanii-ii-radi-podderzhki-ministra-viktor/cover.jpg
 author: neuronium_gh
 translation: /news/giganta-data-tsentrov-obvinili-v-ispolzovanii-ii-radi-podderzhki-ministra-viktor/
-hub:
-- - https://dataist.ai/topic/efficiency
-  - Efficiency
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- efficiency
 ---
 
 Melissa Horne, a Victorian state minister, refused to back NextDC's bid to fast-track the expansion of its M3 data centre in Footscray, and in her reply accused the ASX-listed company's chief executive, Craig Scroggie, of using AI to prepare the approach. Her stated grounds were what she called basic factual errors, and she advised him to check AI-generated material more carefully in future. The exchange became public because Katie Hall, the Labor MP whose seat contains the site and a long-standing opponent of the expansion, released the letter.

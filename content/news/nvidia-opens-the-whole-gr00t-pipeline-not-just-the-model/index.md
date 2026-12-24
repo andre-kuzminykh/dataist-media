@@ -7,15 +7,10 @@ published_at: '2026-08-31T03:41:25.720981+00:00'
 cover: /news/razrabatyvaite-navyki-gumanoidnykh-robotov-ot-nachala-do-kontsa-s-nvidia-isaac-g/cover.jpg
 author: neuronium_gh
 translation: /news/razrabatyvaite-navyki-gumanoidnykh-robotov-ot-nachala-do-kontsa-s-nvidia-isaac-g/
-hub:
-- - https://dataist.ai/topic/vision
-  - Vision and video
-- - https://dataist.ai/topic/robotics
-  - Robotics
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- vision
+- robotics
 ---
 
 NVIDIA has folded the scattered stages of humanoid robot development into one open pipeline. The Isaac GR00T Development Platform runs from teleoperated data collection through simulation training to large-scale evaluation and deployment on a physical robot, and at its center sits Isaac GR00T 1.7, an open vision-language-action model under an Apache 2.0 license with a 3-billion-parameter base checkpoint published on GitHub and Hugging Face. The premise is that the hard part of humanoid robotics is no longer the model. It is the plumbing that has to exist before anyone can train one.

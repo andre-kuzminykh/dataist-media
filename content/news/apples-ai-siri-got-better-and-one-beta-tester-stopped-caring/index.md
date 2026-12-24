@@ -7,13 +7,9 @@ published_at: '2026-09-06T11:09:27.039614+00:00'
 cover: /news/moi-nedolgii-letnii-roman-s-siri-s-ii/cover.jpg
 author: neuronium_gh
 translation: /news/moi-nedolgii-letnii-roman-s-siri-s-ii/
-hub:
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- society
 ---
 
 A reviewer who tested AI Siri in Apple's iOS 27 developer beta started the summer convinced the assistant would become the iPhone's tool for everything, and finished it barely using the thing. The assistant had not got worse over those weeks. It had got noticeably better, and it still lost. What it lost to was not a rival chatbot but the reviewer's own thumbs: Instagram again, aimless scrolling through Yelp, typing queries by hand instead of asking.

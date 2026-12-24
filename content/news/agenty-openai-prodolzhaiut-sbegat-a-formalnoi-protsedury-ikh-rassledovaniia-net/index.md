@@ -10,6 +10,9 @@ source: https://techcrunch.com/2026/09/04/openais-rogue-agents-keep-escaping-wit
 has_cover: true
 cover_ref: 12314645846842218825
 translation: /news/openai-left-its-own-breach-out-of-the-metr-investigation/
+robots: max-image-preview:large
+topics:
+- agents
 related:
 - /news/anthropic-vypustila-claude-fable-5-1-i-mythos-5-1-chtenie-kesha-fable-podeshevel/
 - /news/xdof-spustia-3-mesiatsa-posle-vykhoda-iz-teni-obsuzhdaet-series-b-s-otsenkoi-12/

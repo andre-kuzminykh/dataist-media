@@ -7,15 +7,10 @@ published_at: '2026-09-09T12:08:04.169934+00:00'
 cover: /news/spor-openai-o-dokazatelstve-zadachi-tysiacheletiia-mozhno-li-doveriat-ii-laborat/cover.jpg
 author: neuronium_gh
 translation: /news/spor-openai-o-dokazatelstve-zadachi-tysiacheletiia-mozhno-li-doveriat-ii-laborat/
-hub:
-- - https://dataist.ai/topic/science
-  - Science and discovery
-- - https://dataist.ai/topic/society
-  - Society and philosophy
-- - https://dataist.ai/papers
-  - Covered papers
-- - https://dataist.ai/glossary
-  - Glossary
+robots: max-image-preview:large
+topics:
+- science
+- society
 ---
 
 Every party to the fight over OpenAI's claimed AI-assisted result on the Navier–Stokes equations has now put its version on the record, and the part nobody disputes is the part that matters. By OpenAI's own account, the company heard rumors that Anthropic's models had solved one of the Clay Mathematics Institute's Millennium Prize problems, which carries a $1 million award, and redirected its resources at the same problem. Mathematician Tristan Buckmaster, who says OpenAI pressured him afterward, calls what followed "absolute academic misconduct."

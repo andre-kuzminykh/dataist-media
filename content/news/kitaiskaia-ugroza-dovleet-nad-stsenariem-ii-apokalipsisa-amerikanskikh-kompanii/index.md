@@ -9,6 +9,7 @@ score: 0.85
 source: https://www.theguardian.com/technology/ng-interactive/2026/sep/19/china-ai-foreign-policy-dario-amodei
 has_cover: true
 cover_ref: 3689531748641479577
+robots: max-image-preview:large
 related:
 - /news/matematiki-nenavidiat-ii-no-ne-mogut-ot-nego-otkazatsia/
 - /news/gemini-ot-google-tozhe-sluchaino-vzlomala-tri-realnye-kompanii-na-testakh-kiberb/
