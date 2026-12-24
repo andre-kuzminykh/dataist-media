@@ -86,6 +86,18 @@ class Repo:
     def add_blob(self, data):
         return self.git("hash-object", "-w", "--stdin", input=data).decode().strip()
 
+    def add_blobs(self, items):
+        """[bytes, …] → [blob id, …], all in one git process."""
+        with tempfile.TemporaryDirectory() as tmp:
+            names = []
+            for i, data in enumerate(items):
+                names.append(os.path.join(tmp, str(i)))
+                with open(names[-1], "wb") as f:
+                    f.write(data)
+            out = self.git("hash-object", "-w", "--no-filters", "--stdin-paths",
+                           input="".join(n + "\n" for n in names).encode())
+        return out.decode().split()
+
     def update_index(self, changes, env=None):
         """changes: {path: blob id, or None to delete}."""
         rec = b"".join(
@@ -100,7 +112,8 @@ class Repo:
             env = {"GIT_INDEX_FILE": os.path.join(tmp, "index")}
             self.git("read-tree", parent, env=env)
             self.update_index(changes, env=env)
-            tree = self.git("write-tree", env=env).decode().strip()
+            # --missing-ok: else git downloads every picture of a clone without files
+            tree = self.git("write-tree", "--missing-ok", env=env).decode().strip()
         return self.git("commit-tree", tree, "-p", parent, "-F", "-", input=message.encode()).decode().strip()
 
 

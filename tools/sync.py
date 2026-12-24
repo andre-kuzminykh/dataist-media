@@ -169,13 +169,16 @@ class Sync:
         old.load(d for d in dirs if d not in self.was_held)
         new.load(dirs)
         texts = {}
+        known = {it.rel: it for it in self.site.items()}
+        done = {d for d in dirs if self.published(d, known)}
         for d in dirs:
+            if d in done:
+                continue
             try:
                 texts[d] = (None if d in self.was_held else old.material(d), new.material(d))
             except Exception as e:  # noqa: BLE001
                 self.held[d] = f"{type(e).__name__}: {e}"[:200]
         # the pages link to each other: show the site all the new ones first
-        known = {it.rel: it for it in self.site.items()}
         virtual = dict(known)
         for d, (_, theirs) in texts.items():
             virtual.pop(d, None)
@@ -208,6 +211,14 @@ class Sync:
             if d in virtual:
                 known[d] = virtual[d]
         self.show(known)
+
+    def published(self, d, known):
+        """Is the page in dataist the one built from the material here?"""
+        if not is_news(d) or d not in known or d not in self.new.pages or d in self.was_held:
+            return False
+        meta = self.new.page_key(d)[1]
+        return news.render(known[d], self.site).encode() == self.new.blobs[self.new.page_key(d)[0]] and \
+            news.meta_json(known[d]) == (json.loads(self.new.blobs[meta]) if meta else None)
 
     def show(self, items):
         self.site._items = [items[k] for k in sorted(items)]

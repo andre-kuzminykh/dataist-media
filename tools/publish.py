@@ -144,8 +144,10 @@ def main():
     if not a.push or not changes:
         return 0
     media.prefetch([v for v in changes.values() if isinstance(v, str)])
-    ids = {p: v if v is None else old_repo.add_blob(media.git("cat-file", "blob", v) if isinstance(v, str) else v)
-           for p, v in changes.items()}
+    ids = {p: old_repo.add_blob(media.git("cat-file", "blob", v)) if v is not None else None
+           for p, v in changes.items() if not isinstance(v, bytes)}
+    made = [p for p, v in changes.items() if isinstance(v, bytes)]
+    ids.update(zip(made, old_repo.add_blobs([changes[p] for p in made])))
     here = os.environ.get("MEDIA_SHA") or media.rev("HEAD")
     message = f"site: {text} из dataist-media@{here[:8]}\n"
     if not push(old_repo, head, ids, message, a.branch):
