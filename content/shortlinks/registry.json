@@ -572,6 +572,13 @@
       "en": "/research/how-ai-helps-online-stores-find-products-by-photo/",
       "title": "Как ИИ помогает интернет-магазинам находить товары по фото"
     },
+    "77": {
+      "section": "research",
+      "date": "2026-12-25",
+      "ru": "/research/ru/ii-kak-ekosistema-otdelnykh-servisov_ru/",
+      "en": "/research/ai-as-an-ecosystem-of-separate-services/",
+      "title": "ИИ как экосистема отдельных сервисов"
+    },
     "1001": {
       "section": "education",
       "date": "2026-08-06",
@@ -15005,6 +15012,41 @@
       "ru": "/news/anthropic-nauchila-claude-sozdavat-dlia-vas-cad-proekty/",
       "en": "/news/anthropic-teaches-claude-to-create-cad-projects-for-you/",
       "title": "Anthropic научила Claude создавать для вас CAD-проекты"
+    },
+    "12035": {
+      "section": "news",
+      "date": "2026-12-25",
+      "ru": "/news/novye-tekstovye-modeli-pytaiutsia-obmanut-ii-detektory-vydavaia-tekst-za-napisan/",
+      "en": "/news/new-text-models-try-to-fool-ai-detectors-by-passing-as-human-written/",
+      "title": "Новые текстовые модели пытаются обмануть ИИ-детекторы, выдавая текст за написанный человеком"
+    },
+    "12036": {
+      "section": "news",
+      "date": "2026-12-25",
+      "ru": "/news/netflix-bez-lishnego-shuma-ubrala-vysmeiannuiu-ii-stsenu-iz-novogo-filma-devida/",
+      "en": "/news/netflix-quietly-removed-the-mocked-ai-scene-from-david-finchers-new-film/",
+      "title": "Netflix без лишнего шума убрала высмеянную ИИ-сцену из нового фильма Дэвида Финчера"
+    },
+    "12037": {
+      "section": "news",
+      "date": "2026-12-25",
+      "ru": "/news/sud-v-niderlandakh-obiazal-meta-nemedlenno-prekratit-prodazhu-umnykh-ochkov-s-ii/",
+      "en": "/news/dutch-court-orders-meta-to-halt-ai-glasses-sales-immediately/",
+      "title": "Суд в Нидерландах обязал Meta немедленно прекратить продажу умных очков с ИИ"
+    },
+    "12038": {
+      "section": "news",
+      "date": "2026-12-25",
+      "ru": "/news/openai-obiasnila-kak-vashi-lichnye-dannye-vliiaiut-na-poisk-chatgpt-v-internete/",
+      "en": "/news/openai-explains-how-your-personal-data-shapes-chatgpt-search/",
+      "title": "OpenAI объяснила, как ваши личные данные влияют на поиск ChatGPT в интернете"
+    },
+    "12039": {
+      "section": "news",
+      "date": "2026-12-25",
+      "ru": "/news/v-rozhdestvenskom-obrashchenii-karl-iii-predostereg-belyi-zhar-ii-ne-dolzhen-zat/",
+      "en": "/news/king-charles-iii-warns-ais-white-heat-must-not-eclipse-humanity/",
+      "title": "В рождественском обращении Карл III предостерёг: «белый жар» ИИ не должен затмить «свет человечности»"
     }
   },
   "alerts_sent": []
