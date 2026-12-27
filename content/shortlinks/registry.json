@@ -15201,6 +15201,69 @@
       "ru": "/news/kriptokhaki-severnoi-korei-kak-soobshchaetsia-opiraiutsia-na-ii-i-sotsialnuiu-in/",
       "en": "/news/north-korean-crypto-hacks-reportedly-rely-on-ai-and-social-engineering/",
       "title": "Криптохаки Северной Кореи, как сообщается, опираются на ИИ и социальную инженерию"
+    },
+    "12062": {
+      "section": "news",
+      "date": "2026-12-27",
+      "ru": "/news/anthropic-predstavila-claude-opus-5-6-i-claude-sonnet-5-6/",
+      "en": "/news/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/",
+      "title": "Anthropic представила Claude Opus 5.6 и Claude Sonnet 5.6"
+    },
+    "12063": {
+      "section": "news",
+      "date": "2026-12-27",
+      "ru": "/news/openai-zaiavila-chto-ee-ii-reshil-usilennuiu-versiiu-odnoi-iz-zadach-tysiachelet/",
+      "en": "/news/openai-says-its-ai-solved-a-stronger-version-of-a-millennium-prize-problem/",
+      "title": "OpenAI заявила, что её ИИ решил усиленную версию одной из задач тысячелетия"
+    },
+    "12064": {
+      "section": "news",
+      "date": "2026-12-27",
+      "ru": "/news/vaib-pechat-budushchee-proizvodstva/",
+      "en": "/news/vibe-printing-could-be-the-future-of-manufacturing/",
+      "title": "Вайб-печать — будущее производства"
+    },
+    "12065": {
+      "section": "news",
+      "date": "2026-12-27",
+      "ru": "/news/sotrudniki-flock-vozmushcheny-tem-kak-politsiia-ispolzuet-sozdannuiu-imi-ii-sist/",
+      "en": "/news/flock-employees-object-to-police-using-their-surveillance-system-to-pursue-peopl/",
+      "title": "Сотрудники Flock возмущены тем, как полиция использует созданную ими ИИ-систему слежки для преследования людей"
+    },
+    "12066": {
+      "section": "news",
+      "date": "2026-12-27",
+      "ru": "/news/tencent-predstavila-hy-world-3-model-prevrashchaet-tekst-i-izobrazheniia-v-redak/",
+      "en": "/news/tencent-unveils-hy-world-3-for-editable-3d-worlds/",
+      "title": "Tencent представила Hy World 3: модель превращает текст и изображения в редактируемые 3D-миры"
+    },
+    "12067": {
+      "section": "news",
+      "date": "2026-12-27",
+      "ru": "/news/andreessen-horowitz-vlozhila-ogromnye-summy-v-otvratitelnye-prilozheniia-dlia-ra/",
+      "en": "/news/andreessen-horowitz-poured-huge-sums-into-vile-undressing-apps/",
+      "title": "Andreessen Horowitz вложила огромные суммы в отвратительные приложения для «раздевания» людей"
+    },
+    "12068": {
+      "section": "news",
+      "date": "2026-12-27",
+      "ru": "/news/mozhet-prosto-ne-nado-manifest-o-tom-kak-leniu-ostanovit-apokalipsis-ii/",
+      "en": "/news/can-we-just-not-a-manifesto-for-laziness-against-an-ai-apocalypse/",
+      "title": "Может, просто не надо? Манифест о том, как ленью остановить апокалипсис ИИ"
+    },
+    "12069": {
+      "section": "news",
+      "date": "2026-12-27",
+      "ru": "/news/google-deepmind-zashchitila-gemini-ot-ispolzovaniia-dlia-kriptoanaliza/",
+      "en": "/news/google-deepmind-protects-gemini-from-use-in-cryptanalysis/",
+      "title": "Google DeepMind защитила Gemini от использования для криптоанализа"
+    },
+    "12070": {
+      "section": "news",
+      "date": "2026-12-27",
+      "ru": "/news/ii-modeli-schitaiut-gpt-6-2-astra-umoritelnoi-a-liudi-net/",
+      "en": "/news/ai-models-find-gpt-6-2-astra-hilarious-people-dont/",
+      "title": "ИИ-модели считают GPT-6.2 Astra уморительной, а люди — нет"
     }
   },
   "alerts_sent": []
