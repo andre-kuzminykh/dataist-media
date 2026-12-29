@@ -15355,6 +15355,62 @@
       "ru": "/news/anthropic-raskritikovali-za-skrytyi-sbor-dannykh-v-prilozheniiakh-claude/",
       "en": "/news/anthropic-criticized-over-hidden-data-collection-in-claude-apps/",
       "title": "Anthropic раскритиковали за скрытый сбор данных в приложениях Claude"
+    },
+    "12084": {
+      "section": "news",
+      "date": "2026-12-28",
+      "ru": "/news/kak-ii-meniaet-to-chem-my-teper-zanimaemsia/",
+      "en": "/news/how-ai-is-changing-what-we-do/",
+      "title": "Как ИИ меняет то, чем мы теперь занимаемся"
+    },
+    "12085": {
+      "section": "news",
+      "date": "2026-12-28",
+      "ru": "/news/darren-dzhons-iz-leiboristskoi-partii-sozdal-prilozhenie-dlia-zapasov-na-sluchai/",
+      "en": "/news/labours-darren-jones-builds-an-app-for-an-apocalypse/",
+      "title": "Даррен Джонс из Лейбористской партии создал приложение для запасов на случай «апокалипсиса»"
+    },
+    "12086": {
+      "section": "news",
+      "date": "2026-12-28",
+      "ru": "/news/novyi-blog-itana-mollika-nagliadno-pokazyvaet-v-kakoi-ekzistentsialnoi-situatsii/",
+      "en": "/news/ethan-mollicks-new-blog-lays-bare-our-existential-predicament/",
+      "title": "Новый блог Итана Моллика наглядно показывает, в какой экзистенциальной ситуации мы оказались"
+    },
+    "12087": {
+      "section": "news",
+      "date": "2026-12-28",
+      "ru": "/news/rasplyvchatye-prompty-meshaiut-ii-agentam-pisat-kod-pokazal-novyi-benchmark/",
+      "en": "/news/vague-prompts-make-it-harder-for-ai-agents-to-write-code-benchmark-finds/",
+      "title": "Расплывчатые промпты мешают ИИ-агентам писать код, показал новый бенчмарк"
+    },
+    "12088": {
+      "section": "news",
+      "date": "2026-12-28",
+      "ru": "/news/gonka-za-postkvantovuiu-kriptografiiu-nachalas-i-startovyi-vystrel-sdelal-ii/",
+      "en": "/news/the-race-for-post-quantum-cryptography-has-begun-and-ai-fired-the-starting-gun/",
+      "title": "Гонка за постквантовую криптографию началась — и стартовый выстрел сделал ИИ"
+    },
+    "12089": {
+      "section": "news",
+      "date": "2026-12-28",
+      "ru": "/news/prosto-vozmutitelno-sem-altman-gotovitsia-k-kontsu-sveta-poka-stroit-ii-kotoryi/",
+      "en": "/news/outrageous-sam-altman-prepares-for-doomsday-while-building-ai-he-says-threatens/",
+      "title": "Просто возмутительно: Сэм Альтман готовится к концу света, пока строит ИИ, который, по его словам, угрожает человечеству"
+    },
+    "12090": {
+      "section": "news",
+      "date": "2026-12-28",
+      "ru": "/news/kogda-openai-delaet-vash-plan-razvitiia-svoim-produktom-5-urokov-dlia-osnovatele/",
+      "en": "/news/when-openai-turns-your-roadmap-into-its-product-5-lessons-for-ai-startup-founder/",
+      "title": "Когда OpenAI делает ваш план развития своим продуктом: 5 уроков для основателей ИИ-стартапов в 2027 году"
+    },
+    "12091": {
+      "section": "news",
+      "date": "2026-12-28",
+      "ru": "/news/pomozhet-li-igra-v-ugadyvanie-slov-uderzhat-ii-pod-kontrolem/",
+      "en": "/news/can-word-guessing-keep-ai-under-control/",
+      "title": "Поможет ли игра в угадывание слов удержать ИИ под контролем?"
     }
   },
   "alerts_sent": []
