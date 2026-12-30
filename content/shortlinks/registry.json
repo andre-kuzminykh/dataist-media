@@ -15586,6 +15586,104 @@
       "ru": "/news/eksperty-preduprezhdaiut-ii-agentov-mogut-privlech-k-kampaniiam-dezinformatsii/",
       "en": "/news/experts-warn-ai-agents-could-be-used-in-disinformation-campaigns/",
       "title": "Эксперты предупреждают: ИИ-агентов могут привлечь к кампаниям дезинформации"
+    },
+    "12117": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/esli-2026-i-proshel-pod-znakom-opasnoi-zhizni-to-v-2027-m-vybor-budet-prost-bum/",
+      "en": "/news/if-2026-was-marked-by-living-dangerously-2027-brings-a-simple-choice-boom-or-bus/",
+      "title": "Если 2026-й прошёл под знаком опасной жизни, то в 2027-м выбор будет прост: бум или крах"
+    },
+    "12118": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/professii-budushchego-spetsialist-po-obucheniiu-neiroimplantov/",
+      "en": "/news/future-professions-training-specialist-for-neural-implants/",
+      "title": "Профессии будущего: специалист по обучению нейроимплантов"
+    },
+    "12119": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/ii-agenty-po-novomu-razrushaiut-privatnost-v-internete/",
+      "en": "/news/ai-agents-are-finding-new-ways-to-erode-online-privacy/",
+      "title": "ИИ-агенты по-новому разрушают приватность в интернете"
+    },
+    "12120": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/anthropic-vvela-30-dnevnoe-khranenie-dannykh-dlia-kompanii-ispolzuiushchikh-clau/",
+      "en": "/news/anthropic-imposes-30-day-data-retention-on-claude-opus-5-6-despite-zero-retentio/",
+      "title": "Anthropic ввела 30-дневное хранение данных для компаний, использующих Claude Opus 5.6, даже при соглашении об их нулевом хранении"
+    },
+    "12121": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/podrabotki-ii-i-adskii-poisk-raboty-v-san-frantsisko-segodnia/",
+      "en": "/news/side-gigs-ai-and-the-brutal-job-hunt-in-san-francisco-today/",
+      "title": "Подработки, ИИ и адский поиск работы в Сан-Франциско сегодня"
+    },
+    "12122": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/v-2027-godu-ii-prineset-chudesnye-meditsinskie-proryvy-no-liudi-riskuiut-poteria/",
+      "en": "/news/ai-could-bring-miraculous-medical-breakthroughs-in-2027-but-people-may-lose-cont/",
+      "title": "В 2027 году ИИ принесёт «чудесные» медицинские прорывы, но люди рискуют потерять контроль — предупреждает эксперт"
+    },
+    "12123": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/avstraliiskaia-tvorcheskaia-otrasl-bet-trevogu-iz-za-planov-po-avtorskomu-pravu/",
+      "en": "/news/australian-creatives-sound-alarm-over-ai-copyright-plans-after-closed-briefing/",
+      "title": "Австралийская творческая отрасль бьёт тревогу из-за планов по авторскому праву в сфере ИИ после закрытого брифинга правительства"
+    },
+    "12124": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/bytedance-zapustila-seedworld-programmiruemuiu-model-mira-dlia-sozdaniia-interak/",
+      "en": "/news/bytedance-launches-seedworld-a-programmable-model-for-interactive-4d-worlds/",
+      "title": "ByteDance запустила SeedWorld — «программируемую модель мира» для создания интерактивных 4D-миров"
+    },
+    "12125": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/ii-mozhet-razrushit-kolledzh-ili-pereosmyslit-ego-smelyi-eksperiment-universitet/",
+      "en": "/news/ai-could-upend-college-or-reshape-it-ohio-states-bold-experiment/",
+      "title": "ИИ может разрушить колледж или переосмыслить его: смелый эксперимент Университета штата Огайо"
+    },
+    "12126": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/tramp-v-obraze-khrista-i-robot-pinaiushchii-rebenka-sem-nelepykh-epizodov-s-ii-v/",
+      "en": "/news/trump-as-christ-and-a-robot-kicking-a-child-seven-ai-absurdities-of-2026/",
+      "title": "Трамп в образе Христа и робот, пинающий ребёнка: семь нелепых эпизодов с ИИ в 2026 году"
+    },
+    "12127": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/google-daet-30-dnei-pixel-10-i-11-lishatsia-ii-funktsii-kamery/",
+      "en": "/news/google-gives-pixel-10-and-11-owners-30-days-before-removing-an-ai-camera-feature/",
+      "title": "Google даёт 30 дней: Pixel 10 и 11 лишатся ИИ-функции камеры"
+    },
+    "12128": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/kak-izbavitsia-ot-vsplyvaiushchikh-predlozhenii-ii-v-google-docs/",
+      "en": "/news/how-to-get-rid-of-ai-pop-up-suggestions-in-google-docs/",
+      "title": "Как избавиться от всплывающих предложений ИИ в Google Docs"
+    },
+    "12129": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/sudebnye-dokumenty-sotrudniki-meta-priznali-chto-ii-massovo-prisvaivaet-trud-avt/",
+      "en": "/news/court-documents-meta-employees-acknowledged-ai-takes-authors-work-at-scale/",
+      "title": "Судебные документы: сотрудники Meta признали, что ИИ массово присваивает труд авторов"
+    },
+    "12130": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/zvonit-ii-agent-iuzhnaia-koreia-razreshila-prosto-povesit-trubku/",
+      "en": "/news/ai-agent-calling-south-korea-says-public-employees-can-hang-up/",
+      "title": "Звонит ИИ-агент? Южная Корея разрешила просто повесить трубку"
     }
   },
   "alerts_sent": []
