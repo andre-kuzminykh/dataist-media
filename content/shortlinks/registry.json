@@ -15684,6 +15684,34 @@
       "ru": "/news/zvonit-ii-agent-iuzhnaia-koreia-razreshila-prosto-povesit-trubku/",
       "en": "/news/ai-agent-calling-south-korea-says-public-employees-can-hang-up/",
       "title": "Звонит ИИ-агент? Южная Корея разрешила просто повесить трубку"
+    },
+    "12131": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/po-dannym-the-new-york-times-spacex-ilona-maska-po-soobshcheniiam-obuchala-grok/",
+      "en": "/news/reports-say-spacex-trained-grok-on-claude-answers/",
+      "title": "По данным The New York Times, SpaceX Илона Маска, по сообщениям, обучала Grok на ответах Claude"
+    },
+    "12132": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/nosimye-roboty-chto-eto-takoe-i-kak-oni-vygliadiat/",
+      "en": "/news/wearable-robots-what-they-are-and-what-they-look-like/",
+      "title": "Носимые роботы: что это такое и как они выглядят?"
+    },
+    "12133": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/meditsinskii-zhurnal-nejm-ai-sdelal-proverku-rukopisei-s-pomoshchiu-ii-obiazatel/",
+      "en": "/news/nejm-ai-makes-ai-manuscript-checks-part-of-peer-review/",
+      "title": "Медицинский журнал NEJM AI сделал проверку рукописей с помощью ИИ обязательной частью рецензирования"
+    },
+    "12134": {
+      "section": "news",
+      "date": "2026-12-30",
+      "ru": "/news/glava-meta-ai-izvinilsia-za-slova-o-prevoskhodstve-ii-nad-glupymi-liudmi-i-oskor/",
+      "en": "/news/meta-ai-chief-apologizes-for-calling-people-stupid-and-insulting-them/",
+      "title": "Глава Meta AI извинился за слова о превосходстве ИИ над «глупыми» людьми и оскорбление"
     }
   },
   "alerts_sent": []
