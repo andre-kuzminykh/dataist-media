@@ -15719,6 +15719,34 @@
       "ru": "/news/novyi-risk-dlia-postkvantovogo-shifrovaniia-kak-s-nim-spravitsia/",
       "en": "/news/a-new-risk-to-post-quantum-encryption-and-how-to-address-it/",
       "title": "Новый риск для постквантового шифрования: как с ним справиться"
+    },
+    "12136": {
+      "section": "news",
+      "date": "2026-12-31",
+      "ru": "/news/chto-dolzhny-delat-ii-kompanii-chtoby-sluzhit-chelovechestvu/",
+      "en": "/news/what-should-ai-companies-do-to-serve-humanity/",
+      "title": "Что должны делать ИИ-компании, чтобы служить человечеству?"
+    },
+    "12137": {
+      "section": "news",
+      "date": "2026-12-31",
+      "ru": "/news/ii-zavaly-khoroniat-nashu-glubinnuiu-potrebnost-v-blizosti-endriu-garfild-o-kult/",
+      "en": null,
+      "title": "«ИИ-завалы хоронят нашу глубинную потребность в близости»: Эндрю Гарфилд — о культах, папочках и конце света"
+    },
+    "12138": {
+      "section": "news",
+      "date": "2026-12-31",
+      "ru": "/news/12-prognozov-na-2027-god-ii-pridetsia-nachat-platit-po-schetam/",
+      "en": "/news/12-forecasts-for-2027-ai-will-have-to-start-paying-its-way/",
+      "title": "12 прогнозов на 2027 год — ИИ придётся начать платить по счетам"
+    },
+    "12139": {
+      "section": "news",
+      "date": "2026-12-31",
+      "ru": "/news/vashington-nazval-algoritmy-shifrovaniia-kotorye-kompaniiam-sleduet-zamenit-v-pe/",
+      "en": "/news/washington-names-the-encryption-algorithms-companies-should-replace-first/",
+      "title": "Вашингтон назвал алгоритмы шифрования, которые компаниям следует заменить в первую очередь"
     }
   },
   "alerts_sent": []
