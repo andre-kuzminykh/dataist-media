@@ -15747,6 +15747,41 @@
       "ru": "/news/vashington-nazval-algoritmy-shifrovaniia-kotorye-kompaniiam-sleduet-zamenit-v-pe/",
       "en": "/news/washington-names-the-encryption-algorithms-companies-should-replace-first/",
       "title": "Вашингтон назвал алгоритмы шифрования, которые компаниям следует заменить в первую очередь"
+    },
+    "12140": {
+      "section": "news",
+      "date": "2026-12-31",
+      "ru": "/news/anthropic-otbilas-ot-khakerov-dario-amodei-obeshchaet-sdelat-bezopasnost-glavnym/",
+      "en": "/news/anthropic-fended-off-hackers-as-amodei-vows-to-make-security-its-top-priority/",
+      "title": "Anthropic отбилась от хакеров: Дарио Амодей обещает сделать безопасность главным приоритетом компании"
+    },
+    "12141": {
+      "section": "news",
+      "date": "2026-12-31",
+      "ru": "/news/kazhetsia-na-rozhdestvo-vsem-tetushki-podarili-nelepye-podelki-iz-ii-khlama/",
+      "en": "/news/apparently-everyone-got-ridiculous-ai-junk-from-their-aunties-for-christmas/",
+      "title": "Кажется, на Рождество всем тётушки подарили нелепые поделки из ИИ-хлама"
+    },
+    "12142": {
+      "section": "news",
+      "date": "2026-12-31",
+      "ru": "/news/zamena-odnogo-slova-meniaet-verdikt-detektora-pangram-so-100-ii-na-100-chelovek/",
+      "en": "/news/changing-one-word-flips-pangrams-verdict-from-100-ai-to-100-human/",
+      "title": "Замена одного слова меняет вердикт детектора Pangram: со «100% ИИ» на «100% человек»"
+    },
+    "12143": {
+      "section": "news",
+      "date": "2026-12-31",
+      "ru": "/news/google-sochla-soglasie-pomekhoi-v-gonke-ii-i-proschitalas-na-1-mlrd/",
+      "en": "/news/google-saw-consent-as-an-obstacle-in-the-ai-race-and-miscalculated-by-1-billion/",
+      "title": "Google сочла согласие помехой в гонке ИИ — и просчиталась на $1 млрд"
+    },
+    "12144": {
+      "section": "news",
+      "date": "2026-12-31",
+      "ru": "/news/na-ces-2027-ii-vykhodit-iz-chata-i-prikhodit-v-vash-dom/",
+      "en": "/news/at-ces-2027-ai-moves-out-of-the-chat-and-into-your-home/",
+      "title": "На CES 2027 ИИ выходит из чата и приходит в ваш дом"
     }
   },
   "alerts_sent": []
