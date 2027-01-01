@@ -15838,6 +15838,69 @@
       "ru": "/news/8-meditsinskikh-tekhnologii-kotorye-mogut-izmenit-vashu-zhizn-v-2027-godu/",
       "en": "/news/8-medical-technologies-that-could-change-your-life-in-2027/",
       "title": "8 медицинских технологий, которые могут изменить вашу жизнь в 2027 году"
+    },
+    "12153": {
+      "section": "news",
+      "date": "2027-01-01",
+      "ru": "/news/nastolnoe-prilozhenie-openai-otpravlialo-kod-s-kompiutera-na-svoi-servery-dazhe/",
+      "en": "/news/openai-desktop-app-sent-code-to-its-servers-with-data-collection-off/",
+      "title": "Настольное приложение OpenAI отправляло код с компьютера на свои серверы даже при отключённом сборе данных"
+    },
+    "12154": {
+      "section": "news",
+      "date": "2027-01-01",
+      "ru": "/news/kongress-pytaetsia-uzhestochit-kontrol-nad-otkrytymi-ii-modeliami-s-pomoshchiu-t/",
+      "en": "/news/congress-seeks-tighter-control-of-open-ai-models-with-trace-act-and-sparks-fury/",
+      "title": "Конгресс пытается ужесточить контроль над открытыми ИИ-моделями с помощью TRACE Act — и вызывает ярость"
+    },
+    "12155": {
+      "section": "news",
+      "date": "2027-01-01",
+      "ru": "/news/v-2026-godu-rynok-poderzhannoi-elektroniki-rezko-vyros-na-fone-skachka-tsen-na-u/",
+      "en": "/news/used-electronics-sales-surged-in-2026-as-device-prices-rose/",
+      "title": "В 2026 году рынок подержанной электроники резко вырос на фоне скачка цен на устройства"
+    },
+    "12156": {
+      "section": "news",
+      "date": "2027-01-01",
+      "ru": "/news/my-trebuem-otvetstvennosti-kak-volna-iskov-v-2026-godu-brosila-vyzov-vredu-ot-ii/",
+      "en": "/news/we-demand-accountability-ai-chatbot-harm-faces-a-wave-of-lawsuits-in-2026/",
+      "title": "«Мы требуем ответственности»: как волна исков в 2026 году бросила вызов вреду от ИИ-чатботов"
+    },
+    "12157": {
+      "section": "news",
+      "date": "2027-01-01",
+      "ru": "/news/ii-osobenno-oslozhniaet-poisk-raboty-nachinaiushchim-spetsialistam/",
+      "en": "/news/ai-is-making-it-harder-for-early-career-specialists-to-find-work/",
+      "title": "ИИ особенно осложняет поиск работы начинающим специалистам"
+    },
+    "12158": {
+      "section": "news",
+      "date": "2027-01-01",
+      "ru": "/news/amerikanskaia-set-shkol-gde-detei-uchat-s-pomoshchiu-ii-gotovitsia-otkryt-filial/",
+      "en": "/news/us-ai-school-network-plans-first-london-campus/",
+      "title": "Американская сеть школ, где детей учат с помощью ИИ, готовится открыть филиал в Лондоне"
+    },
+    "12159": {
+      "section": "news",
+      "date": "2027-01-01",
+      "ru": "/news/spacexsi-zapustila-beta-versiiu-grok-5-sokrativ-otstavanie-ot-openai-i-anthropic/",
+      "en": "/news/spacexsi-launches-grok-5-beta-narrowing-gap-with-openai-and-anthropic/",
+      "title": "SpaceXSI запустила бета-версию Grok 5, сократив отставание от OpenAI и Anthropic"
+    },
+    "12160": {
+      "section": "news",
+      "date": "2027-01-01",
+      "ru": "/news/chetyre-cheloveka-neskolko-nedel-i-menshe-8-mln-na-oborudovanie-river-1-pervaia/",
+      "en": "/news/four-people-a-few-weeks-and-less-than-8-million-in-equipment-river-1-is-river-ai/",
+      "title": "Четыре человека, несколько недель и меньше $8 млн на оборудование: River-1 — первая попытка River AI сделать обучение ИИ эффективнее"
+    },
+    "12161": {
+      "section": "news",
+      "date": "2027-01-01",
+      "ru": "/news/kak-govorit-ob-ii-miasnoi-posrednik-agentnost-i-eshche-38-terminov-dlia-novoi-re/",
+      "en": "/news/how-to-talk-about-ai-40-terms-for-a-new-reality/",
+      "title": "Как говорить об ИИ: «мясной посредник», «агентность» и ещё 38 терминов для новой реальности"
     }
   },
   "alerts_sent": []

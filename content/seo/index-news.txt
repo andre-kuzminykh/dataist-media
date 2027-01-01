@@ -657,3 +657,8 @@
 # конвейер новостей, 2026-12-31
 /news/vashington-nazval-algoritmy-shifrovaniia-kotorye-kompaniiam-sleduet-zamenit-v-pe/
 /news/washington-names-the-encryption-algorithms-companies-should-replace-first/
+# конвейер новостей, 2027-01-01
+/news/nastolnoe-prilozhenie-openai-otpravlialo-kod-s-kompiutera-na-svoi-servery-dazhe/
+/news/openai-desktop-app-sent-code-to-its-servers-with-data-collection-off/
+/news/chetyre-cheloveka-neskolko-nedel-i-menshe-8-mln-na-oborudovanie-river-1-pervaia/
+/news/four-people-a-few-weeks-and-less-than-8-million-in-equipment-river-1-is-river-ai/
