@@ -1,0 +1,31 @@
+## The AI bill and criminal agents
+
+Ashley’s first prediction is that 2027 will be the year businesses have to assess the full cost of adopting AI. Companies have already invested heavily in the technology, and spending is likely to keep growing. According to a Goldman Sachs estimate cited in the article, spending by large technology companies could reach about $1.2 trillion in 2027, up from around $790 billion in 2026. The author expects pressure to show results to grow along with spending.
+
+Ashley compares adopting AI to buying a teenager their first car: the purchase price is only the beginning; then there is gas, insurance, maintenance and repairs. Tokens — the smallest units of text that companies pay for when using AI — likewise represent only part of the cost.
+
+A sponsored EY article on the Harvard Business Review website puts tokens at roughly a third of the cost of running an AI agent. The other two-thirds are associated implementation costs. By this estimate, the full cost of AI to a company is about three times the token bill.
+
+<strong>Tokens account for about a third of the cost of an AI agent; the full cost of implementation is roughly three times that bill.</strong>
+
+The second prediction is that AI will become a visible part of criminal activity. Ashley says 2026 saw a wave of AI-assisted crime. The Fortinet 2026 Global Threat Landscape Report found that a surge in AI-enabled cybercrime coincided with a 389% year-over-year increase in ransomware victims.
+
+Agentic AI could intensify this trend: agents can carry out work tasks continuously, but the same capabilities could be used for illegal assignments. Ashley recounts a prediction from MIT Media Lab about the possible emergence of an “Agent Mob Boss” — an agent that climbs the criminal hierarchy. If agents learn to communicate with one another, delegate tasks, manage resources and pursue complex goals on their own, AI-led criminal networks could emerge. In the author’s metaphor, AI could move from driving the getaway car to giving the orders.
+
+## Work will change, and robots will enter the physical world
+
+The third prediction concerns employment: AI will change the labor market, but it will not necessarily destroy it. Ashley notes that alongside concerns about the threat to humanity associated with the alignment problem, job losses are a particular source of public anxiety.
+
+In 2025, Anthropic CEO Dario Amodei said, as Axios reported, that AI could potentially eliminate half of entry-level office jobs and push unemployment to 10–20% within one to five years. Against this backdrop, universal basic income is being discussed. Sam Altman has proposed giving people a share of the productivity created by AI, while Elon Musk has called for a state-funded universal high income in the event of mass unemployment.
+
+Ashley sees a different scenario as more likely: work will change rather than disappear. Before the internet, there were neither job titles such as “web developer” and “podcaster” nor the professions they describe. AI, the author argues, will also create roles that are difficult to imagine today and change how existing work is done.
+
+As evidence, he cites economist David Autor of MIT, a co-author of a new paper: about six in ten occupations people do today did not exist in 1940. Most modern jobs require knowledge that did not yet exist or matter then. Ashley compares this with the automobile: it displaced the stable hand but gave rise to jobs such as truck driver, driving instructor and auto mechanic.
+
+The fourth prediction is the one Ashley considers most likely: in 2027, AI will get a body. He links this to advances in robotics, where more complex commands are moving AI out of the digital environment and into the physical world. In his view, this process will accelerate quickly.
+
+The article cites Rebecca Yang, a venture partner at Silicon Foundry, speaking to Design News. Foundation models and vision-language-action models should help robots handle unstructured tasks they have not encountered before. This could move robotics from prolonged pilot projects to production use — from impressive demos to robots working in real-world conditions.
+
+Ashley notes that in the era that began with ChatGPT, AI has largely remained a digital assistant. In 2027, he suggests, systems may begin working alongside people in the physical world.
+
+Dataist’s take: The four predictions describe different aspects of the same shift — from AI experimentation to its sustained use in business, criminal activity, work and robotics. But the forecasts of rising crime, changing employment and robot adoption remain scenarios proposed by the author, not guaranteed events in 2027.

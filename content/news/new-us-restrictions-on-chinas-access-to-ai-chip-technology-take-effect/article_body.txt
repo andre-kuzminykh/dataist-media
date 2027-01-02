@@ -1,0 +1,11 @@
+## Beijing’s response
+
+China has already said it intends to retaliate. Beijing believes the US law will seriously damage relations between the two countries.
+
+A provision in China’s draft AI law would allow the government to take measures against discriminatory AI bans and restrictions imposed by other countries, regions or international organizations. Reuters previously reported that Beijing is considering new export restrictions, including a ban on rare earth exports.
+
+## Risks to Taiwan and chip supplies
+
+Concerns related to Taiwan also influenced Trump’s decision not to sign the law. If China decides that export restrictions are pushing it too far behind in the AI race, it could turn to military escalation sooner. An attack on Taiwan, for example, could slow chip production worldwide.
+
+Dataist’s take: the law makes it harder for China to access technology while increasing the risk of retaliation from Beijing. The restrictions affect more than Chinese companies: Reuters points to possible damage to sales at AMD, Broadcom, ASML and other manufacturers, while a crisis around Taiwan could affect global chip production.

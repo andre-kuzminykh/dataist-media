@@ -1,0 +1,9 @@
+## Altman’s risks and actions
+
+Altman has spoken publicly about AI potentially taking people’s jobs and supported an open letter warning of the risk of human extinction. According to media reports, he is also preparing for a possible catastrophe and building a bunker in Napa wine country, fearing that AI could turn against people.
+
+At the same time, the author of the original piece argues that Altman does not always understand how society views AI and its effects on human relationships. He boasted that he delegates some parenting duties to ChatGPT and plays AI-generated podcasts for his children. He also called criticism of AI’s energy use unfair, comparing the energy used to train a model with the energy spent raising a person.
+
+The author questions whether Altman can seriously assess the consequences of the technology OpenAI is developing. Those consequences include damage to education, the spread of low-quality content, declining mental health among teenagers and harm to the environment.
+
+Dataist’s take: Garfield’s story raises the question of the gap between acknowledging AI’s risks and the everyday decisions of those developing it. The source cites Altman’s anxiety about a possible catastrophe alongside his casual attitude toward other consequences of the technology, but offers no basis for judging his personal motives.

@@ -15950,6 +15950,48 @@
       "ru": "/news/kak-ii-vliiaet-na-nashi-emotsii-a-nashi-emotsii-na-ii/",
       "en": "/news/how-ai-affects-our-emotions-and-our-emotions-affect-ai/",
       "title": "Как ИИ влияет на наши эмоции, а наши эмоции — на ИИ"
+    },
+    "12169": {
+      "section": "news",
+      "date": "2027-01-02",
+      "ru": "/news/pochemu-ii-ne-sobiraetsia-zakhvatyvat-mir-obiasniaet-issledovatel-google-deepmin/",
+      "en": "/news/why-ai-is-not-set-to-take-over-the-world-according-to-a-google-deepmind-research/",
+      "title": "Почему ИИ не собирается захватывать мир: объясняет исследователь Google DeepMind"
+    },
+    "12170": {
+      "section": "news",
+      "date": "2027-01-02",
+      "ru": "/news/endriu-garfild-semu-altmanu-kak-ty-spish-po-nocham/",
+      "en": "/news/andrew-garfield-to-sam-altman-how-do-you-sleep-at-night/",
+      "title": "Эндрю Гарфилд — Сэму Альтману: «Как ты спишь по ночам?»"
+    },
+    "12171": {
+      "section": "news",
+      "date": "2027-01-02",
+      "ru": "/news/swift-robotics-predstavila-robota-sobaku-nova-dlia-zashchity-uiazvimykh-liudei/",
+      "en": "/news/swift-robotics-unveils-nova-a-robot-dog-to-protect-vulnerable-people/",
+      "title": "Swift Robotics представила робота-собаку Nova для защиты уязвимых людей"
+    },
+    "12172": {
+      "section": "news",
+      "date": "2027-01-02",
+      "ru": "/news/razrabotchiki-odobriaiut-zaprosy-ii-agentov-ne-gliadia-google-deepmind-avtomatiz/",
+      "en": "/news/google-deepmind-automates-checks-as-developers-approve-ai-agents-requests-blindl/",
+      "title": "Разработчики одобряют запросы ИИ-агентов не глядя — Google DeepMind автоматизирует проверки"
+    },
+    "12173": {
+      "section": "news",
+      "date": "2027-01-02",
+      "ru": "/news/novye-ogranicheniia-ssha-na-dostup-kitaia-k-peredovym-tekhnologiiam-dlia-ii-chip/",
+      "en": "/news/new-us-restrictions-on-chinas-access-to-ai-chip-technology-take-effect/",
+      "title": "Новые ограничения США на доступ Китая к передовым технологиям для ИИ-чипов вступили в силу"
+    },
+    "12174": {
+      "section": "news",
+      "date": "2027-01-02",
+      "ru": "/news/chem-zapomnitsia-2027-god-v-razvitii-ii-chetyre-prognoza/",
+      "en": "/news/four-predictions-for-what-2027-will-mean-for-ai/",
+      "title": "Чем запомнится 2027 год в развитии ИИ? Четыре прогноза"
     }
   },
   "alerts_sent": []

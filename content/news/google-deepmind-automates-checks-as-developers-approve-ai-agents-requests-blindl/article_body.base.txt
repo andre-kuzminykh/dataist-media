@@ -1,0 +1,11 @@
+## Checks before action
+
+The system was developed in response to cases in which Google agents tried to perform dangerous operations. One agent tried to delete developer tools; another tried to release a software update without permission during a release freeze. Security Oversight Agent stopped both attempts.
+
+The system analyzes an action before the agent carries it out. After checking it, the system either allows the action, blocks it or sends it to a person for approval.
+
+## Protection with limits
+
+In DeepMind’s tests, attackers managed to bypass the new safeguards in about a quarter as many cases as in tests where a language model alone made the decisions. Security Oversight Agent still has difficulty recognizing attacks that continue across multiple sessions.
+
+Dataist’s take: the additional check helps intercept dangerous actions before they happen, but it does not yet cover scenarios that unfold over time. The system’s effectiveness in these cases remains limited.

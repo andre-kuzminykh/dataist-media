@@ -1,0 +1,37 @@
+Nova looks like a cartoon puppy and can spot unusual behaviour — for example, if someone stands on a bed or leans over. The robot also detects obstacles people could trip over and warns them about those hazards. Some care homes already use systems that detect falls and call staff, but Swift Robotics founder Baran Sahan believes technology that can prevent a fall would be more useful.
+
+Residents can talk to Nova, play with it and look up information online. Robot pets have appeared in care homes before, but the new version is meant to be able to converse and have a personality of its own, thanks to AI. Sahan said residents enjoyed talking to the device during trials. He added that it was important not to make the robot too human-like, to avoid deepening emotional attachment.
+
+[FIGURE:0]
+
+Sahan thinks Nova could be offered on a subscription basis. That would let relatives keep an eye on loved ones when care workers are not nearby, while helping residents remain independent for longer.
+
+## Medical uses and limitations
+
+The Swift Robotics team is preparing funding applications and working with medical researchers from the universities of Oxford and Cambridge, Imperial College and University College London. The goal is to develop a model that can recognise signs of sepsis, delirium and cognitive decline. The team also wants to adapt it to help with occupational therapy exercises involving speech, memory and mobility.
+
+Care robots also carry risks: the technology could displace people and change the relationship between those providing care and those receiving it. Caroline Emmer De Albuquerque Green, director of research at the University of Oxford’s Institute for Ethics, stresses that people need access to compassionate human support. In her view, that access could be threatened if governments and service providers treat robots as an answer to shortages of care workers, pressure on relatives and an epidemic of loneliness — without also investing in support from people.
+
+Green points to research from Japan suggesting that robots in care homes can add to workers’ responsibilities or replace some tasks with others. For example, staff may have to learn how to operate devices and respond to their alerts. Green said investment is needed both in technology and in people who care for others. Staff should avoid relying too heavily on robots, and users’ data must be carefully protected.
+
+[FIGURE:1]
+
+## Milton Keynes prepares for trials
+
+Swift Robotics is in talks with the Milton Keynes City Council team responsible for robotics and social care about supplying robots to municipal services. Sophie Lloyd, the council’s head of economic development, said the city sees robots for health and social care as the next stage in its plans to become a leader in using robotics in public spaces and everyday life. Milton Keynes will serve as a test site, with robots then planned for deployment across the country.
+
+Lloyd said social care is one of the most promising areas. The council wants to avoid adopting technology for its own sake and find solutions that genuinely help people and reduce costs. That matters especially in social care, which accounts for about three-quarters of the local authority’s budget.
+
+Milton Keynes was founded after the Second World War as a new town shaped by ideas about the society of the future. Lloyd says robotics is part of the DNA of Milton Keynes. The city has had a smart-city strategy since 2012 and also promoted RoboPass, a document setting out the regulatory conditions for the commercial use of autonomous robots in public spaces.
+
+In October 2026, the government named Milton Keynes one of eight robotics adoption hubs. The city council is studying how to integrate robots into hospitals, from reception-desk administrators to devices that deliver medicines from the pharmacy.
+
+China and some other countries are adopting robots for health and social care faster. Paediatric orthopaedic surgeon Benan Dala-Ali believes the UK is also making progress while paying attention to safety and proper implementation.
+
+## Trust matters more than appearance
+
+The development of large language models and their ability to imitate human conversation has rapidly expanded what robotics can do. Gilbert Tang, a robotics researcher at Cranfield University, said that over the past three to five years there has been significant progress in the use of AI, human-robot interaction, and robots’ ability to understand and act in the real world. One consequence has been wider use of humanoid robots in care settings. Cranfield University is creating a social care laboratory in response to growing demand.
+
+In recent trials of human-robot interaction, researchers found that people were open to interacting with a robot if it looked dependable and inspired trust. Tang believes the main challenge is not just technical: users’ trust must be earned before the technology can be widely adopted.
+
+Dataist’s take: Nova shows how robots could become part of everyday care, from hazard alerts to conversation and exercises. But trials and deployment do not resolve questions about staff workloads, human contact and data protection. Those conditions will determine whether the robot supports workers and residents rather than replacing care they need.
